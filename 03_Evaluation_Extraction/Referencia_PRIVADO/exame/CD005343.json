@@ -38,14 +38,38 @@
    ],
    "estudos": [
     [
-     "Onda 2016",
+     "TRUST",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "SCORPION",
+     "L",
+     "bronze,hybrid",
+     ""
+    ],
+    [
+     "EORTC-55971",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "CHORUS",
+     "F",
+     "titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "Onda 2016",
+     "F",
+     "closed",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 5,
+   "livres": 1
   },
   {
    "legenda": "Figure 5. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Subgroup log[Hazard Ratio] SE Total Total Weight IV, Random, 95% CI IV, Random, 95% CI A B C D E F G",
@@ -55,14 +79,44 @@
    ],
    "estudos": [
     [
+     "EORTC-55971",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "CHORUS",
+     "F",
+     "titulo~closed,titulo~closed",
+     ""
+    ],
+    [
      "Onda 2016",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "SCORPION",
+     "L",
+     "bronze,hybrid",
+     ""
+    ],
+    [
+     "TRUST",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Important outcomes",
      "?",
      "sem referência localizada",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 6,
+   "livres": 1
   },
   {
    "legenda": "Figure 6. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
@@ -72,14 +126,38 @@
    ],
    "estudos": [
     [
+     "CHORUS",
+     "F",
+     "titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "EORTC-55971",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
      "Onda 2016b",
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "SCORPION",
+     "L",
+     "bronze,hybrid",
+     ""
+    ],
+    [
+     "TRUST",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 5,
+   "livres": 1
   },
   {
    "legenda": "Figure 7. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
@@ -90,13 +168,49 @@
    "estudos": [
     [
      "Onda 2016",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "SCORPION",
+     "L",
+     "bronze,hybrid",
+     ""
+    ],
+    [
+     "TRUST",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "EORTC-55971",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "CHORUS",
+     "F",
+     "titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "SCORPIONe",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "SCORPIONf",
      "?",
      "sem referência localizada",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 7,
+   "livres": 1
   },
   {
    "legenda": "Figure 8. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
@@ -106,14 +220,44 @@
    ],
    "estudos": [
     [
+     "CHORUS",
+     "F",
+     "titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "SCORPION",
+     "L",
+     "bronze,hybrid",
+     ""
+    ],
+    [
+     "TRUST",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "EORTC-55971",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
      "Onda 2016",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Bowel resection (Analysis 1.8.2)",
      "?",
      "sem referência localizada",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 6,
+   "livres": 1
   },
   {
    "legenda": "Figure 9. NACT PCRS Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [EORTC QLQ-C30 score (higher = better outcome)] SD [EORTC QLQ-C30 score (higher = better outcome)] Total Mean [E",
@@ -121,14 +265,207 @@
     "Mean Difference",
     "Mean Difference"
    ],
-   "estudos": [],
-   "n": 0,
-   "livres": 0
+   "estudos": [
+    [
+     "CHORUS",
+     "F",
+     "titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "EORTC-55971",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "SCORPION",
+     "L",
+     "bronze,hybrid",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 1
   }
  ],
  "refs": {
-  "Onda 2016": [],
-  "Onda 2016b": []
+  "Bowel resection (Analysis 1.8.2)": [],
+  "CHORUS": [
+   [
+    [],
+    [],
+    "Kehoe S, Hook J, Nankivell M, Jayson GC, Kitchener H, Lopes T, et al. Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian"
+   ],
+   [
+    [],
+    [],
+    "Law K, Murray C, Kehoe S. CHORUS - a randomised study to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with a"
+   ],
+   [
+    [],
+    [],
+    "Kehoe S, Wheeler S. CHORUS (Chemotherapy or Upfront Surgery). A randomised feasibility trial to determine the impact "
+   ],
+   [
+    [],
+    [],
+    "NCT########. A randomized feasibility trial to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with advanced ep"
+   ],
+   [
+    [],
+    [],
+    "Vergote I, Coens C, Nankivell M, Kristensen GB, Parmar MK, Ehlen T, et al. Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian "
+   ],
+   [
+    [],
+    [],
+    "Kehoe S, Hook J, Nankivell M. Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC CHORUS trial. Journal "
+   ],
+   [
+    [],
+    [],
+    "Kehoe S. Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC chorus trial. International Journal of Gyne"
+   ]
+  ],
+  "EORTC-55971": [
+   [
+    [],
+    [],
+    "Vergote I, Trope CG, Amant F, Kristensen GB, Ehlen T, Johnson N, et al. Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer"
+   ],
+   [
+    [],
+    [],
+    "Vergote I, Amant F, Kristensen G, Ehlen T, Reed NS, Casado A. Primary surgery or neoadjuvant chemotherapy followed by interval debulking surgery in ad"
+   ],
+   [
+    [],
+    [],
+    "Vergote I, Tropé CG, Amant F, Ehlen T, Reed NS, Casado A. Neoadjuvant chemotherapy is the better treatment option in some patients with stage IIIc to "
+   ],
+   [
+    [],
+    [],
+    "Vergote I, Coens C, Nankivell M, Kristensen GB, Parmar MK, Ehlen T, et al. Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian "
+   ],
+   [
+    [],
+    [],
+    "Verleye L, Ottevanger PB, Kristensen GB, Ehlen T, Johnson N, Van der Burg ME, et al. Quality of pathology reports for advanced ovarian cancer: are we "
+   ],
+   [
+    [],
+    [],
+    "Greimel E, Kristensen G, Vergote I, Hoskins P, Van der Burg ME, Casado Herraez A, et al. Quality of life in advanced ovarian cancer patients: a random"
+   ],
+   [
+    [],
+    [],
+    "Greimel E, Kristensen GB, Van der Burg ME, Coronado P, Rustin G, Del Rio AS, et al. Quality of life of advanced ovarian cancer patients in the randomi"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Randomized phase III study comparing upfront debulking surgery versus neo-adjuvant chemotherapy in patients with Stage IIIc or IV epithel"
+   ]
+  ],
+  "Important outcomes": [],
+  "Onda 2016": [
+   [
+    [],
+    [],
+    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Nakamura K, et al. Comparison of treatment invasiveness between upfront debulking surgery versus i"
+   ],
+   [
+    [],
+    [],
+    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al; Japan Clinical Oncology Group. Comparison of survival between primary debulking su"
+   ],
+   [
+    [],
+    [],
+    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Takehara K, et al. Comparison of survival between upfront primary debulking surgery versus neoadju"
+   ],
+   [
+    [
+     "10.1016/j.ejca.2020.02.020"
+    ],
+    [],
+    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al. Comparison of survival between primary debulking surgery and neoadjuvant chemother"
+   ],
+   [
+    [],
+    [],
+    "Onda T, Matsumoto K, Shibata T, Sato A, Fukuda H, Konishi I, et al. Phase III trial of upfront debulking surgery versus neoadjuvant chemotherapy for s"
+   ]
+  ],
+  "Onda 2016b": [],
+  "SCORPION": [
+   [
+    [],
+    [],
+    "Fagotti A, Ferrandina G, Vizzielli G, Fanfani F, Gallotta V, Chiantera V, et al. Phase III randomised clinical trial comparing primary surgery versus "
+   ],
+   [
+    [],
+    [],
+    "NCT########. Surgical complications related to primary or interval debulking in ovarian neoplasm. https:// clinicaltrials.gov/study/NCT######## first "
+   ],
+   [
+    [],
+    [],
+    "Fagotti A, Ferrandina MG, Vizzielli G, Pasciuto T, Fanfani F, Gallotta V, et al. Randomized trial of primary debulking surgery versus neoadjuvant chem"
+   ],
+   [
+    [],
+    [],
+    "Fagotti A, Ferrandina MG, Vizzielli G, Pasciuto T, Fanfani F, Gallotta V, et al. Randomized trial of primary debulking surgery versus neoadjuvant chem"
+   ],
+   [
+    [
+     "10.1136/ijgc-2022-ESGO.849"
+    ],
+    [],
+    "Marchetti C, Scambia G, Giannarelli D, Vizzielli G, Ferrandina MG, Tortorella L, et al. Quality of life in patients with advanced ovarian cancer after"
+   ],
+   [
+    [],
+    [],
+    "Fagotti A, Vizzielli G, Ferrandina G, Fanfani F, Gallotta V, Chiantera V, et al. Survival analyses from a randomized trial of primary debulking surger"
+   ],
+   [
+    [
+     "10.1111/1471-0528.17558"
+    ],
+    [],
+    "Marchetti C, Giannarelli D, Vizzielli G, Ferrandina MG, Tortorella L, Fanfani F, et al. Quality of life in patients with advanced ovarian cancer after"
+   ]
+  ],
+  "SCORPIONe": [],
+  "SCORPIONf": [],
+  "TRUST": [
+   [
+    [],
+    [],
+    "Mahner S, Heitz F, Salehi S, Reuss A, Guyon F, Bois AD, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov##"
+   ],
+   [
+    [],
+    [],
+    "Mahner S, Heitz F, Burges A, Reuss A, Kramer B, Schmalfeldt B, et al. Role of neoadjuvant chemotherapy in advanced ovarian cancer: TRUST-trial of radi"
+   ],
+   [
+    [],
+    [],
+    "Reuss A, Du Bois A, Harter P, Fotopoulou C, Sehouli J, Aletti G, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (E"
+   ],
+   [
+    [],
+    [],
+    "Mahner S, Heitz F, Burges A, Reuss A, Kraemer B, Schmalfeldt B, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (EN"
+   ]
+  ]
  },
  "tema_excluido": false
 }

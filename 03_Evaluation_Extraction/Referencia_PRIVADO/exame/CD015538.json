@@ -88,9 +88,15 @@
      "?",
      "sem referência localizada",
      "cluster?"
+    ],
+    [
+     "First aid training for laypeople (Review)",
+     "?",
+     "sem referência localizada",
+     "cluster?"
     ]
    ],
-   "n": 10,
+   "n": 11,
    "livres": 0
   },
   {
@@ -231,9 +237,15 @@
      "?",
      "sem referência localizada",
      "cluster?"
+    ],
+    [
+     "First aid training for laypeople (Review)",
+     "?",
+     "sem referência localizada",
+     "cluster?"
     ]
    ],
-   "n": 22,
+   "n": 23,
    "livres": 0
   },
   {
@@ -254,9 +266,21 @@
      "?",
      "sem referência localizada",
      "cluster?"
+    ],
+    [
+     "month after training",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "First aid training for laypeople (Review)",
+     "?",
+     "sem referência localizada",
+     "cluster?"
     ]
    ],
-   "n": 2,
+   "n": 4,
    "livres": 0
   },
   {
@@ -283,9 +307,27 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "Cost or cost-effectiveness",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "First aid training for laypeople (Review)",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Reporting biases",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 3,
+   "n": 6,
    "livres": 0
   }
  ],
@@ -303,8 +345,10 @@
   "Capone 2000i": [],
   "Choi 2013a": [],
   "Choi 2013c": [],
+  "Cost or cost-effectiveness": [],
   "Drescher 2014a": [],
   "Drescher 2014d": [],
+  "First aid training for laypeople (Review)": [],
   "Godfred 2013j": [],
   "Godfred 2013k": [],
   "Goralnick 2018l": [],
@@ -325,8 +369,10 @@
   "Reder 2006t": [],
   "Reder 2006u": [],
   "Reder 2006v": [],
+  "Reporting biases": [],
   "Sangowawa 2011g": [],
-  "Williams 2018h": []
+  "Williams 2018h": [],
+  "month after training": []
  },
  "tema_excluido": false
 }

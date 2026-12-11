@@ -1,0 +1,17 @@
+## CD004631 (novo) tema_excluido=False
+ SoF 1: Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus trapeziectomy
+    4:Surgery for thumb (trapeziometacarpal joint) osteoarthritis  | 1:Treatment failure
+ SoF 2: Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus trapeziometacarpal joint rep
+    2:We are uncertain of the effects of | 2:Settings: hospital; Norway, Austria, Spain | 3:We are uncertain of the effects of
+ SoF 3: Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus haematoma distraction arthro
+    
+ SoF 4: Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus trapeziectomy and interposit
+    2:Settings: hospital; Brazil, Italy, UK | 2: | 2:Pain | 1:Trapeziectomy with LRTI may
+ F1 Figure #. Forest plot of comparison: # Trapeziectomy with ligament rec … DESFECHO: #.# Pain - ### mm VAS (post-intervention)  | ['Mean Difference'] | n=3 livres=0
+     Belcher 2000[F]; De Smet 2004[F]; Field 2007[F]
+ F2 Figure #. Forest plot of comparison: # Trapeziectomy with ligament rec … DESFECHO: #.# Pain - number of participants with restin | ['Risk Ratio'] | n=2 livres=0
+     Gangopadhyay 2012[F]; Salem 2012[F]
+ F3 Figure #. Forest plot of comparison: # Trapeziectomy with ligament rec … DESFECHO: #.## Adverse events - number of participants  | ['Risk Ratio'] | n=5 livres=0
+     Belcher 2000[F]; Field 2007[F]; Gangopadhyay 2012[F]; Salem 2012[F]; Trapeziometacarpal joint imaging[?]
+ F4 Figure #. Forest plot of comparison: # Trapeziectomy with ligament rec … DESFECHO: #.# Strength - lateral (key) pinch strength ( | ['Mean Difference'] | n=28 livres=0
+     Belcher 2000[F]; Field 2007[F]; Gangopadhyay 2012[F]; Salem 2012[F]; ligament reconstruction[?]; arthroplasty versus Artelon implant[?]; participants).[?]; pinch actions, and we report them separately.[?]; Important outcomes[?]; study, 99 participants; Analysis 4.3);[?]; participants; Analysis 4.4); an[?]; participants; Analysis 4.5).[?]; replacement (TJR)[?]; Adverse events[?]; Analysis 6.4)[?]; trapeziometacarpal joint replacement in[?]; Three studies compared trapeziectomy[?]; trapeziometacarpal joint replacement.[?]; replacements.[?]; • Simon-Perez 2025 used Arpe-type prosthesis.[?]; parti

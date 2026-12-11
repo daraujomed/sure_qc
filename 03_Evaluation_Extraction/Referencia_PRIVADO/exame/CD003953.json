@@ -58,9 +58,15 @@
      "F",
      "closed,closed",
      ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 1,
+   "n": 2,
    "livres": 0
   },
   {
@@ -75,9 +81,21 @@
      "F",
      "closed,closed",
      ""
+    ],
+    [
+     "Gastrointestinal disturbance",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "metabolism.",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 1,
+   "n": 3,
    "livres": 0
   },
   {
@@ -115,9 +133,15 @@
      "L",
      "gold+PMC,gold+PMC",
      ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 2,
+   "n": 3,
    "livres": 2
   },
   {
@@ -132,9 +156,15 @@
      "L",
      "gold+PMC,gold+PMC",
      ""
+    ],
+    [
+     "Attribution to the study drug was unclear.",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 1,
+   "n": 2,
    "livres": 1
   },
   {
@@ -149,9 +179,21 @@
      "L",
      "gold+PMC,gold+PMC",
      ""
+    ],
+    [
+     "Escalation of antifungal therapy",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Caspofungin versus amphotericin B",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 1,
+   "n": 3,
    "livres": 1
   },
   {
@@ -195,9 +237,21 @@
      "F",
      "n/e,closed",
      ""
+    ],
+    [
+     "Thrombophlebitis",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "respectively. None led to discontinuation.",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 2,
+   "n": 4,
    "livres": 0
   },
   {
@@ -229,13 +283,76 @@
      "L",
      "green+PMC,green+PMC",
      ""
+    ],
+    [
+     "Reporting biases",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "azoles or echinocandins.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "those prespecified, were not sought.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Registration and protocol",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "23 September 2026",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "have not change",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
+    ],
+    [
+     "17 April 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "[PMID: 37786961]",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "[PMID: 29561508]",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "s11046-011-9498-3] [PMID: 22076411]",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 1,
+   "n": 11,
    "livres": 1
   }
  ],
  "refs": {
+  "17 April 2012": [],
+  "23 September 2026": [],
+  "Attribution to the study drug was unclear.": [],
   "Benjamin 2018": [
    [
     [
@@ -253,6 +370,7 @@
     "NCT########. A phase #, randomized, double-blind, multi-center study to compare the efficacy and safety of micafungin versus amphotericin B deoxychola"
    ]
   ],
+  "Caspofungin versus amphotericin B": [],
   "Driessen 1996": [
    [
     [
@@ -264,6 +382,8 @@
     "Driessen M, Ellis JB, Cooper PA, Wainer S, Muwazi F, Hahn D, et al. Fluconazole versus amphotericin B for the treatment of neonatal fungal septicemia:"
    ]
   ],
+  "Escalation of antifungal therapy": [],
+  "Gastrointestinal disturbance": [],
   "Ibrahim 2025": [
    [
     [
@@ -280,6 +400,7 @@
     "NCT########. Micafungin versus amphotercine B in treatment of invasive fungal infection. https://clinicaltrials.gov/ study/NCT######## (first received"
    ]
   ],
+  "Important outcomes": [],
   "Kim 2020": [
    [
     [],
@@ -320,7 +441,18 @@
     ],
     "Mohamed WA, Ismail M. A randomized, double-blind, prospective study of caspofungin vs. amphotericin B for the treatment of invasive candidiasis in new"
    ]
-  ]
+  ],
+  "Registration and protocol": [],
+  "Reporting biases": [],
+  "Thrombophlebitis": [],
+  "[PMID: 29561508]": [],
+  "[PMID: 37786961]": [],
+  "azoles or echinocandins.": [],
+  "have not change": [],
+  "metabolism.": [],
+  "respectively. None led to discontinuation.": [],
+  "s11046-011-9498-3] [PMID: 22076411]": [],
+  "those prespecified, were not sought.": []
  },
  "tema_excluido": false
 }

@@ -82,9 +82,15 @@
      "F",
      "closed",
      ""
+    ],
+    [
+     "diastole after 12 months of treatment",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 9,
+   "n": 10,
    "livres": 2
   },
   {
@@ -105,10 +111,16 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "of treatment",
+     "L",
+     "gold+PMC",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 0
+   "n": 3,
+   "livres": 1
   },
   {
    "legenda": "Figure 4. Forest plot: change in activities of daily living after 12 months of treatment All treatments Placebo Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean SD Tot",
@@ -262,9 +274,15 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "Reporting biases",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 6,
+   "n": 7,
    "livres": 1
   }
  ],
@@ -366,6 +384,7 @@
    ]
   ],
   "Pandolfo 2022a": [],
+  "Reporting biases": [],
   "Saccà 2016": [
    [
     [
@@ -375,7 +394,17 @@
     "Saccà F, Puorro G, Marsili A, Antenora A, Pane C, Casali C, et al. Long-term effect of epoetin alpfa on clinical and biochemical markers in Freidreich"
    ]
   ],
-  "Saccà 2016a": []
+  "Saccà 2016a": [],
+  "diastole after 12 months of treatment": [],
+  "of treatment": [
+   [
+    [
+     "10.3390/jcm9061630"
+    ],
+    [],
+    "Legrand L, Maupain C, Monin ML, Ewenczyk C, Isnard R, Alkouri R, et al. Significance of NT-proBNP and high-sensitivity troponin in Freidreich ataxia. "
+   ]
+  ]
  },
  "tema_excluido": false
 }

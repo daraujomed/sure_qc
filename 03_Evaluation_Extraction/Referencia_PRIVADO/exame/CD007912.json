@@ -77,13 +77,103 @@
     ],
     [
      "Krauß 2014",
+     "L",
+     "green+PMC,gold+PMC,closed",
+     ""
+    ],
+    [
+     "Hopman-Rock 2000",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "Tak 2005",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "Fransen 2007",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "French 2013",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Chopp-Hurley 2017",
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "Sandal 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Thompson 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bendrik 2021",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "van Baar 1998",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Fernandes 2010",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Juhakoski 2011",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Teirlinck 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "de Sire 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Hall 2025",
+     "L",
+     "gold+PMC,bronze",
+     "cluster?"
     ]
    ],
-   "n": 2,
-   "livres": 0
+   "n": 17,
+   "livres": 5
   },
   {
    "legenda": "Figure 4. Effect on physical function immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
@@ -100,13 +190,103 @@
     ],
     [
      "Krauß 2014",
+     "L",
+     "green+PMC,gold+PMC,closed",
+     ""
+    ],
+    [
+     "Hopman-Rock 2000",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "Tak 2005",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "Fransen 2007",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "French 2013",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Chopp-Hurley 2017",
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "Sandal 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Thompson 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bendrik 2021",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "van Baar 1998",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Fernandes 2010",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Juhakoski 2011",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Teirlinck 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "de Sire 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Hall 2025",
+     "L",
+     "gold+PMC,bronze",
+     "cluster?"
     ]
    ],
-   "n": 2,
-   "livres": 0
+   "n": 17,
+   "livres": 5
   },
   {
    "legenda": "Figure 5. Effect on study withdrawals at final follow-up. Exercise Comparator Risk Ratio Risk Ratio",
@@ -117,13 +297,91 @@
    "estudos": [
     [
      "Krauß 2014",
+     "L",
+     "green+PMC,gold+PMC,closed",
+     ""
+    ],
+    [
+     "Tak 2005",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "French 2013",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Chopp-Hurley 2017",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Sandal 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Thompson 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bendrik 2021",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Fernandes 2010",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Juhakoski 2011",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Teirlinck 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "de Sire 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Hall 2025",
+     "L",
+     "gold+PMC,bronze",
+     "cluster?"
+    ],
+    [
+     "Adverse events",
      "?",
      "sem referência localizada",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 14,
+   "livres": 5
   },
   {
    "legenda": "Figure 6. Effect on adverse events at final follow-up. Exercise Comparator Risk Ratio Risk Ratio",
@@ -137,10 +395,100 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "Abbott 2013",
+     "L",
+     "closed,bronze",
+     ""
+    ],
+    [
+     "Chopp-Hurley 2017",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Sandal 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Tak 2005",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "Thompson 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bendrik 2021",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Fernandes 2010",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Hall 2025",
+     "L",
+     "gold+PMC,bronze",
+     "cluster?"
+    ],
+    [
+     "Juhakoski 2011",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Teirlinck 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "van Baar 1998",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Pain",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Sustainability of effects",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Physical function",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 16,
+   "livres": 4
   },
   {
    "legenda": "Figure 7. Effect on quality of life immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
@@ -151,8 +499,8 @@
    "estudos": [
     [
      "Tak 2005",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -184,10 +532,34 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "Bendrik 2021",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Teirlinck 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "de Sire 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Hall 2025",
+     "L",
+     "gold+PMC,bronze",
+     "cluster?"
     ]
    ],
-   "n": 6,
-   "livres": 1
+   "n": 10,
+   "livres": 4
   },
   {
    "legenda": "Figure 8. Effect on participant-reported treatment success immediately after treatment. Exercise Comparator Risk Ratio Risk Ratio",
@@ -207,14 +579,149 @@
      "F",
      "closed",
      ""
+    ],
+    [
+     "Hall 2025",
+     "L",
+     "gold+PMC,bronze",
+     "cluster?"
+    ],
+    [
+     "Teirlinck 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Study withdrawals",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Pain",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "detection bias).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "factor.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "DISCUSSION",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "from two to 52 weeks in duration.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "relevant to this work",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "and osteoarthritis",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "23 July 2026",
+     "?",
+     "sem referência localizada",
+     "cluster?"
     ]
    ],
-   "n": 2,
-   "livres": 0
+   "n": 13,
+   "livres": 2
   }
  ],
  "refs": {
+  "23 July 2026": [],
+  "Abbott 2013": [
+   [
+    [],
+    [],
+    "Abbott JH, Robertson MC, Chapple C, Pinto D, Wright AA, Leon de la Barra S, et al. Manual therapy, exercise therapy, or both, in addition to usual car"
+   ],
+   [
+    [],
+    [],
+    "Abbott JH, Pinto D, Robertson MC. Exercise therapy, manual therapy, or both, for management of osteoarthritis of the hip or knee: economic evaluation "
+   ],
+   [
+    [],
+    [],
+    "Pinto D, Robertson MC, Abbott JH, Hansen P, Campbell AJ. Manual therapy, exercise therapy, or both, in addition to usual care, for osteoarthritis of t"
+   ],
+   [
+    [],
+    [],
+    "Abbott JH, Chapple CM, Fitzgerald GK, Fritz JM, Childs JD, Harcombe H, et al. The incremental effects of manual therapy or booster sessions in additio"
+   ],
+   [
+    [],
+    [],
+    "Abbott JH, Wilson R, Pinto D, Chapple CM, Wright AA. Incremental clinical effectiveness and cost effectiveness of providing supervised physiotherapy i"
+   ],
+   [
+    [
+     "10.1002/art.38914"
+    ],
+    [],
+    "Abbott JH, Chapple C, Pinto D, Wright A, Theis JC. Exercise therapy and/or manual therapy for hip or knee osteoarthritis: #year follow-up of a randomi"
+   ],
+   [
+    [],
+    [],
+    "Abbott JH, Chapple C, Pinto D, Wright AA, De La Barra SL, Baxter GD, et al. Exercise therapy, manual therapy, or both, for management of osteoarthriti"
+   ],
+   [
+    [
+     "10.1016/j.joca.2019.02.052"
+    ],
+    [],
+    "Abbott JH, Wilson R, Pinto D, The Team MOA Trial. Longterm cost-effectiveness of exercise therapy and/or manual therapy for hip or knee osteoarthritis"
+   ]
+  ],
+  "Adverse events": [],
+  "Bendrik 2021": [
+   [
+    [],
+    [],
+    "Bendrik R, Kallings LV, Bröms K, Kunanusornchai W, Emtner M. Physical activity on prescription in patients with hip or knee osteoarthritis: A randomiz"
+   ],
+   [
+    [
+     "10.1177/02692155241234666"
+    ],
+    [],
+    "Bendrik R, Kallings LV, Bröms K, Emtner M. Followup of individualised physical activity on prescription and individualised advice in patients with hip"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Swedish PAP in Osteoarthritis - a RCT Study [The effect on Swedish physical activity on prescription (PAP) in patients in primary care wi"
+   ]
+  ],
   "Chopp-Hurley 2017": [],
+  "DISCUSSION": [],
+  "Fernandes 2010": [],
   "Foley 2003": [
    [
     [],
@@ -260,7 +767,65 @@
     "French H, Cusack T, Brennan A, Caffrey A, Cuddy V, Fitzpatrick M, et al. The effectiveness of exercise with and without manual therapy for hip osteoar"
    ]
   ],
-  "Krauß 2014": [],
+  "Hall 2025": [
+   [
+    [],
+    [],
+    "Hall M, Allison K, Knox G, McManus F, Hinman RS, Bennell KL, et al. Addition of aerobic physical activity  Exercise for osteoarthritis of the hip (Rev"
+   ],
+   [
+    [
+     "10.1186/s12891-022-05282-0"
+    ],
+    [],
+    "Hall M, Allison K, Hinman RS, Bennell KL, Spiers L, Knox G, et al. Effects of adding aerobic physical activity to strengthening exercise on hip osteoa"
+   ],
+   [
+    [
+     "10.1016/j.joca.2024.03.098"
+    ],
+    [],
+    "Hall M, Allison K, Knox G, McManus F, Hinman RS, Bennell KL, et al. The additive effects of aerobic activity to strengthening exercise for hip osteoar"
+   ]
+  ],
+  "Hopman-Rock 2000": [
+   [
+    [],
+    [],
+    "Hopman-Rock M, Westhoff M. The effects of a health educational and exercise program for older adults with osteoarthritis of the hip or knee. Journal o"
+   ]
+  ],
+  "Juhakoski 2011": [],
+  "Krauß 2014": [
+   [
+    [
+     "10.3238/arztebl.2014.0592"
+    ],
+    [],
+    "Krauß I, Steinhilber B, Haupt G, Miller R, Martus P, Janßen P. Exercise therapy in hip osteoarthritis – a randomized controlled trial. Deutsches Arzte"
+   ],
+   [
+    [],
+    [],
+    "Roesel I, Martus P, Haigis D, Krauss I. #-and ##-months follow-up of a randomized controlled trial on land-based exercise therapy in hip OA. A seconda"
+   ],
+   [
+    [
+     "10.3390/ijerph18168366"
+    ],
+    [],
+    "Roesel I, Steinhilber B, Martus P, Janssen P, Krauss I. Secondary analysis of a study on exercise therapy in hip osteoarthritis: follow-up data on pai"
+   ],
+   [
+    [
+     "10.1080/14397595.2016.1213940"
+    ],
+    [],
+    "Steinhilber B, Haupt G, Miller R, Janssen P, Krauss I. Exercise therapy in patients with hip osteoarthritis: effect on hip muscle strength and safety "
+   ]
+  ],
+  "Pain": [],
+  "Physical function": [],
   "Sandal 2019": [
    [
     [],
@@ -268,11 +833,42 @@
     "Sandal LF, Thorlund JB, Moore AJ, Ulrich RS, Dieppe PA, Roos EM. Room for improvement: a randomised controlled trial with nested qualitative interview"
    ]
   ],
+  "Study withdrawals": [],
+  "Sustainability of effects": [],
   "Tak 2005": [
    [
     [],
     [],
     "Tak E, Staats P, Van Hespen A, Hopman-Rock A. The effects of an exercise program for older adults with osteoarthritis of the hip. Journal of Rheumatol"
+   ]
+  ],
+  "Teirlinck 2016": [
+   [
+    [],
+    [],
+    "Teirlinck CH, Luijsterburg PA, Dekker J, Bohnen AM, Verhaar JA, Koopmanschap MA, et al. Effectiveness of exercise therapy added to general practitione"
+   ],
+   [
+    [],
+    [],
+    "Tan S, Teirlinck C, Dekker J, Bohnen A, Van Es P, Verhaar J, et al. Cost-utility of exercise therapy added to general practitioners' care versus gener"
+   ],
+   [
+    [],
+    [],
+    "Van Es P, Luijsterburg P, Koopmanschap M, Dekker J, Verhaar J, Koes B, et al. Cost-effectiveness of exercise therapy added to general practitioners' c"
+   ],
+   [
+    [],
+    [],
+    "Teirlinck C, Luijsterburg P, Dekker J, Bohnen A, Van Es P, Verhaar J, et al. Effectiveness of exercise therapy added to general practitioners' care ve"
+   ],
+   [
+    [
+     "10.1016/j.joca.2015.11.010"
+    ],
+    [],
+    "Tan SS, Teirlinck CH, Dekker J, Goossens LM, Bohnen AM, Verhaar JA, et al. Cost-utility of exercise therapy in patients with hip osteoarthritis in pri"
    ]
   ],
   "Thompson 2020": [
@@ -299,6 +895,30 @@
     [],
     [],
     "Weber F, Stuhrmann S, Blum Y, Kloek C, Veenhof C, Gruneberg C. The usability and preliminary effectiveness of an app-based training and education prog"
+   ]
+  ],
+  "and osteoarthritis": [],
+  "de Sire 2023": [
+   [
+    [],
+    [],
+    ""
+   ]
+  ],
+  "detection bias).": [],
+  "factor.": [],
+  "from two to 52 weeks in duration.": [],
+  "relevant to this work": [],
+  "van Baar 1998": [
+   [
+    [],
+    [],
+    ""
+   ],
+   [
+    [],
+    [],
+    ""
    ]
   ]
  },

@@ -138,7 +138,7 @@
     [
      "Drakulovic 1999",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
@@ -172,6 +172,12 @@
      ""
     ],
     [
+     "van Nieuwenhoven 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
      "Wang 2009",
      "?",
      "sem DOI/PMID",
@@ -200,9 +206,45 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "2. Microbiologically confirmed VAP",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "4. Hospital mortality",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "1. Length of ICU stay (days)",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "3. Duration of ventilation (days)",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "2015; van Nieuwenhoven 2006; Wu 2009).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "4. Pressure ulcers",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 13,
+   "n": 20,
    "livres": 0
   },
   {
@@ -220,8 +262,8 @@
     ],
     [
      "Keeley 2007",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -251,7 +293,7 @@
     [
      "Wang 2019",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
@@ -259,9 +301,33 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "2. Microbiologically confirmed VAP",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "4. Hospital mortality",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "5. Antibiotic use",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 8,
+   "n": 12,
    "livres": 0
   },
   {
@@ -330,9 +396,15 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "2. Microbiologically confirmed VAP",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 10,
+   "n": 11,
    "livres": 0
   },
   {
@@ -365,9 +437,51 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "3. ICU mortality",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "4. Hospital mortality",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Wang 2023).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "recumbent rotation position",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Critical outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "1. Clinically suspected VAP",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 4,
+   "n": 11,
    "livres": 0
   },
   {
@@ -412,13 +526,116 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "2. Microbiologically confirmed VAP",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "2016; Li 2015b).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "2024; Chen 2016; Li 2015b; Pan 2015).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "3. Duration of ventilation (days)",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "certainty evidence; Analysis 8.7).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "4. Pressure ulcers",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Analysis 8.8).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "evidence; Analysis 8.17).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Critical outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "3. ICU mortality",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "evidence; Analysis 10.2) (Guerin 2004).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "4. Hospital mortality",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "2. Length of hospital stay (days)",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Guerin 2013).",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 6,
+   "n": 21,
    "livres": 0
   }
  ],
  "refs": {
+  "1. Clinically suspected VAP": [],
+  "1. Length of ICU stay (days)": [],
+  "2. Length of hospital stay (days)": [],
+  "2. Microbiologically confirmed VAP": [],
+  "2015; van Nieuwenhoven 2006; Wu 2009).": [],
+  "2016; Li 2015b).": [],
+  "2024; Chen 2016; Li 2015b; Pan 2015).": [],
+  "3. Duration of ventilation (days)": [],
+  "3. ICU mortality": [],
+  "4. Hospital mortality": [],
+  "4. Pressure ulcers": [],
+  "5. Antibiotic use": [],
+  "Analysis 8.8).": [],
   "Cai 2006": [
    [
     [],
@@ -433,7 +650,19 @@
     "Chen LL, Zhu XL, Zhang M, Huang GZ, Zhang J. Effect of different positions on mechanical ventilation associated pneumonia among ICU patients [不同体位对ICU"
    ]
   ],
-  "Drakulovic 1999": [],
+  "Critical outcomes": [],
+  "Drakulovic 1999": [
+   [
+    [],
+    [],
+    "Drakulovic MB, Torres A, Bauer TT, Nicolas JM, Nogue S, Ferrer M. Supine body position as a risk factor for nosocomial pneumonia in mechanically venti"
+   ],
+   [
+    [],
+    [],
+    "Bauer TT, Torres A, Drakulovic M, Nicolas JM, Ferrer M. Half upright posture reduces the incidence of nosocomial pneumonia in intubated and artificial"
+   ]
+  ],
   "Ghezeljeh 2017": [
    [
     [],
@@ -453,6 +682,7 @@
     "Gu YQ, Jin WJ, Yin YQ, Shen QF. Relation between improved body position and incidence of ventilation associated pneumonia [改良式体位与呼吸机相关性肺炎发⽣率的关 系]. Zho"
    ]
   ],
+  "Guerin 2013).": [],
   "Guner 2022": [
    [
     [
@@ -483,6 +713,7 @@
     "Huang XL. Effect of postural care on ventilator-associated pneumonia in mechanically ventilated patients in the ICU [半坐 卧位在预防呼吸机相关性肺炎中的应⽤]. Shiyong Li"
    ]
   ],
+  "Important outcomes": [],
   "Jiang 2016": [
    [
     [],
@@ -569,7 +800,13 @@
     "Wang XY. Clinical analysis of the effect of bed head elevation on the incidence of ventilator-associated pneumonia [床头抬 ⾼对呼吸机相关性肺炎发⽣率影响的临床分析]. Yixue X"
    ]
   ],
-  "Wang 2019": [],
+  "Wang 2019": [
+   [
+    [],
+    [],
+    "Wang J. Effects of Two Different Angles of Semi-Recumbent Position on Various Clinical Parameters of Patients with Mechanical Ventilation [Masters The"
+   ]
+  ],
   "Wang 2023": [
    [
     [],
@@ -577,6 +814,7 @@
     "Wang XT, Xu GP, Xie PH. Effects of different bed head elevation angles on the incidence and prognosis of ventilatorassociated pneumonia in mechanicall"
    ]
   ],
+  "Wang 2023).": [],
   "Wei 2017": [
    [
     [],
@@ -618,6 +856,17 @@
     [],
     [],
     "Zhou W. Influence of different positions of mechanical ventilation in patients on reflux of stomach contents [机械 通⽓时患者体位对患者胃内容物反流的影响]. Jiefangjun Huli"
+   ]
+  ],
+  "certainty evidence; Analysis 8.7).": [],
+  "evidence; Analysis 10.2) (Guerin 2004).": [],
+  "evidence; Analysis 8.17).": [],
+  "recumbent rotation position": [],
+  "van Nieuwenhoven 2006": [
+   [
+    [],
+    [],
+    ""
    ]
   ]
  },

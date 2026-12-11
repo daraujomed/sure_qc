@@ -77,31 +77,37 @@
     ],
     [
      "Ko 2021",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Man 2004",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Murphy 2005",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Seymour 2010",
+     "L",
+     "titulo~bronze",
+     ""
+    ],
+    [
+     "Mortality",
      "?",
-     "sem DOI/PMID",
+     "sem referência localizada",
      ""
     ]
    ],
-   "n": 13,
-   "livres": 5
+   "n": 14,
+   "livres": 7
   },
   {
    "legenda": "Figure 5. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.7 Mortality Pulmonary rehabilitation Usual care Odds Ratio Odds Ratio Risk of Bias Study or Subgroup Events Total Ev",
@@ -160,8 +166,8 @@
     ],
     [
      "Ko 2021",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -203,7 +209,7 @@
     [
      "Man 2004",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
@@ -220,14 +226,14 @@
     ],
     [
      "Nava 1998",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Torres-Sánchez 2017",
-     "?",
-     "sem referência localizada",
+     "L",
+     "bronze,closed",
      ""
     ],
     [
@@ -241,10 +247,16 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "Health-related quality of life",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 22,
-   "livres": 7
+   "n": 23,
+   "livres": 8
   },
   {
    "legenda": "Figure 6. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.13 Health-related quality of life: St George's Respiratory Questionnaire ",
@@ -255,8 +267,8 @@
    "estudos": [
     [
      "Borges 2014",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -297,8 +309,8 @@
     ],
     [
      "Ko 2021",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -310,24 +322,24 @@
     [
      "Man 2004",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Murphy 2005",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Seymour 2010",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ]
    ],
    "n": 12,
-   "livres": 3
+   "livres": 5
   },
   {
    "legenda": "Figure 7. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.28 six-minute walk test Mean Difference Mean Difference Risk of Bias",
@@ -344,8 +356,8 @@
     ],
     [
      "Borges 2014",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -386,14 +398,14 @@
     ],
     [
      "He 2015",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC",
      ""
     ],
     [
      "Kirsten 1998",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
@@ -416,8 +428,8 @@
     ],
     [
      "Ko 2021",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -446,8 +458,8 @@
     ],
     [
      "Nava 1998",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -470,7 +482,7 @@
     ]
    ],
    "n": 22,
-   "livres": 7
+   "livres": 9
   },
   {
    "legenda": "Figure 8. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.40 Hospital readmission (to end of follow-up) with separated new trial data Pulmonary rehabilitation Usual care Odds",
@@ -512,24 +524,54 @@
     [
      "Man 2004",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Murphy 2005",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Seymour 2010",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
+     ""
+    ],
+    [
+     "Cox 2018",
+     "L",
+     "diamond+PMC",
+     ""
+    ],
+    [
+     "Johnson-Warrington 2016",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Kjærgaard 2020",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "F",
+     "closed",
      ""
     ]
    ],
-   "n": 8,
-   "livres": 1
+   "n": 13,
+   "livres": 7
   },
   {
    "legenda": "Figure 9. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.41 Mortality with separated new trial data Pulmonary rehabilitation Usual care Odds Ratio Odds Ratio Risk of Bias",
@@ -565,13 +607,13 @@
     [
      "Man 2004",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Nava 1998",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -579,10 +621,100 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "Cox 2018",
+     "L",
+     "diamond+PMC",
+     ""
+    ],
+    [
+     "Johnson-Warrington 2016",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Kjærgaard 2020",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "López-López 2018",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "López-López 2020",
+     "F",
+     "green,closed",
+     ""
+    ],
+    [
+     "López-López 2021",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "López-López 2021a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lu 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Machado 2025",
+     "L",
+     "green,bronze",
+     ""
+    ],
+    [
+     "Mirza 2020",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Mohammed 2026",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Torres-Sánchez 2017",
+     "L",
+     "bronze,closed",
+     ""
+    ],
+    [
+     "Torres-Sánchez 2018",
+     "F",
+     "closed",
+     ""
     ]
    ],
-   "n": 7,
-   "livres": 1
+   "n": 22,
+   "livres": 8
   },
   {
    "legenda": "Figure 10. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.42 Health-related quality of life: SGRQ total with separated new trial data ",
@@ -593,8 +725,8 @@
    "estudos": [
     [
      "Borges 2014",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -624,24 +756,48 @@
     [
      "Man 2004",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Murphy 2005",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Seymour 2010",
+     "L",
+     "titulo~bronze",
+     ""
+    ],
+    [
+     "Daabis 2017",
      "?",
-     "sem DOI/PMID",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Liao 2021",
+     "L",
+     "diamond",
      ""
     ]
    ],
-   "n": 8,
-   "livres": 1
+   "n": 12,
+   "livres": 5
   },
   {
    "legenda": "Figure 11. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.43 six-minute walk test with separated new trial data ",
@@ -658,8 +814,8 @@
     ],
     [
      "Borges 2014",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -682,14 +838,14 @@
     ],
     [
      "He 2015",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC",
      ""
     ],
     [
      "Kirsten 1998",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
@@ -712,8 +868,8 @@
     ],
     [
      "Nava 1998",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -727,10 +883,64 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "Cox 2018",
+     "L",
+     "diamond+PMC",
+     ""
+    ],
+    [
+     "Daabis 2017",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Ghanem 2010",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Liao 2021",
+     "L",
+     "diamond",
+     ""
+    ],
+    [
+     "Lu 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Mohammed 2026",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Zeng 2024",
+     "L",
+     "gold+PMC",
+     ""
     ]
    ],
-   "n": 13,
-   "livres": 1
+   "n": 22,
+   "livres": 9
   }
  ],
  "refs": {
@@ -811,6 +1021,7 @@
     "He M, Yu S, Wang L, Lv H, Qiu Z. Efficiency and safety of pulmonary rehabilitation in acute exacerbation of chronic obstructive pulmonary disease. Med"
    ]
   ],
+  "Health-related quality of life": [],
   "Johnson-Warrington 2016": [
    [
     [
@@ -885,7 +1096,15 @@
     "Ko F, Cheung NK, Rainer TH, Lum C, Wong I, Hui D. Comprehensive care programme for patients with chronic obstructive pulmonary disease: a randomized c"
    ]
   ],
-  "Ko 2021": [],
+  "Ko 2021": [
+   [
+    [
+     "10.1111/resp.13872"
+    ],
+    [],
+    "Ko FW, Tam W, Siu EH, Chan KP, Ngai JC, Ng SS, et al. Effect of short-course exercise training on the frequency of exacerbations and physical activity"
+   ]
+  ],
   "Liao 2015": [
    [
     [],
@@ -972,7 +1191,13 @@
     "Machado A, Dias C, Goncalves AP, Burtin C, Marques A. Effects at #-months follow-up of pulmonary rehabilitation in outpatients with an exacerbation of"
    ]
   ],
-  "Man 2004": [],
+  "Man 2004": [
+   [
+    [],
+    [],
+    "Man WD, Polkey MI, Donaldson N, Gray BJ, Moxham J. Community pulmonary rehabilitation after hospitalisation for acute exacerbations of chronic obstruc"
+   ]
+  ],
   "Mirza 2020": [],
   "Mohammed 2026": [
    [
@@ -983,6 +1208,7 @@
     "Mohammed M, Musa TH, Komolafe TE, Ibrahim FG, Gahamy HS, Kotb SF, et al. Efficacy of inpatient pulmonary rehabilitation in elderly patients with acute"
    ]
   ],
+  "Mortality": [],
   "Murphy 2005": [
    [
     [],
@@ -1004,7 +1230,22 @@
     "Seymour JM, Moore L, Jolley CJ, Ward K, Creasey J, Steier JS, et al. Outpatient pulmonary rehabilitation following acute exacerbations of COPD. Thorax"
    ]
   ],
-  "Torres-Sánchez 2017": [],
+  "Torres-Sánchez 2017": [
+   [
+    [
+     "10.1080/15412555.2016.1209476"
+    ],
+    [],
+    "Torres-Sánchez I, Valenza MC, Cabrera-Martos I, López-Torres I, Benítez-Feliponi Á, Conde-Valero A. Effects of an exercise intervention in frail older"
+   ],
+   [
+    [
+     "10.1183/13993003.congress-2016.PA4425"
+    ],
+    [],
+    "Valenza MC, Torres-Sanchez I, Nunez-Flores TD, DiazPelegrina A, Rodriguez-Torres J, Moreno-Ramirez MP. Results of an exercise intervention in frail ol"
+   ]
+  ],
   "Torres-Sánchez 2018": [
    [
     [

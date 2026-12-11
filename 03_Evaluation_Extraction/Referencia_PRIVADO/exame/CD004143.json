@@ -84,10 +84,28 @@
      "F",
      "closed,closed,closed",
      ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 4,
+   "livres": 3
   },
   {
    "legenda": "Analysis 1.2. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 2: Death from any cause: combined HT Combined HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -99,7 +117,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ],
     [
@@ -107,10 +125,64 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "EPHT 2006b",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "PEPI 1995c",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "PEPI 1995d",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "WHI 1998e",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "KEEPS 2012f",
+     "L",
+     "closed,green+PMC,closed,gold+PMC,closed,closed,hybrid+PMC,titulo~hybrid+PMC,hybrid+PMC,closed,hybrid+PMC,green+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WHI 1998g",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998h",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998i",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998j",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 11,
+   "livres": 9
   },
   {
    "legenda": "Analysis 1.3. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 3: Death from any cause: estrogen with or without sequential progesterone vaginal gel Estrogen with or",
@@ -141,10 +213,28 @@
      "F",
      "closed,closed,closed",
      ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 4,
+   "livres": 3
   },
   {
    "legenda": "Analysis 1.5. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 5: Death from coronary heart disease: combined continuous HT Combined continuous HT Placebo Risk Ratio",
@@ -156,12 +246,18 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 2,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.6. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 6: Death from coronary heart disease: combined sequential HT Combined sequential HT Placebo Risk Ratio",
@@ -172,8 +268,8 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -190,12 +286,18 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 2,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.8. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 8: Death from stroke: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk",
@@ -209,10 +311,22 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 3
   },
   {
    "legenda": "Analysis 1.9. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 9: Death from stroke: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk",
@@ -223,8 +337,8 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -241,12 +355,18 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 2,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.11. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 11: Death from colorectal cancer: combined continuous HT combined continuous HT Placebo Risk Ratio Ri",
@@ -258,12 +378,30 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998d",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 4,
+   "livres": 4
   },
   {
    "legenda": "Analysis 1.12. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 12: Death from breast cancer: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Ratio Risk of",
@@ -275,12 +413,24 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 3
   },
   {
    "legenda": "Analysis 1.13. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 13: Death from breast cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk R",
@@ -292,12 +442,30 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 4,
+   "livres": 4
   },
   {
    "legenda": "Analysis 1.14. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 14: Death from lung cancer: estrogen-only HT (moderate dose) Estrogen only HT Placebo Risk Ratio Risk",
@@ -309,7 +477,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
@@ -326,12 +494,24 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 3
   },
   {
    "legenda": "Analysis 1.16. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 16: Death from lung cancer: combined sequential HT (low dose oestrogen) Combined sequential HT (low d",
@@ -342,8 +522,8 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -362,10 +542,16 @@
      "L",
      "gold+PMC,gold+PMC",
      ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 2,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.18. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 18: Coronary events (MI or cardiac death): estrogen-only HT ",
@@ -379,10 +565,28 @@
      "F",
      "closed,closed,closed",
      ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 4,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.19. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 19: Coronary events (MI or cardiac death): combined continuous HT Combined continuous HT Placebo Risk",
@@ -394,7 +598,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ],
     [
@@ -402,10 +606,34 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "EPHT 2006",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "REPLENISH 2018d",
+     "L",
+     "closed,hybrid+PMC,closed,closed,hybrid,closed,hybrid",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 6,
+   "livres": 6
   },
   {
    "legenda": "Analysis 1.20. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 20: Coronary events (MI or cardiac death): combined sequential HT Combined sequential HT Placebo Risk",
@@ -416,13 +644,25 @@
    "estudos": [
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "Tierney 2009",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "KEEPS 2012",
+     "L",
+     "closed,green+PMC,closed,gold+PMC,closed,closed,hybrid+PMC,titulo~hybrid+PMC,hybrid+PMC,closed,hybrid+PMC,green+PMC,closed,green+PMC,green+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 3,
+   "livres": 1
   },
   {
    "legenda": "Analysis 1.21. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 21: Coronary events (MI or cardiac death): estrogen with or without sequential progesterone vaginal g",
@@ -453,10 +693,22 @@
      "F",
      "closed,closed,closed",
      ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.23. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 23: Stroke: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -468,12 +720,36 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "EPHT 2006",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998d",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 5,
+   "livres": 5
   },
   {
    "legenda": "Analysis 1.24. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 24: Stroke: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -484,13 +760,25 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "KEEPS 2012a",
+     "L",
+     "closed,green+PMC,closed,gold+PMC,closed,closed,hybrid+PMC,titulo~hybrid+PMC,hybrid+PMC,closed,hybrid+PMC,green+PMC,closed,green+PMC,green+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 3,
+   "livres": 1
   },
   {
    "legenda": "Analysis 1.25. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 25: Transient ischaemic attack: estrogen-only HT ",
@@ -518,12 +806,18 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
      ""
     ]
    ],
-   "n": 1,
+   "n": 2,
    "livres": 0
   },
   {
@@ -570,12 +864,30 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 4,
+   "livres": 3
   },
   {
    "legenda": "Analysis 1.30. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 30: Venous thromboembolism (DVT or PE): combined continuous HT Combined continuous HT Placebo Risk Ra",
@@ -587,7 +899,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ],
     [
@@ -595,10 +907,16 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 3,
+   "livres": 3
   },
   {
    "legenda": "Analysis 1.31. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 31: Venous thromboembolism (DVT or PE): combined sequential HT Combined sequential HT Placebo Risk Ra",
@@ -609,13 +927,31 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "KEEPS 2012",
+     "L",
+     "closed,green+PMC,closed,gold+PMC,closed,closed,hybrid+PMC,titulo~hybrid+PMC,hybrid+PMC,closed,hybrid+PMC,green+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "REPLENISH 2018a",
+     "L",
+     "closed,hybrid+PMC,closed,closed,hybrid,closed,hybrid",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 4,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.32. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 32: Venous thromboembolism (DVT or PE): estrogen with or without sequential progesterone vaginal gel ",
@@ -646,10 +982,28 @@
      "F",
      "closed",
      ""
+    ],
+    [
+     "WHI 1998",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "Greenspan 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 4,
+   "livres": 2
   },
   {
    "legenda": "Analysis 1.34. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 34: Probable dementia: Estrogen only Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bia",
@@ -661,7 +1015,7 @@
     [
      "WHI 1998",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
@@ -678,7 +1032,7 @@
     [
      "WHI 1998",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
@@ -700,13 +1054,19 @@
     ],
     [
      "WAVE 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
      ""
     ]
    ],
-   "n": 2,
-   "livres": 1
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 2.2. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 2: Death from any cause: estrogen-only or combined sequential HT estrogen-only or combined sequential HT",
@@ -717,13 +1077,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.3. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 3: Death from any cause: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Ris",
@@ -740,12 +1100,18 @@
     ],
     [
      "WAVE 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
      ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
+     "cluster?"
     ]
    ],
-   "n": 2,
+   "n": 3,
    "livres": 1
   },
   {
@@ -763,13 +1129,19 @@
     ],
     [
      "WAVE 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
      ""
     ]
    ],
-   "n": 2,
-   "livres": 1
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 2.5. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 5: Death from coronary heart disease: estrogen-only or combined sequential HT HT (estrogen-only or combi",
@@ -780,13 +1152,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.6. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 6: Death from coronary heart disease: combined continuous HT Combined continuous HT Placebo Risk Ratio R",
@@ -798,12 +1170,24 @@
     [
      "HERS 1998",
      "F",
-     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
      "cluster?"
+    ],
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 3,
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.7. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 7: Death from stroke: estrogen-only or combined sequential HT HT (estrogen-only or combined sequential H",
@@ -814,13 +1198,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.8. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 8: Death from cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk o",
@@ -832,7 +1216,7 @@
     [
      "HERS 1998",
      "F",
-     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
      "cluster?"
     ]
    ],
@@ -854,13 +1238,19 @@
     ],
     [
      "WAVE 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
      ""
     ]
    ],
-   "n": 2,
-   "livres": 1
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 2.10. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 10: Coronary event (MI or cardiac death): estrogen-only or combined sequential HT HT (estrogen-only or ",
@@ -871,13 +1261,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.11. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 11: Coronary event (MI or cardiac death): combined continuous HT Combined continuous HT Placebo Risk Ra",
@@ -889,12 +1279,24 @@
     [
      "HERS 1998",
      "F",
-     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
      "cluster?"
+    ],
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 3,
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.12. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 12: Stroke (first or recurrent): estrogen-only HT (mod dose) Estrogen-only HT (mod dose) Placebo Risk R",
@@ -905,13 +1307,19 @@
    "estudos": [
     [
      "WAVE 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 2,
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.13. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 13: Stroke (first or recurrent): estrogen-only HT or combined sequential HT (estrogen-only or combined ",
@@ -922,13 +1330,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.14. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 14: Stroke (first or recurrent): combined continuous HT (mod dose oestrogen) Combined continuous HT (mo",
@@ -942,9 +1350,21 @@
      "F",
      "closed,closed,closed,closed",
      ""
+    ],
+    [
+     "WAVE 2002",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
+     "cluster?"
     ]
    ],
-   "n": 1,
+   "n": 3,
    "livres": 0
   },
   {
@@ -973,13 +1393,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 2.17. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 17: Transient ischaemic attack: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk R",
@@ -991,7 +1411,7 @@
     [
      "HERS 1998",
      "F",
-     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
      "cluster?"
     ]
    ],
@@ -1044,10 +1464,22 @@
      "L",
      "bronze+PMC,closed",
      ""
+    ],
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 2.21. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 21: Venous thromboembolism (first or recurrent PE or DVT): combined continuous HT Combined continuous H",
@@ -1059,12 +1491,36 @@
     [
      "HERS 1998",
      "F",
-     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
      "cluster?"
+    ],
+    [
+     "EVTET 2000",
+     "F",
+     "closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "ADCS-CGIC score): estrogen-only HT",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 5,
+   "livres": 1
   },
   {
    "legenda": "Analysis 3.1. Comparison 3: Peri or postmenopausal people with dementia, Outcome 1: Worsening of dementia on treatment (by ADCS-CGIC score): estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk R",
@@ -1080,14 +1536,26 @@
      ""
     ],
     [
-     "Barakat 2006",
-     "L",
-     "bronze,bronze",
+     "HT",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "median 3 years",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "gen-only HT",
+     "?",
+     "sem referência localizada",
      ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 4,
+   "livres": 1
   },
   {
    "legenda": "Analysis 4.1. Comparison 4: Peri or post menopausal people post surgery for early- stage endometrial cancer , Outcome 1: Death from any cause: estrogen-only HT ",
@@ -1203,10 +1671,64 @@
      "F",
      "closed,closed",
      ""
+    ],
+    [
+     "EPAT 2001",
+     "F",
+     "closed,closed,closed",
+     ""
+    ],
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
+     ""
+    ],
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998d",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 10,
+   "livres": 6
   },
   {
    "legenda": "Analysis 6.2. Comparison 6: All peri or postmenopausal people , Outcome 2: Breast cancer: estrogen-only or combined HT HT (estrogen-only or combined sequential HT) Placebo Odds Ratio Odds Ratio Risk o",
@@ -1220,22 +1742,10 @@
      "F",
      "closed,closed",
      ""
-    ],
-    [
-     "WHI 1998a",
-     "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
-     ""
-    ],
-    [
-     "WISDOM 2007",
-     "L",
-     "gold+PMC",
-     ""
     ]
    ],
-   "n": 3,
-   "livres": 2
+   "n": 1,
+   "livres": 0
   },
   {
    "legenda": "Analysis 6.3. Comparison 6: All peri or postmenopausal people , Outcome 3: Breast cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Eve",
@@ -1247,7 +1757,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ],
     [
@@ -1255,10 +1765,64 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "EPHT 2006",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
+     "cluster?"
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998d",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998e",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "REPLENISH 2018f",
+     "L",
+     "closed,hybrid+PMC,closed,closed,hybrid,closed,hybrid",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 11,
+   "livres": 9
   },
   {
    "legenda": "Analysis 6.4. Comparison 6: All peri or postmenopausal people , Outcome 4: Breast cancer: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Eve",
@@ -1269,13 +1833,31 @@
    "estudos": [
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
      ""
+    ],
+    [
+     "KEEPS 2012",
+     "L",
+     "closed,green+PMC,closed,gold+PMC,closed,closed,hybrid+PMC,titulo~hybrid+PMC,hybrid+PMC,closed,hybrid+PMC,green+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "Nachtigall 1979",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Ran 2017",
+     "F",
+     "closed,closed",
+     "crossover?"
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 4,
+   "livres": 1
   },
   {
    "legenda": "Analysis 6.5. Comparison 6: All peri or postmenopausal people , Outcome 5: Breast cancer: estrogen with or without sequential progesterone vaginal gel Estrogen with or without sequential progesterone ",
@@ -1303,13 +1885,25 @@
    "estudos": [
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 6.7. Comparison 6: All peri or postmenopausal people , Outcome 7: Colorectal cancer: estrogen-only or combined HT HT (estrogen-only or combined HT) Placebo Odds Ratio Odds Ratio Risk of Bias",
@@ -1323,22 +1917,10 @@
      "F",
      "closed,closed",
      ""
-    ],
-    [
-     "WHI 1998a",
-     "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
-     ""
-    ],
-    [
-     "WISDOM 2007",
-     "L",
-     "gold+PMC",
-     ""
     ]
    ],
-   "n": 3,
-   "livres": 2
+   "n": 1,
+   "livres": 0
   },
   {
    "legenda": "Analysis 6.8. Comparison 6: All peri or postmenopausal people , Outcome 8: Colorectal cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -1350,7 +1932,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ],
     [
@@ -1358,10 +1940,46 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
+     "cluster?"
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998d",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998e",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 8,
+   "livres": 6
   },
   {
    "legenda": "Analysis 6.9. Comparison 6: All peri or postmenopausal people , Outcome 9: Colorectal cancer: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -1372,12 +1990,18 @@
    "estudos": [
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "Nachtigall 1979",
+     "F",
+     "closed,closed",
      ""
     ]
    ],
-   "n": 1,
+   "n": 2,
    "livres": 0
   },
   {
@@ -1407,7 +2031,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
@@ -1424,12 +2048,24 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 3
   },
   {
    "legenda": "Analysis 6.13. Comparison 6: All peri or postmenopausal people , Outcome 13: Lung cancer: combined sequential HT Combined sequential HT Placebo Odds Ratio Odds Ratio Risk of Bias",
@@ -1440,8 +2076,8 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -1457,8 +2093,8 @@
    "estudos": [
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
      ""
     ]
    ],
@@ -1475,12 +2111,54 @@
     [
      "WHI 1998",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
+     "cluster?"
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998d",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "REPLENISH 2018e",
+     "L",
+     "closed,hybrid+PMC,closed,closed,hybrid,closed,hybrid",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 8,
+   "livres": 6
   },
   {
    "legenda": "Analysis 6.16. Comparison 6: All peri or postmenopausal people , Outcome 16: Endometrial cancer: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -1494,10 +2172,28 @@
      "F",
      "closed",
      ""
+    ],
+    [
+     "PEPI 1995",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "KEEPS 2012",
+     "L",
+     "closed,green+PMC,closed,gold+PMC,closed,closed,hybrid+PMC,titulo~hybrid+PMC,hybrid+PMC,closed,hybrid+PMC,green+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "Nachtigall 1979",
+     "F",
+     "closed,closed",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 4,
+   "livres": 1
   },
   {
    "legenda": "Analysis 6.17. Comparison 6: All peri or postmenopausal people , Outcome 17: Recurrent endometrial cancer: estrogen-only HT ",
@@ -1526,12 +2222,18 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 2,
+   "livres": 2
   },
   {
    "legenda": "Analysis 6.19. Comparison 6: All peri or postmenopausal people , Outcome 19: Ovarian cancer: estrogen with or without sequential progesterone vaginal gel Estrogen with or without sequential progestero",
@@ -1565,13 +2267,19 @@
     ],
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 2,
-   "livres": 1
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 6.21. Comparison 6: All peri or postmenopausal people , Outcome 21: Gallbladder disease requiring surgery: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of ",
@@ -1589,19 +2297,19 @@
     [
      "HERS 1998",
      "F",
-     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
      "cluster?"
     ],
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
      ""
     ],
     [
      "WHI 1998",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
@@ -1617,8 +2325,8 @@
    "estudos": [
     [
      "PEPI 1995",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed,titulo~closed,titulo~closed,titulo~closed",
      ""
     ]
    ],
@@ -1635,12 +2343,18 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 2,
+   "livres": 2
   },
   {
    "legenda": "Analysis 6.24. Comparison 6: All peri or postmenopausal people , Outcome 24: Hip fractures: estrogen-only or combined sequential HT HT (estrogen-only or combined sequential HT) Placebo Risk Ratio Risk",
@@ -1651,13 +2365,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 6.25. Comparison 6: All peri or postmenopausal people , Outcome 25: Hip fractures: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -1669,7 +2383,7 @@
     [
      "WHI 1998",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ],
     [
@@ -1677,10 +2391,34 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
+     "cluster?"
+    ],
+    [
+     "WHI 1998b",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998c",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 6,
+   "livres": 5
   },
   {
    "legenda": "Analysis 6.26. Comparison 6: All peri or postmenopausal people , Outcome 26: Hip fractures: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -1691,8 +2429,8 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -1709,7 +2447,7 @@
     [
      "WHI 1998a",
      "L",
-     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
      ""
     ]
    ],
@@ -1726,12 +2464,24 @@
     [
      "HERS 1998",
      "F",
-     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
      "cluster?"
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "WHI 1998",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 0
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 6.29. Comparison 6: All peri or postmenopausal people , Outcome 29: All clinical fractures: estrogen-only HT (moderate dose) Estrogen-only HT (mod dose) Placebo Risk Ratio Risk Ratio Risk of ",
@@ -1745,10 +2495,22 @@
      "L",
      "bronze+PMC,closed",
      ""
+    ],
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WHI 1998",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 3
   },
   {
    "legenda": "Analysis 6.30. Comparison 6: All peri or postmenopausal people , Outcome 30: All clinical fractures: estrogen-only or combined HT HT (estrogen-only or combined HT) Placebo Risk Ratio Risk Ratio Risk o",
@@ -1762,15 +2524,9 @@
      "F",
      "closed,closed",
      ""
-    ],
-    [
-     "WEST 2001",
-     "?",
-     "sem DOI/PMID",
-     ""
     ]
    ],
-   "n": 2,
+   "n": 1,
    "livres": 0
   },
   {
@@ -1782,13 +2538,13 @@
    "estudos": [
     [
      "WEST 2001",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid,titulo~bronze,titulo~closed",
      ""
     ]
    ],
    "n": 1,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Analysis 6.32. Comparison 6: All peri or postmenopausal people , Outcome 32: All clinical fractures: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -1802,10 +2558,34 @@
      "L",
      "gold+PMC",
      ""
+    ],
+    [
+     "EPHT 2006",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed,titulo~closed,hybrid+PMC,titulo~green,titulo~green,titulo~green+PMC,closed,closed,bronze+PMC,titulo~green+PMC,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~green+PMC,titulo~closed,green+PMC,titulo~green,titulo~closed,titulo~green,titulo~bronze+PMC,titulo~bronze+PMC,titulo~green+PMC,bronze,green+PMC,green+PMC,titulo~closed,titulo~closed,titulo~bronze,titulo~green,titulo~closed,green+PMC,titulo~closed,titulo~bronze,titulo~bronze,closed,bronze,green+PMC,green+PMC,titulo~bronze,titulo~closed,bronze+PMC,closed,green+PMC,green+PMC,titulo~bronze+PMC,titulo~closed,titulo~closed,titulo~bronze,bronze+PMC,closed,titulo~closed,titulo~closed,titulo~closed,titulo~green+PMC,titulo~closed,titulo~closed,green+PMC,titulo~green+PMC,titulo~green+PMC,titulo~closed,green+PMC,titulo~gold+PMC",
+     ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,titulo~closed,closed,closed",
+     "cluster?"
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 5,
+   "livres": 4
   },
   {
    "legenda": "Analysis 6.33. Comparison 6: All peri or postmenopausal people , Outcome 33: All clinical fractures: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -1816,8 +2596,8 @@
    "estudos": [
     [
      "Tierney 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -1834,7 +2614,7 @@
     [
      "16446331"
     ],
-    "published data only} Barakat RR, Bundy BN, Spirtos NM, Bell J, Mannel RS. Randomized double-blind trial of estrogen replacement therapy versus placebo"
+    "Barakat RR, Bundy BN, Spirtos NM, Bell J, Mannel RS. Randomized double-blind trial of estrogen replacement therapy versus placebo in stage I or II endometrial cancer: a Gynecologic Oncology Group study. Journal of Clinical Oncology ####;##:###-##. [DOI: ##.####/JCO.####.##.####] [PMID: ########]"
    ]
   ],
   "ELITE 2014": [
@@ -1845,7 +2625,7 @@
     [
      "16504428"
     ],
-    "published and unpublished data}  trial (IRSRCTN########). Maturitas ####;##:###-##. [DOI: ##.####/j.maturitas.####.##.###] [PMID: ########]"
+    "  trial (IRSRCTN########). Maturitas ####;##:###-##. [DOI: ##.####/j.maturitas.####.##.###] [PMID: ########]"
    ],
    [
     [
@@ -1854,23 +2634,28 @@
     [
      "16055284"
     ],
-    "Vorobjov S, Hovi S, Veerus P, Pisarev H, Rahu M, Hemminki E. Treatment adherence in the Estonian postmenopausal hormone therapy (EPHT) trial (ISRCTN##"
+    "Vorobjov S, Hovi S, Veerus P, Pisarev H, Rahu M, Hemminki E. Treatment adherence in the Estonian postmenopausal hormone therapy (EPHT) trial (ISRCTN########). Maturitas ####;##:###-##. [DOI: ##.####/j.maturitas.####.##.###] [PMID: ########]"
    ]
   ],
   "ERA 2000": [
+   [
+    [],
+    [],
+    "Henderson VW, St John JA, Hodis HN, McCleary CA, Stanczyk FZ,"
+   ],
    [
     [
      "10.1212/WNL.0000000000002980"
     ],
     [],
-    "published data only}  Henderson VW, St John JA, Hodis HN, McCleary CA, Stanczyk FZ, Shoupe D, et al. Cognitive effects of estradiol after menopause - "
+    "Shoupe D, et al. Cognitive effects of estradiol after menopause - a randomized trial of the timing hypothesis. Neurology ####;##(#):###-###. [DOI: ##.####/WNL.################]  * Herrington DM, Reboussin DM, Brosnihan KB, Sharp PC,"
    ],
    [
     [],
     [
      "10954759"
     ],
-    "* Herrington DM, Reboussin DM, Brosnihan KB, Sharp PC, Shumaker SA, Snyder TE, et al. Effects of oestrogen replacement on the progression of coronary "
+    "Shumaker SA, Snyder TE, et al. Effects of oestrogen replacement on the progression of coronary artery atherosclerosis. New England Journal of Medicine ####;###:###-#. [DOI: ##.####/ NEJM###############] [PMID: ########] "
    ],
    [
     [
@@ -1879,7 +2664,12 @@
     [
      "25380275"
     ],
-    "Hodis HN, Mack MJ, Shoupe D, Azen SP, Stanczyk FZ, HwangLevine J, et al. Methods and baseline cardiovascular data from the Early versus Late Intervent"
+    "Hodis HN, Mack MJ, Shoupe D, Azen SP, Stanczyk FZ, HwangLevine J, et al. Methods and baseline cardiovascular data from the Early versus Late Intervention Trial with Estradiol testing the menopausal timing hypothesis. Menopause (New York, N.Y.) ####;##(#):###-###. [DOI: ##.####/GME.################] "
+   ],
+   [
+    [],
+    [],
+    "Herrington DM, Reboussin DM, Potvin Klein K, Sharp PC,"
    ],
    [
     [
@@ -1888,7 +2678,7 @@
     [
      "10822123"
     ],
-    "Herrington DM, Reboussin DM, Potvin Klein K, Sharp PC, Shumaker SA, Snyder TE, et al. The estrogen replacement and atherosclerosis (ERA) study: study "
+    "Shumaker SA, Snyder TE, et al. The estrogen replacement and atherosclerosis (ERA) study: study design and baseline characteristics of the cohort. Controlled Clinical Trials ####;##:###-##. [DOI: ##.####/s####-####(##)#####-#] [PMID: ########]  * Hodis HN, Mack MJ, Shoupe D, Azen SP, Stanczyk FZ, et "
    ],
    [
     [
@@ -1897,31 +2687,46 @@
     [
      "11910581"
     ],
-    "* Hodis HN, Mack MJ, Shoupe D, Azen SP, Stanczyk FZ, et al. Testing the menopausal hormone therapy timing hypothesis: the Early versus Late Interventi"
+    "Nair GV, Herrington DM. The ERA trial: findings and implications for the future. Climacteric ####;#:###-##. [DOI: ##.####/#################] [PMID: ########]"
    ]
   ],
   "ESPRIT 2002": [
    [
     [],
+    [],
+    "Hodis HN, Mack WJ, Henderson VW, Shoupe D, Budoff MJ,"
+   ],
+   [
+    [],
     [
      "27028912"
     ],
-    "published data only}  Hodis HN, Mack WJ, Henderson VW, Shoupe D, Budoff MJ, Hwang-leving J, et al. Vascular effects of early versus late postmenopausa"
+    "Hwang-leving J, et al. Vascular effects of early versus late postmenopausal treatment with estradiol. New England Journal of Medicine ####;###(##):####-##. [DOI: ##.####/ NEJMoa#######] [PMID: ########] "
    ],
    [
     [
      "10.1111/1471-0528.12598"
     ],
     [],
-    "Cherry N, McNamee R, Heagerty A, Kitchener H, Hannaford P. Long-term safety of unopposed estrogen used by women surviving myocardial infarction: ##-ye"
+    "Cherry N, McNamee R, Heagerty A, Kitchener H, Hannaford P. Long-term safety of unopposed estrogen used by women surviving myocardial infarction: ##-year follow-up of the ESPRIT randomised controlled trial. British Journal of Obstetrics and Gynaecology ####;###:###-#. [DOI: ##.####/####-####.#####] "
    ],
    [
     [],
     [],
-    "Mack WJ, Hodis HN, St John JA, McCleary CA, Stanczyk FZ, Shoupe D, et al. Cognitive outcomes from the early versus late intervention trial with estrad"
+    "Mack WJ, Hodis HN, St John JA, McCleary CA, Stanczyk FZ,"
+   ],
+   [
+    [],
+    [],
+    "Shoupe D, et al. Cognitive outcomes from the early versus late intervention trial with estradiol: a test of the critical window hypothesis. Menopause (New York, N.Y.) ####;##(##):####.  * The Esprit Team. Oestrogen therapy for prevention of reinfarction in postmenopausal women: a randomised placebo "
    ]
   ],
   "EPAT 2001": [
+   [
+    [],
+    [],
+    " * Hodis HN, Mack WJ, Lobo RA, Shoupe D, Sevanian A,"
+   ],
    [
     [
      "10.7326/0003-4819-135-11-200112040-00005"
@@ -1929,14 +2734,14 @@
     [
      "11730394"
     ],
-    "published data only} * Hodis HN, Mack WJ, Lobo RA, Shoupe D, Sevanian A, Mahrer PR, et al. Estrogen in the prevention of atherosclerosis: a randomized"
+    "Mahrer PR, et al. Estrogen in the prevention of atherosclerosis: a randomized, double-blind, placebo-controlled trial. Annals of Internal Medicine ####;###:###-##. [DOI: ##.####/####-####-###-##-#########-#####] [PMID: ########]"
    ],
    [
     [
      "10.1097/01.GME.0000153934.76086.A4"
     ],
     [],
-    "Karim R, Mack WJ, Lobo RA, Hwang J, Liu C, Liu C. Determinants of the effect of estrogen on the progression of subclinical atherosclerosis: Estrogen i"
+    "Karim R, Mack WJ, Lobo RA, Hwang J, Liu C, Liu C. Determinants of the effect of estrogen on the progression of subclinical atherosclerosis: Estrogen in the Prevention of Atheroscerosis Trial. Menopause (New York, N.Y.) ####;##(#):###-##. [DOI: ##.####/##.GME.##########.#####.A#]"
    ]
   ],
   "EPHT 2006": [
@@ -1947,16 +2752,26 @@
     [
      "18366766"
     ],
-    "published data only} Veerus P, Fischer K, Hovi SL, Karro H, Rahu M, Hemminki E. Symptom reporting and quality of life in the Estonian Postmenopausal H"
+    "Veerus P, Fischer K, Hovi SL, Karro H, Rahu M, Hemminki E. Symptom reporting and quality of life in the Estonian Postmenopausal Hormone Therapy Trial. BMC Women's Health ####;#:#. [DOI: ##.####/####-####-#-#] [PMID: ########] "
    ]
   ],
   "EVTET 2000": [
    [
     [],
+    [],
+    "Hoibraaten E, Mowinckel MC, de Ronde H, Bertina RG,"
+   ],
+   [
+    [],
     [
      "11703344"
     ],
-    "published data only} Hoibraaten E, Mowinckel MC, de Ronde H, Bertina RG, Sandset PM. Hormone replacement therapy and acquired resistance to activated "
+    "Sandset PM. Hormone replacement therapy and acquired resistance to activated protein C: results of a randomized, double-blind, placebo-controlled trial. British Journal of Haematology ####;###:###-##. [DOI: ##.####/ j.####-####.####.#####.x] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Hoibraaten E, Qvigstad E, Andersen IO, Mowinckel MC,"
    ],
    [
     [
@@ -1965,19 +2780,14 @@
     [
      "11372667"
     ],
-    "Hoibraaten E, Qvigstad E, Andersen IO, Mowinckel MC, Sandset PM. The effects of hormone replacement therapy (HRT) on hemostatic variables in women wit"
+    "Sandset PM. The effects of hormone replacement therapy (HRT) on hemostatic variables in women with previous venous thromboembolism - Results from a randomized, double-blind, clinical trial. Thrombosis and Haemostasis ####;##:###-##. [DOI: ##.####/s-####-#######] [PMID: ########] * Hoibraaten E, Qvig"
    ],
    [
     [],
     [
      "11154141"
     ],
-    "* Hoibraaten E, Qvigstad E, Andersen TO, Mowinckel MC, Sandset PM. Increased risk of recurrent venous thromboembolism during hormone replacement thera"
-   ],
-   [
-    [],
-    [],
-    "* Veerus P, Hovi S, Fischer K, Rahu M, Hakama M, Hemminki E. Results from the Estonian postmenopausal hormone therapy Long-term hormone therapy for pe"
+    "Sandset PM. Increased risk of recurrent venous thromboembolism during hormone replacement therapy. Thrombosis and Haemostasis ####;##:###-#. [PMID: ########]  * Veerus P, Hovi S, Fischer K, Rahu M, Hakama M, Hemminki E. Results from the Estonian postmenopausal hormone therapy Long-term hormone thera"
    ]
   ],
   "Ferenczy 2002": [
@@ -1986,7 +2796,7 @@
     [
      "11974556"
     ],
-    "published data only} Ferenczy A, Gelfand MM, Van de Weijer PH, Rioux JE. Endometrial safety and bleeding patterns during a #-year study of # or # mg #"
+    "Ferenczy A, Gelfand MM, Van de Weijer PH, Rioux JE. Endometrial safety and bleeding patterns during a #-year study of # or # mg ## beta-estradiol combined with sequential #-## mg dydrogesterone. Climacteric ####;#:##-##. [DOI: ##.####/ cmt.#.#.##.##] [PMID: ########]"
    ]
   ],
   "Greenspan 2005": [
@@ -1997,7 +2807,7 @@
     [
      "16271907"
     ],
-    "published data only} Greenspan SL, Resnick NM, Parker RA. The effect of hormone replacement on physical performance in community-dwelling elderly wome"
+    "Greenspan SL, Resnick NM, Parker RA. The effect of hormone replacement on physical performance in community-dwelling elderly women. American Journal of Medicine ####;###:####-#. [DOI: ##.####/j.amjmed.####.##.###] [PMID: ########]"
    ]
   ],
   "HERS 1998": [
@@ -2008,7 +2818,7 @@
     [
      "12081988"
     ],
-    "published data only}  Cochrane Database of Systematic Reviews  Replacement Study (HERS). Circulation ####;###(##):####-#. [DOI: ##.####/##.cir.#######"
+    "  Cochrane Database of Systematic Reviews  Replacement Study (HERS). Circulation ####;###(##):####-#. [DOI: ##.####/##.cir.##########.#####.b#] [PMID: ########]"
    ],
    [
     [
@@ -2017,7 +2827,7 @@
     [
      "30358724"
     ],
-    "Huang AJ, Sawaya GF, Vittinghoff E, Lin F, Grady D. Hot flushes, coronary heart disease, and hormone therapy in postmenopausal women. Menopause (New Y"
+    "Huang AJ, Sawaya GF, Vittinghoff E, Lin F, Grady D. Hot flushes, coronary heart disease, and hormone therapy in postmenopausal women. Menopause (New York, N.Y.) ####;##(##):####-##. [DOI: ##.####/GME.################] [PMID: ########]"
    ],
    [
     [
@@ -2026,14 +2836,24 @@
     [
      "12090863"
     ],
-    "Hulley S, Furberg C, Barrett-Connor E, Cauley J, Grady D, Haskell, et al. Noncardiovascular disease outcomes during #.# years of hormone therapy. Jour"
+    "Hulley S, Furberg C, Barrett-Connor E, Cauley J, Grady D, Haskell, et al. Noncardiovascular disease outcomes during #.# years of hormone therapy. Journal of the American Medical Association ####;###(#):##-##. [DOI: ##.####/jama.###.#.##] [PMID: ########] "
+   ],
+   [
+    [],
+    [],
+    "Bibbins-Domingo K, Lin F, Vittinghoff E, Barrett-Connor E,"
    ],
    [
     [],
     [
      "15642574"
     ],
-    "Bibbins-Domingo K, Lin F, Vittinghoff E, Barrett-Connor E, Hulley SB, Grady D. Effect of hormone therapy among women with heart failure and coronary a"
+    "Hulley SB, Grady D. Effect of hormone therapy among women with heart failure and coronary artery disease. American Journal of Cardiology ####;##(#):###-##. [DOI: ##.####/ j.amjcard.####.##.###] [PMID: ########] "
+   ],
+   [
+    [],
+    [],
+    "Hulley S, Grady D, Bush T, Furberg C, Herrington D,"
    ],
    [
     [
@@ -2042,7 +2862,12 @@
     [
      "9718051"
     ],
-    "Hulley S, Grady D, Bush T, Furberg C, Herrington D, Riggs B, et al. Randomized trial of estrogen plus progestin for secondary prevention of coronary h"
+    "Riggs B, et al. Randomized trial of estrogen plus progestin for secondary prevention of coronary heart disease in postmenopausal women. JAMA ####;###(#):###-##. [DOI: ##.####/jama.###.#.###] [PMID: #######] "
+   ],
+   [
+    [],
+    [],
+    "Byington RP, Furberg CD, Herrington DM, Herd JA,"
    ],
    [
     [
@@ -2051,7 +2876,7 @@
     [
      "12377751"
     ],
-    "Byington RP, Furberg CD, Herrington DM, Herd JA, Hunninghake D, Lowery M, et al. Effect of oestrogen plus progestin on progression of carotid atherosc"
+    "Hunninghake D, Lowery M, et al. Effect of oestrogen plus progestin on progression of carotid atherosclerosis in postmenopausal women with heart disease. Arteriosclerosis, Thrombosis, and Vascular Biology ####;##:####-#. [DOI: ##.####/##.ATV.##########.#####.##] [PMID: ########] "
    ],
    [
     [
@@ -2060,7 +2885,7 @@
     [
      "12686345"
     ],
-    "Khan MA, Hlatky MA, Liu MW, Lin F, Rogers WJ, Shlipak MG. Effect of postmenopausal hormone therapy on coronary heart disease events after percutaneous"
+    "Khan MA, Hlatky MA, Liu MW, Lin F, Rogers WJ, Shlipak MG. Effect of postmenopausal hormone therapy on coronary heart disease events after percutaneous transluminal coronary angioplasty. American Journal of Cardiology ####;##:###-##. [DOI: ##.####/s####-####(##)#####-#] [PMID: ########] "
    ],
    [
     [
@@ -2069,7 +2894,7 @@
     [
      "9683309"
     ],
-    "Grady D, Applegate W, Bush T, Furberg C, Riggs B, Hulley SB. Heart and Estrogen/progestin Replacement Study (HERS): design, methods and baseline chara"
+    "Grady D, Applegate W, Bush T, Furberg C, Riggs B, Hulley SB. Heart and Estrogen/progestin Replacement Study (HERS): design, methods and baseline characteristics. Controlled Clinical Trials ####;##:###-##. [DOI: ##.####/s####-####(##)#####-#] [PMID: #######] * Grady D, Herrington D, Bittner V, Blumen"
    ],
    [
     [
@@ -2078,7 +2903,12 @@
     [
      "12090862"
     ],
-    "* Grady D, Herrington D, Bittner V, Blumenthal R, Davidson M, Hlatky M, et al. Cardiovascular disease outcomes during #.# years of hormone therapy. Jo"
+    "Hlatky M, et al. Cardiovascular disease outcomes during #.# years of hormone therapy. Journal of the American Medical Association ####;###(#):##-##. [DOI: ##.####/jama.###.#.##] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Grady D, Wenger NK, Herrington D, Khan S, Furberg C,"
    ],
    [
     [
@@ -2087,14 +2917,19 @@
     [
      "10787361"
     ],
-    "Grady D, Wenger NK, Herrington D, Khan S, Furberg C, Hunninghake D, et al. Postmenopausal hormone therapy increases risk for venous thromboembolic dis"
+    "Hunninghake D, et al. Postmenopausal hormone therapy increases risk for venous thromboembolic disease. Annals of Internal Medicine ####;###(#):###-##. [DOI: ##.####/####-####-###-#-#########-#####] [PMID: ########]"
    ],
    [
     [],
     [
      "12459399"
     ],
-    "Grady D, Yaffe K, Kristof M, Lin F, Richards C, Barrett-Connor E. Effect of postmenopausal hormone therapy on cognitive function: the Heart and Estrog"
+    "Grady D, Yaffe K, Kristof M, Lin F, Richards C, Barrett-Connor E. Effect of postmenopausal hormone therapy on cognitive function: the Heart and Estrogen/progestin Replacement Study. Americal Journal of Medicine ####;###(#):###-#. [DOI: ##.####/ s####-####(##)#####-#] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Herrington DM, Fong J, Sempos CT, Black DM, Schrott HG,"
    ],
    [
     [
@@ -2103,7 +2938,17 @@
     [
      "9665228"
     ],
-    "Herrington DM, Fong J, Sempos CT, Black DM, Schrott HG, Rautaharju P, et al. Comparison of the Heart and Oestrogen Replacement Study (HERS) cohort wit"
+    "Rautaharju P, et al. Comparison of the Heart and Oestrogen Replacement Study (HERS) cohort with women with coronary disease from the National Health and Nutrition Examination Survey III (NHANES III). American Heart Journal ####;###(#):###-##. [DOI: ##.####/s####-####(##)#####-#] [PMID: #######]"
+   ],
+   [
+    [],
+    [],
+    "Herrington DM, Vittinghoff E, Lin F, Fong J, Harris F,"
+   ],
+   [
+    [],
+    [],
+    "Hunninghake D, et al. Statin therapy, cardiovascular events and total mortality in the Heart and Estrogen/progestin "
    ],
    [
     [
@@ -2112,7 +2957,12 @@
     [
      "11156873"
     ],
-    "Herrington DM, Vittinghoff E, Lin F, Fong J, Harris F, Hunninghake D, et al. Statin therapy, cardiovascular events and total mortality in the Heart an"
+    "Simon JA, Hsia J, Cauley JA, Richards C, Harris F, Fong J, et al. Postmenopausal hormone therapy and risk of stroke: the Heart and Estrogen-progestin Replacement Study (HERS). Circulation ####;###(#):###-##. [DOI: ##.####/##.cir.###.#.###] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Simon JA, Hunninghake DB, Agarwal SK, Lin F, Cauley JA,"
    ],
    [
     [
@@ -2121,12 +2971,17 @@
     [
      "11578152"
     ],
-    "Simon JA, Hunninghake DB, Agarwal SK, Lin F, Cauley JA, Ireland CC, et al. Effect of estrogen plus progestin on risk for biliary tract surgery in post"
+    "Ireland CC, et al. Effect of estrogen plus progestin on risk for biliary tract surgery in postmenopausal women with coronary artery disease. Annals of Internal Medicine ####;###:###-###. [DOI: ##.####/####-####-###-#-#########-#####] [PMID: ########]"
    ],
    [
     [],
     [],
-    "Vandenbroucke JP. Hormone replacement therapy for secondary prevention of coronary heart disease. JAMA ####;###(#):###-#. [DOI: ##-####/pubs.JAMAISSN-"
+    "Vandenbroucke JP. Hormone replacement therapy for secondary prevention of coronary heart disease. JAMA ####;###(#):###-#. [DOI: ##-####/pubs.JAMAISSN-####-####-###-#-jbk####]"
+   ],
+   [
+    [],
+    [],
+    "Vittinghoff E, Shlipak MG, Varosy PD, Furberg CD, Ireland CC,"
    ],
    [
     [
@@ -2135,7 +2990,131 @@
     [
      "12529088"
     ],
-    "Vittinghoff E, Shlipak MG, Varosy PD, Furberg CD, Ireland CC, Khan SS, et al. Risk factors and secondary prevention in women with heart disease: the H"
+    "Khan SS, et al. Risk factors and secondary prevention in women with heart disease: the Heart and Estrogen/progestin Replacement Study. Annals of Internal Medicine ####;###:##-#. [DOI: ##.####/####-####-###-#-#########-#####] [PMID: ########]"
+   ]
+  ],
+  "KEEPS 2012": [
+   [
+    [
+     "10.1097/gme.0b013e3182739e2f"
+    ],
+    [],
+    "Asthana S, Gleason CE, Wharton W, Dowling MN, Carlsson CM, et al. The Kronos Early Estrogen Prevention Study: results of the cognitive and affective substudy (KEEPS-Cog). In: Menopause: ##rd Annual Meeting of North American Menopause Society, #### October #-#; Orlando (FL). Vol. ##. ####:####-###. ["
+   ],
+   [
+    [],
+    [
+     "25268853"
+    ],
+    "FIles JA, Miller VM, Cha S, Pruthi S. Effects of different hormone therapies on breast pain in recently postmenopausal women: findings from the Mayo Clinic KEEPS Breast Pain Ancillary Study.  Long-term hormone therapy for perimenopausal and postmenopausal women (Review) Copyright © #### The Cochrane"
+   ],
+   [
+    [
+     "10.1097/gme.0b013e3182739e2f"
+    ],
+    [],
+    "Gleason C, Wharton W, Dowling M, Brinton E, Santoro N, et al. The Kronos Early Estrogen Prevention Study - Cognitive and Affective Sub-study (KEEPS-CA): menopausal hormone therapy effects on mood, quality of life and memory complaints. In: Menopause: ##rd Annual Meeting of North American Menopause S"
+   ],
+   [
+    [],
+    [],
+    "Gleason CE, Dowling NM, Wharton W, Manson JE, Miller VM,"
+   ],
+   [
+    [],
+    [
+     "26035291"
+    ],
+    "Atwood CS, et al. Effects of hormone therapy on cognition and mood in recently postmenopausal women: findings from the randomized, controlled KEEPS-cognitive and affective study [KEEPS]. PLoS Medicine ####;##(#):e#######. [DOI: ##.####/ journal.pmed.#######] * Gleason CE, Dowling NM, Wharton W, Mans"
+   ],
+   [
+    [],
+    [],
+    "Harman SM, Black DM, Naftolin F, Brinton EA, Budoff MJ,"
+   ],
+   [
+    [
+     "10.7326/M14-0353"
+    ],
+    [
+     "25069991"
+    ],
+    "Cedars MI, et al. Arterial imaging outcomes and cardiovascular risk factors in recently menopausal women. Annals of Internal Medicine ####;###:###-##. [DOI: ##.####/M##-####] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Harman SM. Effects of oral conjugated estrogen or transdermal estradiol plus oral progesterone treatment on common carotid artery intima media thickness (CIMT) & coronary artery calcium (CAC) in menopausal women: initial results from the Kronos Early Estrogen Prevention Study (KEEPS). In: Menopause:"
+   ],
+   [
+    [],
+    [],
+    "Kantarci K, Tosakulwong N, Lesnick TG, Zuk SM, Gunter JL,"
+   ],
+   [
+    [],
+    [
+     "27473135"
+    ],
+    "Gleason CE, et al. Effects of hormone therapy on brain structure in recently postmenopausal women: a randomized controlled trial. Neurology ####;##(#):###-##. [DOI: ##.####/ WNL.################] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Kantarci K, Tosakulwong N, Lesnick TG, Zuk SM, Lowe VJ, Fields JA et al. Brain structure and cognition # years after the end of an early menopausal hormone therapy trial. Neurology ####;##(#):e####-e####. [DOI: ##.####/ WNL.################]"
+   ],
+   [
+    [],
+    [],
+    "Kantarci K, Tosakulwong N, Lesnick TG, Zuk SM, Lowe VJ,"
+   ],
+   [
+    [],
+    [],
+    "Fields JA, et cols. Brain structure and cognition # years after the end of an early menopausal hormone therapy trial. Neurology ####;##(##):e####-e####. [DOI: ##.####/ WNL.################]"
+   ],
+   [
+    [
+     "10.3109/13697137.2014.986719",
+     "10.1097/gme.0b013e3182739e2f"
+    ],
+    [
+     "25417709"
+    ],
+    "Kling JM, Lahr BA, Bailey KR, Harman SM, Miller VM. Endothelial function in women of the Kronos Early Estrogen Prevention Study. Climacteric ####;##(#):###-##. [DOI: ##.####/########.####.######] [PMID: ########]  Cochrane Database of Systematic Reviews  Manson JE ####. The KRONOS Early Prevention S"
+   ],
+   [
+    [],
+    [],
+    "Naftolin F, Harman SM, Black D, Brinton E, Budoff M, et al. Adverse events during four years of daily oral conjugated estrogen or transdermal estradiol plus cyclic oral progesterone treatment in recently menopausal women: the KRONOS Early Estrogen Prevention Study (KEEPS). In: Menopause: ##rd Annual"
+   ],
+   [
+    [
+     "10.3109/13697137.2015.1116504"
+    ],
+    [],
+    "Raz L, Dowling NM, Gleason C, Jayachandran M, Asthana S, et al. Effects of menopausal hormone therapy on serum serotonin and self-report depression in healthy, recently menopausal women. Journal of Women's Health ####;##(#):##. [DOI: ##.####/########.####.#######]"
+   ],
+   [
+    [
+     "10.1097/gme.0b013e3182739e2f"
+    ],
+    [],
+    "Rexrode KM, Manson JE, Kalan K, Lobo R, Freeman R, et al. Effects of oral conjugated estrogen or transdermal estradiol plus oral progesterone treatment on breast outcomes among menopausal women in the Kronos Early Estrogen Prevention Study (KEEPS). In: Menopause: ##rd Annual Meeting of North America"
+   ],
+   [
+    [],
+    [],
+    "Wharton W, Gleason CE, Dowling NM, Carlsson CM, Brinton EA,"
+   ],
+   [
+    [
+     "10.3233/JAD-130245"
+    ],
+    [
+     "24430001"
+    ],
+    "Santoro MN, et al. The KEEPS - Cognitive and Affective Study: baseline associations between vascular risk factors and cognition. Journal of Alzheimer's Disease ####;#:###-##. [DOI: ##.####/JAD-######] [PMID: ########]"
    ]
   ],
   "Mulnard 2000": [
@@ -2146,7 +3125,7 @@
     [
      "10697060"
     ],
-    "published data only} Mulnard R, Cotman C, Kawas C, Van Dyck C, Sano M, Doody R, et al. Estrogen replacement therapy for treatment of mild to moderate "
+    "Mulnard R, Cotman C, Kawas C, Van Dyck C, Sano M, Doody R, et al. Estrogen replacement therapy for treatment of mild to moderate Alzheimer disease: a randomized controlled trial. JAMA ####;###(#):####-##. [DOI: ##.####/jama.###.#.####] [PMID: ########]"
    ]
   ],
   "Nachtigall 1979": [
@@ -2157,7 +3136,7 @@
     [
      "221871"
     ],
-    "published data only} Nachtigall LE, Nachtigall RH, Nachtigall RD, Beckman EM. Estrogen replacement therapy II: a prospective study in the relationship"
+    "Nachtigall LE, Nachtigall RH, Nachtigall RD, Beckman EM. Estrogen replacement therapy II: a prospective study in the relationship to carcinoma and cardiovascular and metabolic problems. Obstetrics and Gynecology ####;##(#):##-#. [DOI: ##.####/########-#########-#####] [PMID: ######]"
    ]
   ],
   "Notelovitz 2002": [
@@ -2168,242 +3147,927 @@
     [
      "12218723"
     ],
-    "published data only} Notelovitz M, John VA, Good WR. Effectiveness of Alora estradiol matrix transdermal delivery system in improving lumbar bone mine"
+    "Notelovitz M, John VA, Good WR. Effectiveness of Alora estradiol matrix transdermal delivery system in improving lumbar bone mineral density in health, postmenopausal women. Menopause (New York, N.Y.) ####;#(#):###-##. [DOI: ##.####/########-#########-#####] [PMID: ########]"
    ]
   ],
   "PEPI 1995": [
    [
     [],
     [],
-    "published data only} Barrett-Connor E, Slone S, Greendale G, Kritz-Silverstein D, Espeland M, Johnson SR, et al. The postmenopausal estrogen/ progesti"
+    "Barrett-Connor E, Slone S, Greendale G, Kritz-Silverstein D,"
+   ],
+   [
+    [],
+    [],
+    "Espeland M, Johnson SR, et al. The postmenopausal estrogen/ progestin interventions study: primary outcomes in adherent women. Maturitas ####;##:###-##."
+   ],
+   [
+    [],
+    [],
+    "Cushman M, Legault C, Barrett-Connor E, Stefanick ML,"
+   ],
+   [
+    [],
+    [],
+    "Kessler C, Judd HL, et al. Effect of postmenopausal hormones on inflammation-sensitive proteins. Circulation ####;###:###-##."
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Bush TL, Mebane-Sims I, Stefanick ML, Johnson S,"
+   ],
+   [
+    [],
+    [],
+    "Sherwin R, et al. Rationale, design and conduct of the PEPI trial. Controlled Clinical Trials ####;##:#S-##S."
+   ],
+   [
+    [],
+    [],
+    "Greendale GA, Reboussin BA, Slone S, Wasilauskas C, Pike MC,"
+   ],
+   [
+    [],
+    [],
+    "Ursin G. Postmenopausal hormone therapy and change in mammographic density. Journal of the National Cancer Institute ####;###(#):##-#."
+   ],
+   [
+    [],
+    [],
+    "Miller VT, Byington RL, Espeland MA, Langer R, Marcus R,"
+   ],
+   [
+    [],
+    [],
+    "Shumaker S, et al. Baseline characteristics of the PEPI particpants. Controlled Clinical Trials ####;##:##S-##S."
+   ],
+   [
+    [],
+    [],
+    "Reboussin BA, Greendale GA, Espeland MA. Effect of hormone replacement therapy on self-reported cognitive symptoms: results from the Postmenopausal Estrogen/Progestin Interventions (PEPI) trial. Climacteric ####;##(#):###-#. * Writing Group for the PEPI Trial. Effects of estrogen or estrogen/progest"
+   ]
+  ],
+  "Ran 2017": [
+   [
+    [
+     "10.1080/13697137.2017.1325459",
+     "10.1016/j.maturitas.2017.03.248"
+    ],
+    [],
+    " * Ran SY, Yu Q, Chen Y, Lin SQ. Prevention of postmenopausal osteoporosis in Chinese women: a #-year, double-blind, randomized, parallel placebo-controlled study. Climateric ####;##(#):###-#. [DOI: ##.####/########.####.#######] Yu, Q, Ran, S, Chen, Y, et al. Prevention of postmenopausal osteoporos"
    ]
   ],
   "Tierney 2009": [
    [
     [],
     [],
-    "published data only} Tierney MC, Oh P, Moineddin R, Greenblatt EM, Snow WG, Fisher RH, et al. A randomized double-blind trial of the effects of hormon"
+    "Tierney MC, Oh P, Moineddin R, Greenblatt EM, Snow WG,"
+   ],
+   [
+    [],
+    [],
+    "Fisher RH, et al. A randomized double-blind trial of the effects of hormone therapy on delayed verbal recall in older women. Psychoneuroendocrinology ####;##(#):####-##."
    ]
   ],
   "WAVE 2002": [
    [
     [],
     [],
-    "published data only} Bittner V, Tripputi M, Hsia J, Gupta H, Steffes M. Remnant-like lipoproteins, hormone therapy and angiographic and clinical outco"
+    "Bittner V, Tripputi M, Hsia J, Gupta H, Steffes M. Remnant-like lipoproteins, hormone therapy and angiographic and clinical outcomes: the Women's Angiographic Vitamin and Estrogen trial. American Heart Journal ####;###:###-#."
+   ],
+   [
+    [],
+    [],
+    "Hsia J, Alderman EL, Verter JI, Rogers WJ, Thompson P,"
+   ],
+   [
+    [],
+    [],
+    "Howard BV, et al. Women's angiographic vitamin and estrogen trial: design and methods. Controlled Clinical Trials ####;##:###-##. * Waters DD, Alderman EL, Hsia J, Howard BV, Cobb FR,"
+   ],
+   [
+    [],
+    [],
+    "Rogers WJ, et al. Effects of hormone replacement therapy and antioxidant vitamin supplements on coronary atherosclerosis in postmenopausal women. JAMA ####;###(##):####-##."
    ]
   ],
   "WEST 2001": [
    [
     [],
     [],
-    "published data only} Kernan WN, Brass LM, Viscoli CM, Sarrel PM, Makuch R, Horowitz RI. Estrogen after ischemic stroke: clinical basis and design of t"
+    "Kernan WN, Brass LM, Viscoli CM, Sarrel PM, Makuch R,"
+   ],
+   [
+    [],
+    [],
+    "Horowitz RI. Estrogen after ischemic stroke: clinical basis and design of the Women's Estrogen for Stroke Trial. Journal of Stroke and Cardiovascular Diseases ####;#(#):##-##. * Viscoli CM, Brass LM, Kernan WN, Sarrel PM, Suissa S,"
+   ],
+   [
+    [],
+    [],
+    "Horowitz RI. A clinical trial of estrogen-replacement therapy after ischemic stroke. New England Journal of Medicine ####;###(##):####-#."
+   ],
+   [
+    [],
+    [],
+    "Viscoli CM, Brass LM, Kernan WN, Sarrel PM, Suissa S,"
+   ],
+   [
+    [],
+    [],
+    "Horowitz RI. Estrogen therapy and risk of cognitive decline: results from the Women's Estrogen for Stroke Trial (WEST). American Journal of Obstetrics and Gynecology ####;###:###-##."
    ]
   ],
   "WHI 1998": [
+   [
+    [],
+    [],
+    "Anderson GL, Chlebowski RT, Aragaki AK, Kuller LH, Manson JE,"
+   ],
+   [
+    [],
+    [],
+    "Gass M, et al. Conjugated equine oestrogen and breast cancer incidence and mortality in postmenopausal women with hysterectomy: extended follow-up of the Women's Health Initiative randomised placebo-controlled trial. Lancet ####;##:###-##."
+   ],
+   [
+    [],
+    [],
+    "Anderson GL, Chlebowski RT, Rossouw JE, Rodabough RJ,"
+   ],
+   [
+    [],
+    [],
+    "McTiernan A, Margolis KL, et al. Prior hormone therapy and breast cancer risk in the Women's Health Initiative randomized trial of estrogen plus progestin. Maturitas ####;##:###-##."
+   ],
+   [
+    [],
+    [],
+    "Anderson GL, Judd HL, Kaunitz AM, Barad DH, Beresford SA,"
+   ],
+   [
+    [],
+    [],
+    "Pettinger M, et al. Effects of estrogen plus progestin on gynecologic cancers and associated diagnostic procedures. Journal of the American Medical Association ####;###(##):####-##.  Cochrane Database of Systematic Reviews "
+   ],
    [
     [
      "10.1093/gerona/glz208"
     ],
     [],
-    "published data only} Anderson GL, Chlebowski RT, Aragaki AK, Kuller LH, Manson JE, Gass M, et al. Conjugated equine oestrogen and breast cancer incide"
+    "Armstrong NM, Espeland MA, Chen JC, Masaki K, WactawskiWende J, Li W, et al. Associations of hearing loss and menopausal hormone therapy with change in global cognition and incident cognitive impairment among postmenopausal women. Journals of Gerontology ####;##(#):###-##. [DOI: ##.####/gerona/glz##"
    ],
    [
     [],
     [],
-    "Barnabei VM, Cochrane BB, Aragaki AK, Nygaard I, Willliams RS, McGovernn PG, et al. Menopausal symptoms and treatmentrelated effects of estrogen and p"
+    "Barnabei VM, Cochrane BB, Aragaki AK, Nygaard I, Willliams RS,"
+   ],
+   [
+    [],
+    [],
+    "McGovernn PG, et al. Menopausal symptoms and treatmentrelated effects of estrogen and progestin in the Women's Health Initiative. Obstetrics and Gynecology ####;###(# Part #):####-##."
+   ],
+   [
+    [],
+    [],
+    "Brunner RL, Gass M, Aragaki A, Hays J, Granek I, Woods N, et al. Effects of conjugated equine estrogen on health-related quality of life in postmenopausal women with hysterectomy. Archives of Internal Medicine ####;###:####-##."
+   ],
+   [
+    [],
+    [],
+    "Cauley JA, Robbins J, Chen Z, Cummings SR, Jackson RD,"
+   ],
+   [
+    [],
+    [],
+    "LaCroix AZ, et al. Effects of estrogen plus progestin on risk of fracture and bone mineral density. Journal of the American Medical Association ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski R, Anderson G, Manson J, Schwartz A, Wakelee H et cols. Estrogen alone and lung cancer in postmenopausal women. Gynecologic Oncology ####;###(#):###. [DOI: ##.####/ j.ygyno.####.##.###]"
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderon GL, Gass M, Lane DS, Aragaki AK,"
+   ],
+   [
+    [],
+    [],
+    "Kuller LH, et al. Estrogen plus progestin and breast cancer incidence and mortality in postmenopausal women. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE,"
    ],
    [
     [
      "10.1158/1538-7445.SABCS19-GS5-00"
     ],
     [],
-    "Chlebowski RT, Anderon GL, Gass M, Lane DS, Aragaki AK, Kuller LH, et al. Estrogen plus progestin and breast cancer incidence and mortality in postmen"
+    "Stefanick M, Pan K et al. Long-term influence of estrogen plus progestin and estrogen alone use on breast cancer incidence: the Women's Health Initiative randomized trials. Cancer Research ####;##(# Suppl):GS#-##. [DOI: ##.####/####-####.SABCS##-GS#-##]"
    ],
    [
     [],
     [],
-    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE, Stefanick ML, Pan K et al. Association of menopausal hormone therapy with breast cancer incidence a"
+    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE,"
+   ],
+   [
+    [],
+    [],
+    "Stefanick ML, Pan K et al. Association of menopausal hormone therapy with breast cancer incidence and mortality during longterm follow-up of the women's health initiative randomized clinical trials. JAMA ####;###(#):###-##. [DOI: ##.####/ jama.####.####]"
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE,"
    ],
    [
     [
      "10.1097/01.ogx.0000723348.06789.02"
     ],
     [],
-    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE, Stefanick ML, Pan K, et al. Association of menopausal hormone therapy with breast cancer incidence "
+    "Stefanick ML, Pan K, et al. Association of menopausal hormone therapy with breast cancer incidence and mortality during long-term follow-up of the Women's Health Initiative randomized clinical trials. Obstetrical & Gynecological Survey ####;##(##):###-#. [DOI: ##.####/##.ogx.##########.#####.##]"
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE,"
    ],
    [
     [
      "10.1001/jama.2020.9482"
     ],
     [],
-    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE, Stefanick ML, Pan K, et al. Association of menopausal hormone therapy with breast cancer incidence "
+    "Stefanick ML, Pan K, et al. Association of menopausal hormone therapy with breast cancer incidence and mortality during long-term follow-up of the Women’s Health Initiative randomized clinical trials. Journal American Medical Association ####;###(#):###-##. [DOI: ##.####/jama.####.####]"
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderson GL, Manson JE, Schwartz AG,"
+   ],
+   [
+    [],
+    [],
+    "Wakelee H, Gass M, et al. Lung cancer among postmenopausal women treated with estrogen alone in the Women's Health  Long-term hormone therapy for perimenopausal and postmenopausal women (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library"
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderson GL, Sarto GE, Haque R, Runowicz CD,"
+   ],
+   [
+    [],
+    [],
+    "Aragaki AK, et al. Continuous combined estrogen plus progestin and endometrial cancer. Journal of the National Cancer Institute ####;###(#):#-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderson GL. Menopausal hormone therapy and breast cancer mortality: clinical implications. Therapeutic Advances in Drug Safety ####;#(#):##-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Aragaki AK, Anderson GL. Menopausal hormone therapy influence on breast cancer outcomes in the Women's Health Initiative. Journal of the National Comprehensive Cancer Network ####;##(#):###-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Barrington W, Aragaki AK, Manson JE, Sarto G,"
+   ],
+   [
+    [],
+    [],
+    "O'Sullivan MJ, et al. Estrogen alone and health outcomes in black women by African ancestry. In: Journal of Clinical Oncology. Conference: #### Annual Meeting of the American Society of Clinical Oncology, ASCO Chicago (IL). Vol. ## (## Suppl #). ####."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Cirillo DJ, Eaton CB, Stefanick ML, Pettinger M,"
+   ],
+   [
+    [],
+    [],
+    "Carbone KD, et al. Estrogen alone and joint symptoms in the Women's Health Initiative randomized trial. Menopause (New York, N.Y.) ####;##(#):###-#."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Hendrix SL, Langer RD, Stefanick ML, Gass M,"
+   ],
+   [
+    [],
+    [],
+    "Lane D, et al. Influence of estrogen plus progestin on breast cancer and mammography in healthy postmenopausal women. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Kuller LH, Prentice RL, Stefanick ML, Manson JE,"
+   ],
+   [
+    [],
+    [],
+    "Gass M, et al, WHI Investigators. Breast cancer after use of estrogen plus progestin in postmenopausal women. New England Journal of Medicine ####;#(###):###-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Kuller LH, Prentice RL, Stefanick ML, Manson JE,"
+   ],
+   [
+    [],
+    [],
+    "Gass M, WHI Investigators. Breast cancer after use of estrogen plus progestin in postmenopausal women. New England Journal of Medicine ####;##:#-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Rohan TE, Manson JE, Aragaki AK, Kaunitz A,"
+   ],
+   [
+    [],
+    [],
+    "Stephanick ML, et al. Breast cancer after use of estrogen plus progestin and estrogen alone. JAMA ####;#(#):###-###."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Schwartz AG, Wakelee H, Anderson GK,"
+   ],
+   [
+    [],
+    [],
+    "Stefanick ML, Manson JE, et al. Oestrogen plus progestin and lung cancer in postmenopausal women (Women's Health Initiative trial): a post-hoc analysis of a randomised controlled trial. Lancet ####;###(####):####-##."
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Wactawski-Wende J, Ritenbaugh C, Hubbell FA,"
+   ],
+   [
+    [],
+    [],
+    "Ascensao J, Rodabough R, et al. Estrogen plus progestin and colorectal cancer in postmenopausal women. New England Journal of Medicine ####;###(##):###-####."
    ],
    [
     [
      "10.1016/j.cllc.2015.09.004"
     ],
     [],
-    "Chlebowski RT, Anderson GL, Manson JE, Schwartz AG, Wakelee H, Gass M, et al. Lung cancer among postmenopausal women treated with estrogen alone in th"
+    "Chlebowski RT, Wakelee H, Pettinger M, Rohan T, Liu J, Simon M et al. Estrogen plus progestin and lung cancer: follow-up of the Women's Health Initiative randomized trial. Clinical Lung Cancer ####;##(#):##-#. [DOI: ##.####/j.cllc.####.##.###]  Cochrane Database of Systematic Reviews "
+   ],
+   [
+    [],
+    [],
+    "Cirillo DJ, Wallace RB, Rodabough RJ, Greenland P, Lacroix AZ,"
+   ],
+   [
+    [],
+    [],
+    "Limacher MC, et al. Effect of estrogen therapy on gallbladder disease. JAMA ####;###(#):###-#."
+   ],
+   [
+    [],
+    [],
+    "Curb JD, Prentice RL, Bray PF, Langer RD, Van Horn L,"
+   ],
+   [
+    [],
+    [],
+    "Barnabei VN, et al. Venous thrombosis and conjugated equine estrogen in women without a uterus. Archives of Internal Medicine ####;###:###-##."
+   ],
+   [
+    [],
+    [],
+    "Cushman M, Kuller LH, Rodabough RJ, Psaty BM, Stafford RS,"
+   ],
+   [
+    [],
+    [],
+    "Sidney S, et al. Estrogen plus progestin and risk of venous thrombosis. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Brinton RD, Hugenschimidt C, Manson JE, Craft S,"
+   ],
+   [
+    [],
+    [],
+    "Yaffe K, et al. Impact of type # diabetes and postmenopausal hormone therapy on incidence of cognitive impairment in older women. Diabetes Care ####;##:####-##."
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Brinton RD, Manson JE, Yaffe K, Hugenschmidt C. Postmenopausal hormone therapy, type # diabetes mellitus, and brain volumes. Neurology ####;##:####-#."
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Brunner RL, Hogan PE, Rapp SR, Coker LH,"
+   ],
+   [
+    [],
+    [],
+    "Legault C, et al. Long-term effects of conjugated equine estrogen therapies on domain-specific cognitive function: results from the Women's Health Initiative study of cognitive aging extension. Journal of the American Geriatrics Society ####;##(#):####-##."
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Rapp SR, Manson JA, Goveas JS, Shumaker SA,"
    ],
    [
     [
      "10.1016/j.jalz.2016.06.340"
     ],
     [],
-    "Cochrane Database of Systematic Reviews  Cirillo DJ, Wallace RB, Rodabough RJ, Greenland P, Lacroix AZ, Limacher MC, et al. Effect of estrogen therapy"
+    "Hayden KM, et al. Long term effects on cognitive trajectories of early versus late postmenopausal hormone therapy [WHI]. Alzheimer's & Dementia: The Journal of the Alzheimer's Association ####;##(#):###-#. [DOI: ##.####/j.jalz.####.##.###]"
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Rapp SR, Manson JE, Goveas JS, Shumaker SA,"
    ],
    [
     [
      "10.1093/gerona/glw156"
     ],
     [],
-    "Espeland MA, Rapp SR, Manson JE, Goveas JS, Shumaker SA, Hayden KM, et al. Long-term effects on cognitive trajectories of postmenopausal hormone thera"
+    "Hayden KM, et al. Long-term effects on cognitive trajectories of postmenopausal hormone therapy in two age groups. Journal of Gerontology ####;##(#):###-##. [DOI: ##.####/gerona/glw###]"
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Rapp SR, Manson JE, Goveas JS, Shumaker SA,"
    ],
    [
     [
      "10.1093/gerona/glw156"
     ],
     [],
-    "Espeland MA, Rapp SR, Manson JE, Goveas JS, Shumaker SA, Hayden KM, et al. Long-term effects on cognitive trajectories of postmenopausal hormone thera"
+    "Hayden KM, et al. Long-term effects on cognitive trajectories of postmenopausal hormone therapy in two age groups. Journals of Gerontology Series A-Biological Sciences and Medical Sciences ####;##(#):###-##. [DOI: ##.####/gerona/glw###]"
+   ],
+   [
+    [],
+    [],
+    "Espeland MA, Rapp SR, Shumaker SA, Brunner R, Manson JE,"
+   ],
+   [
+    [],
+    [],
+    "Sherwin BB, et al. Conjugated equine estrogens and global cognitive function in postmenopausal women. JAMA ####;###(##):####-####."
+   ],
+   [
+    [],
+    [],
+    "Hays J, Hunt JR, Hubbell FA, Anderson GL, Limacher M, Allen C, et al. The Women's Health Initiative recruitment methods and results. Annals of Epidemiology ####;##:S##-##."
+   ],
+   [
+    [],
+    [],
+    "Hays J, Ockene JK, Brunner RL, Kotchen JM, Manson JE,"
+   ],
+   [
+    [],
+    [],
+    "Patterson RE, et al. Effects of estrogen plus progestin on health-related quality of life. New England Journal of Medicine ####;###(##):#-##."
+   ],
+   [
+    [],
+    [],
+    "Heiss G, Wallace R, Anderson GL, Aragaki A, Beresford SA,"
+   ],
+   [
+    [],
+    [],
+    "Brzyski R, et al. Health risks and benefit # years after stopping randomized treatment with estrogen and progestin. JAMA ####;###(#):####-##.  Long-term hormone therapy for perimenopausal and postmenopausal women (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, L"
+   ],
+   [
+    [],
+    [],
+    "Hendrix SL, Wassertheil-Smoller S, Johnson KC, Howard BV,"
+   ],
+   [
+    [],
+    [],
+    "Kooperberg C, Rossouw JE, et al. Effects of conjugated equine estrogen on stroke in the Women's Health Initiative. Circulation ####;###:####-##. "
    ],
    [
     [
      "10.1001/jama.2017.11217"
     ],
     [],
-    "Espeland MA, Rapp SR, Shumaker SA, Brunner R, Manson JE, Sherwin BB, et al. Conjugated equine estrogens and global cognitive function in postmenopausa"
+    "Manson JE, Aragaki AK, Rossouw JE, et al. Menopausal hormone therapy and long-term all-cause and cause-specific mortality: the Women’s Health Initiative randomized trials. JAMA ####;###(##):###-##. [DOI: ##.####/jama.####.#####] "
+   ],
+   [
+    [],
+    [],
+    "Hsia J, Langer RD, Manson JE, Keller L, Johnson KC, Hendrix SL, et al. Conjugated equine estrogens and coronary heart disease. Archives of Internal Medicine ####;###:###-##. "
+   ],
+   [
+    [],
+    [],
+    "Manson JE, Chlebowski RT, Stefanick ML, Aragaki AK,"
+   ],
+   [
+    [],
+    [],
+    "Rossouw JE, Prentice RL, et al. Menopausal hormone therapy and health outcomes during the intervention and extended post-stopping phases of the Women's Health Initiative randomized trials. JAMA ####;###(##):####-##. "
+   ],
+   [
+    [],
+    [],
+    "Jackson RD, Wactawski-Wende J, LaCroix AZ, Pettinger M,"
+   ],
+   [
+    [],
+    [],
+    "Yood RA, Watts NB, et al. Effects of conjugated equine estrogen on risk of fractures and BMD in postmenopausal women with hysterectomy: results from the Women's Health Initiative randomized trial. Journal of Bone and Mineral Research ####;##(#):###-##."
+   ],
+   [
+    [],
+    [],
+    "LaCroix AZ, Chlebowski RT, Manson JE, Aragaki AK, Johnson KC,"
+   ],
+   [
+    [],
+    [],
+    "Martin L, et al, WHI Investigators. Health outcomes after stopping conjugated equine estrogens among postmenopausal women with prior hysterectomy. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Lavasani S, Chlebowski RT, Prentice RL, Kato I, WactawskiWende J, Johnson KC, et al. Estrogen and colorectal cancer incidence and mortality. Cancer ####;###:####-##."
    ],
    [
     [
      "10.1016/j.cardfail.2019.09.006"
     ],
     [],
-    "Hsia J, Langer RD, Manson JE, Keller L, Johnson KC, Hendrix SL, et al. Conjugated equine estrogens and coronary heart disease. Archives of Internal Me"
+    "Liu L, Klein L, Eaton C, Panjrath G, Martin LW, Chae CU, et al. Menopausal hormone therapy and risks of first hospitalized heart failure and its subtypes during the intervention and extended postintervention follow-up of the women's health initiative randomized trials. Journal Cardiac Failure ####;#"
+   ],
+   [
+    [],
+    [],
+    "Lorentzon M, Johansson H, Harvey N, Liu E, Vandenput L,"
    ],
    [
     [
      "10.1002/jbmr.4206"
     ],
     [],
-    "Lorentzon M, Johansson H, Harvey N, Liu E, Vandenput L, Crandall C, et al. Hormone therapy reduces the risk of fracture regardless of baseline FRAX pr"
+    "Crandall C, et al. Hormone therapy reduces the risk of fracture regardless of baseline FRAX probability or prior falls - Results from the Women's Health Initiative hormone therapy trials. Journal of Bone and Mineral Research ####;##(Suppl #):###. [DOI: ##.####/jbmr.####]"
    ],
    [
     [],
     [],
-    "Lorentzon M, Johansson H, Harvey NC, Liu E, Crandall J, McCloskey EV, et al. Hormone therapy reduces the risk of fracture in fallers and in non-faller"
+    "Lorentzon M, Johansson H, Harvey NC, Liu E, Crandall J,"
    ],
    [
     [],
     [],
-    "Lorentzon M, Johansson H, Harvey NC, Liu E, Vandenput L, Crandall CJ, et al. Hormone therapy decreases the risk of fracture both in fallers and nonfal"
+    "McCloskey EV, et al. Hormone therapy reduces the risk of fracture in fallers and in non-fallers: results from the Women's Health Initiative hormone therapy trials. Osteoporosis International ####;##(Suppl #):S###. [DOI: ##.####/ s#####-###-#####-z]"
+   ],
+   [
+    [],
+    [],
+    "Lorentzon M, Johansson H, Harvey NC, Liu E, Vandenput L,"
+   ],
+   [
+    [],
+    [],
+    "Crandall CJ, et al. Hormone therapy decreases the risk of fracture both in fallers and nonfallers. Data from the combined Women's Health Initiative hormone therapy trials. Journal of Bone and Mineral Research ####;#(#):###. [CENTRAL: CN-########] [EMBASE: #########]"
+   ],
+   [
+    [],
+    [],
+    "Manson JE, Aragaki AK, Bassuk SS, Chlebowski RT, Anderson GL,"
    ],
    [
     [
      "10.7326/M19-0274"
     ],
     [],
-    "Manson JE, Aragaki AK, Bassuk SS, Chlebowski RT, Anderson GL, Rossouw JE, et al. Menopausal estrogen-alone therapy and health outcomes in women with a"
+    "Rossouw JE, et al. Menopausal estrogen-alone therapy and health outcomes in women with and without bilateral oophorectomy. Annals of Internal Medicine ####;###(#):###-##. [DOI: ##.####/M##-####]"
+   ],
+   [
+    [],
+    [],
+    "Manson JE, Aragaki AK, Rossouw JE, Anderson GL, Prentice RL,"
    ],
    [
     [
      "10.1001/jama.2017.11217"
     ],
     [],
-    "Manson JE, Aragaki AK, Rossouw JE, Anderson GL, Prentice RL, LaCroix AZ, et al. Menopausal hormone therapy and long-term all-cause and cause-specific "
+    "LaCroix AZ, et al. Menopausal hormone therapy and long-term all-cause and cause-specific mortality: the Women's Health Initiative randomized trials. JAMA ####;###(##):###-##. [DOI: ##.####/jama.####.#####] "
+   ],
+   [
+    [],
+    [],
+    "Manson JE, Hsia J, Johnson KC, Rossouw JE, Assaf AR,"
+   ],
+   [
+    [],
+    [],
+    "Lasser NL, et al. Estrogen plus progestin and the risk of coronary heart disease. New England Medical Journal ####;###:###-##."
+   ],
+   [
+    [],
+    [],
+    "Matthews KA, Shumaker SA, Bowen DJ, Langer RD, Hunt JR,"
+   ],
+   [
+    [],
+    [],
+    "Kaplan RM, et al. Women's Health Initiative: why now? What is it? What's new? American Psychologist ####;##(#):###-##. National Institutes of Health. NIH News: NIH asks participants in Women's Health Initiative estrogen-alone study to stop study pills, begin follow-up phase. National Institutes of H"
    ],
    [
     [
      "10.1002/jbmr.3070"
     ],
     [],
-    "Manson JE, Hsia J, Johnson KC, Rossouw JE, Assaf AR, Lasser NL, et al. Estrogen plus progestin and the risk of coronary heart disease. New England Med"
+    "Orchard T, Yildiz V, Steck SE, Hébert JR, Ma Y, Cauley JA, et al. Dietary inflammatory index, bone mineral density, and risk of fracture in postmenopausal women: results from the Women's Health Initiative. Journal of Bone and Mineral Research ####;##(#):####-##. [DOI: ##.####/jbmr.####]"
    ],
    [
     [
      "10.1097/GME.0000000000000997"
     ],
     [],
-    "Pavlovic J, Hedlin H, Yang J, Jiang X, Robbins J, Schnatz PF. The relationship between migraine, cardiovascular disease (CVD) and hormone therapy (HT)"
+    "Pavlovic J, Hedlin H, Yang J, Jiang X, Robbins J, Schnatz PF. The relationship between migraine, cardiovascular disease (CVD) and hormone therapy (HT) in postmenopausal women in the Women's Health Initiative study (WHI). Menopause (New York, N.Y.) ####;##(##):####. [DOI: ##.####/GME.################"
    ],
    [
     [],
     [],
-    "Poornima IG, Mackey RH, Allison MA, Manson JE, Carr JJ, LaMonte MJ, et al. Coronary artery calcification (CAC) and posttrial cardiovascular events and"
+    "Poornima IG, Mackey RH, Allison MA, Manson JE, Carr JJ,"
+   ],
+   [
+    [],
+    [],
+    "LaMonte MJ, et al. Coronary artery calcification (CAC) and posttrial cardiovascular events and mortality within the Women's Health Initiative (WHI) estrogen-alone trial. Journal of the American Heart Association ####;#(##):e######. [DOI: ##.####/ JAHA.###.######]"
+   ],
+   [
+    [],
+    [],
+    "Prentice RL, Chlebowski RT, Stefanick ML, Manson JE,"
    ],
    [
     [
      "10.1093/aje/kwn090"
     ],
     [],
-    "Prentice RL, Chlebowski RT, Stefanick ML, Manson JE, Langer RD, Pettinger M, et al. Conjugated equine estrogens and breast cancer risk in the Women's "
+    "Langer RD, Pettinger M, et al. Conjugated equine estrogens and breast cancer risk in the Women's Health Initiative clinical trial and observational study. American Journal of Epidemiology ####;###(##):####-##. [DOI: ##.####/aje/kwn###]"
+   ],
+   [
+    [],
+    [],
+    "Prentice RL, Chlebowski RT, Stefanick ML, Manson JE,"
    ],
    [
     [
      "10.1093/aje/kwn090"
     ],
     [],
-    "Prentice RL, Chlebowski RT, Stefanick ML, Manson JE, Langer RD, Pettinger M, et al. Conjugated equine estrogens and breast cancer risk in the Women's "
+    "Langer RD, Pettinger M, et al. Conjugated equine estrogens and breast cancer risk in the Women's Health Initiative clinical trial and observational study. American Journal of Epidemiology ####;###(##):####-##. [DOI: ##.####/aje/kwn###]"
+   ],
+   [
+    [],
+    [],
+    "Prentice RL, Pettinger M, Beresford SA, Wactawski-Wende J,"
+   ],
+   [
+    [],
+    [],
+    "Hubbell FA, Stefanick ML, et al. Colorectal cancer in relation to postmenopausal estrogen and estrogen plus progestin in the Women's Health Initiative clinical trial and observational study. Cancer Epidemiology, Biomarkers & Prevention ####;##(#):####-#."
+   ],
+   [
+    [],
+    [],
+    "Rapp SR, Espeland MA, Shumaker SA, Henderson VW,"
+   ],
+   [
+    [],
+    [],
+    "Brunner RL, Manson JE, et al. Effect of estrogen plus  Long-term hormone therapy for perimenopausal and postmenopausal women (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  proge"
+   ],
+   [
+    [],
+    [],
+    "Resnick SM, Coker LH, Maki PM, Rapp SR, Espeland MA,"
+   ],
+   [
+    [],
+    [],
+    "Shumaker SA. The Women's Health Initiative Study of Cognitive Aging (WHISCA): a randomized clinical trial of the effects of hormone therapy on age-associated cognitive decline. Clinical Trials (London, England) ####;#:###-##."
+   ],
+   [
+    [],
+    [],
+    "Resnick SM, Espeland MA, An Y, Maki PM, Coker LH, Jackson R, et al, Women's Health Initiative Study of Cognitive Aging Investigators. Effects of conjugated equine oestrogens on cognition and affect in postmenopausal women with prior hysterectomy. Journal of Clinical Endocrinology and Metabolism ####"
+   ],
+   [
+    [],
+    [],
+    "Resnick SM, Maki PM, Rapp SR, Espeland MA, Brunner R,"
+   ],
+   [
+    [],
+    [],
+    "Coker LH, et al. Effects of combination estrogen plus progestin hormone treatment on cognition and affect. Journal of Clinical Endocrinology and Metabolism ####;##:####-##."
+   ],
+   [
+    [],
+    [],
+    "Ritenbaugh C, Stanford JL, Wu LL, Shikany JM, Schoen RE,"
+   ],
+   [
+    [],
+    [],
+    "Stefanick ML, et al, Women's Health Initiative Investigators. Conjugated equine estrogens and colorectal cancer incidence and survival: the Women's Health Initiative randomized clinical trial. Cancer Epidemiology, Biomarkers & Prevention ####;##(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Rossouw JE, Prentice RL, Manson JE, Wu L, Barad D,"
+   ],
+   [
+    [],
+    [],
+    "Barnabei VM, et al. Postmenopausal hormone therapy and risk of cardiovascular disease by age and years since menopause. JAMA ####;###(##):####-##."
    ],
    [
     [],
     [
      "25852020"
     ],
-    "Prentice RL, Pettinger M, Beresford SA, Wactawski-Wende J, Hubbell FA, Stefanick ML, et al. Colorectal cancer in relation to postmenopausal estrogen a"
+    "Schwartz AG, Ray RM, Cote ML, Abrams J, Sokol RJ, Hendrix SL, et al. Hormone use, reproductive history, and risk of lung cancer: the Women's Health Initiative studies. Journal of Thoracic Oncology ####;##:####-##. [DOI: ##.####/ JTO.################] [PMID: ########]"
    ],
    [
     [
      "10.1097/GME.0000000000000783"
     ],
     [],
-    "Shufelt C, Merz CN, Pettinger MB, Choi L, Chlebowski R, Liu S. Estrogen-alone therapy and invasive breast cancer incidence by dose, formulation, and r"
+    "Shufelt C, Merz CN, Pettinger MB, Choi L, Chlebowski R, Liu S. Estrogen-alone therapy and invasive breast cancer incidence by dose, formulation, and route of delivery: findings from the WHI observational study. Menopause (New York, N.Y.) ####;##(####):s#. [DOI: ##.####/GME.################]"
+   ],
+   [
+    [],
+    [],
+    "Shumaker SA, Legault C, Kuller L, Rapp SR, Thal L, Fillit H, et al. Conjugated equine estrogens and incidence of probable dementia and mild cognitive impairment in postmenopausal women: Women's Health Initiative Memory Study. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Shumaker SA, Legault C, Rapp SR, Thal L, Wallace RB,"
+   ],
+   [
+    [],
+    [],
+    "Ockene JK, et al. Estrogen plus progestin and the incidence of dementia and mild cognitive impairment in postmenopausal women. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Shumaker SA, Reboussin BA, Espeland MA, Rapp SR, McBee WL,"
+   ],
+   [
+    [],
+    [],
+    "Dailey M, et al. The Women's Health Initiative Memory Study (WHIMS): a trial of the effect of estrogen therapy in preventing and slowing the progression of dementia. Controlled Clinical Trials ####;##:###-##.  Cochrane Database of Systematic Reviews "
+   ],
+   [
+    [],
+    [],
+    "Simon MS, Chlebowski RT, Wactawski-Wende J, Johnson KV,"
+   ],
+   [
+    [],
+    [],
+    "Muskovitz A, Kato I, et al. Estrogen plus progestin and colorectal cancer incidence and mortality. Journal of Clinical Oncology ####;##(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Stefanick ML, Anderson GL, Margolis KL, Hendrix SL,"
+   ],
+   [
+    [],
+    [],
+    "Rodabough RJ, Paskett ED, et al. Effects of conjugated equine estrogens on breast cancer and mammography screening in postmenopausal women with hysterectomy. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Stefanick ML, Cochrane BB, Hsia J, Barad D, Liu J, Johnson S. The Women's Health Initiative postmenopausal hormone trials: overview and baseline characteristics of participants. Annals of Epidemiology ####;##:S##-##."
    ],
    [
     [
      "10.1097/GME.0000000000000775"
     ],
     [],
-    "Shumaker SA, Legault C, Kuller L, Rapp SR, Thal L, Fillit H, et al. Conjugated equine estrogens and incidence of probable dementia and mild cognitive "
+    "Sullivan SD, Lehman A, Nathan NK, Thomson CA, Howard BV. Age of menopause and fracture risk in postmenopausal women randomized to calcium + vitamin D, hormone therapy, or the combination: results from the Women's Health Initiative Clinical Trials. Menopause (New York, N.Y.) ####;##(#):###-#. [DOI: #"
+   ],
+   [
+    [],
+    [],
+    "Tang J, Spaunhurst KM, Chlebowski RT, Wactawski-Wende J,"
+   ],
+   [
+    [],
+    [],
+    "Keiser E, Thomas F, et al. Menopausal hormone therapy and risks of melanoma and non melanoma skin cancers: Women’s Health Initiative randomized trials. Journal of the National Cancer Institute ####;###:####-##. * The Women's Health Initiative Study Group. Design of the Women's Health Initiative clin"
+   ],
+   [
+    [],
+    [],
+    "Toh S, Hernandez-Diaz S, Logan R, Rossouw JE, Hernan MA. Coronary heart disease in postmenopausal recipients of estrogen plus progestin therapy: does the increased risk ever disappear? A randomized trial. Annals of Internal Medicine ####;###(#):###-#."
+   ],
+   [
+    [],
+    [],
+    "Vaughan L, Espeland MA, Snively B, Shumaker SA, Rapp SR, et al. The rationale, design, and baseline characteristics of the Women's Health Initiative Memory Study of Younger Women (WHIMS-Y). Brain Research ####;####:#-##."
+   ],
+   [
+    [],
+    [],
+    "Walitt B, Pettinger M, Weinstein A, Katz J, Torner J, Wasko MC, et al, Women's Health Initiative Investigators. Effects of postmenopausal hormone therapy on rheumatoid arthritis: the Women's Health Initiative randomized controlled trials. Arthritis and Rheumatism ####;##(#):###-##."
+   ],
+   [
+    [],
+    [],
+    "Wassertheil-Smoller AM, Kaplan RC, Salazar CR. Stroke findings in the Women's Health Initiative. Seminars in Reproductive Medicine ####;##:###-##."
+   ],
+   [
+    [],
+    [],
+    "Wassertheil-Smoller S, Hendrix SL, Limacher M, Heiss G,"
+   ],
+   [
+    [],
+    [],
+    "Kooperberg C, Baird A, et al. Effect of estrogen plus progestin on stroke in postmenopausal women. JAMA ####;###(##):####-##."
+   ],
+   [
+    [],
+    [],
+    "Watts NB, Cauley JA, Jackson RD, LaCroix AZ, Lewis CE,"
    ],
    [
     [
      "10.1210/jc.2016-3270"
     ],
     [],
-    "Tang J, Spaunhurst KM, Chlebowski RT, Wactawski-Wende J, Keiser E, Thomas F, et al. Menopausal hormone therapy and risks of melanoma and non melanoma "
+    "Manson JE, et al. No increase in fractures after stopping hormone therapy: results from the Women's Health Initiative. Journal of Clinical Endocrinology and Metabolism ####;###(#):###-#. [DOI: ##.####/jc.####-####]  Long-term hormone therapy for perimenopausal and postmenopausal women (Review) Copyr"
    ],
    [
     [],
     [],
-    "Long-term hormone therapy for perimenopausal and postmenopausal women (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & "
+    "Zhao A, Chlebowski RT, Anderson GL, Kuller LH, Manson JE,"
+   ],
+   [
+    [],
+    [],
+    "Gass M, et al. Sex hormone associations with breast cancer risk and the mediation of randomized trial postmenopausal hormone therapy effects. Breast Cancer Research ####;##:R##."
    ]
   ],
   "WISDOM 2007": [
    [
     [],
     [],
-    "published data only} Vickers MR, MacLennan AH, Lawton B, Ford D, Martin J, Meredith SK, et al. Main morbidities recorded in the women's international "
+    "Vickers MR, MacLennan AH, Lawton B, Ford D, Martin J,"
    ],
    [
     [
      "10.1186/1472-6874-7-2"
     ],
     [],
-    "* Vickers MR, Martin J, Meade TW, WISDOM Study Team. The women's international study of long duration oestrogen after menopause (WISDOM): a randomised"
+    "Meredith SK, et al. Main morbidities recorded in the women's international study of long duration oestrogen after menopause (WISDOM): a randomised controlled trial of hormone replacement therapy in postmenopausal women. British Medical Journal Online First ####;###:###. [DOI: ##.####/ bmj.#####.####"
    ],
    [
     [],
     [],
-    "Welton AJ, Vickers MR, Kim J, Ford D, Lawton BA, MacLennan AH, et al, Wisdom Team. Health related quality of life after combined hormone replacement t"
+    "Welton AJ, Vickers MR, Kim J, Ford D, Lawton BA,"
+   ],
+   [
+    [],
+    [],
+    "MacLennan AH, et al, Wisdom Team. Health related quality of life after combined hormone replacement therapy: randomised controlled trial. BMJ ####;###(###):a####. [DOI: ##.####/ bmj.a####]"
    ]
   ],
   "Yaffe 2006": [
+   [
+    [],
+    [],
+    " * Yaffe K, Vittinghoff E, Ensrud KE, Johnson KC, Diem S,"
+   ],
    [
     [
      "10.1001/archneur.63.7.945"
     ],
     [],
-    "published data only} * Yaffe K, Vittinghoff E, Ensrud KE, Johnson KC, Diem S, Hanes V, et al. Effects of ultra-low-dose transdermal estradiol on cogni"
+    "Hanes V, et al. Effects of ultra-low-dose transdermal estradiol on cognition and health-related quality of life. Archives of Neurology ####;##:###-##. [DOI: ##.####/archneur.##.#.###]  "
    ]
   ]
  },

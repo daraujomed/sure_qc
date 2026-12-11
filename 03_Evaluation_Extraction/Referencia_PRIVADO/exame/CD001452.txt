@@ -3,11 +3,11 @@
     
  SoF 2: Summary of findings table - Venepuncture compared to heel lance for term neonates for blood sampling, who rece
     
- F1 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who did not receive a sweet-tas | ['Std. Mean Difference'] | n=3 livres=2
-     Kvist 2002[F]; Shah 1997[L]; Shrestha 2012[L]
+ F1 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who did not receive a sweet-tas | ['Std. Mean Difference'] | n=6 livres=3
+     Kvist 2002[F]; Shah 1997[L]; Shrestha 2012[L]; Larsson 1998[F]; Ogawa 2005[L]; Eriksson 1999[F]
  F2 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who did not receive sweet-tasti | ['Risk Ratio'] | n=6 livres=2
      Alcaraz Sanz 1998[?]; Eriksson 1999[F]; Kvist 2002[F]; Larsson 1998[F]; Ogawa 2005[L]; Shah 1997[L]
- F3 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who received a sweet-tasting so | ['Std. Mean Difference'] | n=2 livres=1
-     Ogawa 2005[L]; Saththasivam 2009[?]
- F4 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who received a sweet-tasting so | ['Risk Ratio'] | n=2 livres=1
-     Ogawa 2005[L]; Saththasivam 2009[?]
+ F3 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who received a sweet-tasting so | ['Std. Mean Difference'] | n=3 livres=1
+     Ogawa 2005[L]; Saththasivam 2009[?]; Eriksson 1999[F]
+ F4 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who received a sweet-tasting so | ['Risk Ratio'] | n=11 livres=1
+     Ogawa 2005[L]; Saththasivam 2009[?]; External sources[?]; • Vermont Oxford Network, USA[?/cluster?]; • The Gerber Foundation, USA[?/cluster?]; 17 July 2026[?]; have change[?/cluster?]; [PMID: 17578977][?]; [PMID: 22660204][?]; [PMID: 16487382][?]; S0140-6736(96)10316-0] [PMID: 9057731][?]

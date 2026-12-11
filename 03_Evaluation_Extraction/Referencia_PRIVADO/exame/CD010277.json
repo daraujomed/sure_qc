@@ -66,31 +66,13 @@
      "cluster?"
     ],
     [
-     "Paludo 2008",
+     "2. Duration of hospital stay (days)",
      "?",
-     "sem DOI/PMID",
-     "cluster?"
-    ],
-    [
-     "Li 2023",
-     "?",
-     "sem DOI/PMID",
-     "cluster?"
-    ],
-    [
-     "Zhao 2010",
-     "?",
-     "sem DOI/PMID",
-     ""
-    ],
-    [
-     "Xue 2025",
-     "?",
-     "sem DOI/PMID",
+     "sem referência localizada",
      "cluster?"
     ]
    ],
-   "n": 10,
+   "n": 7,
    "livres": 2
   },
   {
@@ -220,19 +202,13 @@
      "cluster?"
     ],
     [
-     "Abdelbasset 2015",
+     "flaring.",
      "?",
-     "sem DOI/PMID",
+     "sem referência localizada",
      ""
-    ],
-    [
-     "Huang 2025",
-     "F",
-     "n/e",
-     "cluster?"
     ]
    ],
-   "n": 11,
+   "n": 10,
    "livres": 1
   },
   {
@@ -273,25 +249,13 @@
      "cluster?"
     ],
     [
-     "Chisti 2015",
+     "tachypnoea, respiratory rate)",
      "?",
-     "sem DOI/PMID",
-     "cluster?"
-    ],
-    [
-     "Abdelbasset 2015",
-     "?",
-     "sem DOI/PMID",
+     "sem referência localizada",
      ""
-    ],
-    [
-     "Lukrafka 2012",
-     "?",
-     "sem DOI/PMID",
-     "cluster?"
     ]
    ],
-   "n": 8,
+   "n": 6,
    "livres": 0
   },
   {
@@ -303,8 +267,8 @@
    "estudos": [
     [
      "Abdelbasset 2015",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~diamond",
      ""
     ],
     [
@@ -312,10 +276,22 @@
      "?",
      "sem DOI/PMID",
      "cluster?"
+    ],
+    [
+     "Gebre 2024",
+     "L",
+     "gold+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Liu 2020",
+     "?",
+     "sem referência localizada",
+     "cluster?"
     ]
    ],
-   "n": 2,
-   "livres": 0
+   "n": 4,
+   "livres": 2
   },
   {
    "legenda": "Figure 9. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy; outcome: 1.6 Time to clinical resolution (SpO2). ",
@@ -326,8 +302,8 @@
    "estudos": [
     [
      "Abdelbasset 2015",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~diamond",
      ""
     ],
     [
@@ -355,22 +331,22 @@
      ""
     ],
     [
-     "Huang 2025",
-     "F",
-     "n/e",
-     "cluster?"
-    ],
-    [
-     "Li 2023",
+     "Important outcomes",
      "?",
-     "sem DOI/PMID",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "2. Change in chest X-ray",
+     "?",
+     "sem referência localizada",
      "cluster?"
     ],
     [
-     "Gebre 2024",
-     "L",
-     "gold+PMC,gold+PMC",
-     "cluster?"
+     "production",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
    "n": 8,
@@ -418,13 +394,60 @@
      "?",
      "sem DOI/PMID",
      "cluster?"
+    ],
+    [
+     "plots.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "DISCUSSION",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Karla M P P Mendonça: none known.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "6 November 2026",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
+    ],
+    [
+     "2000;17:IS315-8.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Respirology (Carlton, Vic) 2016;21(4):656-67.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "2017;7(Suppl):S10-9.",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 6,
+   "n": 13,
    "livres": 2
   }
  ],
  "refs": {
+  "2. Change in chest X-ray": [],
+  "2. Duration of hospital stay (days)": [],
+  "2000;17:IS315-8.": [],
+  "2017;7(Suppl):S10-9.": [],
+  "6 November 2026": [],
   "Abdelbasset 2015": [
    [
     [],
@@ -448,6 +471,7 @@
     "Corten L, Jelsma J, Human A, Rahim S, Morrow B. Assisted autogenic drainage in infants and young children hospitalised with uncomplicated pneumonia, a"
    ]
   ],
+  "DISCUSSION": [],
   "Gebre 2024": [
    [
     [
@@ -478,6 +502,8 @@
     "Huang Y, Bo Y. Effect of an airway clearance technique in the treatment of children with severe pneumonia. African Journal of Reproductive Health ####"
    ]
   ],
+  "Important outcomes": [],
+  "Karla M P P Mendonça: none known.": [],
   "Li 2023": [
    [
     [],
@@ -514,6 +540,7 @@
     "Paludo C, Zhang L, Lincho CS, Lemos DV, Real GG, Bergamin JA. Chest physical therapy for children hospitalised with acute pneumonia: a randomised cont"
    ]
   ],
+  "Respirology (Carlton, Vic) 2016;21(4):656-67.": [],
   "Xue 2025": [
    [
     [],
@@ -527,7 +554,11 @@
     [],
     "Zhao SK. Nasal continuous positive airway pressure for the treatment of severe pneumonia in children from the plateau area: clinical analysis of ## ca"
    ]
-  ]
+  ],
+  "flaring.": [],
+  "plots.": [],
+  "production": [],
+  "tachypnoea, respiratory rate)": []
  },
  "tema_excluido": false
 }

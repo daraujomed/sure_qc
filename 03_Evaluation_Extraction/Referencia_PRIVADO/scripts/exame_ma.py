@@ -37,10 +37,9 @@ for i,l in enumerate(L):
         if re.search(r'(Figure \d+\.|Analysis \d+\.\d+)',L[j]):
             cap=' '.join(x.strip() for x in L[j:j+3]); break
     names=[]
-    for x in L[i+1:i+80]:
+    for x in L[i+1:i+450]:
         s=x.strip()
-        if s.startswith('Test for overall effect') and names: break
-        if re.search(r'Study or [Ss]ubgroup',s): break
+        if re.search(r'Study or [Ss]ubgroup|Test for subgroup differences|^Analysis \d+\.\d+\. Comparison|^Figure \d+\.',s): break
         if not s or re.match(r'^(Total|Subtotal|Heterogeneity|Test for|Footnotes|Risk of bias|Favours|\(|\d+\.\d+|[a-z]\b)',s): continue
         cell=re.split(r'\s{2,}',s)[0].strip()
         rest=s[len(cell):]
@@ -60,7 +59,10 @@ allnames=sorted({n for f in fps for n in f['estudos']})
 if novo:
     cites={}
     for nm0 in sorted({n for f in fps for n in f['estudos']}):
-      for m in re.finditer(r"("+re.escape(nm0)+r")\s*\[([\d, \-–\n]+)\]",R):
+      pats=[nm0]+([nm0[:-1]] if re.search(r'(19|20)\d\d[a-z]$',nm0) else [])
+      found=[m for pp in pats for m in re.finditer(r"("+r'\s+'.join(map(re.escape,pp.split()))+r")\s*\[([\d, \-–\n]+)\]",R)]
+      if not found and len(pats)>1: pass
+      for m in (found if found else []):
         nums=[]
         for part in re.split(r',\s*',m.group(2).replace('\n',' ')):
             if re.match(r'^\d+[\-–]\d+$',part):
@@ -76,7 +78,7 @@ if novo:
             if mm and int(mm.group(1)) not in reflist: cur=int(mm.group(1)); reflist[cur]=mm.group(2); continue
             if cur: reflist[cur]+=' '+l
     for n in allnames:
-        refs[n]=[ids(reflist.get(k,''))+(reflist.get(k,'')[:150],) for k in sorted(cites.get(n,[]))]
+        refs[n]=[ids(reflist.get(k,''))+(reflist.get(k,'')[:400],) for k in sorted(cites.get(n,[]))]
 else:
     a=R.find('References to studies included in this review'); b=R.find('References to studies excluded',a)
     sec=R[a:b if b>0 else a+300000]
@@ -87,7 +89,7 @@ else:
         nm=mm.group(1).strip(); body=e[len(mm.group(0)):]
         body=body.split('}',1)[-1] if body.lstrip().startswith(('data','and')) or '}' in body[:40] else body
         parts=re.split(r"\n(?=\*?[A-Z][A-Za-z'\u00C0-\u017F\-]+(?: [A-Z][a-z]+)? [A-Z]{1,3}[,.])",body)
-        refs[nm]=[ids(x.replace('\n',' '))+(x.replace('\n',' ')[:300],) for x in parts if len(x.strip())>20]
+        refs[nm]=[ids(x.replace('\n',' '))+(x.replace('\n',' ')[:400],) for x in parts if len(x.strip())>20]
 # ---------- OpenAlex
 UA={'User-Agent':'sure-qc-research-script'}
 def oa_batch(key,vals):

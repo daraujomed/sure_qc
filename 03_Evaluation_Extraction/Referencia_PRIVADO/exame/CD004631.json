@@ -79,7 +79,7 @@
     [
      "De Smet 2004",
      "F",
-     "closed",
+     "closed,titulo~closed,titulo~closed",
      ""
     ],
     [
@@ -102,13 +102,13 @@
     [
      "Gangopadhyay 2012",
      "F",
-     "closed",
+     "titulo~closed,closed,titulo~closed",
      ""
     ],
     [
      "Salem 2012",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,titulo~closed",
      ""
     ]
    ],
@@ -137,17 +137,23 @@
     [
      "Gangopadhyay 2012",
      "F",
-     "closed",
+     "titulo~closed,closed,titulo~closed",
      ""
     ],
     [
      "Salem 2012",
+     "F",
+     "closed,titulo~closed",
+     ""
+    ],
+    [
+     "Trapeziometacarpal joint imaging",
      "?",
      "sem referência localizada",
      ""
     ]
    ],
-   "n": 4,
+   "n": 5,
    "livres": 0
   },
   {
@@ -172,28 +178,174 @@
     [
      "Gangopadhyay 2012",
      "F",
-     "closed",
+     "titulo~closed,closed,titulo~closed",
      ""
     ],
     [
      "Salem 2012",
+     "F",
+     "closed,titulo~closed",
+     ""
+    ],
+    [
+     "ligament reconstruction",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "arthroplasty versus Artelon implant",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "participants).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "pinch actions, and we report them separately.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "study, 99 participants; Analysis 4.3);",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "participants; Analysis 4.4); an",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "participants; Analysis 4.5).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "replacement (TJR)",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Adverse events",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Analysis 6.4)",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "trapeziometacarpal joint replacement in",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Three studies compared trapeziectomy",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "trapeziometacarpal joint replacement.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "replacements.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "• Simon-Perez 2025 used Arpe-type prosthesis.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "participants; Analysis 7.8); an",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "participants; Analysis 7.9)",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "or treatment failure.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "participants; Analysis 8.1).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Physical function",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Supplementary material 6; Analysis 8.3).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "participants; Analysis 9.2).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "difference to:",
      "?",
      "sem referência localizada",
      ""
     ]
    ],
-   "n": 4,
+   "n": 28,
    "livres": 0
   }
  ],
  "refs": {
+  "Adverse events": [],
+  "Analysis 6.4)": [],
   "Belcher 2000": [
    [
     [],
     [
      "11058002"
     ],
-    "Belcher HJ, Nicholl JE. A comparison of trapeziectomy with and without ligament reconstruction and tendon interposition. Journal of Hand Surgery ####;"
+    "Belcher HJ, Nicholl JE. A comparison of trapeziectomy with and without ligament reconstruction and tendon interposition. Journal of Hand Surgery ####;##(#):###-#. [PMID: ########]"
    ]
   ],
   "De Smet 2004": [
@@ -202,17 +354,17 @@
     [
      "15368619"
     ],
-    "De Smet L, Sioen W, Spaepen D, Van Ransbeeck H. Treatment of basal joint arthritis of the thumb: trapeziectomy with or without tendon interposition/li"
+    "De Smet L, Sioen W, Spaepen D, Van Ransbeeck H. Treatment of basal joint arthritis of the thumb: trapeziectomy with or without tendon interposition/ligament reconstruction. Hand Surgery ####;#B(#):#-#. [PMID: ########]"
    ],
    [
     [],
     [],
-    "De Smet L, Sioen W, Spaepen D. Changes in key pinch strength after excision of the trapezium and total joint arthroplasty. Journal of Hand Surgery ###"
+    "De Smet L, Sioen W, Spaepen D. Changes in key pinch strength after excision of the trapezium and total joint arthroplasty. Journal of Hand Surgery ####;##B(#):##-#."
    ],
    [
     [],
     [],
-    "De Smet L, Vanfleteren L, Sioen W, Spaepen D, Ransbeeck H. Ligament reconstruction/tendon interposition arthroplasty for thumb basal joint osteoarthri"
+    "De Smet L, Vanfleteren L, Sioen W, Spaepen D, Ransbeeck H. Ligament reconstruction/tendon interposition arthroplasty for thumb basal joint osteoarthritis preliminary results of a prospective outcome study. Acta Orthoaedica Belgica ####;##(#):##-#."
    ]
   ],
   "Field 2007": [
@@ -221,29 +373,70 @@
     [
      "17399871"
     ],
-    "Field J, Buchanan D. To suspend or not to suspend: a randomised single blind trial of simple trapeziectomy versus trapeziectomy and flexor carpi radia"
+    "Field J, Buchanan D. To suspend or not to suspend: a randomised single blind trial of simple trapeziectomy versus trapeziectomy and flexor carpi radialis suspension. Journal of Hand Surgery ####;##E(#):###-#. [PMID: ########]"
    ]
   ],
   "Gangopadhyay 2012": [
    [
     [],
     [],
-    "Davis TR, Brady O, Dias JJ. Excision of the trapezium for osteoarthritis of the trapeziometacarpal joint: a study of the benefit of ligament reconstru"
+    "Davis TR, Brady O, Dias JJ. Excision of the trapezium for osteoarthritis of the trapeziometacarpal joint: a study of the benefit of ligament reconstruction or tendon interposition. Journal of Hand Surgery ####;##A(#):####-##. "
    ],
    [
     [],
     [
      "22305824"
     ],
-    "Gangopadhyay S, McKenna H, Burke FD, Davis TR. Fiveto ##-year follow-up for treatment of trapeziometacarpal osteoarthritis: a prospective comparison o"
+    "Gangopadhyay S, McKenna H, Burke FD, Davis TR. Fiveto ##-year follow-up for treatment of trapeziometacarpal osteoarthritis: a prospective comparison of excision, tendon interposition, and ligament reconstruction and tendon interposition. Journal of Hand Surgery ####;##A(#):###-#. [PMID: ########]"
    ],
    [
     [],
     [],
-    "Davis TR, Brady O, Barton NJ, Lunn PG, Burke FD. Trapeziectomy alone, with tendon interposition or with ligament reconstruction. Journal of Hand Surge"
+    "Davis TR, Brady O, Barton NJ, Lunn PG, Burke FD. Trapeziectomy alone, with tendon interposition or with ligament reconstruction. Journal of Hand Surgery ####;##B(#):###-##."
    ]
   ],
-  "Salem 2012": []
+  "Important outcomes": [],
+  "Physical function": [],
+  "Salem 2012": [
+   [
+    [],
+    [
+     "22025011"
+    ],
+    "Salem H, Davis TR. Six year outcome excision of the trapezium for trapeziometacarpal joint osteoarthritis: is it improved by ligament reconstruction and temporary Kirschner wire insertion? Journal of Hand Surgery ####;##E(#):###-#. [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Davis TR, Pace A. Trapeziectomy for trapeziometacarpal joint osteoarthritis: is ligament reconstruction and temporary stabilisation of the pseudoarthrosis with a Kirschner wire important? Journal of Hand Surgery ####;##E(#):###-##.  Cochrane Database of Systematic Reviews "
+   ],
+   [
+    [],
+    [],
+    "Pace A, Davis T. Excision of the trapezium for thumb carpometacarpal osteoarthritis- simple trapeziectomy or with soft tissue reconstruction? Journal of Bone and Joint Surgery (Proceedings) ####;##-B(Suppl):##-#ep."
+   ]
+  ],
+  "Supplementary material 6; Analysis 8.3).": [],
+  "Three studies compared trapeziectomy": [],
+  "Trapeziometacarpal joint imaging": [],
+  "arthroplasty versus Artelon implant": [],
+  "difference to:": [],
+  "ligament reconstruction": [],
+  "or treatment failure.": [],
+  "participants).": [],
+  "participants; Analysis 4.4); an": [],
+  "participants; Analysis 4.5).": [],
+  "participants; Analysis 7.8); an": [],
+  "participants; Analysis 7.9)": [],
+  "participants; Analysis 8.1).": [],
+  "participants; Analysis 9.2).": [],
+  "pinch actions, and we report them separately.": [],
+  "replacement (TJR)": [],
+  "replacements.": [],
+  "study, 99 participants; Analysis 4.3);": [],
+  "trapeziometacarpal joint replacement in": [],
+  "trapeziometacarpal joint replacement.": [],
+  "• Simon-Perez 2025 used Arpe-type prosthesis.": []
  },
  "tema_excluido": false
 }

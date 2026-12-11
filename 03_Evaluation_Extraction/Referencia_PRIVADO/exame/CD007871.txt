@@ -1,54 +1,54 @@
 ## CD007871 (antigo) tema_excluido=False
  SoF 1: Thromboelastography (TEG) or thromboelastometry (ROTEM) versus any comparison
     20:SUMMARY OF FINDINGS | 13:The TSA shows that ##% of the required information | 19:The TSA showed a beneficial effect in favour of TEG/
- F1 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Mortality; grouped by TEG or ROTEM TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=8 livres=1
-     Ak 2009[F]; Cao 2016[?]; Gonzalez 2016[?]; Kumar 2020[?/cluster?]; Rout 2020[?]; Royston 2001[L]; Shore-Lesserson 1999[F]; Wang 2010[F/cluster?]
- F2 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Bleeding volume TEG or ROTEM Control Std. Mean Difference Std. Mean Differenc | ['Std. Mean Difference'] | n=18 livres=3
-     Ak 2009[F]; Avidan 2004[L]; Bonnet 2019[?]; Cao 2016[?]; Chakraborty 2024[?]; Cui 2010[F]; Girdauskas 2010[L]; Haensig 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Lumbreras-Marquez 2022[?]; Paniagua 2011[?]; Shore-Lesserson 1999[F]; Vajter 2023[?]; Wang 2010[F/cluster?]; Weber 2012[L]; Westbrook 2009[F]
- F3 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Patients receiving PRBCs; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=8 livres=1
-     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Kultufan Turan 2006[?]; Kumar 2020[?/cluster?]; Rout 2020[?]; Shore-Lesserson 1999[F]; Zhang 2022[?]
- F4 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Patients receiving FFP; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=6 livres=1
-     Ak 2009[F]; Avidan 2004[L]; Kumar 2020[?/cluster?]; Rout 2020[?]; Shore-Lesserson 1999[F]; Zhang 2022[?]
- F5 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Patients receiving platelets; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=8 livres=1
-     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Kultufan Turan 2006[?]; Kumar 2020[?/cluster?]; Rout 2020[?]; Shore-Lesserson 1999[F]; Zhang 2022[?]
- F6 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Surgical re-intervention; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=5 livres=3
-     Ak 2009[F]; Avidan 2004[L]; Nuttal 2001[L]; Royston 2001[L]; Shore-Lesserson 1999[F]
- F7 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Dialysis-dependent renal failure TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=5 livres=2
-     Girdauskas 2010[L]; Haensig 2019[?]; Lehmann 2019[?]; Paniagua 2011[?]; Weber 2012[L]
- F8 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Excessive bleeding events and massive haemorrhage transfusion protocol  | ['Risk Ratio'] | n=5 livres=1
-     Ak 2009[F]; Baksaas-Aasen 2021[?]; Bonnet 2019[?]; Girdauskas 2010[L]; Jokinen 2022[?]
- F9 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Length of hospital stay TEG or ROTEM Control Std. Mean Difference Std. Mean D | ['Std. Mean Difference'] | n=12 livres=2
-     Ak 2009[F]; Baksaas-Aasen 2021[?]; Cao 2016[?]; Chakraborty 2024[?]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[?]; Kodaka 2020[?]; Lumbreras-Marquez 2022[?]; Paniagua 2011[?]; Weber 2012[L]; Westbrook 2009[F]
- F10 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Mortality; grouped by adults or paediatric patients TEG or ROTEM Control Risk | ['Risk Ratio'] | n=16 livres=3
-     Ak 2009[F]; Baksaas-Aasen 2021[?]; Bonnet 2019[?]; Buscher 2017[?]; Cao 2016[?]; Girdauskas 2010[L]; Gonzalez 2016[?]; Haensig 2019[?]; Kumar 2020[?/cluster?]; Paniagua 2011[?]; Rout 2020[?]; Royston 2001[L]; Shore-Lesserson 1999[F]; Vajter 2023[?]; Wang 2010[F/cluster?]; Weber 2012[L]
- F11 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Patients receiving PRBCs; grouped by adult or paediatric patients  | ['Risk Ratio'] | n=17 livres=5
-     Ak 2009[F]; Avidan 2004[L]; Baksaas-Aasen 2021[?]; Bonnet 2019[?]; Girdauskas 2010[L]; Jokinen 2022[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Kumar 2020[?/cluster?]; Lehmann 2019[?]; Nakayama 2015[L]; Paniagua 2011[?]; Rout 2020[?]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F12 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Patients receiving FFP; grouped by adult or paediatric patients  | ['Risk Ratio'] | n=14 livres=4
-     Ak 2009[F]; Avidan 2004[L]; Bonnet 2019[?]; Girdauskas 2010[L]; Jokinen 2022[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[?/cluster?]; Lehmann 2019[?]; Paniagua 2011[?]; Rout 2020[?]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F13 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Patients receiving platelets; grouped by adult or paediatric patients  | ['Risk Ratio'] | n=16 livres=5
-     Ak 2009[F]; Avidan 2004[L]; Bonnet 2019[?]; Girdauskas 2010[L]; Jokinen 2022[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Kumar 2020[?/cluster?]; Lehmann 2019[?]; Nakayama 2015[L]; Paniagua 2011[?]; Rout 2020[?]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F14 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Mortality  … DESFECHO: #: Mortality (cardiac surgery or trauma or postpartum haemorrhage or other)  | ['Risk Ratio'] | n=10 livres=4
-     Ak 2009[F]; Buscher 2017[?]; Chakraborty 2024[?]; Girdauskas 2010[L]; Haensig 2019[?]; Nakayama 2015[L]; Paniagua 2011[?]; Royston 2001[L]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F15 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Patients r … DESFECHO: #: Patients receiving PRBCs (cardiac surgery or trauma or postpartum haemorrhage | ['Risk Ratio'] | n=13 livres=4
-     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Lehmann 2019[?]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F16 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Patients r … DESFECHO: #: Patients receiving FFP (cardiac surgery or postpartum haemorrhage or other)  | ['Risk Ratio'] | n=11 livres=4
-     Ak 2009[F]; Avidan 2004[L]; Girdauskas 2010[L]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Lehmann 2019[?]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F17 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Patients r … DESFECHO: #: Patients receiving platelets (cardiac surgery or postpartum haemorrhage or ot | ['Risk Ratio'] | n=13 livres=4
-     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Lehmann 2019[?]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F18 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Mortality; grouped by bleeding status TEG or ROTEM Control Risk Ratio Risk Ra | ['Risk Ratio'] | n=6 livres=2
-     Ak 2009[F]; Cao 2016[?]; Girdauskas 2010[L]; Shore-Lesserson 1999[F]; Vajter 2023[?]; Weber 2012[L]
- F19 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Patients receiving PRBCs; grouped by bleeding status  | ['Risk Ratio'] | n=13 livres=5
-     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Nakayama 2015[L]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Zhang 2022[?]
- F20 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Patients receiving FFP; grouped by bleeding status  | ['Risk Ratio'] | n=10 livres=4
-     Ak 2009[F]; Avidan 2004[L]; Girdauskas 2010[L]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Nakayama 2015[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Zhang 2022[?]
- F21 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Patients receiving platelets; grouped by bleeding status  | ['Risk Ratio'] | n=12 livres=4
-     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Nakayama 2015[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Zhang 2022[?]
- F22 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Surgical re-intervention; grouped by bleeding status  | ['Risk Ratio'] | n=8 livres=5
-     Ak 2009[F]; Avidan 2004[L]; Girdauskas 2010[L]; Karanjkar 2019[?]; Nuttal 2001[L]; Royston 2001[L]; Shore-Lesserson 1999[F]; Weber 2012[L]
- F23 Analysis #.#. Comparison #: Subgroup: Risk of bias, Outcome #: Mortali … DESFECHO: #: Mortality; grouped by risk of bias (low, unclear or high)  | ['Risk Ratio'] | n=4 livres=0
-     Baksaas-Aasen 2021[?]; Kumar 2020[?/cluster?]; Rout 2020[?]; Shore-Lesserson 1999[F]
+ F1 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Mortality; grouped by TEG or ROTEM TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=19 livres=9
+     Ak 2009[F]; Cao 2016[F]; Gonzalez 2016[L]; Kumar 2020[F/cluster?]; Rout 2020[F]; Royston 2001[L]; Shore-Lesserson 1999[F]; Wang 2010[F/cluster?]; Bonnet 2019[F]; Buscher 2017[F]; Chakraborty 2024[L]; Girdauskas 2010[L]; Haensig 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Vajter 2023[L]; Weber 2012[L]; Baksaas-Aasen 2021[L]
+ F2 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Bleeding volume TEG or ROTEM Control Std. Mean Difference Std. Mean Differenc | ['Std. Mean Difference'] | n=19 livres=6
+     Ak 2009[F]; Avidan 2004[L]; Bonnet 2019[F]; Cao 2016[F]; Chakraborty 2024[L]; Cui 2010[F]; Girdauskas 2010[L]; Haensig 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Lumbreras-Marquez 2022[F]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Shore-Lesserson 1999[F]; Vajter 2023[L]; Wang 2010[F/cluster?]; Weber 2012[L]; Westbrook 2009[F]
+ F3 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Patients receiving PRBCs; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=21 livres=9
+     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Kultufan Turan 2006[?]; Kumar 2020[F/cluster?]; Rout 2020[F]; Shore-Lesserson 1999[F]; Zhang 2022[?]; Bonnet 2019[F]; Girdauskas 2010[L]; Jokinen 2022[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Schaden 2012[L]; Weber 2012[L]; Baksaas-Aasen 2021[L]
+ F4 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Patients receiving FFP; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=18 livres=8
+     Ak 2009[F]; Avidan 2004[L]; Kumar 2020[F/cluster?]; Rout 2020[F]; Shore-Lesserson 1999[F]; Zhang 2022[?]; Bonnet 2019[F]; Girdauskas 2010[L]; Jokinen 2022[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Schaden 2012[L]; Weber 2012[L]
+ F5 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Patients receiving platelets; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=20 livres=8
+     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Kultufan Turan 2006[?]; Kumar 2020[F/cluster?]; Rout 2020[F]; Shore-Lesserson 1999[F]; Zhang 2022[?]; Bonnet 2019[F]; Girdauskas 2010[L]; Jokinen 2022[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Schaden 2012[L]; Weber 2012[L]
+ F6 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Surgical re-intervention; grouped by TEG or ROTEM  | ['Risk Ratio'] | n=13 livres=7
+     Ak 2009[F]; Avidan 2004[L]; Nuttal 2001[L]; Royston 2001[L]; Shore-Lesserson 1999[F]; Bonnet 2019[F]; Buscher 2017[F]; Girdauskas 2010[L]; Haensig 2019[L]; Karanjkar 2019[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Weber 2012[L]
+ F7 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Dialysis-dependent renal failure TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=5 livres=4
+     Girdauskas 2010[L]; Haensig 2019[L]; Lehmann 2019[L]; Paniagua 2011[?]; Weber 2012[L]
+ F8 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Excessive bleeding events and massive haemorrhage transfusion protocol  | ['Risk Ratio'] | n=5 livres=3
+     Ak 2009[F]; Baksaas-Aasen 2021[L]; Bonnet 2019[F]; Girdauskas 2010[L]; Jokinen 2022[L]
+ F9 Analysis #.#. Comparison #: TEG or ROTEM versus any comparison, Outcom … DESFECHO: #: Length of hospital stay TEG or ROTEM Control Std. Mean Difference Std. Mean D | ['Std. Mean Difference'] | n=17 livres=5
+     Ak 2009[F]; Baksaas-Aasen 2021[L]; Cao 2016[F]; Chakraborty 2024[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[L]; Kodaka 2020[?]; Lumbreras-Marquez 2022[F]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Weber 2012[L]; Westbrook 2009[F]; paediatric patients[?]; grouped by adult or paediatric pa-[?]; than 18)[?]; by adult or paediatric patients[?]
+ F10 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Mortality; grouped by adults or paediatric patients TEG or ROTEM Control Risk | ['Risk Ratio'] | n=19 livres=9
+     Ak 2009[F]; Baksaas-Aasen 2021[L]; Bonnet 2019[F]; Buscher 2017[F]; Cao 2016[F]; Girdauskas 2010[L]; Gonzalez 2016[L]; Haensig 2019[L]; Kumar 2020[F/cluster?]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]; Royston 2001[L]; Shore-Lesserson 1999[F]; Vajter 2023[L]; Wang 2010[F/cluster?]; Weber 2012[L]; Chakraborty 2024[L]; Nakayama 2015[L]
+ F11 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Patients receiving PRBCs; grouped by adult or paediatric patients  | ['Risk Ratio'] | n=21 livres=9
+     Ak 2009[F]; Avidan 2004[L]; Baksaas-Aasen 2021[L]; Bonnet 2019[F]; Girdauskas 2010[L]; Jokinen 2022[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Kumar 2020[F/cluster?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Cui 2010[F]; Karanjkar 2019[L]; Zhang 2022[?]
+ F12 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Patients receiving FFP; grouped by adult or paediatric patients  | ['Risk Ratio'] | n=18 livres=8
+     Ak 2009[F]; Avidan 2004[L]; Bonnet 2019[F]; Girdauskas 2010[L]; Jokinen 2022[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[F/cluster?]; Lehmann 2019[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Karanjkar 2019[L]; Nakayama 2015[L]; Zhang 2022[?]
+ F13 Analysis #.#. Comparison #: Subgroup: Adult vs paediatric patients, Ou … DESFECHO: #: Patients receiving platelets; grouped by adult or paediatric patients  | ['Risk Ratio'] | n=20 livres=8
+     Ak 2009[F]; Avidan 2004[L]; Bonnet 2019[F]; Girdauskas 2010[L]; Jokinen 2022[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Kumar 2020[F/cluster?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Cui 2010[F]; Karanjkar 2019[L]; Zhang 2022[?]
+ F14 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Mortality  … DESFECHO: #: Mortality (cardiac surgery or trauma or postpartum haemorrhage or other)  | ['Risk Ratio'] | n=18 livres=9
+     Ak 2009[F]; Buscher 2017[F]; Chakraborty 2024[L]; Girdauskas 2010[L]; Haensig 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Royston 2001[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Baksaas-Aasen 2021[L]; Gonzalez 2016[L]; Perez-Calatayud (unpublished)[?]; Bonnet 2019[F]; Cao 2016[F]; Rout 2020[F]; Vajter 2023[L]; Wang 2010[F/cluster?]
+ F15 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Patients r … DESFECHO: #: Patients receiving PRBCs (cardiac surgery or trauma or postpartum haemorrhage | ['Risk Ratio'] | n=19 livres=9
+     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]; Weber 2012[L]; Baksaas-Aasen 2021[L]; Jokinen 2022[L]; Perez-Calatayud (unpublished)[?]; Bonnet 2019[F]; Rout 2020[F]; Schaden 2012[L]
+ F16 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Patients r … DESFECHO: #: Patients receiving FFP (cardiac surgery or postpartum haemorrhage or other)  | ['Risk Ratio'] | n=16 livres=8
+     Ak 2009[F]; Avidan 2004[L]; Girdauskas 2010[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]; Weber 2012[L]; Jokinen 2022[L]; Perez-Calatayud (unpublished)[?]; Bonnet 2019[F]; Rout 2020[F]; Schaden 2012[L]
+ F17 Analysis #.#. Comparison #: Subgroup: Procedure, Outcome #: Patients r … DESFECHO: #: Patients receiving platelets (cardiac surgery or postpartum haemorrhage or ot | ['Risk Ratio'] | n=18 livres=8
+     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Lehmann 2019[L]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]; Weber 2012[L]; Jokinen 2022[L]; Perez-Calatayud (unpublished)[?]; Bonnet 2019[F]; Rout 2020[F]; Schaden 2012[L]
+ F18 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Mortality; grouped by bleeding status TEG or ROTEM Control Risk Ratio Risk Ra | ['Risk Ratio'] | n=11 livres=4
+     Ak 2009[F]; Cao 2016[F]; Girdauskas 2010[L]; Shore-Lesserson 1999[F]; Vajter 2023[L]; Weber 2012[L]; Bonnet 2019[F]; Haensig 2019[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Wang 2010[F/cluster?]
+ F19 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Patients receiving PRBCs; grouped by bleeding status  | ['Risk Ratio'] | n=17 livres=7
+     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Nakayama 2015[L]; Schaden 2012[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Zhang 2022[?]; Bonnet 2019[F]; Jokinen 2022[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]
+ F20 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Patients receiving FFP; grouped by bleeding status  | ['Risk Ratio'] | n=14 livres=6
+     Ak 2009[F]; Avidan 2004[L]; Girdauskas 2010[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Nakayama 2015[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Zhang 2022[?]; Bonnet 2019[F]; Jokinen 2022[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]
+ F21 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Patients receiving platelets; grouped by bleeding status  | ['Risk Ratio'] | n=16 livres=6
+     Ak 2009[F]; Avidan 2004[L]; Cui 2010[F]; Girdauskas 2010[L]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kultufan Turan 2006[?]; Nakayama 2015[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Zhang 2022[?]; Bonnet 2019[F]; Jokinen 2022[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]
+ F22 Analysis #.#. Comparison #: Subgroup: Major vs. minor bleeding, Outcom … DESFECHO: #: Surgical re-intervention; grouped by bleeding status  | ['Risk Ratio'] | n=12 livres=7
+     Ak 2009[F]; Avidan 2004[L]; Girdauskas 2010[L]; Karanjkar 2019[L]; Nuttal 2001[L]; Royston 2001[L]; Shore-Lesserson 1999[F]; Weber 2012[L]; Bonnet 2019[F]; Haensig 2019[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]
+ F23 Analysis #.#. Comparison #: Subgroup: Risk of bias, Outcome #: Mortali … DESFECHO: #: Mortality; grouped by risk of bias (low, unclear or high)  | ['Risk Ratio'] | n=20 livres=10
+     Baksaas-Aasen 2021[L]; Kumar 2020[F/cluster?]; Rout 2020[F]; Shore-Lesserson 1999[F]; Avidan 2004[L]; Haensig 2019[L]; Nakayama 2015[L]; Royston 2001[L]; Wang 2010[F/cluster?]; Ak 2009[F]; Bonnet 2019[F]; Buscher 2017[F]; Cao 2016[F]; Chakraborty 2024[L]; Girdauskas 2010[L]; Gonzalez 2016[L]; Paniagua 2011[?]; Perez-Calatayud (unpublished)[?]; Vajter 2023[L]; Weber 2012[L]
  F24 Analysis #.#. Comparison #: TEG or ROTEM versus clinical judgement or  … DESFECHO: #: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=9 livres=3
-     Ak 2009[F]; Buscher 2017[?]; Cao 2016[?]; Girdauskas 2010[L]; Nakayama 2015[L]; Paniagua 2011[?]; Royston 2001[L]; Shore-Lesserson 1999[F]; Wang 2010[F/cluster?]
+     Ak 2009[F]; Buscher 2017[F]; Cao 2016[F]; Girdauskas 2010[L]; Nakayama 2015[L]; Paniagua 2011[?]; Royston 2001[L]; Shore-Lesserson 1999[F]; Wang 2010[F/cluster?]
  F25 Analysis #.#. Comparison #: TEG or ROTEM versus clinical judgement or  … DESFECHO: #: Patients receiving PRBCs  | ['Risk Ratio'] | n=6 livres=2
      Ak 2009[F]; Girdauskas 2010[L]; Kultufan Turan 2006[?]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]
  F26 Analysis #.#. Comparison #: TEG or ROTEM versus clinical judgement or  … DESFECHO: #: Patients receiving FFP  | ['Risk Ratio'] | n=5 livres=2
@@ -56,28 +56,28 @@
  F27 Analysis #.#. Comparison #: TEG or ROTEM versus clinical judgement or  … DESFECHO: #: Patients receiving platelets  | ['Risk Ratio'] | n=6 livres=2
      Ak 2009[F]; Girdauskas 2010[L]; Kultufan Turan 2006[?]; Nakayama 2015[L]; Paniagua 2011[?]; Shore-Lesserson 1999[F]
  F28 Analysis #.#. Comparison #: TEG or ROTEM versus clinical judgement or  … DESFECHO: #: Surgical re-intervention  | ['Risk Ratio'] | n=5 livres=2
-     Ak 2009[F]; Buscher 2017[?]; Girdauskas 2010[L]; Royston 2001[L]; Shore-Lesserson 1999[F]
- F29 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=7 livres=0
-     Baksaas-Aasen 2021[?]; Bonnet 2019[?]; Chakraborty 2024[?]; Gonzalez 2016[?]; Haensig 2019[?]; Kumar 2020[?/cluster?]; Rout 2020[?]
- F30 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Patients receiving PRBCs TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=8 livres=0
-     Baksaas-Aasen 2021[?]; Bonnet 2019[?]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[?/cluster?]; Rout 2020[?]; Zhang 2022[?]
- F31 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Patients receiving FFP TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=7 livres=0
-     Bonnet 2019[?]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[?/cluster?]; Rout 2020[?]; Zhang 2022[?]
- F32 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Patients receiving platelets TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=7 livres=0
-     Bonnet 2019[?]; Karanjkar 2019[?]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[?/cluster?]; Rout 2020[?]; Zhang 2022[?]
- F33 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Surgical re-intervention TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=3 livres=0
-     Bonnet 2019[?]; Haensig 2019[?]; Karanjkar 2019[?]
- F34 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus clinical judgeme … DESFECHO: #: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=1 livres=0
-     Vajter 2023[?]
+     Ak 2009[F]; Buscher 2017[F]; Girdauskas 2010[L]; Royston 2001[L]; Shore-Lesserson 1999[F]
+ F29 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=8 livres=4
+     Baksaas-Aasen 2021[L]; Bonnet 2019[F]; Chakraborty 2024[L]; Gonzalez 2016[L]; Haensig 2019[L]; Kumar 2020[F/cluster?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]
+ F30 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Patients receiving PRBCs TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=9 livres=2
+     Baksaas-Aasen 2021[L]; Bonnet 2019[F]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[F/cluster?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]; Zhang 2022[?]
+ F31 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Patients receiving FFP TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=8 livres=1
+     Bonnet 2019[F]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[F/cluster?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]; Zhang 2022[?]
+ F32 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Patients receiving platelets TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=8 livres=1
+     Bonnet 2019[F]; Karanjkar 2019[L]; Khalaf-Adeli 2020[?]; Kodaka 2020[?]; Kumar 2020[F/cluster?]; Perez-Calatayud (unpublished)[?]; Rout 2020[F]; Zhang 2022[?]
+ F33 Analysis #.#. Comparison #: TEG or ROTEM versus SLT-guided transfusion … DESFECHO: #: Surgical re-intervention TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=4 livres=2
+     Bonnet 2019[F]; Haensig 2019[L]; Karanjkar 2019[L]; Perez-Calatayud (unpublished)[?]
+ F34 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus clinical judgeme … DESFECHO: #: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=1 livres=1
+     Vajter 2023[L]
  F35 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus clinical judgeme … DESFECHO: #: Patients receiving FFP  | ['Risk Ratio'] | n=1 livres=0
      Cui 2010[F]
  F36 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT-guided trans … DESFECHO: #: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=1 livres=1
      Weber 2012[L]
- F37 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT- guided tran … DESFECHO: #: Patients receiving PRBCs  | ['Risk Ratio'] | n=4 livres=2
-     Avidan 2004[L]; Jokinen 2022[?]; Lehmann 2019[?]; Weber 2012[L]
- F38 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT-guided trans … DESFECHO: #: Patients receiving FFP TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=4 livres=2
-     Avidan 2004[L]; Jokinen 2022[?]; Lehmann 2019[?]; Weber 2012[L]
- F39 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT- guided tran … DESFECHO: #: Patients receiving platelets  | ['Risk Ratio'] | n=4 livres=2
-     Avidan 2004[L]; Jokinen 2022[?]; Lehmann 2019[?]; Weber 2012[L]
- F40 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT- guided tran … DESFECHO: #: Surgical re-intervention  | ['Risk Ratio'] | n=2 livres=2
-     Avidan 2004[L]; Weber 2012[L]
+ F37 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT- guided tran … DESFECHO: #: Patients receiving PRBCs  | ['Risk Ratio'] | n=4 livres=4
+     Avidan 2004[L]; Jokinen 2022[L]; Lehmann 2019[L]; Weber 2012[L]
+ F38 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT-guided trans … DESFECHO: #: Patients receiving FFP TEG or ROTEM Control Risk Ratio Risk Ratio | ['Risk Ratio'] | n=4 livres=4
+     Avidan 2004[L]; Jokinen 2022[L]; Lehmann 2019[L]; Weber 2012[L]
+ F39 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT- guided tran … DESFECHO: #: Patients receiving platelets  | ['Risk Ratio'] | n=4 livres=4
+     Avidan 2004[L]; Jokinen 2022[L]; Lehmann 2019[L]; Weber 2012[L]
+ F40 Analysis #.#. Comparison #: TEG or ROTEM + PFT versus SLT- guided tran … DESFECHO: #: Surgical re-intervention  | ['Risk Ratio'] | n=44 livres=2
+     Avidan 2004[L]; Weber 2012[L]; Ak 2009[F]; rithm[?/crossover?]; Avidan[?]; vice[?]; Bak-[?]; Bonnet[?]; Buscher[?]; Cao 2016[F]; surgery[?/cluster?,crossover?]; mL; ASA 1-2; BMI 18-24[?]; ChakrabortyTEG[?]; Cui 2010[F]; Gir-[?]; Gonzalez[?]; vation upon ED arrival[?]; Haensig[?]; Handoo[?]; Jokinen[?]; Karan-[?]; Kha-[?]; Kodak[?]; fusion algo-[?/cluster?,crossover?]; Kultufan[?]; Kumar[?/cluster?]; Lehmann[?]; Luk 2017[?]; Lumbr-[?]; Nakaya-[?]; Nuttal[?]; Pani-[?]; Perez-[?]; Rauter[?]; Rout[?]; Royston[?]; Schaden[?]; wounds[?]; Shore-[?]; Vajter[?]; Wang[?/cluster?]; Weber[?]; West-[?]; Zh

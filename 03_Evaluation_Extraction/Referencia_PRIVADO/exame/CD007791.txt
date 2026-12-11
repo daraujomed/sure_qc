@@ -1,10 +1,10 @@
 ## CD007791 (novo) tema_excluido=False
  SoF 1: Summary of findings table - Pharmacological treatment compared to placebo for people with Friedreich ataxia
     3:Pharmacological treatments for Friedreich ataxia (Review) | 2:Treatment-related adverse | 6:TRAE.
- F1 Figure #. Forest plot: change in score on ataxia rating scale after ## …  months of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of B | ['Std. Mean Difference'] | n=9 livres=2
-     Cooper 2008[?]; Lynch 2021[L]; Lynch 2022[?]; Mariotti 2003a[?]; MICONOS 2016b[?]; MICONOS 2016c[?]; MICONOS 2016d[?]; Pandolfo 2022[L]; Saccà 2016[F]
- F2 Figure #. Forest plot: change in interventricular septal thickness in  … diastole after ## months of treatment Treatment Placebo Mean Difference Mean Difference Ri | ['Mean Difference'] | n=2 livres=0
-     Mariotti 2003[F]; Cooper 2008[?]
+ F1 Figure #. Forest plot: change in score on ataxia rating scale after ## …  months of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of B | ['Std. Mean Difference'] | n=10 livres=2
+     Cooper 2008[?]; Lynch 2021[L]; Lynch 2022[?]; Mariotti 2003a[?]; MICONOS 2016b[?]; MICONOS 2016c[?]; MICONOS 2016d[?]; Pandolfo 2022[L]; Saccà 2016[F]; diastole after 12 months of treatment[?]
+ F2 Figure #. Forest plot: change in interventricular septal thickness in  … diastole after ## months of treatment Treatment Placebo Mean Difference Mean Difference Ri | ['Mean Difference'] | n=3 livres=1
+     Mariotti 2003[F]; Cooper 2008[?]; of treatment[L]
  F3 Figure #. Forest plot: change in activities of daily living after ## m … onths of treatment All treatments Placebo Mean Difference Mean Difference Risk of Bias Stu | ['Mean Difference'] | n=3 livres=0
      Lynch 2021a[?]; Pandolfo 2022a[?]; Saccà 2016a[?]
  F4 Figure #. Forest plot: change in upper limb dexterity after ## months  … of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of Bias Stud | ['Std. Mean Difference'] | n=3 livres=1
@@ -13,5 +13,5 @@
      Lynch 2021a[?]; Lynch 2022a[?]; Saccà 2016a[?]
  F6 Figure #. Forest plot: treatment-emergent adverse events with medicati … on continued for the study period Treatment Placebo Risk Ratio Risk Ratio Risk of Bias | ['Risk Ratio'] | n=2 livres=1
      Lynch 2022[?]; Pandolfo 2022[L]
- F7 Figure #. Forest plot: treatment-emergent adverse events (TEAE) leadin … g to cessation of medication or death during the study period  | ['Risk Ratio'] | n=6 livres=1
-     Cooper 2008[?]; Lynch 2021a[?]; Lynch 2022[?]; Mariotti 2003b[?]; Pandolfo 2022[L]; Saccà 2016a[?]
+ F7 Figure #. Forest plot: treatment-emergent adverse events (TEAE) leadin … g to cessation of medication or death during the study period  | ['Risk Ratio'] | n=7 livres=1
+     Cooper 2008[?]; Lynch 2021a[?]; Lynch 2022[?]; Mariotti 2003b[?]; Pandolfo 2022[L]; Saccà 2016a[?]; Reporting biases[?]

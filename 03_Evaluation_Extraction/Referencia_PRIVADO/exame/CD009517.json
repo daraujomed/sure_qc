@@ -53,20 +53,20 @@
    "estudos": [
     [
      "Berntsen 2020",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Hilton 2019",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Lensen 2019",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
@@ -77,12 +77,18 @@
     ],
     [
      "Olesen 2019",
+     "L",
+     "titulo~hybrid",
+     ""
+    ],
+    [
+     "Polanski 2015",
      "?",
      "sem DOI/PMID",
      ""
     ],
     [
-     "Polanski 2015",
+     "van Hoogenhuijze 2020",
      "?",
      "sem DOI/PMID",
      ""
@@ -94,8 +100,8 @@
      ""
     ]
    ],
-   "n": 7,
-   "livres": 0
+   "n": 8,
+   "livres": 2
   },
   {
    "legenda": "Figure 5. Forest plot of comparison: 1 Endometrial injury versus control, outcome: 1.9 Miscarriage per woman randomised (studies at low risk of selection bias and other bias). End. Injury Control Odds",
@@ -106,20 +112,20 @@
    "estudos": [
     [
      "Berntsen 2020",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Hilton 2019",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Lensen 2019",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
@@ -130,12 +136,18 @@
     ],
     [
      "Olesen 2019",
+     "L",
+     "titulo~hybrid",
+     ""
+    ],
+    [
+     "Polanski 2015",
      "?",
      "sem DOI/PMID",
      ""
     ],
     [
-     "Polanski 2015",
+     "van Hoogenhuijze 2020",
      "?",
      "sem DOI/PMID",
      ""
@@ -147,8 +159,8 @@
      ""
     ]
    ],
-   "n": 7,
-   "livres": 0
+   "n": 8,
+   "livres": 2
   },
   {
    "legenda": "Figure 6. Forest plot of comparison: 1 Endometrial injury versus control, outcome: 1.12 Clinical pregnancy per woman randomised (studies at low risk of selection bias and other bias). End. Injury Cont",
@@ -159,20 +171,20 @@
    "estudos": [
     [
      "Berntsen 2020",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Hilton 2019",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Lensen 2019",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
@@ -183,8 +195,8 @@
     ],
     [
      "Olesen 2019",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid",
      ""
     ],
     [
@@ -194,14 +206,32 @@
      ""
     ],
     [
+     "van Hoogenhuijze 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
      "Yeung 2014",
      "F",
      "closed",
      ""
+    ],
+    [
+     "as below.",
+     "?",
+     "sem referência localizada",
+     "crossover?"
+    ],
+    [
+     "endometrial injury (Yeung 2014).",
+     "?",
+     "sem referência localizada",
+     "crossover?"
     ]
    ],
-   "n": 7,
-   "livres": 0
+   "n": 10,
+   "livres": 2
   }
  ],
  "refs": {
@@ -209,41 +239,49 @@
    [
     [],
     [],
-    "Berntsen S, Hare KJ, Løssl K, Bogstad J, Palmø J, Prætorius L, et al. Endometrial scratch injury with office hysteroscopy before IVF/ICSI: a randomise"
+    "Berntsen S, Hare KJ, Løssl K, Bogstad J, Palmø J, Prætorius L, et al. Endometrial scratch injury with office hysteroscopy before IVF/ICSI: a randomised controlled trial. European Journal of Obstetrics, Gynecology and Reproductive Biology ####;###:###-#."
    ],
    [
     [],
     [],
-    "Hare KJ, Celicanin MM, Palmo J, Praetorius L, Zedeler A, Bogstad J, et al. No effect of endometrial scratching before second IVF. In: Nordic Federatio"
+    "Hare KJ, Celicanin MM, Palmo J, Praetorius L, Zedeler A, Bogstad J, et al. No effect of endometrial scratching before second IVF. In: Nordic Federation of Societies of Obstetrics and Gynecology. ####:ES##-####."
    ]
   ],
-  "Hilton 2019": [],
+  "Hilton 2019": [
+   [
+    [
+     "10.1007/s00404-019-05044-9"
+    ],
+    [],
+    "Hilton J, Liu KE, Laskin CA, Havelock JC. Effect of endometrial injury on in vitro fertilization pregnancy rates: a randomized, multicentre study. Archives of Gynecology and Obstetrics ####;###:####-##. [DOI: ##.####/s#####-###-#####-#]"
+   ]
+  ],
   "Lensen 2019": [
    [
     [],
     [],
-    "Lensen S, Osavlyuk D, Armstrong S, Stadelmann C, Hennes A, Napier E, et al. A randomized trial of endometrial scratching before in vitro fertilization"
+    "Lensen S, Osavlyuk D, Armstrong S, Stadelmann C, Hennes A, Napier E, et al. A randomized trial of endometrial scratching before in vitro fertilization. New England Journal of Medicine ####;###(#):###-##."
    ]
   ],
   "Metwally 2021": [
    [
     [],
     [],
-    "Metwally M. Endometrial scratching in women undergoing their first in vitro fertilisation (IVF) cycle: results from the UK multicentre Endometrial Scr"
+    "Metwally M. Endometrial scratching in women undergoing their first in vitro fertilisation (IVF) cycle: results from the UK multicentre Endometrial Scratch randomised controlled trial. In: Human Reproduction (Oxford, England). Vol. ##. ####:supp#; O-###."
    ]
   ],
   "Olesen 2019": [
    [
     [],
     [],
-    "Olesen MS, Hauge B, Ohrt L, Olesen TN, Roskaer J, Baek V, et al. Therapeutic endometrial scratching and implantation after in vitro fertilization: a m"
+    "Olesen MS, Hauge B, Ohrt L, Olesen TN, Roskaer J, Baek V, et al. Therapeutic endometrial scratching and implantation after in vitro fertilization: a multicenter randomized controlled trial. Fertility and Sterility ####;###(#):####-##."
    ]
   ],
   "Polanski 2015": [
    [
     [],
     [],
-    "Polanski LT, Baumgarten MN, Richardson A, Sewell K, Brosens JJ, Quenby S, et al. Endometrial biopsy prior to assisted reproductive techniques (ART) do"
+    "Polanski LT, Baumgarten MN, Richardson A, Sewell K, Brosens JJ, Quenby S, et al. Endometrial biopsy prior to assisted reproductive techniques (ART) does not improve treatment outcome in unselected patients. In: Human Reproduction (Oxford, England). Vol. Suppl #:i##, Abstract no: O-#######. ####."
    ]
   ],
   "Yeung 2014": [
@@ -252,7 +290,21 @@
     [
      "25205759"
     ],
-    "Yeung TW, Chai J, Li RH, Lee VC, Ho PC, Ng EH. The effect of endometrial injury on ongoing pregnancy rate in unselected subfertile women undergoing in"
+    "Yeung TW, Chai J, Li RH, Lee VC, Ho PC, Ng EH. The effect of endometrial injury on ongoing pregnancy rate in unselected subfertile women undergoing in vitro fertilization: a randomized  Endometrial injury in women undergoing in vitro fertilisation (IVF) (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed dec"
+   ]
+  ],
+  "as below.": [],
+  "endometrial injury (Yeung 2014).": [],
+  "van Hoogenhuijze 2020": [
+   [
+    [],
+    [],
+    ""
+   ],
+   [
+    [],
+    [],
+    "Van Hoogenhuijze NE, Torrance HL, Eijkemans MJ, Broekmans FJ. Endometrial scratching in women with one failed IVF/ICSI cycle: results of a randomized controlled trial (SCRaTCH trial. ESHRE Conference Proceedings ####O-###. "
    ]
   ]
  },

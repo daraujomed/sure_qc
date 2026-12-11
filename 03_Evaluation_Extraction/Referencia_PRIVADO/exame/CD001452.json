@@ -38,10 +38,28 @@
      "L",
      "diamond",
      ""
+    ],
+    [
+     "Larsson 1998",
+     "F",
+     "closed,closed,closed",
+     ""
+    ],
+    [
+     "Ogawa 2005",
+     "L",
+     "bronze+PMC,bronze+PMC",
+     ""
+    ],
+    [
+     "Eriksson 1999",
+     "F",
+     "closed",
+     ""
     ]
    ],
-   "n": 3,
-   "livres": 2
+   "n": 6,
+   "livres": 3
   },
   {
    "legenda": "Figure 6. Forest plot of comparison: 1 Outcomes for venepuncture versus heel lance in neonates who did not receive sweet-tasting solution: 1.2 Need for more than one skin puncture for venepuncture ver",
@@ -108,9 +126,15 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "Eriksson 1999",
+     "F",
+     "closed",
+     ""
     ]
    ],
-   "n": 2,
+   "n": 3,
    "livres": 1
   },
   {
@@ -131,13 +155,68 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "External sources",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "• Vermont Oxford Network, USA",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "• The Gerber Foundation, USA",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "17 July 2026",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "have change",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "[PMID: 17578977]",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "[PMID: 22660204]",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "[PMID: 16487382]",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "S0140-6736(96)10316-0] [PMID: 9057731]",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 2,
+   "n": 11,
    "livres": 1
   }
  ],
  "refs": {
+  "17 July 2026": [],
   "Alcaraz Sanz 1998": [
    [
     [],
@@ -154,6 +233,7 @@
     "Eriksson M, Gradin M, Schollin J. Oral glucose and venepuncture reduce blood sampling pain in newborns. Early Human Development ####;##(#):###-#. [DOI"
    ]
   ],
+  "External sources": [],
   "Kvist 2002": [
    [
     [
@@ -192,6 +272,7 @@
     "Ogawa S, Ogihara T, Fujiwara E, Ito K, Nakano M, Nakayama S, et al. Venepuncture is preferable to heel lance for blood sampling in term neonates. Arch"
    ]
   ],
+  "S0140-6736(96)10316-0] [PMID: 9057731]": [],
   "Saththasivam 2009": [],
   "Shah 1997": [
    [
@@ -212,7 +293,13 @@
     [],
     "Shrestha M, Adhikari RK. Comparison of pain response to venepuncture versus heel lance blood sampling in term neonates. Journal of Nepal Paediatric So"
    ]
-  ]
+  ],
+  "[PMID: 16487382]": [],
+  "[PMID: 17578977]": [],
+  "[PMID: 22660204]": [],
+  "have change": [],
+  "• The Gerber Foundation, USA": [],
+  "• Vermont Oxford Network, USA": []
  },
  "tema_excluido": false
 }

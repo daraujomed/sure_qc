@@ -88,9 +88,21 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "Adverse events",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Miscarriage",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 2,
+   "n": 4,
    "livres": 0
   },
   {
@@ -111,9 +123,15 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "Ciotta 2011c",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 2,
+   "n": 3,
    "livres": 0
   },
   {
@@ -140,18 +158,91 @@
      "?",
      "sem referência localizada",
      ""
+    ],
+    [
+     "syndrome undergoing ovulation induction",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
+    ],
+    [
+     "Primary outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "findings 3).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Ectopic pregnancy",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "outcomes such as live birth and pregnancy.",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
+    ],
+    [
+     "Supplementary material 1 Search strategies",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Supplementary material 7 Data package",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "laboratory.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "She has no conflicts of interest to declare.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "18 November 2026",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 3,
+   "n": 13,
    "livres": 0
   }
  ],
  "refs": {
+  "18 November 2026": [],
+  "Adverse events": [],
   "Agrawal 2019a": [],
   "Artini 2013a": [],
   "Ciotta 2011b": [],
+  "Ciotta 2011c": [],
+  "Ectopic pregnancy": [],
+  "Miscarriage": [],
+  "Primary outcomes": [],
+  "She has no conflicts of interest to declare.": [],
   "Soufizadeh 2021b": [],
-  "Yazdanpanah 2025c": []
+  "Supplementary material 1 Search strategies": [],
+  "Supplementary material 7 Data package": [],
+  "Yazdanpanah 2025c": [],
+  "findings 3).": [],
+  "laboratory.": [],
+  "outcomes such as live birth and pregnancy.": [],
+  "syndrome undergoing ovulation induction": []
  },
  "tema_excluido": false
 }

@@ -98,9 +98,39 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "Primary outcome",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Event-free survival",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "risk of bias and serious imprecision.",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
+    ],
+    [
+     "Overall survival",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Health-related quality of life",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 4,
+   "n": 9,
    "livres": 3
   },
   {
@@ -115,9 +145,129 @@
      "F",
      "titulo~closed",
      ""
+    ],
+    [
+     "Potential biases in the review process",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "References to studies included in this review",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "GeparNuevo {published data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "ACTRN12619001308189 {unpublished data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "DE (first received 10 December 2018).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Foldi 2022 {published data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Khoury 2019 {published data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "chemotherapy: The OXEL study. Cancer Research",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "2019;79(4_Supplement):OT3-04-01.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "NCT02322814 {published data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "NCT02530489 {unpublished data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "NCT04331067 {unpublished data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "NCT04809779 (first received 22 March 2021).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "received 31 January 2022).",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "NCT05681728 {unpublished data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "NCT06604858 {unpublished data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Pusztai 2024 {published data only}",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Burstein 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Annals of Oncology 2019;30(10):1541-57.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Cochran 1954",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
     ]
    ],
-   "n": 1,
+   "n": 21,
    "livres": 0
   },
   {
@@ -377,10 +527,34 @@
      "L",
      "titulo~bronze,titulo~gold+PMC",
      ""
+    ],
+    [
+     "GeparNuevo",
+     "L",
+     "titulo~bronze",
+     ""
+    ],
+    [
+     "IMpassion031",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "NCI 10013",
+     "L",
+     "titulo~gold+PMC",
+     ""
+    ],
+    [
+     "NeoTRIP",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 6,
+   "livres": 4
   },
   {
    "legenda": "Analysis 2.2. Comparison 2: PD-1 or PD-L1 inhibitors plus neoadjuvant chemotherapy vs neoadjuvant chemotherapy – subgroup analysis by type of immune checkpoint inhibitors, Outcome 2: Event-free surviv",
@@ -400,10 +574,22 @@
      "L",
      "titulo~bronze,titulo~gold+PMC",
      ""
+    ],
+    [
+     "GeparNuevo",
+     "L",
+     "titulo~bronze",
+     ""
+    ],
+    [
+     "IMpassion031",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 4,
+   "livres": 3
   },
   {
    "legenda": "Analysis 2.3. Comparison 2: PD-1 or PD-L1 inhibitors plus neoadjuvant chemotherapy vs neoadjuvant chemotherapy – subgroup analysis by type of immune checkpoint inhibitors, Outcome 3: Overall survival ",
@@ -417,10 +603,22 @@
      "L",
      "titulo~bronze,titulo~gold+PMC",
      ""
+    ],
+    [
+     "GeparNuevo",
+     "L",
+     "titulo~bronze",
+     ""
+    ],
+    [
+     "IMpassion031",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 2.4. Comparison 2: PD-1 or PD-L1 inhibitors plus neoadjuvant chemotherapy vs neoadjuvant chemotherapy – subgroup analysis by type of immune checkpoint inhibitors, Outcome 4: Health-related qu",
@@ -434,9 +632,15 @@
      "L",
      "titulo~bronze,titulo~gold+PMC",
      ""
+    ],
+    [
+     "IMpassion031",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 1,
+   "n": 2,
    "livres": 1
   },
   {
@@ -451,10 +655,22 @@
      "L",
      "titulo~bronze,titulo~gold+PMC",
      ""
+    ],
+    [
+     "I-SPY2",
+     "L",
+     "titulo~bronze+PMC",
+     ""
+    ],
+    [
+     "NeoTRIP",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 3,
+   "livres": 2
   },
   {
    "legenda": "Analysis 2.6. Comparison 2: PD-1 or PD-L1 inhibitors plus neoadjuvant chemotherapy vs neoadjuvant chemotherapy – subgroup analysis by type of immune checkpoint inhibitors, Outcome 6: Serious adverse e",
@@ -468,10 +684,34 @@
      "L",
      "titulo~bronze,titulo~gold+PMC",
      ""
+    ],
+    [
+     "GeparNuevo",
+     "L",
+     "titulo~bronze",
+     ""
+    ],
+    [
+     "IMpassion031",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "NCI 10013",
+     "L",
+     "titulo~gold+PMC",
+     ""
+    ],
+    [
+     "NeoTRIP",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 1,
-   "livres": 1
+   "n": 5,
+   "livres": 3
   },
   {
    "legenda": "Analysis 2.7. Comparison 2: PD-1 or PD-L1 inhibitors plus neoadjuvant chemotherapy vs neoadjuvant chemotherapy – subgroup analysis by type of immune checkpoint inhibitors, Outcome 7: Treatment-related",
@@ -491,10 +731,22 @@
      "L",
      "titulo~bronze,titulo~gold+PMC",
      ""
+    ],
+    [
+     "NCI 10013",
+     "L",
+     "titulo~gold+PMC",
+     ""
+    ],
+    [
+     "NeoTRIP",
+     "?",
+     "sem DOI/PMID",
+     ""
     ]
    ],
-   "n": 2,
-   "livres": 2
+   "n": 4,
+   "livres": 3
   },
   {
    "legenda": "Analysis 3.1. Comparison 3: PD-1 or PD-L1 inhibitors plus neoadjuvant chemotherapy vs neoadjuvant chemotherapy – subgroup analysis by PD-L1 status, Outcome 1: Pathological complete response PD-1/PD-L1",
@@ -838,7 +1090,7 @@
    [
     [],
     [],
-    "Schmid P, Cortes J, Dent R, McArthur H, Pusztai L, Kümmel S, et al. Overall Survival with Pembrolizumab in Early-Stage Triple-Negative Breast Cancer. New England Journal of Medicine ####;###(###):####-##.  NCT########. A Study Comparing Atezolizumab (Anti PDL# Antibody) In Combination With Adjuvant "
+    "Schmid P, Cortes J, Dent R, McArthur H, Pusztai L, Kümmel S, et al. Overall Survival with Pembrolizumab in Early-Stage Triple-Negative Breast Cancer. New England Journal of Medicine ####;###(###):####-##.  NCT########. A Study Comparing Atezolizumab (Anti PDL# Antibody) In Combination With Adjuvant Anthracycline/ Taxane-Based Chemotherapy Versus Chemotherapy Alone In Patients With Operable Triple-"
    ],
    [
     [],
@@ -855,7 +1107,7 @@
    [
     [],
     [],
-    "Loibl S, Untch M, Burchardi N, Huober J, Sinn BV, Blohmer JU, et al. A randomised phase II study investigating durvalumab in addition to an anthracycline taxane-based neoadjuvant therapy in early triple-negative breast cancer: clinical results and biomarker analysis of GeparNuevo study. Annals of On"
+    "Loibl S, Untch M, Burchardi N, Huober J, Sinn BV, Blohmer JU, et al. A randomised phase II study investigating durvalumab in addition to an anthracycline taxane-based neoadjuvant therapy in early triple-negative breast cancer: clinical results and biomarker analysis of GeparNuevo study. Annals of Oncology ####;##(#):####-##."
    ]
   ],
   "IMpassion031": [
@@ -867,12 +1119,12 @@
    [
     [],
     [],
-    "Mittendorf EA, Zhang H, Barrios CH, Saji S, Jung KH, Hegg R, et al. Neoadjuvant atezolizumab in combination with sequential nab-paclitaxel and anthracycline-based chemotherapy versus placebo and chemotherapy in patients with early-stage triplenegative breast cancer (IMpassion###): a randomised, doub"
+    "Mittendorf EA, Zhang H, Barrios CH, Saji S, Jung KH, Hegg R, et al. Neoadjuvant atezolizumab in combination with sequential nab-paclitaxel and anthracycline-based chemotherapy versus placebo and chemotherapy in patients with early-stage triplenegative breast cancer (IMpassion###): a randomised, doubleblind, phase # trial. Lancet ####;###(#####):####-###."
    ],
    [
     [],
     [],
-    "Saji S, Ohsumi S, Ito M, Hayashi N, Kobayashi K, Masuda N, et al. Subgroup analysis of Japanese patients in a phase III randomized, controlled study of neoadjuvant atezolizumab or placebo, combined with nab-paclitaxel and anthracyclinebased chemotherapy in early triple-negative breast cancer (IMpass"
+    "Saji S, Ohsumi S, Ito M, Hayashi N, Kobayashi K, Masuda N, et al. Subgroup analysis of Japanese patients in a phase III randomized, controlled study of neoadjuvant atezolizumab or placebo, combined with nab-paclitaxel and anthracyclinebased chemotherapy in early triple-negative breast cancer (IMpassion###). Japanese Journal of Clinical Oncology ####;##(##):####-##."
    ]
   ],
   "I-SPY2": [
@@ -913,14 +1165,14 @@
    [
     [],
     [],
-    "Wesolowski R, et al. A randomized phase # study of neoadjuvant carboplatin and paclitaxel with or without atezolizumab in triple negative breast cancer (TNBC) - NCI #####. NPJ Breast Cancer ####;#(#):###. NCT########. Carboplatin and Paclitaxel With or Without Atezolizumab Before Surgery in Treating"
+    "Wesolowski R, et al. A randomized phase # study of neoadjuvant carboplatin and paclitaxel with or without atezolizumab in triple negative breast cancer (TNBC) - NCI #####. NPJ Breast Cancer ####;#(#):###. NCT########. Carboplatin and Paclitaxel With or Without Atezolizumab Before Surgery in Treating Patients With Newly Diagnosed, Stage II-III Triple-Negative Breast Cancer. https:// clinicaltrials."
    ]
   ],
   "NeoTRIP": [
    [
     [],
     [],
-    "Gianni L, Huang CS, Egle D, Bermejo B, Zamagni C, Thill M, et al. Pathologic complete response (pCR) to neoadjuvant treatment with or without atezolizumab in triple-negative, early highrisk and locally advanced breast cancer: NeoTRIP Michelangelo randomized study. Annals of Oncology ####;##(#):###-#"
+    "Gianni L, Huang CS, Egle D, Bermejo B, Zamagni C, Thill M, et al. Pathologic complete response (pCR) to neoadjuvant treatment with or without atezolizumab in triple-negative, early highrisk and locally advanced breast cancer: NeoTRIP Michelangelo randomized study. Annals of Oncology ####;##(#):###-##.  "
    ]
   ]
  },

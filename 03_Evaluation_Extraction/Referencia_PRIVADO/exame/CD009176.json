@@ -27,8 +27,8 @@
    "estudos": [
     [
      "Anifantaki 2009",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      "cluster?"
     ],
     [
@@ -51,8 +51,8 @@
     ],
     [
      "De Wit 2008",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC",
      "cluster?"
     ],
     [
@@ -93,8 +93,8 @@
     ],
     [
      "Mehta 2012",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,closed,closed,gold+PMC",
      ""
     ],
     [
@@ -135,7 +135,7 @@
     ]
    ],
    "n": 18,
-   "livres": 5
+   "livres": 7
   },
   {
    "legenda": "Figure 5. Forest plot of the main comparison for the outcome of mortality DSI No DSI Risk Ratio Risk Ratio Risk of Bias",
@@ -146,8 +146,8 @@
    "estudos": [
     [
      "Anifantaki 2009",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      "cluster?"
     ],
     [
@@ -158,8 +158,8 @@
     ],
     [
      "De Wit 2008",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC",
      "cluster?"
     ],
     [
@@ -188,8 +188,8 @@
     ],
     [
      "Mehta 2012",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,closed,closed,gold+PMC",
      ""
     ],
     [
@@ -221,10 +221,40 @@
      "F",
      "closed",
      ""
+    ],
+    [
+     "Curley 2015",
+     "L",
+     "green+PMC,green+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Girard 2008",
+     "L",
+     "closed,green+PMC",
+     "cluster?"
+    ],
+    [
+     "Olsen 2020",
+     "L",
+     "bronze,gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Vet 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Kress 2000",
+     "L",
+     "bronze,closed",
+     "cluster?"
     ]
    ],
-   "n": 13,
-   "livres": 2
+   "n": 18,
+   "livres": 8
   },
   {
    "legenda": "Figure 6. Forest plot of the main comparison for the outcome of ICU length of stay DSI No DSI Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [log days] SD [log days] Total Mean [l",
@@ -235,8 +265,8 @@
    "estudos": [
     [
      "Anifantaki 2009",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      "cluster?"
     ],
     [
@@ -253,8 +283,8 @@
     ],
     [
      "De Wit 2008",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC",
      "cluster?"
     ],
     [
@@ -295,8 +325,8 @@
     ],
     [
      "Mehta 2012",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,closed,closed,gold+PMC",
      ""
     ],
     [
@@ -340,14 +370,57 @@
      "F",
      "closed",
      ""
+    ],
+    [
+     "Adverse events",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "without DSI, daily sedation interruption:",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "analysis.",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "limited the usefulness of this analysis.",
+     "?",
+     "sem referência localizada",
+     "cluster?"
     ]
    ],
-   "n": 18,
-   "livres": 6
+   "n": 22,
+   "livres": 8
   }
  ],
  "refs": {
-  "Anifantaki 2009": [],
+  "Adverse events": [],
+  "Anifantaki 2009": [
+   [
+    [],
+    [
+     "19399980"
+    ],
+    "Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S, Symianakis A, et al. Daily interruption of sedative infusions in an adult medical-surg"
+   ],
+   [
+    [],
+    [],
+    "ISRCTN########. Randomised trial of daily interruption of sedative infusions in adult medical-surgical intensive care unit. https://trialsearch.who.in"
+   ],
+   [
+    [],
+    [],
+    "Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S, Symianakis A, et al. Daily interruption of sedative infusions in an adult medical-surg"
+   ]
+  ],
   "Azis 2016": [],
   "Bassuoni 2012": [
    [
@@ -400,7 +473,25 @@
     "NCT########. Sedation management in pediatric patients with acute respiratory failure (The RESTORE Study). https://clinicaltrials.gov/study/NCT#######"
    ]
   ],
-  "De Wit 2008": [],
+  "De Wit 2008": [
+   [
+    [],
+    [
+     "18492267"
+    ],
+    "De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in me"
+   ],
+   [
+    [],
+    [],
+    "De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in me"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Sedation and psychopharmacology in critical care. https://clinicaltrials.gov/study/NCT######## (first posted ## Sept ####)."
+   ]
+  ],
   "Girard 2008": [
    [
     [],
@@ -486,7 +577,56 @@
     "Ethier C, Burry L, Martinez-Motta C, Tirgari S, Jiang D, McDonald E, et al. Recall of intensive care unit stay in patients managed with a sedation pro"
    ]
   ],
-  "Mehta 2012": [],
+  "Mehta 2012": [
+   [
+    [],
+    [
+     "23180503"
+    ],
+    "Mehta S, Burry L, Cook D, Fergusson D, Steinberg M, Granton J, et al. Daily sedation interruption in mechanically ventilated critically ill patients c"
+   ],
+   [
+    [],
+    [],
+    "Mehta S, Burry L, Cook DJ, Steinberg M, Fergusson D, Hebert P, et al. SLEAP: a multicenter randomized trial of daily awakening in critically ill patie"
+   ],
+   [
+    [],
+    [],
+    "Mehta S, Devlin J, Skrobik Y, Meade M, Cook D, Fergusson D, et al. Delirium, sub-syndromal delirium, antipsychotic use, and associated clinical outcom"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Daily sedative interruption in critically ill patients being managed with a sedation protocol (SLEAP).  Cochrane Database of Systematic R"
+   ],
+   [
+    [],
+    [
+     "25466317"
+    ],
+    "Rose L, Fitzgerald E, Cook D, Kim S, Steinberg M, Devlin JW, et al. Clinician perspectives on protocols designed to minimize sedation. Journal of Crit"
+   ],
+   [
+    [],
+    [
+     "26181221"
+    ],
+    "Burry L, Cook D, Herridge M, Devlin JW, Fergusson D, Meade M, et al. Recall of ICU stay in patients managed with a sedation protocol or a sedation pro"
+   ],
+   [
+    [],
+    [
+     "27480314"
+    ],
+    "Mehta S, Meade M, Burry L, Mallick R, Katsios C, Fergusson D, et al. Variation in diurnal sedation in mechanically ventilated patients who are managed"
+   ],
+   [
+    [],
+    [],
+    "Mehta S, Cook D, Meade M, Mallick R, Fergusson D, Herridge M, et al. Recall of ICU stay in mechanically ventilated patients managed with a sedation pr"
+   ]
+  ],
   "Nassar 2014": [
    [
     [],
@@ -582,7 +722,10 @@
     ],
     "Yilmaz C, Kelebek Girgin N, Ozdemir N, Kutlay O. The effect of nursing-implemented sedation on the duration of mechanical ventilation in the ICU [Yogu"
    ]
-  ]
+  ],
+  "analysis.": [],
+  "limited the usefulness of this analysis.": [],
+  "without DSI, daily sedation interruption:": []
  },
  "tema_excluido": false
 }

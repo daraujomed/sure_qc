@@ -84,8 +84,8 @@
    "estudos": [
     [
      "Caiazzo 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -126,8 +126,8 @@
     ],
     [
      "Kashani 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -167,8 +167,8 @@
     ],
     [
      "Caiazzo 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -191,8 +191,8 @@
     ],
     [
      "Kashani 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -206,9 +206,33 @@
      "L",
      "hybrid+PMC",
      ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Postoperative infections",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "with multiple administration of antibiotics",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
+    ],
+    [
+     "Critical outcomes",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 9,
+   "n": 13,
    "livres": 1
   },
   {
@@ -226,8 +250,8 @@
     ],
     [
      "Caiazzo 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -247,9 +271,15 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "Prosthesis failures",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 5,
+   "n": 6,
    "livres": 1
   },
   {
@@ -267,8 +297,8 @@
     ],
     [
      "Caiazzo 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -288,9 +318,27 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "extremely wide CIs.",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Important outcomes",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "both benefit and harm.",
+     "?",
+     "sem referência localizada",
+     ""
     ]
    ],
-   "n": 5,
+   "n": 8,
    "livres": 1
   },
   {
@@ -302,8 +350,8 @@
    "estudos": [
     [
      "Caiazzo 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -311,9 +359,15 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "included both benefit and harm.",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
     ]
    ],
-   "n": 2,
+   "n": 3,
    "livres": 0
   },
   {
@@ -325,8 +379,8 @@
    "estudos": [
     [
      "Caiazzo 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -334,9 +388,15 @@
      "?",
      "sem DOI/PMID",
      ""
+    ],
+    [
+     "not report adverse events (Analysis 3.4).",
+     "?",
+     "sem referência localizada",
+     "cluster?,crossover?"
     ]
    ],
-   "n": 2,
+   "n": 3,
    "livres": 0
   },
   {
@@ -405,6 +465,7 @@
     "Caiazzo A, Casavecchia P, Barone A, Brugnami F. A pilot study to determine the effectiveness of different amoxicillin regimens in implant surgery. Jou"
    ]
   ],
+  "Critical outcomes": [],
   "Durand 2021": [
    [
     [
@@ -448,6 +509,7 @@
     "Hosseini B, Byrd WC, Preisser JS, Khan A, Duggan D, Bencharit S. Effects of antibiotics on bone and soft-tissue healing following immediate single-too"
    ]
   ],
+  "Important outcomes": [],
   "Kashani 2019": [
    [
     [],
@@ -480,6 +542,7 @@
     "Nolan R, Kemmoona M, Polyzois I, Claffey N. The influence of prophylactic antibiotic administration on post-operative morbidity in dental implant surg"
    ]
   ],
+  "Postoperative infections": [],
   "Pradillo-Gallego 2024": [
    [
     [
@@ -489,13 +552,19 @@
     "Pradillo-Gallego D, Manzano-Moreno FJ, Ocaña-Peinado FM, Olmedo-Gaya MV. Effects of clindamycin and amoxycillin as prophylaxis against early implant f"
    ]
   ],
+  "Prosthesis failures": [],
   "Tabrizi 2022": [
    [
     [],
     [],
     "Tabrizi R, Mobin F, Dehghanpour M, Torabi ZS. Comparison of three antibiotic protocols for prevention of infection in dental implant surgery: a random"
    ]
-  ]
+  ],
+  "both benefit and harm.": [],
+  "extremely wide CIs.": [],
+  "included both benefit and harm.": [],
+  "not report adverse events (Analysis 3.4).": [],
+  "with multiple administration of antibiotics": []
  },
  "tema_excluido": false
 }

@@ -1,9 +1,0 @@
-## CD009176 (novo) tema_excluido=False
- SoF 1: Daily sedation interruption (DSI) versus sedation management without DSI for critically ill adults and childre
-    16:SUMMARY OF FINDINGS | 8:DSI may have no effect on accidental removal
- F1 Figure #. Forest plot of the main comparison for the outcome of durati … DESFECHO: of duration of mechanical ventilation (log days) DSI No DSI Mean Difference Mean | ['Mean Difference'] | n=18 livres=5
-     Anifantaki 2009[?/cluster?]; Azis 2016[?]; Binnekade 2009[L/cluster?]; Curley 2015[L/cluster?]; De Wit 2008[?/cluster?]; Girard 2008[L/cluster?]; Guo 2012[F/cluster?]; Gupta 2012[F/cluster?]; Huang 2017[F/cluster?]; Kress 2000[L/cluster?]; Mehta 2008[F]; Mehta 2012[?]; Nassar 2014[L]; Verlaat 2014[F]; Vet 2016[?]; Weisbrodt 2011[F]; Xu 2016[?]; Yilmaz 2010[F]
- F2 Figure #. Forest plot of the main comparison for the outcome of mortal … DESFECHO: of mortality DSI No DSI Risk Ratio Risk Ratio Risk of Bias | ['Risk Ratio'] | n=13 livres=2
-     Anifantaki 2009[?/cluster?]; Bassuoni 2012[L/cluster?]; De Wit 2008[?/cluster?]; Guo 2012[F/cluster?]; Gupta 2012[F/cluster?]; Huang 2017[F/cluster?]; Mehta 2008[F]; Mehta 2012[?]; Nassar 2014[L]; Tanios 2019[F]; Verlaat 2014[F]; Weisbrodt 2011[F]; Yilmaz 2010[F]
- F3 Figure #. Forest plot of the main comparison for the outcome of ICU le … DESFECHO: of ICU length of stay DSI No DSI Mean Difference Mean Difference Risk of Bias St | ['Mean Difference'] | n=18 livres=6
-     Anifantaki 2009[?/cluster?]; Binnekade 2009[L/cluster?]; Curley 2015[L/cluster?]; De Wit 2008[?/cluster?]; Girard 2008[L/cluster?]; Guo 2012[F/cluster?]; Gupta 2012[F/cluster?]; Huang 2017[F/cluster?]; Kress 2000[L/cluster?]; Mehta 2008[F]; Mehta 2012[?]; Nassar 2014[L]; Olsen 2020[L]; Tanios 2019[F]; Verlaat 2014[F]; Vet 2016[?]; Weisbrodt 2011[F]; Yilmaz 2010[F]
