@@ -226,7 +226,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A219 | 41085194 | 10.1002/14651858.cd006404.pub5 | hybrid | Artesunate plus pyronaridine for treating uncomplicated Plasmodium falciparum malaria | segue |
 | A220 | 40260835 | 10.1002/14651858.cd015192.pub2 | green | Prevention of infection in aortic or aortoiliac peripheral arterial reconstruction | excluído (E5): não gratuito no editor |
 | A221 | 40484404 | 10.1002/14651858.cd013057.pub3 | bronze | Aural toilet (ear cleaning) for chronic suppurative otitis media | segue |
-| A222 | 40139265 | 10.1002/14651858.cd014691.pub2 | bronze | Non-pharmacological and non-surgical treatments for low back pain in adults: an overview of Cochrane | segue |
+| A222 | 40139265 | 10.1002/14651858.cd014691.pub2 | bronze | Non-pharmacological and non-surgical treatments for low back pain in adults: an overview of Cochrane | excluído: tipo (overview de revisões; correção manual D-054, o filtro de título não tinha o termo) |
 | A223 | 40747779 | 10.1002/14651858.cd012500.pub2 | bronze | Organised trauma systems and designated trauma centres for improving outcomes in injured patients | segue |
 | A224 | 40008607 | 10.1002/14651858.cd013429.pub2 | green | Balloon dilatation of the Eustachian tube for obstructive Eustachian tube dysfunction in adults | excluído (E5): não gratuito no editor |
 | A225 | 41700565 | 10.1002/14651858.cd016332 | green | Respiratory support during endotracheal intubation to improve intubation success in neonates | excluído: protocolo |
@@ -283,7 +283,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A276 | 40832852 | 10.1002/14651858.cd016064 | green | Interventions for preventing falls in older people in care facilities | excluído (E5): não gratuito no editor |
 | A277 | 39868569 | 10.1002/14651858.cd015120.pub2 | green | Differences in the effectiveness of individual-level smoking cessation interventions by socioeconomi | excluído (E5): não gratuito no editor |
 | A278 | 41416518 | 10.1002/14651858.cd015458 | green | State-Trait Anxiety Inventory (STAI) for detecting anxiety disorders in adults | excluído (E5): não gratuito no editor |
-| A279 | 40539472 | 10.1002/14651858.cd015794.pub2 | bronze | Community views on mass drug administration for soil-transmitted helminths: a qualitative evidence s | segue |
+| A279 | 40539472 | 10.1002/14651858.cd015794.pub2 | bronze | Community views on mass drug administration for soil-transmitted helminths: a qualitative evidence s | excluído: tipo (síntese de evidência qualitativa, não é revisão de intervenção; correção manual D-054) |
 | A280 | 41070722 | 10.1002/14651858.cd013848.pub2 | green | Prognostic factors predicting an unprovoked seizure recurrence in children and adults following a fi | excluído (E5): não gratuito no editor |
 | A281 | 40832903 | 10.1002/14651858.cd016224 | green | Monoclonal antibodies for preventing respiratory syncytial virus infection in children: a network me | excluído: protocolo |
 | A282 | 40470624 | 10.1002/14651858.cd014713.pub2 | green | Community care navigation intervention for people who are at risk of unplanned hospital presentation | excluído (E5): não gratuito no editor |
@@ -477,7 +477,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A470 | 40590276 | 10.1002/14651858.cd014895.pub2 | green | Non-invasive respiratory support in preterm infants as primary mode: a network meta-analysis | excluído (E5): não gratuito no editor |
 | A471 | 41670013 | 10.1002/14651858.cd016326 | green | Treatment for primary avascular necrosis of the lower limb in childhood | excluído: protocolo |
 | A472 | 40470636 | 10.1002/14651858.cd002243.pub5 | green | Corticosteroids for treating sepsis | excluído (E5): não gratuito no editor |
-| A473 | 40642842 | 10.1002/14651858.ed000174 | hybrid | Virtual reality for stroke rehabilitation: time to rethink? Lessons from a Cochrane review | segue |
+| A473 | 40642842 | 10.1002/14651858.ed000174 | hybrid | Virtual reality for stroke rehabilitation: time to rethink? Lessons from a Cochrane review | excluído: tipo (editorial, prefixo ".ed" do DOI; correção manual D-054) |
 | A474 | 40035328 | 10.1002/14651858.cd016020 | green | Epley maneuver, performed by family doctors or emergency physicians, for benign paroxysmal positiona | excluído: protocolo |
 | A475 | 40342030 | 10.1002/14651858.cd016172 | hybrid | Short versus long drug regimens for Chagas disease | excluído: protocolo |
 | A476 | 39873294 | 10.1002/14651858.cd013816.pub2 | green | Interrupted versus uninterrupted anticoagulation for cardiac rhythm management device insertion | excluído (E5): não gratuito no editor |

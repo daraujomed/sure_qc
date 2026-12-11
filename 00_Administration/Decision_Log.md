@@ -733,3 +733,33 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   2. **E4:** o texto gratuito precisa conter o dado do desfecho-alvo usado em R. O assistente confere isso ao montar R, sem exibir números. Ensaios cujo dado veio de fonte indisponível saem da meta-análise-alvo, e o E4 é recontado.
   - As duas regras valem também para as revisões já selecionadas, antes de qualquer extração.
 - **PDFs:** o pesquisador já baixou os 80 PDFs. O envio será pelo repositório (D-051). Nenhum PDF novo será examinado antes da aprovação da v1.2.
+
+### D-054 — 2026-12-11 — Recebimento dos 80 PDFs e correção da etapa 1 da ampliação
+- **Status:** ✅ registro de execução (12:50, horário de Brasília). A v1.2 continua aguardando aprovação; nenhum PDF novo foi examinado.
+- **Recebimento:**
+  - O pesquisador enviou os 80 PDFs pelo repositório em 4 commits, das 12:40 às 12:44: `19676be`, `c736c82`, `8e5e277` e `6bb293c`.
+  - O envio pela interface web os colocou na raiz do repositório. O assistente os moveu com `git mv`, preservando o histórico, para `03_Evaluation_Extraction/Referencia_PRIVADO/fontes_revisoes/`.
+  - Os arquivos ficaram somente leitura. Foram acrescentadas 80 linhas ao `SHA256SUMS.txt`, que passou a ter 96 linhas; a conferência das 96 deu OK.
+- **Conferência de identidade, sem exame de conteúdo:**
+  - Os 80 arquivos são PDF válidos (cabeçalho `%PDF-`).
+  - O texto das duas primeiras páginas foi lido por programa, procurando **só** o DOI. Nos 80 arquivos, o DOI coincide com o código e a versão do link pedido.
+  - Não há arquivo faltante, duplicado ou trocado. Nenhum número foi exibido.
+- **Erro do assistente na etapa 1 da ampliação (D-036):**
+  - O filtro de tipo usava só termos do título (`diagnos|accuracy|prognostic|tests? for|electroencephalograph|call to action|network meta`). Por isso, três registros que não são revisões de intervenção passaram como "segue" e entraram na lista de 80 PDFs:
+    - **A222, CD014691.pub2:** *overview* de revisões Cochrane (dor lombar). A v1.1 exclui *overviews* expressamente.
+    - **A279, CD015794.pub2:** síntese de evidência qualitativa (opiniões da comunidade sobre administração em massa de medicamentos). Não é revisão de intervenção, conforme a definição "Revisão" da v1.1.
+    - **A473, ED000174:** editorial ("Virtual reality for stroke rehabilitation: time to rethink?…"; prefixo `.ed` do DOI). Não é revisão.
+  - **Tratamento:** correção manual da etapa 1 pelas regras vigentes, a partir dos metadados (título e DOI), sem abrir os PDFs. Os três foram anotados como "excluído: tipo" no registro, cujo novo SHA-256 é `78e1730a5225478346b0e7491408a567042bba113f82e7d60790a049b35753e7`.
+  - Os PDFs desses três ficam guardados, mas não são candidatos. Restam **77 PDFs** a examinar, na ordem sorteada, depois da aprovação da v1.2.
+  - O pesquisador baixou exatamente o que foi pedido. O erro foi da lista, não do download.
+- **Conferência manual das exclusões por tipo da etapa 1** (pendência do D-036):
+  - O filtro excluiu 15 registros. Um deles, a A39, já tinha sido revertido no D-036.
+  - Os outros 14 foram conferidos agora pelo título completo, e todos são de tipos excluídos: 4 de acurácia diagnóstica, 3 prognósticos, 6 de rede (1 deles com dados individuais) e 1 editorial.
+  - Nenhuma exclusão indevida.
+  - Também foram procurados termos de tipo nos títulos dos 94 registros com "segue": os únicos casos encontrados foram os três acima.
+  - A conferência definitiva do tipo continua no exame de cada revisão, pelo E1.
+- **Reprodutibilidade:** o código da etapa 1 não tinha sido salvo no repositório. Ele foi recuperado literalmente do registro da sessão e salvo com seus dados de entrada:
+  - código: `Referencia_PRIVADO/scripts/etapa1_ampliacao_D036.py`, SHA-256 `04a8df819da528af8c6a3cff4a04ec94abdec3b3ff3a5223083e719521f50f5a`;
+  - instantâneo do OpenAlex usado como entrada: `Selecao_PRIVADO/08b_openalex_instantaneo_2026-12-11.json`, SHA-256 `fd42dc66cfbb3d6da2f5d7a83bc00ed5a24168f0a10d4a2d7b87774430c4d848`.
+  - Reexecutado, o código reproduz exatamente o registro original (SHA-256 `c4ea0b2a5103497b…`, D-036).
+- **Não muda critérios:** a v1.1 já exclui esses tipos. Mudou só a execução: a etapa 1 de futuras ampliações também usa o prefixo do DOI e os termos *overview* e *qualitative*, e cada exclusão por tipo é conferida à mão (D-042).
