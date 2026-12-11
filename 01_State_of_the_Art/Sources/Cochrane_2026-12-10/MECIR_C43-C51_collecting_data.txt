@@ -1,0 +1,194 @@
+Fonte: https://www.cochrane.org (página collecting-data-included-studies-c43-c51.html)
+Acessado em: 2026-12-10 (BRT) pelo assistente de IA. Cópia textual para auditoria; não redistribuir.
+
+ 
+
+ Collecting data from included studies (C43-C51) | Cochrane 
+
+ Skip to main content
+
+ Our use of cookies 
+ We use necessary cookies to make our site work. We'd also like to set optional analytics cookies to help us improve it. We won't set optional cookies unless you enable them. Using this tool will set a cookie on your device to remember your preferences. You can always change your cookie preferences at any time by clicking on the 'Cookies settings' link in the footer of every page. For more detailed information about the cookies we use, see our Cookies page . 
+
+ Necessary cookies 
+ Necessary cookies enable core functionality such as security, network management, and accessibility. You may disable these by changing your browser settings, but this may affect how the website functions. 
+
+ Analytics 
+ We'd like to set cookies so we can analyse our website usage with Matomo , to help us to improve our website and content. The data is anonymised and not shared with any third party. For more information see our Cookies page . 
+
+ Accept all 
+ Configure 
+ Accept selected 
+
+ English Español فارسی Français Русский Hrvatski Deutsch Bahasa Malaysia ไทย 繁體中文 简体中文 Polski 
+
+ More languages 
+
+ Fewer languages 
+
+ About Cochrane translations 
+
+ Log in Cochrane Library 
+
+ Search form 
+
+ Search 
+
+ About us 
+
+ Our evidence 
+
+ Get involved 
+
+ Learn 
+
+ Products and services 
+
+ For authors 
+
+ Publish with us 
+
+ Handbooks and manuals 
+
+ Editorial policies 
+
+ Author support 
+
+ Methods in Cochrane 
+
+ Toggle navigation 
+ Toggle search 
+
+ Filters 
+ Close search ✖ 
+
+ Filters 
+ Evidence 
+ Our evidence 
+ Exclude our evidence 
+ Handbooks/Manuals 
+ Cochrane Handbook for Systematic Reviews of Interventions 
+ Methodological Expectations of Cochrane Intervention Reviews (MECIR) 
+ Cochrane Style Manual 
+ News 
+ News 
+ Exclude news 
+
+ Breadcrumb 
+
+ Home 
+
+ For authors 
+
+ Handbooks and manuals 
+
+ Methodological Quality Standards Manual (MECIR) 
+
+ Standards for the CONDUCT of new Cochrane Intervention Reviews (C1-C75) 
+
+ Performing the review (C24-C75) 
+
+ Collecting data from included studies (C43-C51) 
+
+ MECIR Manual
+
+       Key points and introduction
+
+            Development and consultation
+
+            Implementation of the Standards
+
+            Acknowledgements
+
+            Versions and changes to MECIR
+
+            How to cite the MECIR Standards
+
+       Standards for the CONDUCT of new Cochrane Intervention Reviews (C1-C75)
+
+            Key points and introduction
+
+            Developing the protocol of the review (C1-C23)
+
+                 Setting the research question to inform the scope of the review (C1-C4)
+
+                 Setting eligibility criteria for including studies in the review (C5-C13)
+
+                 Selecting outcomes to be addressed for studies included in the review (C14-C18)
+
+                 Planning the review methods at protocol stage (C19-C23)
+
+            Performing the review (C24-C75)
+
+                 Searching for studies (C24-C38)
+
+                 Selecting studies to include in the review (C39-C42)
+
+                 Collecting data from included studies (C43-C51)
+
+                 Assessing risk of bias in included studies (C52-C60)
+
+                 Synthesizing the results of included studies (C61-C73)
+
+                 Assessing the quality of evidence and summarizing the findings (C74-C75)
+
+                 Reference
+
+            Citation
+
+       Standards for planning and conduct of UPDATES of Cochrane Intervention Reviews (U1-U11)
+
+            Key points and introduction
+
+            Deciding on and performing an update (U1-U11)
+
+                 Conduct standards specific to updates (U6-U11)
+
+                 Planning the update (U1-U5)
+
+            Citation
+
+       Translations of the MECIR Standards
+
+            Key points and introduction
+
+            Japanese translation
+
+            Russian translation
+
+            Spanish translation
+
+ Table of contents 
+ Collecting data from included studies 
+
+ Collecting data from included studies Cochrane Interactive Learning (CIL): module 4 - selecting studies and collecting data   Standard Rationale and elaboration Resources C43 Using data collection forms Mandatory     Use a data collection form which has been piloted. Review authors often have different backgrounds and level of systematic review experience. Using a data collection form ensures some consistency in the process of data extraction, and is necessary for comparing data extracted in duplicate. The completed data collection forms should be available to the CRG on request. Piloting the form within the review team is highly desirable. At a minimum, the data collection form (or a very close variant of it) must have been assessed for usability.  See Handbook   Section 5.4.1   C44 Describing studies Mandatory     Collect characteristics of the included studies in sufficient detail to populate a table of ‘Characteristics of included studies’.  Basic characteristics of each study will need to be presented as part of the review, including details of participants, interventions and comparators, outcomes and study design. See Handbook   Section 5.3.1 C45 Extracting study characteristics in duplicate Highly desirable     Use (at least) two people working independently to extract study characteristics from reports of each study, and define in advance the process for resolving disagreements. Duplicating the data extraction process reduces both the risk of making mistakes and the possibility that data selection is influenced by a single person’s biases. Dual data extraction may be less important for study characteristics than it is for outcome data, so it is not a mandatory standard for the former. See Handbook   Section 5.5.2 C46 Extracting outcome data in duplicate Mandatory     Use (at least) two people working independently to extract outcome data from reports of each study, and define in advance the process for resolving disagreements. Duplicating the data extraction process reduces both the risk of making mistakes and the possibility that data selection is influenced by a single person’s biases. Dual data extraction is particularly important for outcome data, which feed directly into syntheses of the evidence, and hence to the conclusions of the review. See Handbook   Section 5.5.2 C47 Making maximal use of data Mandatory     Collect and utilize the most detailed numerical data that might facilitate similar analyses of included studies. Where 2×2 tables or means and standard deviations are not available, this might include effect estimates (e.g. odds ratios, regression coefficients), confidence intervals, test statistics (e.g. t, F, Z, Chi 2 ) or P values, or even data for individual participants. Data entry into RevMan is easiest when 2×2 tables are reported for dichotomous outcomes, and when means and standard deviations are presented for continuous outcomes. Sometimes these statistics are not reported but some manipulations of the reported data can be performed to obtain them. For instance, 2×2 tables can often be derived from sample sizes and percentages, while standard deviations can often be computed using confidence intervals or P values. Furthermore, the inverse-variance data entry format can be used even if the detailed data required for dichotomous or continuous data are not available, for instance if only odds ratios and their confidence intervals are presented. The RevMan calculator facilitates many of these manipulations.   See Handbook  Section 5.3.6 Cochrane Training resources: dichotomous outcomes and continuous outcomes C48 Examining errata Mandatory*     Examine any relevant retraction statements and errata for information. Some studies may have been found to be fraudulent or articles about them may have been retracted since publication for other reasons. Errata can reveal important limitations, or even fatal flaws, in included studies. All of these may lead to the potential exclusion of a study from a review or meta-analysis. Care should be taken to ensure that this information is retrieved in all database searches by downloading the appropriate fields, together with the citation data.   See Handbook   Section 4.4.5 C49 Obtaining unpublished data Highly desirable     Seek key unpublished information that is missing from reports of included studies.  Contacting study authors to obtain or confirm data makes the review more complete, potentially enhances precision and reduces the impact of reporting biases.  Missing information includes details to inform ‘risk of bias’ assessments, details of interventions and outcomes, and study results (including breakdowns of results by important subgroups). See Handbook   Section 5.2.3 C50 Choosing interventions in multi-arm studies Mandatory     If a study is included with more than two intervention arms, include in the review only the interventions that meet the eligibility criteria.    There is no point including irrelevant interventions in the review. Authors, however, should make it clear in the ‘Table of characteristics of included studies’ that these interventions were present in the study. See Handbook  Section 5.3.6 Cochrane Training resource: non-standard data and study design C51 Checking accuracy of numeric data in the review Mandatory     Compare magnitude and direction of effects reported by studies with how they are presented in the review, taking account of legitimate differences. This is a reasonably straightforward way for authors to check a number of potential problems, including typographical errors in studies’ reports, accuracy of data collection and manipulation, and data entry into RevMan.  For example, the direction of a standardized mean difference may accidentally be wrong in the review. A basic check is to ensure the same qualitative findings (e.g. direction of effect and statistical significance) between the data as presented in the review and the data as available from the original study. Results in forest plots should agree with data in the original report (point estimate and confidence interval) if the same effect measure and statistical model is used. See Handbook   Section 5.3.6 
+
+ Trusted evidence. 
+ Informed decisions. 
+ Better health.
+
+ 11-13 Cavendish Square 
+ London 
+ W1G 0AN 
+ United Kingdom
+
+ Contact us 
+ News 
+ Press office 
+ About us 
+ Jobs 
+ Cochrane Library 
+
+ The Cochrane Collaboration is a charity (no. 1045921) and a company limited by guarantee (no. 03044323) registered in England & Wales. VAT registration number GB 718 2127 49. 
+
+ Copyright © 2026 The Cochrane Collaboration 
+
+ Website Terms & Conditions | Disclaimer | Privacy | Cookie policy | Cookie settings 
+
+ false 
+ 2025-08-05 
+ manual 
+ mecir 
+
+ -->
+

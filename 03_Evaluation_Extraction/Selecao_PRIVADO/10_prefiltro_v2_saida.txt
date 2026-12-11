@@ -1,0 +1,85 @@
+A61 PMC11840916 | k_incluídos_resumo=9 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A77 PMC12624836 | k_incluídos_resumo=10 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A82 PMC12838767 | k_incluídos_resumo=9 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A83 PMC12481667 | k_incluídos_resumo=14 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A85 PMC11975188 | k_incluídos_resumo=15 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A90 PMC11998640 | k_incluídos_resumo=6 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A96 PMC12146030 | k_incluídos_resumo=6 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A106 PMC12542328 | k_incluídos_resumo=6 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A116 PMC12272818 | k_incluídos_resumo=8 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A129 PMC12930505 | k_incluídos_resumo=26 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A144 PMC12070676 | k_incluídos_resumo=8 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A147 PMC13122760 | k_incluídos_resumo=11 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A153 PMC11883854 | k_incluídos_resumo=10 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A158 PMC12070677 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A160 PMC11890917 | k_incluídos_resumo=26 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A164 PMC12809873 | k_incluídos_resumo=11 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A180 PMC11812092 | k_incluídos_resumo=267 | XML aberto | kmax_SoF=0 | estudos citados=0 | gratuitos=0 (indeterminados=0) | sinal_suplementar=0 | veredito=PEDIR-PDF
+A184 PMC12203645 | k_incluídos_resumo=134 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A188 PMC12458984 | k_incluídos_resumo=36 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A189 PMC12076539 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A193 PMC11977047 | k_incluídos_resumo=7 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A195 PMC12548017 | k_incluídos_resumo=46 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A199 PMC11884930 | k_incluídos_resumo=22 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A205 PMC12368950 | k_incluídos_resumo=3 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A218 PMC11987584 | k_incluídos_resumo=8 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A219 PMC12519939 | k_incluídos_resumo=7 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A221 PMC12145948 | k_incluídos_resumo=3 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A222 PMC11945228 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A223 PMC12315082 | k_incluídos_resumo=? | XML aberto | kmax_SoF=0 | estudos citados=4 | gratuitos=1 (indeterminados=0) | sinal_suplementar=0 | veredito=EXCLUI-E4
+A236 PMC11770845 | k_incluídos_resumo=53 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A238 PMC11895424 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A244 PMC12146031 | k_incluídos_resumo=6 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A247 PMC12153038 | k_incluídos_resumo=9 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A252 PMC12954835 | k_incluídos_resumo=4 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A255 PMC12349902 | k_incluídos_resumo=18 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A262 PMC12150366 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A266 PMC11800329 | k_incluídos_resumo=26 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A271 PMC12063202 | k_incluídos_resumo=22 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A273 PMC13097254 | k_incluídos_resumo=21 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A275 PMC11726619 | k_incluídos_resumo=20 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A279 PMC12180123 | k_incluídos_resumo=17 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A283 PMC12060654 | k_incluídos_resumo=29 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A284 PMC11808833 | k_incluídos_resumo=20 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A288 PMC12288114 | k_incluídos_resumo=4 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A291 PMC12358209 | k_incluídos_resumo=28 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A296 PMC12784449 | k_incluídos_resumo=35 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A298 PMC12445409 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A302 PMC12416132 | k_incluídos_resumo=18 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A305 PMC11895426 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A307 PMC12151630 | k_incluídos_resumo=67 | XML aberto | kmax_SoF=15 | estudos citados=191 | gratuitos=132 (indeterminados=4) | sinal_suplementar=0 | veredito=PEDIR-PDF
+A309 PMC13108391 | k_incluídos_resumo=41 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A313 PMC12509269 | k_incluídos_resumo=33 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A325 PMC12690627 | k_incluídos_resumo=2 | XML indisponível (HTTP 500) | veredito=EXCLUI-E2
+A330 PMC12871467 | k_incluídos_resumo=5 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A332 PMC12344772 | k_incluídos_resumo=1 | XML indisponível (HTTP 500) | veredito=EXCLUI-E2
+A339 PMC12107686 | k_incluídos_resumo=9 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A341 PMC12774431 | k_incluídos_resumo=7 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A358 PMC12247456 | k_incluídos_resumo=15 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A366 PMC12269363 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A368 PMC12509793 | k_incluídos_resumo=1 | XML indisponível (HTTP 500) | veredito=EXCLUI-E2
+A369 PMC11998976 | k_incluídos_resumo=206 | XML aberto | kmax_SoF=0 | estudos citados=0 | gratuitos=0 (indeterminados=0) | sinal_suplementar=0 | veredito=PEDIR-PDF
+A374 PMC12548016 | k_incluídos_resumo=? | XML aberto | kmax_SoF=0 | estudos citados=22 | gratuitos=16 (indeterminados=1) | sinal_suplementar=0 | veredito=PEDIR-PDF
+A375 PMC11969932 | k_incluídos_resumo=41 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A376 PMC12642827 | k_incluídos_resumo=11 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A385 PMC12269361 | k_incluídos_resumo=24 | XML aberto | kmax_SoF=22 | estudos citados=37 | gratuitos=0 (indeterminados=0) | sinal_suplementar=17 | veredito=EXCLUI-E5
+A420 PMC11744767 | k_incluídos_resumo=45 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A425 PMC13104589 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A442 PMC12604084 | k_incluídos_resumo=2 | XML indisponível (HTTP 500) | veredito=EXCLUI-E2
+A449 PMC12506968 | k_incluídos_resumo=6 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A450 PMC12145956 | k_incluídos_resumo=21 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A455 PMC12895530 | k_incluídos_resumo=17 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A456 PMC12305759 | k_incluídos_resumo=? | XML aberto | kmax_SoF=0 | estudos citados=37 | gratuitos=27 (indeterminados=0) | sinal_suplementar=0 | veredito=PEDIR-PDF
+A460 PMC11729901 | k_incluídos_resumo=? | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A469 PMC12455694 | k_incluídos_resumo=18 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A473 PMC12247029 | k_incluídos_resumo=? | XML aberto | kmax_SoF=0 | estudos citados=0 | gratuitos=0 (indeterminados=0) | sinal_suplementar=0 | veredito=PEDIR-PDF
+A479 PMC12640735 | k_incluídos_resumo=225 | XML aberto | kmax_SoF=0 | estudos citados=0 | gratuitos=0 (indeterminados=0) | sinal_suplementar=0 | veredito=PEDIR-PDF
+A481 PMC13097252 | k_incluídos_resumo=2 | XML indisponível (HTTP 500) | veredito=EXCLUI-E2
+A485 PMC12540017 | k_incluídos_resumo=46 | XML aberto | kmax_SoF=12 | estudos citados=70 | gratuitos=18 (indeterminados=1) | sinal_suplementar=2 | veredito=EXCLUI-E5
+A489 PMC11934851 | k_incluídos_resumo=9 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A492 PMC11866470 | k_incluídos_resumo=10 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A494 PMC12672055 | k_incluídos_resumo=14 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A497 PMC12821585 | k_incluídos_resumo=18 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A518 PMC12131296 | k_incluídos_resumo=18 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A536 PMC12784450 | k_incluídos_resumo=15 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A539 PMC12676995 | k_incluídos_resumo=38 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF

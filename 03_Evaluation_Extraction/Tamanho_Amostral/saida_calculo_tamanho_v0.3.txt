@@ -1,0 +1,5 @@
+Pares necessários (sem agrupamento) por menor melhora relevante R e erro em H0 (p0)
+R (redução relativa)   p0=0,15   p0=0,25   p0=0,35
+  20%                     463       228       148
+  33%                     231       121        80
+  50%                     136        73        49

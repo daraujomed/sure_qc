@@ -1,0 +1,6 @@
+n sem agrupamento (v0.1, cenário central) = 64; m observado = 4.5
+CCI    m=4,5: DE   n_ajustado
+0.00        1.000   64
+0.05        1.175   76
+0.10        1.350   87
+0.20        1.700   109

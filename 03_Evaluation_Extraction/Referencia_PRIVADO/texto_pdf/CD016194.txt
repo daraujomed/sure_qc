@@ -1,0 +1,1843 @@
+                  Cochrane
+                  Library
+                  Cochrane Database of Systematic Reviews
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on
+patient outcomes (Review)
+
+Otieno JA, Were LM, Lutje V, Scandrett K, Takwoingi Y, Ochodo EA
+
+
+
+
+Otieno JA, Were LMalesi, Lutje V, Scandrett K, Takwoingi Y, Ochodo EA.
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes.
+Cochrane Database of Systematic Reviews 2025, Issue 12. Art. No.: CD016194.
+DOI: 10.1002/14651858.CD016194.
+
+
+
+
+www.cochranelibrary.com
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on
+behalf of The Cochrane Collaboration.
+              Cochrane                       Trusted evidence.
+                                             Informed decisions.
+              Library                        Better health.                                                                                                   Cochrane Database of Systematic Reviews
+
+
+                                                                                  TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................      1
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................                      2
+SUMMARY OF FINDINGS..............................................................................................................................................................................                  4
+BACKGROUND..............................................................................................................................................................................................           6
+OBJECTIVES..................................................................................................................................................................................................       7
+METHODS.....................................................................................................................................................................................................       7
+RESULTS........................................................................................................................................................................................................   10
+   Figure 1..................................................................................................................................................................................................     11
+   Figure 2..................................................................................................................................................................................................     14
+   Figure 3..................................................................................................................................................................................................     15
+   Figure 4..................................................................................................................................................................................................     15
+   Figure 5..................................................................................................................................................................................................     16
+   Figure 6..................................................................................................................................................................................................     16
+   Figure 7..................................................................................................................................................................................................     16
+DISCUSSION..................................................................................................................................................................................................      17
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................                   18
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................                      18
+ADDITIONAL INFORMATION.........................................................................................................................................................................                   19
+REFERENCES................................................................................................................................................................................................        21
+ADDITIONAL TABLES....................................................................................................................................................................................             24
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                                                                                     i
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+[Intervention Review]
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on
+patient outcomes
+
+Jenifer A Otieno1a, Lisa Malesi Were1, Vittoria Lutje2, Katie Scandrett3, Yemisi Takwoingi3, Eleanor A Ochodo1,4
+
+1Evidence for Health Research Unit, Centre for Global Health Research - Kenya Medical Research Institute, Kisumu, Kenya. 2Department
+of Clinical Sciences, Liverpool School of Tropical Medicine, Liverpool, UK. 3Department of Applied Health Sciences, University of
+Birmingham, Birmingham, UK. 4Centre for Evidence-based Health Care, Division of Epidemiology and Biostatistics, Faculty of Medicine
+and Health Sciences, Stellenbosch University, Cape Town, South Africa
+
+aORCID iD: https://orcid.org/0000-0001-9521-624X
+
+
+Contact: Jenifer A Otieno, jenipherakoth15@gmail.com.
+
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New, published in Issue 12, 2025.
+
+Citation: Otieno JA, Were LMalesi, Lutje V, Scandrett K, Takwoingi Y, Ochodo EA. Impact of rapid nucleic acid amplification
+tests for tuberculosis on patient outcomes. Cochrane Database of Systematic Reviews 2025, Issue 12. Art. No.: CD016194. DOI:
+10.1002/14651858.CD016194.
+
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The
+Cochrane Collaboration. This is an open access article under the terms of the Creative Commons Attribution-Non-Commercial Licence
+, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for
+commercial purposes.
+
+
+
+
+                                                                 ABSTRACT
+
+Rationale
+The World Health Organization (WHO) recommends rapid nucleic acid amplification tests (NAATs), such as Xpert MTB/RIF Ultra, as the initial
+diagnostic test for tuberculosis (TB). However, the effect of these tests on key health outcomes is not well-established.
+
+Objectives
+To assess the effects of three classes of rapid NAATs—low-complexity automated (LC-aNAATs), low-complexity manual (LC-mNAATs) and
+moderate-complexity automated (MC-aNAATs)—compared with smear microscopy or bacterial culture on patient outcomes in people
+investigated for TB, irrespective of age or disease severity. Our secondary objective was to assess the effects of the three classes of rapid
+NAATs in vulnerable populations such as children and people living with HIV, to inform health equity considerations.
+
+Search methods
+We searched Cochrane CENTRAL, MEDLINE, Embase, five other electronic bibliographic databases, and two trial registries, from 1900 up
+to 21 January 2025. We also checked reference lists of included articles and relevant systematic reviews to identify additional studies. We
+contacted manufacturers, researchers, and experts working on new diagnostic tests for TB through a WHO public call for data, which lasted
+from 30 November 2023 to 15 February 2024.
+
+Eligibility criteria
+We included randomised controlled trials (RCTs) that involved children and adults of any age who were suspected to have TB (i.e.
+'presumptive TB'). We included both individually randomised and cluster-randomised designs. In terms of the intervention, we considered
+"design-locked, marketed test technologies" (i.e. testing technologies with designs that have been finalised and are currently being sold
+or promoted in the healthcare market) by class and tests provided by the WHO: LC-aNAATs (e.g. Xpert MTB/RIF Ultra, Truenat MTB Plus,
+Truenat MTB-RIF Dx); LC-mNAATs (e.g. TB-LAMP); and MC-aNAATs (e.g. FluoroType XDR-TB). We restricted comparative strategies to smear
+microscopy and bacterial culture methods. We excluded studies on standard Xpert MTB/RIF, which has been superseded by the Xpert MTB/
+RIF Ultra test.
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  1
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+          Cochrane            Trusted evidence.
+                              Informed decisions.
+          Library             Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+Outcomes
+Our critical outcomes were all-cause mortality from the time of the first diagnostic test to the end of the trial follow-up, and cure rates
+among people with bacteriologically-confirmed TB at the beginning of treatment and who completed treatment with no evidence of failure.
+Our important outcomes were the proportion of participants lost to follow-up, time to TB diagnosis, and time to treatment initiation.
+
+Risk of bias
+Two review authors independently assessed the risk of bias for all reported outcomes in the included studies using the revised Cochrane
+risk of bias tool (RoB 2). Disagreements were resolved through discussion or by consulting a senior review author as needed.
+
+Synthesis methods
+We could not combine the results statistically because the included studies measured, defined, or reported outcomes differently. As a
+result, we presented the findings from each study in tables, forest plots, and using narrative descriptions. We used GRADE to assess the
+certainty of evidence for each outcome using GRADEpro GDT software.
+
+Included studies
+Of the 2231 records identified by our search, we included two trials (reported in three articles) in the review. The trials compared an
+LC-aNAAT (Xpert MTB/RIF Ultra) with smear microscopy and involved 11,228 adults aged 18 years and above. One was an individually
+randomised trial and one was cluster-randomised. Both trials were conducted in Africa (one in South Africa and the other in Uganda). One
+trial assessed all-cause mortality at six and 18 months, loss-to-follow-up, and the time taken to diagnose TB, while the other assessed the
+time taken to initiate treatment.
+
+Synthesis of results
+Whether Xpert MTB/RIF Ultra or smear microscopy was used to detect TB made little to no difference to all-cause mortality at six months
+(risk ratio 0.79, 95% CI 0.61 to 1.01; 1 RCT, 8116 participants; high-certainty evidence) and 18 months (adjusted rate ratio 0.77, 95%
+confidence interval (CI) 0.46 to 1.29; 1 RCT, 8413 participants; high-certainty evidence).
+
+Neither study assessed how the test used affects the likelihood of curing TB.
+
+One trial (XPEL-TB 2021) reported a slightly higher risk of loss to follow-up with Xpert MTB/RIF Ultra (13.6%) than with smear microscopy
+(10.1%), with a risk ratio of 1.35 (95% CI 1.20 to 1.51; 1 RCT, 9563 participants; high-certainty evidence).
+
+A testing strategy that includes Xpert MTB/RIF Ultra probably results in a reduction in time to diagnosis (adjusted geometric mean ratio
+0.49, 95% CI 0.39 to 0.62; 1 RCT, 10,644 participants; moderate-certainty evidence), and a similar reduction in time to treatment (adjusted
+geometric mean ratio 0.35, 95% CI 0.21 to 0.58; 1 RCT, 10,644 participants; hazard ratio 3.00, 95% CI 1.18 to 7.60; 1 RCT, 584 participants;
+moderate-certainty evidence).
+
+The evidence in this review is limited by sparse data, a lack of some key outcomes (specifically, cure), the use of varied effect measures, and
+the exclusion of paediatric populations. While we graded the evidence as moderate certainty for time to diagnosis and treatment initiation,
+serious concerns about the risk of bias and the narrow scope restrict the applicability and generalisability of the evidence to other NAATs
+and patient outcomes.
+
+Authors' conclusions
+Based on limited evidence from two trials that compared Xpert MTB/RIF Ultra to smear microscopy, the use of Xpert MTB/RIF Ultra to test
+for TB makes little to no difference to all-cause mortality at six and 18 months. Xpert MTB/RIF Ultra probably decreases the time taken to
+diagnose TB and time to treatment initiation. The use of Xpert MTB/RIF Ultra increases the risk of loss to follow-up compared with smear
+microscopy. There were no data on the effects of Xpert MTB/RIF Ultra compared with smear microscopy or culture on tuberculosis cure
+rates.
+
+Funding
+This Cochrane review was funded by the World Health Organization (WHO).
+
+Registration
+The protocol is available via the Open Science Framework registry at https://osf.io/puax2.
+
+PLAIN LANGUAGE SUMMARY
+
+Do rapid genetic tests (molecular tests) for tuberculosis improve health outcomes compared to tests traditionally used to detect
+TB (microscopy and culture)?
+
+Key messages
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  2
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+• Xpert MTB/RIF Ultra is a rapid test that probably reduces the time taken to diagnose tuberculosis (TB) and the time from diagnosis to
+  starting treatment.
+• Using Xpert MTB/RIF Ultra does not reduce deaths from any cause occurring within 18 months.
+• The studies in this review did not measure whether rapid tests improve recovery from TB (cure).
+
+What is tuberculosis?
+
+Tuberculosis (TB) is a serious bacterial infection that primarily affects the lungs. TB causes symptoms such as cough, fever, and weight
+loss. It can also spread to other parts of the body. Children, especially under-fives, are more vulnerable and may develop mild to severe
+forms of the disease. TB affects many people each year, and is largely curable, though there is a risk of death if standard treatments do not
+work. Drug-resistant TB is a type of TB that is harder to treat because it does not respond to common medicines.
+
+Why are rapid tests being used?
+
+Traditional diagnostic methods for TB, such as smear microscopy and culture, use the examination of samples under a microscope (an
+optical instrument that uses a lens to magnify the bacteria) or grow bacteria in a laboratory. A newer type of test known as a molecular
+test (or 'nucleic acid amplification test') magnifies genetic material in a sample of bodily fluid (e.g. phelgm (saliva)) many times to detect
+if TB bacteria are present. Some of the molecular tests, such as Xpert MTB/RIF Ultra, can also detect resistance to rifampicin, which is a
+widely used TB medicine. The molecular tests have been proposed to detect TB more quickly and accurately. This may help patients receive
+appropriate treatment more quickly.
+
+There are various types of rapid molecular TB tests, which differ in how they are performed and where they are used. Some are conducted
+in laboratories, whereas others are used in clinics or at the point of care. The World Health Organization (WHO) has categorised the tests
+into three classes, which they have called laboratory-based automated tests (e.g. Xpert MTB/RIF Ultra, Truenat MTB-RIF Dx, and Truenat
+MTB Plus), manual laboratory tests (e.g. TB-LAMP), and moderately complex automated tests (e.g. FluoroType XDR-TB). Although health
+workers generally decide which test to use, patients in private clinics may be able to choose from the test options available.
+
+What did we want to find out?
+
+We wanted to find out whether rapid TB tests affect health outcomes, including death, recovery (cure), discontinuation of treatment, and
+time taken to diagnose TB and to start treatment.
+
+What did we do?
+
+We searched for evidence from studies known as 'clinical trials' that compared rapid TB tests with traditional methods of testing for TB,
+like smear microscopy and culture. We summarised the findings and made a judgement about the reliability of the results, based on how
+the studies were designed and the number of people who took part.
+
+What were the main results of the review?
+
+We identified two clinical trials from three reports published between 2021 and 2024. The two trials involved 11,228 adults being tested for
+TB. Most participants were from Uganda (a low-income country), and a smaller number were from South Africa (an upper-middle-income
+country). No information was available on cure rates.
+
+Although our review focused on rapid TB tests in general, all available evidence came from two trials that both evaluated the Xpert MTB/RIF
+Ultra test. This test did not reduce deaths from any cause at six months or18 months. However, it probably sped up the process of diagnosing
+TB and starting treatment when compared to traditional testing methods. People tested with Xpert MTB/RIF Ultra were more likely to stop
+treatment than those tested with smear microscopy. The studies did not measure whether the rapid TB tests improved recovery.
+
+What were the limitations of the evidence?
+
+We found evidence only for the Xpert MTB/RIF Ultra test and not for any other rapid TB test. None of the studies reported how these tests
+affected patient recovery. All the included studies focused on adults, so it is unclear whether the findings apply to children and adolescents.
+The studies also used different statistical methods to report time to diagnosis and treatment, making it difficult to compare their results.
+We rated our confidence in the evidence as moderate because the largest trial did not clearly describe how it measured or planned to
+analyse the time taken to diagnose TB and the time taken to start treatment.
+
+How up to date is this evidence?
+
+The evidence is based on searches of medical literature run up to 21 January 2025.
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  3
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+Collaboration.
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)
+                                                                                                                                       SUMMARY OF FINDINGS
+
+
+                                                                                                                                       Summary of findings 1. Summary of findings table - Xpert MTB/RIF Ultra compared to smear microscopy for adults aged ≥ 18 years with presumptive
+
+
+
+
+                                                                                                                                                                                                                                                                                                                      Library
+                                                                                                                                                                                                                                                                                                                                                              Cochrane
+                                                                                                                                       TB
+
+                                                                                                                                        Xpert MTB/RIF Ultra compared to smear microscopy for adults aged ≥ 18 years with presumptive TB
+
+                                                                                                                                        Patient or population: adults aged ≥ 18 years with presumptive TB
+                                                                                                                                        Setting: healthcare facilities in Uganda and South Africa
+
+
+
+
+                                                                                                                                                                                                                                                                                                                         Better health.
+                                                                                                                                                                                                                                                                                                                         Informed decisions.
+                                                                                                                                                                                                                                                                                                                         Trusted evidence.
+                                                                                                                                        Intervention: Xpert MTB/RIF Ultra
+                                                                                                                                        Comparison: smear microscopy
+
+                                                                                                                                        Outcomes          Anticipated absolute effects* (95% CI)                 Relative effect   № of partici-   Certainty of the   Comments
+                                                                                                                                                                                                                 (95% CI)          pants           evidence
+                                                                                                                                                          Risk with smear mi-        Risk with Xpert MTB/RIF                       (studies)       (GRADE)
+                                                                                                                                                          croscopy                   Ultra
+
+                                                                                                                                        All-cause mor-    4 per 100                  3 per 100                   Rate ratio 0.77   8413            ⊕⊕⊕⊕               Xpert MTB/RIF Ultra results in little to
+                                                                                                                                        tality at 18                                 (5 to 2)                    (0.46 to 1.29)    (1 RCT)         Higha              no difference in all-cause mortality at 18
+                                                                                                                                        months                                                                                                                        months.
+
+                                                                                                                                        All-cause mor-    3 per 100                  3 per 100                   RR 0.79           8116            ⊕⊕⊕⊕               Xpert MTB/RIF Ultra results in little to no
+                                                                                                                                        tality at six                                (3 to 2)                    (0.61 to 1.01)    (1 RCT)         Higha              difference in all-cause mortality at six
+                                                                                                                                        months                                                                                                                        months.
+
+                                                                                                                                        Cure - not re-    -                          -                           -                 -               -                  No study reported this outcome
+                                                                                                                                        ported
+
+                                                                                                                                        Proportion of     10 per 100                 14 per 100                  RR 1.35           9563            ⊕⊕⊕⊕               Xpert MTB/RIF Ultra results in a slight in-
+                                                                                                                                        participants                                 (15 to 12)                  (1.20 to 1.51)    (1 RCT)         High               crease in proportion of participants lost-
+                                                                                                                                        lost-to-fol-                                                                                                                  to-follow-up.
+                                                                                                                                        low-up
+
+
+
+
+                                                                                                                                                                                                                                                                                                                    Cochrane Database of Systematic Reviews
+                                                                                                                                        Time to diagno-   The adjusted geometric mean ratio for time to di-                        10644           ⊕⊕⊕⊝               Xpert MTB/RIF Ultra probably reduces
+                                                                                                                                        sis               agnosis (1 trial, 10,644 participants) was 0.49 (95%                     (1 RCT)         Moderateb          the time to diagnosis.
+                                                                                                                                                          CI 0.39-0.62).
+
+                                                                                                                                        Time to treat-    The adjusted geometric mean ratio for time to                            11228           ⊕⊕⊕⊝               Xpert MTB/RIF Ultra probably reduces
+                                                                                                                                        ment              treatment (1 trial, 10,644 participants) was 0.35                        (2 RCTs)        Moderateb          time to treatment.
+                                                                                                                                                          (95% CI 0.21-0.58). Hazard ratio for time to treat-
+                                                                                                                                                          ment (1 trial, 584 participants) was 3.00 (95% CI
+                                                                                                                                                          1.18-7.60) for estimates without culture diagnoses.
+                                                                                              4
+Collaboration.
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)
+                                                                                                                                        *The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+                                                                                                                                        its 95% CI).
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                  Library
+                                                                                                                                                                                                                                                                                                                                                                          Cochrane
+                                                                                                                                        CI: confidence interval; RR: risk ratio
+
+                                                                                                                                        GRADE Working Group grades of evidence
+                                                                                                                                        High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+                                                                                                                                        Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+                                                                                                                                        substantially different.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                     Better health.
+                                                                                                                                                                                                                                                                                                                                     Informed decisions.
+                                                                                                                                                                                                                                                                                                                                     Trusted evidence.
+                                                                                                                                        Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+                                                                                                                                        Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+                                                                                                                                        See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_452675698239626394.
+
+
+                                                                                                                                       a Not downgraded for imprecision because the total sample size met the optimal information size and the confidence interval excludes appreciable benefit or harm, despite
+                                                                                                                                       spanning no effect. Mortality is objective and at low risk of bias.
+                                                                                                                                       b Downgraded 1 level for risk of bias: some concerns about risk of bias were identified for Cattamanchi 2021, which was the largest trial included in this review, because key details
+                                                                                                                                       on the measurement of time to treatment and diagnosis by study arm were lacking. The protocol and statistical analysis plan also did not clearly pre-specify outcome measures
+                                                                                                                                       or analytic strategies, for the time to diagnosis and treatment outcomes hence, limiting confidence in the reported results.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                Cochrane Database of Systematic Reviews
+                                                                                              5
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+BACKGROUND                                                                 includes levofloxacin or moxifloxacin, bedaquiline, and linezolid
+                                                                           [10].
+Description of the condition
+                                                                           Conventional diagnostic methods for tuberculosis include smear
+Tuberculosis (TB) is a leading cause of death worldwide,                   microscopy and culture [3]. Smear microscopy is widely used in
+affecting individuals of all ages [1]. The bacterium Mycobacterium         many settings because it is inexpensive and straightforward, but
+tuberculosis causes TB disease. While TB is preventable and largely        it has lower sensitivity, especially in children and people living
+curable, an estimated 10.8 million people became ill with TB               with HIV. Culture is considered the reference standard due to its
+globally in 2023, and approximately 1.25 million people died from          higher sensitivity, but it is slow and requires specialised laboratory
+the disease [2, 3]. TB primarily impacts the respiratory system,           infrastructure. Globally, in 2023, only around 62% of people
+causing pulmonary TB (PTB), which is characterised by loss of              diagnosed with pulmonary TB were bacteriologically confirmed
+appetite, weight loss, lethargy, fever, chills, night sweats, cough,       using these methods or WHO-recommended rapid tests, indicating
+and haemoptysis (coughing up blood). It can also affect other organ        that much diagnostic testing still relies on traditional approaches
+systems in the form of extrapulmonary TB (EPTB), which can impact          [3].
+every part of the body, with lymph nodes and the pleura being the
+most common sites [4]. EPTB is noninfectious and can occur alone           Description of the intervention and how it might work
+or in combination with PTB, causing signs and symptoms related to
+the affected structures.                                                   WHO now recommends several rapid molecular tests as the initial
+                                                                           diagnostic test for TB, some of which can simultaneously detect
+The natural history of TB in children differs from that of adults.         drug resistance [11]. Some of these tests can be used in any part
+Children and adolescents are more likely to progress from initial          of the health system, while others, such as those of moderate
+infection with Mycobacterium tuberculosis to primary TB disease,           complexity, require facilities with adequate laboratory capacity.
+with those under five years being particularly susceptible [5]. The        Due to the increasing number of rapid molecular diagnostic tools
+clinical spectrum in children ranges from asymptomatic primary             for TB, many of which detect TB and drug resistance using
+infection to symptomatic pulmonary disease, extrapulmonary                 similar underlying technologies, the WHO introduced a class-
+involvement, and in some older children and adolescents, “adult-           based approach in December 2020, with a Guideline Development
+type” disease, characterised by cavitation and higher bacillary            Group (GDG) recommending three new test classes. WHO groups
+burden [6].                                                                individual tests with similar characteristics and performances into
+                                                                           a class. The classes are defined by the type of technology (e.g.
+TB disproportionately affects vulnerable populations, including            automated or reverse hybridisation nucleic acid amplification tests
+young children, people living with HIV, and those in resource-             (NAATs)), the complexity of the implementation test (e.g. low,
+limited settings. These groups often face structural barriers to           moderate, or high—considering the requirements of infrastructure,
+timely diagnosis, access to treatment, and continuity of care, which       equipment, and technical skills of laboratory staff), and the target
+can lead to poorer health outcomes. For example, children under            conditions (e.g. diagnosis of TB and detection of resistance to
+five years of age have been shown to have higher TB case fatality          first-line or second-line drugs) [12]. The three classes are: low-
+compared to older children [7], while people living with HIV or those      complexity automated NAATs (LC-aNAATs), low-complexity manual
+who develop drug-resistant TB may experience delays in diagnosis           NAATs (LC-mNAATs), and moderate-complexity automated NAATs
+or receive suboptimal treatment [8].                                       (MC-aNAATs).
+
+Among these vulnerable populations, the emergence and spread of            For the three classes, we describe the 'design-locked, marketed
+drug-resistant TB pose an additional challenge, as timely detection        test technologies' (i.e. testing technologies whose designs have
+and appropriate treatment are critical to improving outcomes.              been finalised and are currently being sold or promoted in
+By contrast, drug-susceptible tuberculosis (DS-TB) refers to TB            the market) based on information from the WHO Global TB
+caused by strains of Mycobacterium tuberculosis that remain                Programme and other publicly available sources [13]. For LC-
+susceptible to standard first-line anti-TB drugs, such as rifampicin       aNAATs, we considered Xpert MTB/RIF Ultra, Truenat MTB Plus,
+and isoniazid. Drug-resistant TB (DR-TB) is a global health threat,        Truenat MTB-RIF Dx, STANDARD M10, and IRON-qPCR (quantitative
+affecting hundreds of thousands annually, and is responsible for           polymerase chain reaction). Xpert MTB/RIF Ultra diagnoses TB and
+a substantial proportion of deaths associated with antimicrobial           RR-TB and can be performed by operators with minimal technical
+resistance [3, 9]. Detecting drug resistance requires bacteriological      expertise. Additionally, Xpert MTB/RIF Ultra demonstrates high
+confirmation of TB and testing using rapid molecular tests, culture        diagnostic accuracy, with sensitivities of 90.9% for PTB and
+methods, or sequencing technologies. Resistance to rifampicin,             94.9% for RR-TB, and specificities of 95.6% for PTB and 99.1%
+the key first-line drug for TB, is particularly important because it       for RR-TB, according to evidence from Cochrane reviews [14,
+alone signals a high likelihood of multidrug resistance, and when          15]. While Truenat MTB Plus provides semi-quantitative results
+it co-occurs with isoniazid resistance, it defines multidrug-resistant     with 80% sensitivity for detecting pulmonary TB, Truenat MTB-
+TB (MDR-TB), which requires treatment with second-line drugs.              RIF Dx specifically targets the rpoB gene to detect rifampicin
+[2]. The World Health Organisation (WHO) classifies DR-TB cases            resistance [16, 17, 18]. The Standard M10 is an in vitro molecular
+into five categories: isoniazid-resistant TB, rifampicin-resistant TB,     diagnostic system that combines isothermal amplification and real-
+MDR-TB, pre-extensively drug resistant TB (pre-XDR-TB), and XDR-           time PCR on a single platform, with two TB variants, Standard
+TB [10]. Pre-XDR-TB is caused by strains that are multidrug-               M10 MTB/NTM and Standard M10 MDR-TB, that deliver qualitative
+resistant (MDR/RR-TB) and resistant to any fluoroquinolone, while          results within 80 minutes from sputum specimens [19]. Iron-qPCR
+XDR-TB is caused by MDR/RR-TB strains that are resistant to                is a point-of-care molecular diagnostics system that combines
+fluoroquinolones and at least one additional Group A drug, which           nucleic acid extraction and real-time PCR for syndromic diagnostics
+                                                                           (simultaneous detection of multiple pathogens or conditions),
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  6
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+allowing the detection of over 10 gene targets (specific DNA or RNA        detection of pre-XDR-TB or XDR-TB on patient outcomes for TB
+sequences used to identify pathogens or resistance markers) in a           and drug resistance [32]. Our review assessed the impact of these
+single cartridge test with a multiplexing capacity of up to 40 targets     tests on patient-important outcomes, including all-cause mortality,
+(number of gene targets that can be detected simultaneously),              cure, proportion lost to follow-up, time to confirmed diagnosis, and
+providing results in 40 minutes [20].                                      time to treatment initiation for TB.
+
+For the LC-mNAATs, this review focused on TB loop-mediated                 Given the previously mentioned disparities, such as higher TB
+isothermal amplification (TB-LAMP). This rapid molecular method            case fatality ratios amongst young children, increased vulnerability
+amplifies DNA at a constant temperature using a set of specially           amongst people living with HIV, and geographic differences
+designed primers, enabling detection without sophisticated                 in healthcare access and TB burden, this review incorporated
+thermal-cycling equipment. TB-LAMP is a low-cost test that serves          an equity perspective by assessing intervention effects across
+as an alternative to smear microscopy for diagnosing TB in                 key subgroups, including age, HIV status, drug resistance,
+resource-limited settings and requires similar biosafety measures          and geographical region. Understanding whether the effects of
+and infrastructure [21, 22, 23]. While it has shown higher sensitivity     interventions differ across these groups is essential for informing
+(94.9%) and specificity (89.8%) than smear microscopy in both              equitable policy and program design, especially given the wide
+children and adults, TB-LAMP does not provide information on               variation in TB burden and health system access across settings.
+rifampicin resistance or resistance to other TB drugs [24, 25].
+                                                                           OBJECTIVES
+For MC-aNAATs, this review focused on the qualitative, in vitro
+FluoroType XDR test, which automates the detection of the                  To assess the effects of three classes of rapid NAATs—low
+M. tuberculosis complex and its resistance to fluoroquinolones,            complexity automated (LC-aNAATs), low complexity manual (LC-
+amikacin (an aminoglycoside antibiotic, used as a second-line              mNAATs) and moderate complexity automated (MC-aNAATs)—
+drug), ethambutol (a first-line anti-TB drug), and linezolid (a            compared with smear microscopy or bacterial culture on patient
+second-line oxazolidinone antibiotic) from sputum and cultivated           outcomes in people investigated for TB irrespective of age or
+samples [26]. Resistance is identified by detecting specific               disease severity.
+mutations in the gyrA and gyrB genes for fluoroquinolones,
+rrs for amikacin, and embB, rplC, and rrl for ethambutol and               Our secondary objective was to assess the effects of the three
+linezolid, respectively [26, 27, 28]. In this review, we referred to       classes of rapid NAATs in vulnerable populations such as children
+the FluoroType XDR-TB test, which builds on the earlier FluoroType         and people living with HIV, to inform health equity considerations.
+MTBDR test by detecting resistance to additional second-line drugs.
+                                                                           METHODS
+Rapid NAATs have higher diagnostic accuracy than smear
+microscopy, can detect drug resistance, can be deployed at the             We followed the Methodological Expectations for Cochrane
+point of care, and have short turnaround times, which may                  Intervention Reviews (MECIR), the Cochrane Handbook for
+positively impact patient-important outcomes [29]. We considered           Systematic Reviews of Interventions, and Cochrane plain-language
+several hypotheses that follow from this. The use of these tests           summary guidance when conducting the review, and PRISMA 2020
+may result in a decrease in pre-diagnostic and pre-treatment loss          guidelines when reporting the process and results [33, 34, 35, 36].
+to follow-up and, perhaps, reduce time to treatment [29]. Pre-
+                                                                           Differences between protocol and review
+treatment loss to follow-up is associated with high mortality;
+therefore, reducing it may lower mortality [30]. A larger proportion       We were unable to implement the following planned methods due
+of people with true TB may receive effective therapy, and                  to insufficient or no data.
+fewer individuals may be falsely diagnosed with the disease on
+clinical grounds alone or incorrectly treated [29]. Rapid detection        • Dealing with missing data: planned sensitivity analyses to assess
+of drug resistance may enable earlier initiation of effective                the impact of missing data could not be performed.
+treatment. These factors could potentially improve important               • Synthesis methods: random-effects meta-analysis was
+patient outcomes [29].                                                       prespecified but could not be conducted because the included
+                                                                             studies were too heterogeneous.
+Why it is important to do this review                                      • Investigation of heterogeneity and subgroup analyses: planned
+A Cochrane review assessed the impact of diagnostic strategies               analyses by age, HIV status, drug resistance, and WHO region
+using the standard Xpert MTB/RIF test compared with smear                    were not feasible.
+microscopy on patient-important outcomes [29]. The evidence                • Reporting bias assessment: funnel plot assessment was not
+from that review informed the 2021 update of the WHO policy                  applicable due to the small number of studies.
+guidelines on TB detection tests [31]. However, since that time,           • Sensitivity analyses: these could not be conducted for missing
+Xpert MTB/RIF has been superseded by Xpert MTB/RIF Ultra, and                data, outliers, high risk of bias, or manufacturer-supplied data.
+other rapid NAATs have become available. Generating evidence               • Equity-related assessment: although we collected data on
+that reflects the latest technological advancements is helpful               vulnerable populations (e.g. children versus adults), a separate
+for guideline development groups and policymakers in decision-               synthesis was not feasible due to limited data.
+making. In preparation for the Guideline Development Group (GDG)
+                                                                           • Consumer involvement: direct engagement was not possible
+meeting “Nucleic Acid Amplification Tests to Detect TB and DR-TB,”
+                                                                             due to resource constraints, though we used core outcome sets
+held from 6 to 10 May 2024, our team summarised evidence on the
+                                                                             developed with consumer input and issued a public call for
+impact of LC-aNAATs for the detection of TB and drug resistance,
+                                                                             unpublished data.
+LC-mNAATs for the detection of TB alone, and MC-aNAATs for the
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  7
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+We made it clear that observational studies with before-and-after          Important outcomes
+implementation designs were not eligible for inclusion. Although
+                                                                           • Proportion of participants lost to follow-up
+this exclusion was always intended, it had not been explicitly stated
+in the protocol [37].                                                      • Time to diagnosis
+                                                                           • Time to treatment
+Criteria for considering studies for this review
+                                                                           Search methods for identification of studies
+Types of studies
+                                                                           We tried to identify all relevant trials, regardless of language or
+We included cluster-randomised controlled trials and individually          publication status.
+randomised controlled trials that met our inclusion criteria.
+We excluded observational studies with before-and-after                    Electronic searches
+implementation periods, as these designs are more susceptible
+to bias from secular trends and confounding in the absence of              We initially conducted searches on 16 October 2023 and updated
+concurrent control groups. Cross-over trials were ineligible for           the searches on 21 January 2025. We searched the following
+inclusion because the intervention under study (diagnostic testing         databases, with the assistance of an information specialist (review
+strategy) results in irreversible clinical management and outcomes         author VL), using the search terms and strategy described in
+(e.g. treatment initiation, time to diagnosis, mortality). As such,        Supplementary material 1.
+our outcomes of interest could not be repeated within the same
+                                                                           • Cochrane Central Register of Controlled Trials (CENTRAL; 2024,
+individual, making cross-over designs inappropriate.
+                                                                             Issue 12) in the Cochrane Library (searched 21 January 2025)
+Types of participants                                                      • MEDLINE(R) ALL Ovid (1946 to 21 January 2025)
+                                                                           • Embase Ovid (1947 to 21 January 2025)
+We included people with presumptive TB irrespective of disease
+severity. We considered children separately from adults and                • Science Citation Index Expanded ISI Web of Science (SCI-
+adolescents in this review. Based on the WHO definition of age               EXPANDED; 1900 to 21 January 2025)
+groups, we defined children as those under 10 years of age [38].           • BIOSIS previews Web of Science (1926 to 21 January 2025)
+                                                                           • Scopus Elsevier (1970 to 21 January 2025)
+Types of interventions
+                                                                           • ProQuest Dissertations & Theses A&I (searched 21 January 2025;
+We considered only diagnostic strategies involving design-locked,            ProQuest | Better research, better learning, better insights)
+marketed test technologies categorised by class. LC-aNAATs                 • WHO Global Index Medicus (searched 21 January 2025;
+included Xpert MTB/RIF Ultra, Truenat MTB Plus, Truenat MTB-RIF              www.globalindexmedicus.net)
+Dx, STANDARD M10, SD Biosensor, IRON-qPCR and BIONEER; LC-
+mNAATs included TB-LAMP; and MC-aNAATs included FluoroType                 We used the Cochrane Highly Sensitive Search Strategy for
+XDR-TB. We considered diagnostic strategies that used smear                identifying randomised trials in MEDLINE (Lefebvre 2023) and
+microscopy and/or culture as the controls. Traditionally, TB               adapted it for other databases. We also searched the WHO
+diagnosis has relied on smear microscopy and culture methods;              International Clinical Trials Registry Platform (ICTRP; apps.who.int/
+however, culture-based methods are considered the reference                trialsearch) and ClinicalTrials.gov (clinicaltrials.gov/ct2/home) for
+standard for confirming TB due to their higher sensitivity and             trials in progress, on 21 January 2025.
+ability to detect viable Mycobacterium tuberculosis [39]. Smear
+microscopy, while still used in many resource-limited settings,            Searching other resources
+has limited sensitivity, particularly in people living with HIV            We examined the reference lists of included articles and relevant
+and in children. According to WHO guidelines, rapid molecular              review articles identified through the electronic searches. We
+diagnostics, such as Xpert MTB/RIF Ultra and other NAATs, are              searched for ongoing and unpublished studies from manufacturers
+recommended as initial diagnostic tests for all individuals with           and researchers through a WHO public call that was live between
+signs and symptoms of TB [31]. We excluded studies of the standard         30 November 2023 and 15 February 2024; and from experts
+Xpert MTB/RIF test because it has been superseded by the Xpert             working on new diagnostics for TB, such as STOP TB Partnership's
+MTB/RIF Ultra test [40].                                                   New Diagnostic Working Group and FIND (a global alliance for
+                                                                           diagnostics) [42, 43]. We also checked MEDLINE via PubMed for
+Outcome measures                                                           post-publication amendments such as expressions of concern,
+Critical outcomes                                                          errata, corrigenda, or retractions, related to the included or
+                                                                           otherwise eligible studies. We incorporated any relevant updates
+• All-cause mortality from the time of the first diagnostic test to        into our assessment.
+  the end of trial follow-up
+• Cure                                                                     Data collection and analysis
+For all outcomes, we used the WHO definitions (see Table 1). The           Review authors were not involved in eligibility decisions regarding
+WHO consulted on the definitions of DR-TB treatment outcomes               their own studies. None of the studies eventually included in the
+in 2020 [41]. Following this consultation, the WHO proposed new            review was authored by any of the review authors.
+definitions of TB treatment outcomes applicable to the assessment
+                                                                           Selection of studies
+of outcomes across all forms of TB [41].
+                                                                           We used Covidence systematic review management software
+                                                                           to select studies [44]. Two review authors (JAO and LMW)
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  8
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+independently screened study titles and abstracts for eligibility.         For the cluster-RCT we included, we applied the RoB 2 extension for
+Any disagreements were resolved through discussion between                 cluster-RCTs, 18 March 2021 version [47]. This extension comprises
+the review authors or, if necessary, by consulting a senior review         three additional signalling questions for the first domain that
+author (EO). Afterwards, we retrieved the full-text articles of            address bias arising from the timing of participant identification
+potentially eligible studies and two review authors (JAO and LMW)          and recruitment relative to cluster-randomisation. We did not apply
+independently assessed their eligibility. Any disagreements were           the RoB 2 extension to cross-over trials, as these studies were
+resolved through discussion or consultation with a third review            ineligible [48].
+author. We contacted the study authors for clarification of methods
+and other information, as needed.                                          The detailed risk of bias assessments, including all responses to
+                                                                           signalling questions, are available from the review authors upon
+Data extraction and management                                             reasonable request (see Supplementary material 4).
+Review authors worked with the statisticians (YT and KS) to develop        Measures of treatment effect
+a standardised data extraction form for use in Covidence [44]. Two
+review authors (JAO and LMW) independently piloted the form on             For time-to-event outcomes, such as time to diagnosis or
+two eligible studies. We modified the form based on the piloting           treatment, we used hazard ratios (HRs) or geometric mean ratios
+outcomes, after which all review authors approved its use.                 with 95% CIs. We planned to use risk ratio (RR) or odds ratio (OR)
+                                                                           with their 95% CIs for the outcomes of all-cause mortality, cure, and
+Two review authors (JAO and LMW) independently extracted data              proportion of participants lost to follow-up.
+and discussed inconsistencies to achieve consensus. A senior
+review author (EO) was consulted where necessary. We extracted             Unit of analysis issues
+the following information: first author, year of publication, study        For cluster-randomised trials, we planned to account for clustering
+period, funding, participant characteristics, intervention, control,       by using cluster-level summary measures. Where studies reported
+each outcome measured and how it was measured, the covariates              adjusted effect estimates accounting for clustering, these were
+for which outcomes were adjusted, length of follow-up, and                 used in preference to unadjusted estimates.
+measure of effect, with standard errors or 95% confidence intervals
+(CIs). For cluster-RCTs, we also extracted the number of participants      Dealing with missing data
+and clusters randomised to each diagnostic arm, the number of
+participants monitored for each outcome, the number of events,             We did not perform specific analyses to address missing data, as
+the intraclass correlation coefficient, and any adjusted measures of       the review relied on study-level data reported in published articles.
+effect, along with the method of adjustment, where reported.               Both included studies provided only limited information on missing
+                                                                           or excluded participants and on how missing outcome data were
+Risk of bias assessment in included studies                                handled. Consistent with our protocol, we reported missing data
+                                                                           exactly as described in the original studies.
+Two review authors (JAO and LMW) independently assessed the
+risk of bias in the included studies for each outcome listed below,        Reporting bias assessment
+using the revised Cochrane risk of bias tool (RoB 2, 22 August 2019
+version) for RCTs [45, 46]. We assessed the effect of assignment to        We planned to evaluate small-study effects by constructing funnel
+intervention (i.e. the ‘intention-to-treat’ effect). Any disagreements     plots for each meta-analysis that included at least 10 studies [45].
+were resolved through discussion between the review authors or, if         The minimum number of studies required to interpret funnel plot
+necessary, by consulting a senior review author (EO).                      asymmetry meaningfully was not met; therefore, this analysis was
+                                                                           not applicable.
+• All-cause mortality from the time of the first diagnostic test to
+  the end of trial follow-up                                               Synthesis methods
+• Cure                                                                     We did not pool individual study findings statistically because of
+• Proportion of participants lost to follow-up                             differences in how outcomes were measured, defined, or reported
+• Time to diagnosis                                                        across the included studies. In our protocol, we prespecified
+                                                                           that meta-analysis would be conducted only when sufficiently
+• Time to treatment                                                        homogeneous trials were available, and cluster-RCTs would be
+The RoB 2 tool covers five domains.                                        adjusted using the design effect (1 + (M – 1) × ICC) before pooling
+                                                                           with individually randomised trials [37]. Given the limited number
+1. Bias arising from the randomisation process                             of included studies and heterogeneity in outcome definitions, we
+2. Bias due to deviations from intended interventions                      presented individual study results narratively, using tables and
+                                                                           forest plots.
+3. Bias due to missing outcome data
+4. Bias in the measurement of the outcome                                  Investigation of heterogeneity and subgroup analysis
+5. Bias in the selection of the reported result                            We did not assess statistical heterogeneity using the I2 statistic,
+Within each domain, we assessed the risk of bias as low, some              nor did we conduct planned subgroup analyses (e.g. by age group,
+concerns, or high, according to the RoB 2 guidance. An overall risk        HIV status, drug resistance status, or WHO region), as we did not
+of bias judgement for each outcome was derived using the RoB 2             perform any meta-analyses. The two included studies differed
+algorithm.                                                                 too much in design, population characteristics, interventions,
+                                                                           and outcome reporting to permit meaningful statistical pooling.
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  9
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+Therefore, these analyses were not applicable. We presented                • Low: our confidence in the effect estimate is limited; the true
+findings narratively instead.                                                effect may be substantially different from the estimate of the
+                                                                             effect.
+Equity-related assessment                                                  • Very low: we have very little confidence in the effect estimate;
+We collected data on the impact of rapid TB NAATs on vulnerable              the true effect is likely to be substantially different from the
+populations, including individuals living with HIV, across WHO               estimate of the effect.
+regions.
+                                                                           Consumer involvement
+Sensitivity analysis
+                                                                           Due to limited resources, we were unable to engage directly
+We did not conduct sensitivity analyses to explore the impact of           with consumers. However, we used core outcome sets for
+missing data, outliers, high risk of bias, and manufacturer data           the review outcomes, which were developed with consumer
+because we did not perform any meta-analyses.                              involvement in prior related reviews. Further, WHO issued
+                                                                           a public call to manufacturers, national TB programmes,
+Certainty of the evidence assessment                                       implementers, researchers, and other agencies to submit
+Two independent review authors (JAO and EO) assessed the                   unpublished data on NAAT technologies, including diagnostic
+certainty of evidence using the GRADE approach and produced                accuracy, implementation, and economic or qualitative outcomes,
+a 'summary of findings' table using GRADEpro GDT software [49,             to inform WHO guideline development [13]. In line with the review
+50]. Disagreements were resolved by discussion among the review            protocol [37], we specifically sought information on ongoing and
+authors. We prioritised the following outcomes: all-cause mortality        unpublished studies, and the call was open from 30 November 2023
+censored at six and 18 months post-diagnosis; cure; proportion             to 15 February 2024 [13].
+of participants lost to follow-up; time to diagnosis; and time to
+treatment for each type of rapid NAAT, compared with smear
+                                                                           RESULTS
+microscopy and/or culture. We rated the certainty of the evidence
+                                                                           Description of studies
+for each outcome as described by Balshem and colleagues [50]. We
+downgraded the level of certainty in the evidence for the following        Results of the search
+main reasons: risk of bias, inconsistency, indirectness, imprecision
+                                                                           Our search yielded 2231 records, including one RCT identified
+or publication bias. The following criteria were applied to interpret
+                                                                           through the WHO public call (Figure 1). Duplicates were removed
+the findings [50].
+                                                                           using automated tools before screening, resulting in 883 fewer
+• High: we are very confident that the true effect lies close to that      records. We screened 1348 titles and abstracts and excluded 1269
+  of the effect estimate.                                                  records. We retrieved and screened the full texts of the remaining 79
+                                                                           records against the eligibility criteria and excluded 74. We included
+• Moderate: we are moderately confident in the effect estimate;
+                                                                           two clinical trials (reported in three study reports), along with their
+  the true effect is likely to be close to the estimate of the effect,
+                                                                           corresponding trial registry records (n = 2) [51, 52, 53, 54, 55].
+  but there is a possibility that it is substantially different.
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 10
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                                Cochrane Database of Systematic Reviews
+
+
+
+Figure 1. Figure 1: PRISMA 2020 flow chart illustrating the study selection process aReasons for exclusion are
+outlined for each study in Supplementary material 3. bAdditional details are provided for three of these studies for
+context in Supplementary material 7.
+
+
+
+                         2228 records                                                  2 trial registry
+                                                        1 record identified
+                         identified through                                            records identified
+                                                        through WHO
+                         database and                                                  through Google
+                                                        public call for data
+                         register searching                                            hand-searching
+
+
+
+
+                                                        883 duplicate
+                                                        records removed
+
+
+
+
+                                                                                         1269 records
+                                                        1348 records
+                                                                                         excluded based on
+                                                        screened (titles
+                                                                                         title and abstract
+                                                        and abstracts)
+                                                                                         screening
+
+
+
+
+                                                                                         74 studies excluded for
+                                                                                         the following reasonsa:
+
+                                                                                           • ineligible index test
+                                                                                           (n = 24)
+                                                        79 full-text articles              • ineligible study
+                                                        assessed for                       design (n = 23)
+                                                        eligibility                        • ineligible study type
+                                                                                           (n = 13)
+                                                                                           • ineligible population
+                                                                                           (n = 8)
+                                                                                           • ineligible
+                                                                                           comparator b (n = 6)
+
+
+
+
+                                                        2 trials (3 analysis
+                                                        study reports),
+                                                        with
+                                                        corresponding trial
+                                                        registry records
+                                                        (n=2), included in
+                                                        the qualitative
+                                                        synthesis
+
+
+
+
+                                                         No studies were
+                                                         pooled
+                                                         (meta-analysis)
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                  11
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+           Cochrane           Trusted evidence.
+                              Informed decisions.
+           Library            Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+
+
+Figure 1. (Continued)
+
+                                                        No studies were
+                                                        pooled
+                                                        (meta-analysis)
+
+
+
+
+Included studies                                                           Interventions
+We have summarised the characteristics of the included trials in           Participants were randomised in a 1:1 ratio in both trials [51,
+Table 2 and Supplementary material 2.                                      52, 53]. For the primary analysis report from the XPEL-TB 2021
+                                                                           trial, 5546 participants were randomised to a multicomponent
+Study design                                                               diagnostic strategy (on-site Xpert MTB/RIF Ultra testing, guided
+We included two trials: a pragmatic cluster-randomised trial and           restructuring of clinic workflows, and monthly feedback of quality
+an individually randomised trial [51, 52, 53]. Both trials were open-      metrics) and 5098 participants to routine care (on-site sputum
+label, parallel-design trials using sputum samples. The XPEL-TB            smear microscopy with referral-based molecular testing) [52]. In
+2021 [52, 53, 54] trial (NCT03044158) was conducted over one               the secondary analysis report of the XPEL-TB 2021 trial, participants
+year and four months using healthcare centres as the units of              were analysed as a subset of the same trial population (n =
+randomisation, whereas Aliasgar 2023 [51, 55] (NCT03168945) was            5273 Xpert MTB/RIF Ultra; n = 4290 same-day smear microscopy)
+performed for two years and three months [51, 52, 53]. The length of       [53]. The XPEL-TB 2021 trial used the same cluster randomisation
+follow-up varied, with XPEL-TB 2021 reporting an 18-month follow-          in both reports; the secondary analysis did not involve a new
+up period and Aliasgar 2023 having relatively short follow-up (60          randomisation or a separate cohort, but applied different inclusion
+days) [51, 52, 53].                                                        criteria for the mortality-focused analysis. For Aliasgar 2023,
+                                                                           participants were randomised to either same-day Xpert MTB/RIF
+Settings                                                                   Ultra (n = 288) or same-day smear microscopy (n = 296) [51]. Neither
+                                                                           study assessed our other rapid NAATs of interest.
+Both included studies were conducted in Africa [51, 52, 53].
+The XPEL-TB 2021 trial was conducted in Uganda (a low-income               Outcomes
+country) across 20 healthcare centres in urban and rural areas [52,
+53]. The other trial by Aliasgar 2023 was conducted in a community-        Critical outcomes
+based, scalable mobile clinic in a peri-urban area in South Africa         All-cause mortality was evaluated at six months, reported as the
+(an upper-middle-income country) [51]. The authors described this          unadjusted mortality risk, and at 18 months, reported as the
+model as scalable because the mobile clinic and portable Xpert             adjusted mortality rate ratio post-TB diagnosis, in the second
+system were designed to be lower cost, easier to deploy, and more          analysis report of the XPEL-TB 2021 trial [53]. The adjustment
+feasible to replicate in similar resource-limited settings than larger,    accounted for randomisation strata (fixed effect, two levels), the
+more expensive mobile units [51].                                          number of individuals treated for TB in the pre-randomisation
+                                                                           period, and patient-level covariates such as age, sex, and HIV status
+Participants
+                                                                           [53].
+Both trials enroled adult participants aged 18 years and above
+                                                                           Important outcomes
+who were undergoing evaluation for presumptive TB, though the
+eligibility criteria varied. The XPEL-TB 2021 trial included 10,644        In the second analysis report of the XPEL-TB 2021 trial, participants
+adults listed on the national TB and leprosy program of individuals        lost to follow-up were reported at 18 months post-TB diagnosis [53].
+with presumptive TB, laboratory-confirmed TB, or whose details             Time to diagnosis was reported by XPEL-TB 2021 in the primary
+appeared in the TB treatment registers; individuals with missing           analysis report as an adjusted geometric mean ratio [52]. The
+age data or unknown human immunodeficiency virus (HIV) status              XPEL-TB 2021 trial also reported the adjusted geometric mean
+were excluded [52, 53]. In the secondary analysis report of the XPEL-      ratio of the time to treatment [52]. Outcomes were adjusted for
+TB 2021 trial, 9563 of the 10,644 adults were included; participants       cluster-level covariates, including the stratification variable used
+whose vital status could not be ascertained, those who were known          for randomisation and the number of participants treated for
+to be alive but did not have a usable (valid) date recorded for            confirmed tuberculosis in the 12-month pre-randomisation period
+the mortality outcome, and those with unknown HIV status were              in the XPEL-TB 2021 trial [52]. The arm-specific time (in days) to
+excluded from this analysis by the trial authors [53]. Aliasgar 2023       TB treatment initiation within 60 days of diagnostic testing, with or
+recruited 584 adults who had at least one TB symptom for two               without culture-based results, was reported by Aliasgar 2023 [51].
+weeks or who were living with HIV, confirmed via on-site testing or
+self-reporting; the trial excluded HIV-negative individuals with no        Funding sources
+TB symptoms, individuals with recent or recurrent TB treatment,            Both trials reported receiving external funding [51, 52, 53]. The
+individuals who were unable to provide informed consent or                 XPEL-TB 2021 trial was funded by the National Heart, Lung,
+contact details, and those recruited from household settings [51].
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 12
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+and Blood Institute of the United States National Institutes               between the last known date of life and the first known date of
+of Health (NIH) under award numbers R01HL130192 and K12                    death. These procedures were planned a priori in the trial protocol.
+HL138046. Aliasgar 2023 received funding from the NIH (grant               We judged that this approach minimised the risk of performance or
+number CRDF-OISE-16-62105), the South African Medical Research             detection bias, supporting a low risk of bias for the outcome of all-
+Council (grant number RFA-EMU-02-2017), the European and                   cause mortality. Mortality was a prespecified important outcome in
+Developing Countries Clinical Trials Partnership (grant numbers            the trial, and analyses were conducted in accordance with the trial
+TMA-2015SF-1043 and TMA-1051-TESAII), the United Kingdom                   protocol. Overall, we judged this outcome to be at low risk of bias.
+Medical Research Council (grant number MR/S03563X/1), and
+the Wellcome Trust (grant number MR/S027777/1). Additionally,              All-cause mortality at six months (risk ratio)
+Aliasgar 2023 acknowledged individual support from the European            For the XPEL-TB 2021 trial, we assessed the risk of bias for all-cause
+& Developing Countries Clinical Trials Partnership (grant number           mortality at six months as low across all domains. Randomisation
+TMA-2015CDF-1052).                                                         was conducted with stratification and restriction to balance arms,
+                                                                           and baseline comparability was demonstrated. Participants and
+We did not contact the authors of the included studies for
+                                                                           staff were aware of the allocation, but we judged this unlikely
+additional data.
+                                                                           to influence mortality, which is an objective outcome. There
+Excluded studies                                                           was no evidence of deviations from the intended interventions,
+                                                                           and analyses were conducted according to the intention-to-
+We excluded 74 studies after screening their full-text reports             treat principle. No clusters were lost to follow-up, and missing
+(see Supplementary material 3). Of these, 24 had an ineligible             data were minimal and balanced between groups (86% versus
+index test, 23 were ineligible study designs, 13 were ineligible           90%). Mortality was assessed using registers, phone calls, and
+study types, and eight included an ineligible population. Six              home visits with standardised procedures. Although assessors
+studies reported on ineligible comparators, and we summarised              were aware of allocation, we judged this unlikely to influence
+the characteristics of three of these potentially relevant studies         the objective outcome of mortality. The trial authors applied
+to provide further evidence on the impact of Xpert MTB/RIF Ultra           prespecified verification rules, including prioritising home-visit
+(see Supplementary material 7). Although these three studies               data over phone-call and register data and assigning a midpoint
+were formally excluded due to having ineligible comparators, we            date to unknown deaths, as detailed in the trial protocol. Mortality
+summarised their characteristics to provide additional context and         was a prespecified important outcome in the trial, and analyses
+insight into the potential impact of Xpert MTB/RIF Ultra, given we         were conducted in accordance with the trial protocol. Overall, we
+included only two trials in the review [56, 57, 58]. The remaining         judged this outcome to be at low risk of bias.
+three studies that we excluded due to having ineligible comparators
+were trial registry records with no publicly available results posted,     Loss to follow-up
+and therefore we could not summarise them [59, 60, 61].
+                                                                           For the XPEL-TB 2021 trial, we assessed the risk of bias associated
+Risk of bias in included studies                                           with loss to follow-up as low. Health centres were randomised
+                                                                           using a robust process, with baseline comparability between
+The summary of the risk of bias assessment by outcome is                   arms. As the intervention included visible components (on-site
+presented in Supplementary material 4. Where outcomes were not             GeneXpert devices, workflow redesign, and monthly report cards),
+reported by the included studies (e.g. no study assessed cure), no         blinding was not feasible; however, no deviations from the
+risk of bias assessment was possible.                                      intended interventions were reported, and analyses accounted for
+                                                                           clustering and stratification. No clusters were lost to follow-up,
+All-cause mortality at 18 months (rate ratio)                              and although 12% to 15% of participants had missing vital status
+For the XPEL-TB 2021 trial, we assessed the risk of bias for all-          data, missingness was balanced between arms (P = 0.26). Loss
+cause mortality at 18 months as low across all domains. Health             to follow-up was measured consistently across centres using the
+centres were randomised at a public ceremony with stratification           National Tuberculosis and Leprosy Program (NTLP) registers, with
+and restriction to balance groups, and baseline characteristics were       photographs taken every two weeks and centralised abstraction;
+comparable across trial arms. Participants and staff were aware            outcome assessors were aware of allocation, but, in our judgement,
+of the allocation (on-site versus referral testing), but we judged         measurement was unlikely to be influenced by this knowledge.
+this unlikely to influence mortality, an objective outcome. Care           Handling of loss to follow-up was prespecified, and missingness
+pathways were delivered as intended, with no cross-over, and               was transparently reported. Overall, we judged this outcome to be
+analyses were consistent with the intention-to-treat principle. No         at low risk of bias.
+clusters were lost to follow-up, and 'missingness' was minimal
+                                                                           Time to diagnosis (adjusted geometric mean ratio)
+and balanced between arms (86% versus 90%). Mortality status
+was assessed using registers, phone calls, and home visits,                For the XPEL-TB 2021 trial, we judged the risk of bias for 'time
+with standardised procedures applied across groups. Although               to diagnosis' to be of concern. Randomisation was robust, with
+assessors were aware of allocation, we judged this unlikely to             stratification and restriction to balance groups, and baseline
+influence the objective outcome of mortality. The trial authors            characteristics were comparable. Adherence was closely monitored
+applied prespecified verification rules to ascertain vital status,         and similar across groups, with no systematic deviations likely to
+which involved reviewing TB registers, conducting phone calls,             influence outcomes. Missing data were minimal (less than five per
+and performing home visits. For participants with multiple sources         cent), reasons for loss to follow-up were unrelated to intervention
+or discrepant dates of death, home-visit data were prioritised,            or outcome, and sensitivity analyses confirmed the robustness
+followed by phone calls and registry data. For participants with           of the results. However, insufficient detail was provided on how
+unknown dates of death, the date was assigned as the midpoint              time to diagnosis was measured in each arm, raising concerns
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 13
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane              Trusted evidence.
+                               Informed decisions.
+         Library               Better health.                                                                   Cochrane Database of Systematic Reviews
+
+
+about outcome ascertainment. In addition, although the trial was                  over 98% of participants. Time to treatment initiation was defined
+registered, outcome definitions and analysis plans for time-to-                   as the date of documented treatment start, an objective and
+event measures were not prespecified in the protocol or registry,                 verifiable measure. Although clinical staff were aware of allocation,
+raising the possibility of selective reporting. Overall, we judged this           we judged it unlikely that this knowledge would have biased
+outcome as 'some concerns' of risk of bias.                                       outcome recording. The outcome was prespecified as the primary
+                                                                                  endpoint with a 60-day window, and the statistical analysis plan
+Time to treatment (adjusted geometric mean ratio)                                 was described a priori in the trial's methods and supplementary
+For the XPEL-TB 2021 trial, we judged the risk of bias for 'time                  materials. Overall, we judged this outcome to be at low risk of bias.
+to treatment' to be of concern. Randomisation and baseline
+comparability were appropriate, and adherence was similar
+                                                                                  Synthesis of results
+across groups with no evidence of deviations from the intended                    Xpert MTB/RIF Ultra compared to smear microscopy for adults
+interventions. Missing data were minimal (less than five per                      aged ≥ 18 years with presumptive TB
+cent), and sensitivity analyses supported robustness. However,
+insufficient detail was provided on how time to initiate treatment                Critical outcomes
+was measured in each arm, raising the possibility of differential                 All-cause mortality
+ascertainment across groups. Furthermore, although the study was
+                                                                                  At 18 months after TB confirmation, XPEL-TB 2021 reported all-
+registered, outcome definitions and analysis plans for time-to-
+                                                                                  cause mortality amongst 8413 participants (see Table 3; Summary
+event outcomes were not prespecified in the protocol or registry,
+                                                                                  of findings 1; Supplementary material 5; Supplementary material
+creating a risk of selective reporting. Overall, we judged this
+                                                                                  6). The adjusted rate ratio was 0.77 (95% confidence interval (CI)
+outcome as 'some concerns' of risk of bias.
+                                                                                  0.46 to 1.29; 1 RCT, 8413 participants; high-certainty evidence),
+Time to treatment (hazard ratio)                                                  suggesting a 23% reduction in mortality in the intervention arm
+                                                                                  using Xpert MTB/RIF Ultra, but the CI included the null value (Figure
+For the Aliasgar 2023 trial, we assessed the risk of bias for 'time               2). The unadjusted six-month mortality risk ratio was 0.79, but
+to treatment' as low. Randomisation was conducted using block                     again, the CI contained the null value (95% CI 0.61 to 1.01; 1 RCT,
+randomisation (block size of four), with baseline comparability                   8116 participants; high-certainty evidence; Figure 3). We concluded
+across groups. The trial employed an open-label design, but                       that there is little to no difference in all-cause mortality between
+differences in referral pathways were integral to the interventions,              Xpert MTB/RIF Ultra and smear microscopy.
+and no protocol deviations were reported. Data were available for
+
+Figure 2. Forest plot of Xpert MTB/RIF Ultra compared smear microscopy for adults aged ≥18 years with
+presumptive TB, Outcome 1.1: All-cause mortality (measured as a rate ratio) at 18 months
+
+                                                                     Rate Ratio                     Rate Ratio                 Risk of Bias
+     Study or Subgroup         log[Rate Ratio]        SE        IV, Random, 95% CI             IV, Random, 95% CI            A B C D E F
+
+     XPEL-TB 2021                     -0.261365      0.261497        0.77 [0.46 , 1.29]                                      +   +     +   +   +   +
+
+
+                                                                                      0.01    0.1       1       10      100
+                                                                          Favours Xpert MTB/RIF Ultra       Favours smear microscopy
+     Risk of bias legend
+     (A) Bias arising from the randomization process
+     (B) Bias due to deviations from intended interventions
+     (C) Bias due to missing outcome data
+     (D) Bias in measurement of the outcome
+     (E) Bias in selection of the reported result
+     (F) Overall bias
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                         14
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+            Cochrane                 Trusted evidence.
+                                     Informed decisions.
+            Library                  Better health.                                                                          Cochrane Database of Systematic Reviews
+
+
+Figure 3. Forest plot of Xpert MTB/RIF Ultra compared smear microscopy for adults aged ≥18 years with
+presumptive TB, Outcome 1.2: All-cause mortality (measured as a risk ratio) at six months
+
+                                Xpert MTB/RIF Ultra         Smear microscopy          Risk Ratio                    Risk Ratio                  Risk of Bias
+       Study or Subgroup         Events     Total           Events     Total     IV, Random, 95% CI            IV, Random, 95% CI             A B C D E F
+
+       XPEL-TB 2021                      116        4421        123       3695        0.79 [0.61 , 1.01]                                      +   +     +   +   +   +
+
+
+                                                                                                       0.01    0.1       1       10      100
+                                                                                           Favours Xpert MTB/RIF Ultra       Favours smear microscopy
+       Risk of bias legend
+       (A) Bias arising from the randomization process
+       (B) Bias due to deviations from intended interventions
+       (C) Bias due to missing outcome data
+       (D) Bias in measurement of the outcome
+       (E) Bias in selection of the reported result
+       (F) Overall bias
+
+
+
+Cure                                                                                     to follow-up: 717 of 5273 (13.6%) participants in the Xpert MTB/
+The outcome ‘cure’ was not reported (Summary of findings 1).                             RIF Ultra group and 433 of 4290 (10.1%) participants in the smear
+                                                                                         microscopy group [53]. The risk ratio indicated that there was a
+Important outcomes                                                                       slightly higher risk of loss to follow-up in the Xpert MTB/RIF Ultra
+                                                                                         arm than in the smear microscopy arm (1.35, 95% CI 1.20 to 1.51; 1
+Proportion of participants lost to follow-up                                             RCT, 9563 participants; high-certainty evidence; Figure 4).
+One trial, which involved 9563 participants, reported loss to follow-
+up (XPEL-TB 2021). Overall, 1150 participants (12.0%) were lost
+
+Figure 4. Forest plot of Xpert MTB/RIF Ultra compared smear microscopy for adults aged ≥18 years with
+presumptive TB, Outcome 1.3: Loss to follow-up
+
+                                Xpert MTB/RIF Ultra         Smear microscopy          Risk Ratio                    Risk Ratio                  Risk of Bias
+       Study or Subgroup         Events     Total           Events     Total     IV, Random, 95% CI            IV, Random, 95% CI             A B C D E F
+
+       XPEL-TB 2021                     717         5273        433       4290        1.35 [1.20 , 1.51]                                      +   +     +   +   +   +
+
+
+                                                                                                       0.01    0.1       1       10      100
+                                                                                           Favours Xpert MTB/RIF Ultra       Favours smear microscopy
+       Risk of bias legend
+       (A) Bias arising from the randomization process
+       (B) Bias due to deviations from intended interventions
+       (C) Bias due to missing outcome data
+       (D) Bias in measurement of the outcome
+       (E) Bias in selection of the reported result
+       (F) Overall bias
+
+
+
+Time to diagnosis                                                                        evidence; Figure 5). This implied that the mean time to TB diagnosis
+XPEL-TB 2021 estimated an adjusted geometric mean ratio of 0.49                          was 51% shorter (95% CI 38 to 61) in the Xpert MTB/RIF Ultra
+(95% CI 0.39 to 0.62; 1 RCT, 10,644 participants; moderate-certainty                     arm than in the smear microscopy arm (Summary of findings 1;
+                                                                                         Supplementary material 5).
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                                          15
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+            Cochrane                           Trusted evidence.
+                                               Informed decisions.
+            Library                            Better health.                                                                                                       Cochrane Database of Systematic Reviews
+
+
+Figure 5. Forest plot of Xpert MTB/RIF Ultra compared smear microscopy for adults aged ≥18 years with
+presumptive TB, Outcome 1.4: Time to diagnosis (measured as adjusted geometric mean ratio)
+                                                                                     Xpert MTB/RIF Ultra Smear microscopy    Adjusted geometric mean ratio        Adjusted geometric mean ratio         Risk of Bias
+     Study or Subgroup           log[Adjusted geometric mean ratio]        SE               Total             Total              IV, Random, 95% CI                   IV, Random, 95% CI              A B C D E F
+
+     XPEL-TB 2021                                              -0.71335   0.118261                  5546              5098                  0.49 [0.39 , 0.62]                                        +   +   +   ?   ?       ?
+
+
+                                                                                                                                                             0.01    0.1       1       10      100
+                                                                                                                                                 Favours Xpert MTB/RIF Ultra       Favours smear microscopy
+     Risk of bias legend
+     (A) Bias arising from the randomization process
+     (B) Bias due to deviations from intended interventions
+     (C) Bias due to missing outcome data
+     (D) Bias in measurement of the outcome
+     (E) Bias in selection of the reported result
+     (F) Overall bias
+
+
+
+
+Time to treatment                                                                                                  that the mean time to TB treatment was 65% shorter for those in
+Two studies reported the time to TB treatment initiation, providing                                                the Xpert MTB/RIF Ultra arm than the smear microscopy arm (0.35,
+moderate-certainty evidence [51, 52].                                                                              95% CI 0.21 to 0.58; 1 RCT, 10,644 participants; moderate-certainty
+                                                                                                                   evidence) (Summary of findings 1; Supplementary material 5).
+XPEL-TB 2021 reported time to treatment as an adjusted geometric
+mean ratio (Figure 6). The adjusted geometric mean ratio indicated
+
+Figure 6. Forest plot of Xpert MTB/RIF Ultra compared smear microscopy for adults aged ≥18 years with
+presumptive TB, Outcome 1.5: Time to treatment (measured as adjusted geometric mean ratio)
+                                                                                     Xpert MTB/RIF Ultra Smear microscopy    Adjusted geometric mean ratio        Adjusted geometric mean ratio         Risk of Bias
+     Study or Subgroup           log[Adjusted geometric mean ratio]        SE               Total             Total              IV, Random, 95% CI                   IV, Random, 95% CI              A B C D E F
+
+     XPEL-TB 2021                                             -1.049822   0.254731                  5546              5098                  0.35 [0.21 , 0.58]                                        +   +   +   ?   ?       ?
+
+
+                                                                                                                                                             0.1 0.2    0.5    1    2      5   10
+                                                                                                                                                 Favours Xpert MTB/RIF Ultra       Favours smear microscopy
+     Risk of bias legend
+     (A) Bias arising from the randomization process
+     (B) Bias due to deviations from intended interventions
+     (C) Bias due to missing outcome data
+     (D) Bias in measurement of the outcome
+     (E) Bias in selection of the reported result
+     (F) Overall bias
+
+
+
+
+Aliasgar 2023 reported hazard ratios for time to TB treatment                                                      RIF Ultra with smear microscopy without culture-based treatment,
+initiation (Figure 7). The hazard ratio for time to TB treatment                                                   was 3.00 (95% CI 1.18 to 7.60; 1 RCT, 584 participants; moderate-
+initiation amongst 584 participants, when comparing Xpert MTB/                                                     certainty evidence) [51].
+
+Figure 7. Forest plot of Xpert MTB/RIF Ultra compared smear microscopy for adults aged ≥18 years with
+presumptive TB, Outcome 1.6: Time to treatment (measured using hazard ratio)
+
+                                                                                                  Hazard Ratio                                Hazard Ratio                                 Risk of Bias
+     Study or Subgroup                       log[Hazard Ratio]                   SE           IV, Random, 95% CI                          IV, Random, 95% CI                             A B C D E F
+
+     Aliasgar 2023                                            1.098612          0.474218              3.00 [1.18 , 7.60]                                                                 +        +   +   +       +       +
+
+
+                                                                                                                          0.01     0.1                   1           10      100
+                                                                                                                 Favours smear microscopy                        Favours Xpert MTB/RIF Ultra
+     Risk of bias legend
+     (A) Bias arising from the randomization process
+     (B) Bias due to deviations from intended interventions
+     (C) Bias due to missing outcome data
+     (D) Bias in measurement of the outcome
+     (E) Bias in selection of the reported result
+     (F) Overall bias
+
+
+
+Equity assessment                                                                                                  WHO region, due to the limited number of included studies and data
+                                                                                                                   availability. However, the trial by XPEL-TB 2021 included a total of
+We did not assess the effect of rapid NAATs across equity-relevant
+                                                                                                                   4190 people living with HIV, while Aliasgar 2023 included 287 people
+subgroups defined by age, HIV status, drug resistance status, or
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                                                                                                    16
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+living with HIV. No study reported the proportion of participants          We assessed our confidence in the evidence identified through
+who were diagnosed with drug-resistant TB.                                 the review using the GRADE approach [49]; this is presented in
+                                                                           Summary of findings 1. We considered the evidence to be high
+Reporting biases                                                           certainty for all-cause mortality (at both 6 and 18 months) and
+We did not assess small-study effects because the number of                for the proportion of participants lost to follow-up. The included
+studies included in each analysis was fewer than 10 [62].                  studies provided moderate certainty of evidence for the impact of
+                                                                           Xpert MTB/RIF Ultra on time to diagnosis and time to treatment
+DISCUSSION                                                                 initiation. We downgraded these two outcomes due to serious
+                                                                           concerns about the risk of bias. Neither study reported on cure
+Summary of main results                                                    rates.
+This review aimed to synthesise the effects of LC-aNAATs, LC-              Limitations of the review processes
+mNAATs, and MC-aNAATs on the outcomes of people being
+investigated for TB. We summarised two RCTs published between              We mitigated limitations in our review process by conducting
+2021 and 2023 that assessed the impact of Xpert MTB/RIF Ultra,             an extensive literature search, including grey literature sources,
+a type of LC-aNAAT [51, 52]. Both trials included only adult               with assistance from the CIDG's information specialist and people
+participants [51, 52]. Data were available for four of our outcomes:       responding to a WHO public call for data. We mitigated bias by
+all-cause mortality, proportion of participants lost-to-follow-up,         having two review authors independently conduct study selection,
+time to diagnosis, and time to treatment (see Summary of findings          data extraction, risk of bias assessments, and GRADE assessments.
+1).                                                                        We did not impose any restrictions on study inclusion based on
+                                                                           publication date or language, allowing for a broader range of
+We found high-certainty evidence that Xpert MTB/RIF Ultra had              studies to be considered.
+little to no effect on all-cause mortality at six and 18 months.
+We also found high-certainty evidence that Xpert MTB/RIF Ultra             A notable limitation of this review was the identification of three
+resulted in a slight increase in the proportion of participants lost to    studies with ineligible comparators (Leukes 2024 [56]; Marcy 2023
+follow-up. Xpert MTB/RIF Ultra likely facilitated faster identification    [57]; Mukoka 2023 [58]). The exclusion of studies with ineligible
+of TB than smear microscopy (moderate-certainty evidence) [51,             comparators, including one identified through the WHO public call
+52]. Participants diagnosed with TB using Xpert MTB/RIF Ultra              for data (Leukes 2024), may have limited the breadth of our analysis
+were probably quicker to start on treatment than those diagnosed           and potentially affected the representativeness of the included
+using smear microscopy (moderate-certainty evidence) [51, 52]. We          studies. Leukes 2024, which is an ongoing trial in Tanzania and
+assessed our confidence in the evidence as moderate because the            Mozambique evaluating Truenat MTB Plus versus Xpert MTB/RIF
+largest trial did not clearly describe its methods for measuring or        Ultra, reported the median time to TB treatment initiation in its
+analysing the time to diagnosis and treatment outcomes.                    preliminary analysis. However, only 70 of the 1980 participants
+                                                                           in the comparison arm underwent smear microscopy. Marcy 2023
+Neither study measured cure rates.                                         included paediatric populations in their cluster-RCT evaluating
+                                                                           Xpert MTB/RIF Ultra compared to the WHO standard of care for
+Limitations of the evidence included in the review                         severe pneumonia. Mukoka 2023 performed TB culture tests on the
+                                                                           second sputum samples produced by all participants but reported
+Two trials contributed 11,228 participants to the narrative synthesis
+                                                                           their findings based on the comparison between Xpert MTB/RIF
+of the effects of Xpert MTB/RIF Ultra [51, 52]. Of these, 10,644
+                                                                           Ultra and chest X-ray in a two-by-two factorial RCT. Therefore,
+participants were from Uganda, a low-income country, while 584
+                                                                           our strict inclusion criteria may have limited our understanding
+were from South Africa, an upper-middle-income country.
+                                                                           of the comparative effectiveness of diagnostic strategies and
+The evidence presented in this review partly addressed our review          their applicability across diverse populations. The requirement for
+question. While we aimed to assess the impact of three classes of          smear microscopy as a comparator also limited the applicability of
+rapid nucleic acid amplification tests (LC-aNAATs, LC-mNAATs, and          newer approaches that use non-sputum samples (e.g. stool testing
+MC-aNAATs), the available evidence focused solely on Xpert MTB/            for children, for which Xpert MTB/RIF Ultra was recommended), for
+RIF Ultra, a type of LC-aNAAT. Data cure rates were unavailable.           which smear microscopy would not have been performed.
+Therefore, we are unable to assess the effect of LC-aNAATs for
+                                                                           We did not include adverse events as a specific outcome, although
+improving patient recovery.
+                                                                           this is recommended in the Cochrane MECIR standards [36]. The
+Another key limitation is that the included studies only evaluated         omission of this outcome limited the review's comprehensiveness.
+adults. Although we aimed to consider equity-related issues,               However, the tests we assessed are in vitro diagnostics, which we
+such as differences in intervention effects in key subgroups (e.g.         do not think pose direct harm to patients.
+children, people living with HIV), this was not possible due to the
+                                                                           Another limitation of this review is that early design choices, such
+limited reporting of equity-related data.
+                                                                           as excluding observational studies without concurrent controls,
+We identified different effect measures for the outcomes of time           may have influenced the comprehensiveness of our findings. These
+to diagnosis and time to treatment, specifically geometric mean            decisions were made to enhance internal validity by focusing on
+ratios, along with minimal arm-level raw data. The inconsistency           studies with a lower risk of bias. However, this approach may have
+in effect measures impeded meaningful comparisons between                  excluded valuable real-world data and other potentially relevant
+the two included studies that reported on time to TB treatment             test types.
+initiation.
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 17
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+Agreements and disagreements with other studies or                         AUTHORS' CONCLUSIONS
+reviews
+                                                                           Implications for practice
+Our search identified a systematic review and meta-analysis
+by Lee 2022 [63], which included 45 studies: 26 focused on                 Using Xpert MTB/RIF Ultra tests to diagnose tuberculosis (TB)
+drug-susceptible tuberculosis (DS-TB) and 20 on drug-resistant             showed little to no difference in all-cause mortality at six and 18
+tuberculosis (DR-TB) [64]. The authors aimed to evaluate the impact        months compared with smear microscopy. Neither study included
+of rapid molecular tests on diagnostic and treatment delays in TB.         in this review reported cure rates. The limited data prevented
+Their eligibility criteria permitted inclusion of both the standard        a complete assessment of the effects of rapid nucleic acid
+Xpert MTB/RIF and Xpert MTB/RIF Ultra tests. However, it was               amplification tests (NAATs) on patient health. While evidence from
+not clearly stated whether any studies specifically involving Xpert        the studies suggested that Xpert MTB/RIF Ultra probably reduced
+MTB/RIF Ultra were identified and included in their final analyses.        the time taken until diagnosis and time taken until initiation of TB
+Similar to our findings, their analyses found that the use of Xpert        treatment, healthcare practitioners should interpret these findings
+likely reduced diagnostic and treatment delays compared with               with caution, given the limited data. The use of Xpert MTB/RIF Ultra
+sputum microscopy, which could inform public health strategies             is associated with a slight increase in the risk of loss to follow-up
+for TB control. However, when discussing the implications of Lee's         compared with smear microscopy.
+2022 findings, it is crucial to note the lack of clarity regarding
+                                                                           Equity-related implications for practice
+the inclusion of Xpert MTB/RIF Ultra, which may bias the results
+toward standard Xpert MTB/RIF. This limitation could explain why           Equity-based assessments could not be conducted due to
+our review identified only three studies that assessed the impact          insufficient data.
+of Xpert MTB/RIF Ultra. Our review identified studies on Xpert MTB/
+RIF Ultra exclusively from Africa, whereas Lee 2022 included studies       Implications for research
+from multiple low- and middle-income countries (LMICs), with most
+                                                                           The limited data from randomised controlled trials (RCTs) on
+conducted in Africa. Consistent with our comparator of interest, Lee
+                                                                           critical outcomes, such as all-cause mortality, and the complete
+2022 also compared rapid NAATs with smear microscopy of sputum
+                                                                           lack of data from RCTs for critical outcomes like cure rate, revealed
+samples.
+                                                                           a gap in the evidence base regarding the real-world impact of rapid
+Unlike Lee 2022, we did not find studies reporting on DS-TB                NAATs such as Xpert MTB/RIF Ultra. Although we rated the certainty
+or DR-TB. The applicability of our results may be limited to               of evidence for all-cause mortality as high, this reflects confidence
+individuals without TB drug resistance, which could restrict their         in the available estimate rather than the breadth or generalisability
+generalisability to real-world settings. Additionally, the evidence        of the evidence. Future research should prioritise both all-cause
+presented in our review may overlook critical differences in how           mortality and cure rate across the three classes of rapid NAATs to
+rapid molecular tests affect diagnosis and treatment outcomes,             provide a comprehensive understanding of how these diagnostic
+potentially leading to biased conclusions about the overall impact         tools influence patient survival and long-term treatment success.
+of rapid NAATs. While we aimed to include people with presumptive          Studies included in this review were conducted within the World
+TB irrespective of their age and for both PTB and EPTB, Lee 2022           Health Organization (WHO) African region. Evidence from other
+focused on adult populations only with presumed cases of PTB.              WHO regions with high TB incidence, such as the South-East Asia
+Lee 2022 did not evaluate the impact of rapid NAATs on all-cause           and Western Pacific regions, will help generalise findings on the
+mortality, cure, or the proportion of participants that were lost to       impact of low-complexity automated NAATs [3].
+follow-up.
+                                                                           In addition, future research is needed to explore the performance of
+The findings of our review align with those of the 2021 Cochrane           Xpert MTB/RIF Ultra in people with drug-susceptible TB and drug-
+review on Xpert MTB/RIF, which assessed the impact of the earlier          resistant TB, which were not examined in the studies included in
+version of the test on patient outcomes [29]. Consistent with              this review. Understanding its effectiveness across diverse drug-
+our review, the 2021 review found no conclusive evidence that              resistance profiles would be crucial for broader application. Studies
+Xpert MTB/RIF reduced all-cause mortality or improved overall              should aim for methodological rigour and transparent reporting of
+treatment success, despite its greater diagnostic accuracy than            study methods.
+smear microscopy. However, it reported a probable reduction in
+                                                                           Equity-related implications for research
+mortality among people living with HIV and a higher proportion
+of bacteriologically confirmed cases starting treatment, findings          We suggest that future studies be designed with equity
+that are consistent with our review’s conclusion that Xpert MTB/           considerations in mind to better understand the effects of rapid
+RIF Ultra likely reduces delays in diagnosis and treatment initiation.     nucleic acid amplification tests across subpopulations.
+Although Xpert MTB/RIF Ultra clearly improves case detection
+compared with earlier tests, the evidence on its effect on long-           SUPPLEMENTARY MATERIALS
+term patient-important outcomes, such as cure, is lacking [52].
+This underscores the need for further research to determine                Supplementary materials are available with the online version of
+whether advances in diagnostic accuracy translate into meaningful          this article: 10.1002/14651858.CD016194.
+health benefits, particularly across diverse patient populations and
+                                                                           Supplementary material 1 Search strategies
+sample types.
+                                                                           Supplementary material 2 Characteristics of included studies
+
+                                                                           Supplementary material 3 Characteristics of excluded studies
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 18
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+Supplementary material 4 Risk of bias                                      contribution to the summary of findings tables and certainty of the
+                                                                           evidence assessment; and multiple revisions of the review.
+Supplementary material 5 Analyses
+                                                                           Declarations of interest
+Supplementary material 6 Data package
+                                                                           JAO has no known conflict of interest.
+Supplementary material 7 Additional evidence from relevant
+RCTs excluded due to ineligible comparators                                LMW has no known conflict of interest.
+
+ADDITIONAL INFORMATION                                                     VL is an Information Specialist for the Cochrane Central Editorial
+                                                                           Service, and was an Information Specialist for Cochrane Infectious
+Acknowledgements                                                           Diseases until the group closed on 31 December 2024. She was not
+                                                                           involved in the editorial process for this review.
+We acknowledge the WHO Guideline Development Group (GDG).
+                                                                           KS has no known conflict of interest.
+Editorial and peer-reviewer contributions
+                                                                           YT is a member of the Cochrane Editorial Board and was an Editor
+The following people conducted the editorial process for this
+                                                                           with Cochrane Infectious Diseases until the group closed on 31
+article.
+                                                                           December 2024. She was not involved in the editorial process for
+• Sign-off Editor(s): Geraint Rhys Davies, University of Liverpool         this review.
+  (first decision); Toby Lasserson, Acting Editor-in-Chief (final
+                                                                           EO declares payments made directly to her by the World Health
+  decision)
+                                                                           Organisation (WHO) for conducting this review, including travel
+• Managing Editor (selected peer reviewers, provided editorial             support related to this work. She was an Editor with Cochrane
+  guidance to authors, edited the article): Joanne Duffield, Central       Infectious Diseases until the group closed on 31 December 2024.
+  Editorial Service                                                        She was not involved in the editorial process for this review.
+• Editorial Assistant (conducted editorial policy checks, collated
+  peer-reviewer comments and supported the editorial team):                Of note, none of the eligible studies were authored by any of the
+  Lisa Wydrzynski, Central Editorial Service                               review authors.
+• Copy Editor (copy editing and production): Laura MacDonald,
+  Cochrane Central Production Service                                      Sources of support
+• Peer reviewers (provided comments and recommended an                     Internal sources
+  editorial decision): Mary Gaeddert, Heidelberg University
+                                                                           • Kenya Medical Research Institute, Kenya
+  (clinical/content review); CM Zuraidah (patient and public
+  review); Jo-Ana Chase, Cochrane Evidence Production and                      Jenifer Otieno, Lisa Were, and Eleanor Ochodo received internal
+  Methods Directorate (methods review); Jo Platt, Central                      institutional support in the form of salary and access to
+  Editorial Information Specialist (search review). Two additional             resources.
+  peer reviewers provided clinical peer review but chose not to be
+  publicly acknowledged.                                                   External sources
+
+Contributions of authors                                                   • World Health Organization, Other
+
+Jenifer Akoth Otieno (JAO): study selection; data extraction; risk of          The WHO provided external support through funding for
+bias assessment; data cleaning and analyses; data interpretation;              literature searches, study selection, data extraction, travel,
+contribution to the summary of findings tables and certainty of the            and publication costs. The funder had no involvement in the
+evidence assessment; writing the first draft; and contribution to              development of the protocol or in the conduct of the review. The
+subsequent revisions of the review.                                            views and opinions expressed therein are those of the review
+                                                                               authors and do not necessarily reflect those of the funder.
+Lisa Malesi Were (LMW): study selection; data extraction; risk of bias
+assessment; data cleaning; and multiple revisions of the review.           Registration and protocol
+Victoria Lutje (VL): literature search for relevant studies;               Cochrane approved the proposal for this review in June 2024.
+contribution to writing the search methods section of the first draft;
+and multiple revisions of the review.                                      Protocol (2023) OSF | Generic impact SR protocol for mWRDs
+                                                                           Final.pdf.
+Katie Scandrett (KS): review conceptualisation; data analyses; data
+interpretation; and multiple revisions of the review.                      Data, code and other materials
+                                                                           As part of the published Cochrane review, the following are made
+Yemisi Takwoingi (YT): review conceptualisation; coordination of
+                                                                           available for download for users of the Cochrane Library: full
+the review process; data analyses; data interpretation; and multiple
+                                                                           search strategies for each database (see Supplementary material
+revisions of the review.
+                                                                           1), characteristics of inldued studies (see Supplementary material
+Eleanor Ochodo (EO): arbitration of disagreements regarding                2), characterisitcs of excluded studies (see Supplementary material
+study selection; data extraction; and risk of bias assessments;            3), risk of bias (see Supplementary material 4), analyses (see
+review conceptualisation; coordination of the review process;              Supplementary material 5), data package (see Supplementary
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 19
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+material 6), and additional evidence from relevant RCTs excluded           authoring tool, RevMan, using the built-in computational methods
+due to ineligble comparators (see Supplementary material 7).               [65]. The template data extraction form from Covidence is available
+Analyses and data management were conducted in Cochrane’s                  from the authors on reasonable request [44].
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 20
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+                                                                 REFERENCES
+
+  1. Bloom BR, Atun R, Cohen T, Dye C, Fraser H, Gomez GB,                    tuberculosis detention; 2021. Available at https://iris.who.int/
+  et al. Chapter 11: Tuberculosis. In: Holmes KK, Bertozzi                    handle/10665/342369.
+  S, Bloom BR, Jha P, editor(s). Major Infectious Diseases.
+  Third edition. Washington (DC): The International Bank for                  13. World Health Organization. Extension: Public call for data
+  Reconstruction and Development/The World Bank, 2017:233-4.                  on data to inform WHO guidelines development process. WHO
+  [DOI: 10.1596/978-1-4648-0524-0] [URL: https://www.dcp-3.org/               Website January 2024. [URL: https://www.who.int/news-room/
+  sites/default/files/chapters/DCP3%20Major%20Infectious                      articles-detail/extension-public-call-for-data-on-data-to-
+  %20Diseases_Ch11.pdf]                                                       inform-who-guidelines-development-process]
+
+  2. World Health Organisation. Global Tuberculosis Report                    14. Theron G, Zijenah L, Chanda D, Clowes P, Rachow A,
+  2022; 2022. Available at https://iris.who.int/bitstream/                    Lesosky, et al. Feasibility, accuracy, and clinical effect of
+  handle/10665/363752/9789240061729-eng.pdf?sequence=1.                       point-of-care Xpert MTB/RIF testing for tuberculosis in
+                                                                              primary-care settings in Africa: a multicentre, randomised,
+  3. World Health Organisation. Global tuberculosis report                    controlled trial. Lancet 2014;383(9915):424-35. [DOI: 10.1016/
+  2024; 2024. Available at https://iris.who.int/bitstream/                    s0140-6736(13)62073-5]
+  handle/10665/379339/9789240101531-eng.pdf?sequence=1.
+                                                                              15. Zifodya JS, Kreniske JS, Schiller I, Kohli M, Dendukuri N,
+  4. Sharma SK, Mohan A. Extrapulmonary tuberculosis. Indian                  Schumacher SG, et al. Xpert Ultra versus Xpert MTB/RIF for
+  Journal of Medical Research 2004;120(4):316-53. [PMID:                      pulmonary tuberculosis and rifampicin resistance in adults
+  15520485]                                                                   with presumptive pulmonary tuberculosis. Cochrane Database
+                                                                              of Systematic Reviews 2021, Issue 2. Art. No: CD009593. [DOI:
+  5. Marais BJ, Gie RP, Schaaf HS, Hesseling AC, Obihara CC,                  10.1002/14651858.CD009593.pub5]
+  Starke JJ, et al. The natural history of childhood intra-thoracic
+  tuberculosis: a critical review of literature from the pre-                 16. Penn-Nicholson A, Gomathi SN, Ugarte-Gil C, Meaza A,
+  chemotherapy era. International Journal of Tuberculosis and                 Lavu E, Patel P, et al. A prospective multicentre diagnostic
+  Lung Disease 2004;8(4):392-402. [PMID: 15141729]                            accuracy study for the Truenat tuberculosis assays.
+                                                                              European Respiratory Journal 2021;58(5):2100526. [DOI:
+  6. Marais BJ. Childhood tuberculosis: epidemiology and natural              10.1183/13993003.00526-2021]
+  history of disease. Indian Journal of Pediatrics 2011;78(3):321-7.
+  [DOI: 10.1007/s12098-010-0353-1]                                            17. Nikam C, Jagannath M, Narayanan MM,
+                                                                              Ramanabhiraman NV, Kazi M, Shetty A, et al. Rapid diagnosis
+  7. Jenkins HE, Yuen CN, Rodriguez CA, Nathavitharana RR,                    of Mycobacterium tuberculosis with Truenat MTB: a near-
+  McLaughlin MM, Donald P, et al. Mortality in children diagnosed             care approach. PloS One 2013;8(1):e51121. [DOI: 10.1371/
+  with tuberculosis: a systematic review and meta-analysis.                   journal.pone.0051121]
+  Lancet. Infectious Diseases 2016;17(3):285-95. [DOI: 10.1016/
+  S1473-3099(16)30474-1]                                                      18. Nikam C, Kazi M, Nair C, Jaggannath M, Manoj M, Vinaya R,
+                                                                              et al. Evaluation of the Indian Truenat micro RT-PCR device
+  8. Litvinjenko S, Magwood O, Wu S, Wei X. Burden of                         with GeneXpert for case detection of pulmonary tuberculosis.
+  tuberculosis among vulnerable populations worldwide: an                     International Journal of Mycobacteriology 2014;3(3):205-10.
+  overview of systematic reviews. Lancet. Infectious Diseases                 [DOI: 10.1016/j.ijmyco.2014.04.003]
+  2023;23(12):1395–407. [DOI: 10.1016/S1473-3099(23)00372-9]
+                                                                              19. Bruno L, Janne A, Terhi M, Silja M, Anu P. Evaluation of
+  9. World Health Organisation. 2018-2022. Status update:                     the STANDARD M10 MDR-TB and MTB/NTM assays for the
+  reaching the targets in the political declaration of the United             detection of Mycobacterium tuberculosis, rifampicin and
+  Nations General Assembly high-level meeting on the fight                    isoniazid resistance, and non-tuberculous mycobacteria
+  against tuberculosis, September 2023; 15 September 2023.                    in a low-incidence setting. Journal of Clinical Microbiology
+  Available at https://www.who.int/publications/m/item/WHO-                   2024;62(10):e0040224. [DOI: 10.1128/jcm.00402-24]
+  UCN-TB-2023.4.
+                                                                              20. Georghiou SB, De Vos M, Velen K, Miotto P, Colman RE,
+  10. World Health Organisation. Meeting report of the WHO                    Cirillo DM, et al. Designing molecular diagnostics for current
+  expert consultation on the definition of extensively drug-                  tuberculosis drug regimens. Emerging Microbes and Infections
+  resistant tuberculosis: 27-29 October 2020; 22 January                      2023;12(1):2178243. [DOI: 10.1080/22221751.2023.2178243]
+  2021. Available at https://www.who.int/publications/i/
+  item/9789240018662.                                                         21. Inbaraj LR, Daniel J, Narayanan MKS, Srinivasalu VA,
+                                                                              Bhaskar A, Rajendran P, et al. TB-LAMP (loop-mediated
+  11. World Health Organisation. WHO consolidated guidelines                  isothermal amplification) for diagnosing pulmonary
+  on tuberculosis. Module 3: diagnosis–rapid diagnostics for                  tuberculosis in children. Cochrane Database of
+  tuberculosis detection, third edition; 20 March 2024. Available             Systematic Reviews 2023, Issue 9. Art. No: CD015806. [DOI:
+  at https://www.who.int/publications/i/item/9789240089488.                   10.1002/14651858.CD015806]
+  12. World Health Organisation. WHO operational handbook                     22. Dayal R, Yadav A, Agarwal D, Kumar M, Kamal R, Singh D,
+  on tuberculosis. Module 3: diagnosis-rapid diagnostics for                  et al. Comparison of diagnostic yield of tuberculosis loop-
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                   21
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+  mediated isothermal amplification assay with cartridge-based                notice--guideline-development-group-meeting-on-nucleic-acid-
+  nucleic acid amplification test, acid-fast bacilli microscopy,              amplification-tests-(naats)-for-detection-of-tb-and-dr-tb]
+  and mycobacteria growth indicator tube culture in children
+  with pulmonary tuberculosis. Journal of the Pediatric Infectious            33. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+  Diseases Society 2021;10(2):83-7. [DOI: 10.1093/jpids/piaa019]              Mulrow CD, et al. The PRISMA 2020 statement: an updated
+                                                                              guideline for reporting systematic reviews. BMJ 2021;372:n71.
+  23. Fan L, Guan B, Cheng M, Liu C, Tian Y, Li R, et al. A                   [DOI: 10.1136/bmj.n71]
+  comprehensive evaluation of a loop-mediated isothermal
+  amplification assay for the diagnosis of pulmonary tuberculosis             34. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+  in children using bronchoalveolar lavage fluid. Infection and               Page MJ, et al, editor(s). Cochrane Handbook for Systematic
+  Drug Resistance 2022;15:975-87. [DOI: 10.2147/IDR.S354660]                  Reviews of Interventions Version 6.5 (updated August 2024).
+                                                                              Cochrane, 2024. Available from https://www.cochrane.org/
+  24. Tomotada I, Toshiaki S, Kozaburo H. Loop-mediated                       handbook. [URL: www.training.cochrane.org/handbook]
+  isothermal amplification for direct detection of Mycobacterium
+  tuberculosis complex, M. avium, and M. intracellulare in sputum             35. Pitcher N, Mitchell D, Hughes C. Template and guidance
+  samples. Journal of Clinical Microbiology 2003;41(6):2616-22.               for writing a Cochrane Plain language summary. Version 1
+  [DOI: 10.1128/JCM.41.6.2616-2622.2003]                                      January 2022. Available at https://training.cochrane.org/
+                                                                              handbook/current/guidance-writing-cochrane-plain-language-
+  25. Deepali J, Manoj N, Mandira V, Daman S. Evaluation of                   summary.pdf.
+  improved IS6110 LAMP assay for diagnosis of pulmonary
+  and extra pulmonary tuberculosis. Journal of Microbiological                36. Higgins J, Lasserson T, Thomas J, Flemyng E, Churchill R.
+  Methods 2017;139:87-91. [DOI: 10.1016/j.mimet.2017.05.007]                  Methodological Expectations of Cochrane Intervention
+                                                                              Reviews (MECIR): Standards for the conduct of new
+  26. Nandal L, Perumal R, Naidoo K. Rapid molecular assays for               Cochrane Intervention Reviews, and the planning and
+  the diagnosis of drug-resistant tuberculosis. Infection and Drug            conduct of updates. Cochrane, 2023. Available at https://
+  Resistance 2022;15:4971-84. [DOI: 10.2147/IDR.S381643]                      community.cochrane.org/mecir-manual.
+
+  27. Chien J-Y, Chiu W-H, Chien S-T, Chiang C-J, Yu C-J, Hsueh               37. Takwoingi Y, Ochodo E, Otieno, Steingart K, Scandrett K,
+  P-R. Mutations in gyrA and gyrB among fluoroquinolone-                      Were L, et al. Impact of rapid nucleic acid amplification tests for
+  and multidrug-resistant Mycobacterium tuberculosis isolates.                tuberculosis on patient outcomes: systematic review (generic
+  Antimicrobial Agents and Chemotherapy 2016;60(4):2090-6.                    protocol). Open Science Framework 20231-20. [URL: https://
+  [DOI: 10.1128/AAC.01049-15]                                                 osf.io/puax2]
+
+  28. Conkle-Gutierrez D, Kim C, Ramirez-Busby SM, Modlin SJ,                 38. Singh JA, Siddiqi M, Parameshwar P, Chandra-Mouli V.
+  Mansjö M, Werngren J, et al. Distribution of common and rare                World Health Organization guidance on ethical considerations
+  genetic markers of second-line-injectable-drug resistance                   in planning and reviewing research studies on sexual and
+  in Mycobacterium tuberculosis revealed by a genome-wide                     reproductive health in adolescents. Journal of Adolescent Health
+  association study. Antimicrobial Agents and Chemotherapy                    2019;64(4):427-9. [DOI: 10.1016/j.jadohealth.2019.01.008]
+  2022;66(6):e0207521. [DOI: 10.1128/aac.02075-21]
+                                                                              39. Campelo TA, De Sousa PRC, De Lima Nogueira L, Frota CC,
+  29. Haraka F, Kakolwa M, Schumacher SG, Nathavitharana RR,                  Antas PRZ. Revisiting the methods for detecting Mycobacterium
+  Denkinger CM, Gagneux S, et al. Impact of the diagnostic                    tuberculosis: what has the new millennium brought thus
+  test Xpert MTB/RIF on patient outcomes for tuberculosis.                    far? Access Microbiology 2021;3(8):000245. [DOI: 10.1099/
+  Cochrane Database of Systematic Reviews 2021, Issue 5. Art. No:             acmi.0.000245]
+  CD012972. [DOI: 10.1002/14651858.CD012972.pub2]
+                                                                              40. Sethi S, Sharma S, Dhatwalia SK, Sharma S, Aggarwal AN,
+  30. MacPherson P, Houben RM, Glynn JR, Corbett EL, Kranzer K.               Yadav R. Comparing diagnostic accuracy: Xpert MTB/RIF Ultra
+  Pre-treatment loss to follow-up in tuberculosis patients in                 vs Xpert MTB/RIF for diagnosis of pulmonary tuberculosis.
+  low- and lower-middle-income countries and high-burden                      Indian Journal of Tuberculosis (in press). [DOI: 10.1016/
+  countries: a systematic review and meta-analysis. Bulletin of               j.ijtb.2024.04.009]
+  the World Health Organization 2014;92(2):126-38. [DOI: 10.2471/
+  blt.13.124800]                                                              41. World Health Organisation. Meeting report of the
+                                                                              WHO expert consultation on drug-resistant tuberculosis
+  31. World Health Organisation. WHO consolidated guidelines                  treatment outcome definitions: 17-19 November 2020; 7
+  on tuberculosis. Module 3: diagnosis: rapid diagnostics for                 April 2021. Available at https://www.who.int/publications/i/
+  tuberculosis detection, 2021 update; 7 July 2021. Available at              item/9789240022195.
+  https://www.who.int/publications/i/item/9789240029415.
+                                                                              42. STOP TB Partnership. New diagnostic working group.
+  32. WHO Global Tuberculosis Programme. Public notice:                       website 2025. [URL: https://www.stoptb.org/who-we-are/stop-
+  Guideline Development Group meeting on nucleic acid                         tb-working-groups/new-diagnostics]
+  amplification tests (NAATs) for detection of TB and DR‑TB; 6–
+  10 May 2024. Geneva: World Health Organization. Website April               43. A global alliance for diagnostics. Website. [URL: https://
+  2024. [URL: https://www.who.int/publications/m/item/public-                 www.finddx.org/]
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 22
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+  44. Covidence. Version accessed 19 October 2023. Melbourne,                 54. NCT03044158. GeneXpert performance evaluation for
+  Australia: Veritas Health Innovation, 2023. Available at https://           linkage to tuberculosis care (XPEL-TB). https://clinicaltrials.gov/
+  covidence.org.                                                              study/NCT03044158 (first posted 6 February 2017).
+
+  45. Page MJ, Higgins JP, Sterne JA. Chapter 13: Assessing                   55. NCT03168945. Xpert active case-finding trial 2: community-
+  risk of bias due to missing evidence in a meta-analysis. In:                based active case-finding for tuberculosis in South Africa
+  Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ,                (XACT-2). https://clinicaltrials.gov/study/NCT03168945 (first
+  et al, editor(s). Cochrane Handbook for Systematic Reviews of               posted 30 May 2017).
+  Interventions Version 6.5 (updated August 2024). Cochrane,
+  2024. Available at https://www.cochrane.org/handbook.                       56. Leukes VN, Hella J, Sabi I, Cossa M, Khosa C, Erkosar B,
+                                                                              et al. Study protocol: a pragmatic, cluster-randomized
+  46. Sterne JA, Savović J, Page MJ, Elbers RG, Blencowe NS,                  controlled trial to evaluate the effect of implementation of the
+  Boutron I, et al. RoB 2: a revised tool for assessing risk of bias          Truenat platform/MTB assays at primary health care clinics in
+  in randomised trials. BMJ 2019;366:l4898. [DOI: 10.1136/                    Mozambique and Tanzania (TB-CAPT CORE). BMC Infectious
+  bmj.l4898]                                                                  Diseasses 2024;24(1):107. [DOI: 10.1186/s12879-023-08876-8]
+
+  47. Eldridge S, Campbell M, Campbell M, Dahota A,                           57. Marcy O, Wobudeya E, Font H, Vessiere A, Chabala C,
+  Giraudeau B, Higgins H, et al. Revised Cochrane risk of bias tool           Khosa C, et al. Effect of systematic tuberculosis detection on
+  for randomized trials (RoB 2). Additional considerations for                mortality in young children with severe pneumonia in countries
+  cluster-randomized trials (RoB 2 CRT); 18 March 2021. Available             with high incidence of tuberculosis: a stepped-wedge cluster-
+  at https://www.riskofbias.info/welcome/rob-2-0-tool/rob-2-for-              randomised trial. Lancet. Infectious Diseases 2023;23(3):341-51.
+  cluster-randomized-trials. [URL: https://www.riskofbias.info/               [DOI: 10.1016/S1473-3099(22)00668-5]
+  welcome/rob-2-0-tool/rob-2-for-cluster-randomized-trials]
+                                                                              58. Mukoka M, Twabi HH, Msefula C, Semphere R, Ndhlovu G,
+  48. Higgins JP, Li T, Sterne JA; on behalf of the RoB 2 working             Lipenga T, et al. Utility of Xpert MTB/RIF Ultra and digital
+  group on crossover trials. Revised Cochrane risk of bias tool               chest radiography for the diagnosis and treatment of TB in
+  for randomized trials (RoB 2). Additional considerations                    people living with HIV: a randomised controlled trial (XACT-
+  for crossover trials; 18 March 2021. Available at https://                  TB). Transactions of the Royal Society of Tropical Medicine and
+  sites.google.com/site/riskofbiastool/welcome/rob-2-0-tool/                  Hygiene 2023;117(1):28-37. [DOI: 10.1093/trstmh/trac079]
+  rob-2-for-crossover-trials. [URL: https://www.riskofbias.info/
+  welcome/rob-2-0-tool/rob-2-for-crossover-trials]                            59. ISRCTN13936377. Truenat molecular testing for the
+                                                                              effective diagnosis of tuberculosis [Localised mobile active
+  49. Schünemann H, Brożek J, Guyatt G, Oxman A, editor(s).                   case finding with Truenat molecular testing for the effective
+  Handbook for grading the quality of evidence and the strength               diagnosis of tuberculosis]. https://trialsearch.who.int/
+  of recommendations using the GRADE approach (updated                        Trial2.aspx?TrialID=ISRCTN13936377 (first posted 13 February
+  October 2013). GRADE Working Group, 2013. Available from                    2023).
+  https://gdt.gradepro.org/app/handbook/handbook.html.
+                                                                              60. PACTR202403493915530. Platform assessing regimens and
+  50. Balshem H, Helfand M, Schünemann HJ, Oxman AD, Kunz R,                  durations in a global multisite consortium for TB [PARADIGM4TB
+  Brozek J, et al. GRADE guidelines: 3. Rating the quality of                 (UNITE4TB – 01)] [A seamless phase 2B/2C platform trial
+  evidence. Journal of Clinical Epidemiology 2011;64(4):401-6.                to evaluate multiple regimens and durations of treatment
+  [DOI: 10.1016/j.jclinepi.2010.07.015]                                       in pulmonary tuberculosis]. https://trialsearch.who.int/
+                                                                              Trial2.aspx?TrialID=PACTR202403493915530 (first posted 9
+  51. Aliasgar E, Philippa R, Suzette O, Michele T, Anil P,                   February 2024).
+  Richard M, et al. Comparison of two diagnostic intervention
+  packages for community-based active case finding for                        61. PACTR202410708311054. Conditional cash transfers and
+  tuberculosis: an open-label randomized controlled trial. Nature             pre- and post-TB test counselling to reduce total loss to follow
+  Medicine 2023;29:1009-16. [DOI: 10.1038/s41591-023-02247-1]                 up across the continuum of care. https://trialsearch.who.int/
+                                                                              Trial2.aspx?TrialID=PACTR202410708311054 (first posted 25
+  52. Cattamanchi A, Tania FR, Talemwa N, Katherine A,                        September 2024).
+  Mariam N, Denis O, et al. Multicomponent strategy with
+  decentralized molecular testing for tuberculosis. New England               62. Nguyen P, Kanukula R, McKenzie J, Alqaidoom Z,
+  Journal of Medicine 2021;385(26):2441-50. [DOI: 10.1056/                    Brennan S, Haddaway N, et al. Changing patterns in reporting
+  NEJMoa2105470] [PMID: 34936740]                                             and sharing of review data in systematic reviews with meta-
+                                                                              analysis of the effects of interventions: cross sectional
+  53. Katamba A, Mochizuki T, Nalugwa T, Nantale M, Oyuku D,                  meta-research study. BMJ 2022;379:e072428. [DOI: 10.1136/
+  Nabwire S, et al. Impact of a multicomponent strategy                       bmj-2022-072428]
+  including decentralized molecular testing for tuberculosis
+  on mortality: planned analysis of a cluster-randomized trial                63. Lee JH, Garg T, Lee J, McGrath S, Rosman L,
+  in Uganda. eClinical Medicine 2024;78:102953. [DOI: 10.1016/                Schumacher SG, et al. Impact of molecular diagnostic
+  j.eclinm.2024.102953]                                                       tests on diagnostic and treatment delays in tuberculosis: a
+                                                                              systematic review and meta-analysis. BMC Infectious Diseases
+                                                                              2022;22(1):940. [DOI: 10.1186/s12879-022-07855-9]
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                   23
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+         Cochrane              Trusted evidence.
+                               Informed decisions.
+         Library               Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+  64. Lee JH, Garg T, Lee J, McGrath S, Rosman L,                             systematic review and meta-analysis. BMC Infectious Diseases
+  Schumacher SG, et al. Impact of molecular diagnostic                        2022;22(1):940.
+  tests on diagnostic and treatment delays in tuberculosis: a
+                                                                              65. Review Manager (RevMan). Version 8.6.1. The Cochrane
+                                                                              Collaboration, 2024. Available at https://revman.cochrane.org.
+
+ADDITIONAL TABLES
+
+Table 1. Treatment outcome definitions for both drug-resistant and drug-susceptible tuberculosis
+ Patient outcome                       Definition
+
+ Treatment failed                      A patient whose treatment regimen needed to be terminated or permanently changeda a to a new
+                                       regimen or treatment strategy
+
+ Cure                                  A pulmonary TB patient with bacteriologically confirmed TB at the beginning of treatment who
+                                       completed treatment as recommended by the national policy, with evidence of bacteriological re-
+                                       sponseb and no evidence of failure
+
+ Treatment completed                   A patient who completed treatment as recommended by the national policy, whose outcome does
+                                       not meet the definition for cure or treatment failure
+
+ Died                                  A patient who diedc before starting a treatment or during treatment
+
+ Lost-to-follow-up                     A patient who did not start treatment or whose treatment was interrupted for 2 consecutive
+                                       months or more
+
+ Not evaluated                         A patient for whom no treatment outcome was assignedd
+
+ Treatment success                     The sum of cured and treatment completed
+
+ Time to diagnosis                     The duration between a patient’s first reported TB-related symptom onset and the formally con-
+                                       firmed detection of TB or diagnosis
+
+ Time to treatment                     The period between the diagnosis of TB and the initiation of treatment
+
+
+Adapted from the WHO expert consultation meeting report on drug-resistant tuberculosis treatment outcome definitions [41]
+aReasons for the change include:
+• no clinical response and/or no bacteriological response (see note ‘b’);
+• adverse drug reactions; or
+• evidence of additional drug resistance to medicines in the regimen.
+b“Bacteriological response” refers to bacteriological conversion with no reversion.
+• “Bacteriological conversion” describes a situation in a patient with bacteriologically confirmed TB where at least two consecutive
+  cultures (for DR-TB and DS-TB) or smears (for DS-TB only), taken on different occasions at least 7 days apart, are negative.
+• “Bacteriological reversion” describes a situation where at least two consecutive cultures (for DR-TB and DS-TB) or smears (for DS-TB
+  only), taken on different occasions at least 7 days apart, are positive either after the bacteriological conversion or in patients without
+  bacteriological confirmation of TB.
+cPatient died for any reason
+dThis includes cases “transferred out” to another treatment unit and those whose treatment outcome is unknown; however, it excludes
+those lost to follow-up.
+Abbreviations
+DR-TB: drug-resistant TB; DS-TB: drug-susceptible TB; TB: tuberculosis
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                 24
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+Collaboration.
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)
+                                                                                                                                       Table 2. Key characteristics of included studies
+                                                                                                                                        Study iden-   Study de-       Country        Facility (ge-   Target population         Index test   Compara-      Outcomes                         Funding
+                                                                                                                                        tification    sign            (WHO re-       ographical                                (sample      tor test
+
+
+
+
+                                                                                                                                                                                                                                                                                                                 Library
+                                                                                                                                                                                                                                                                                                                                                         Cochrane
+                                                                                                                                                                      gion)          area)                                     type)        (sample
+                                                                                                                                                                                                                                            type)
+
+                                                                                                                                        XPEL-TB       Pragmat-        Uganda         20 health       In the primary analy-     Xpert MTB/   Smear mi-     In the primary analysis re-      NHLBI part of the
+                                                                                                                                        2021a [52,    ic parallel     (African re-   centres (ur-    sis report:               RIF Ultra    croscopy      port:                            US NIH under
+                                                                                                                                        53]           cRCT with 2     gion)          ban & rural                               (sputum)     (sputum)                                       award numbers
+                                                                                                                                                                                                     10,644 adults ≥ 18                                   Critical outcome: number of
+
+
+
+
+                                                                                                                                                                                                                                                                                                                    Better health.
+                                                                                                                                                                                                                                                                                                                    Informed decisions.
+                                                                                                                                                                                                                                                                                                                    Trusted evidence.
+                                                                                                                                                      arms (mul-                     areas)                                                                                                R01HL130192 and
+                                                                                                                                                      ti-centre)                                     years, whose TB                                      patients treatedb                K12 HL138046
+                                                                                                                                                                                                     records had been en-
+                                                                                                                                                                                                     tered into treatment                                 Important outcomes: mean
+                                                                                                                                                                                                     registers irrespective                               number of days taken to di-
+                                                                                                                                                                                                     of their HIV status                                  agnose and start treatment
+                                                                                                                                                                                                                                                          for TB
+                                                                                                                                                                                                     In the secondary
+                                                                                                                                                                                                     analysis report:                                     In the secondary analysis
+                                                                                                                                                                                                                                                          report:
+                                                                                                                                                                                                     9563 adults ≥ 18 years,
+                                                                                                                                                                                                     whose TB records had                                 Critical outcome: all-cause
+                                                                                                                                                                                                     been entered into                                    mortality rate censored at
+                                                                                                                                                                                                     treatment registers                                  18 months
+                                                                                                                                                                                                     with known HIV status
+                                                                                                                                                                                                                                                          Important outcomes: 6-
+                                                                                                                                                                                                                                                          month mortality risk, pro-
+                                                                                                                                                                                                                                                          portion of participants lost
+                                                                                                                                                                                                                                                          to follow-up at 18 months
+
+                                                                                                                                        Aliasgar      Parallel iRCT   South Africa   Communi-        584 adults > 18 years,    Xpert MTB/   Smear mi-     Critical outcome: arm-spe-       NIH (grant
+                                                                                                                                        2023          with 2 arms     (African re-   ty-based        at least one TB symp-     RIF Ultra    croscopy      cific time to treatment initi-   number CRDF-
+                                                                                                                                                      (single-cen-    gion)          scalable        tom for 2 weeks or        (sputum)     (TB culture   ation within 60 days of diag-    OISE-16-62105),
+                                                                                                                                        [51]          tre)                           mobile clin-    PLHIV irrespective of                  was also      nostic testing                   the SAMRC (grant
+                                                                                                                                                                                     ic (per-ur-     symptoms                               done on the                                    number RFA-
+                                                                                                                                                                                     ban area)                                              second spu-   Important outcomes: not          EMU-02-2017),
+
+
+
+
+                                                                                                                                                                                                                                                                                                               Cochrane Database of Systematic Reviews
+                                                                                                                                                                                                                                            tum sample)   reported                         the EDCTP
+                                                                                                                                                                                                                                                                                           (grant numbers
+                                                                                                                                                                                                                                                                                           TMA-2015SF-1043,
+                                                                                                                                                                                                                                                                                           TMA-1051-TESAII
+                                                                                                                                                                                                                                                                                           and TMA-2015CD-
+                                                                                                                                                                                                                                                                                           F-1052), the UKM-
+                                                                                                                                                                                                                                                                                           RC (grant number
+                                                                                                                                                                                                                                                                                           MR/S03563X/1),
+                                                                                                                                                                                                                                                                                           and the Wellcome
+                                                                                                                                                                                                                                                                                           Trust (grant num-
+                                                                                                                                                                                                                                                                                           ber MR/S027777/1)
+                                                                                              25
+Collaboration.
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)
+                                                                                                                                       aThere were two separate analysis reports for the XPEL-TB trial, with each focusing on different outcomes.
+                                                                                                                                       bOutcome not relevant to our review
+                                                                                                                                       Abbreviations
+
+
+
+
+                                                                                                                                                                                                                                                                                                                         Library
+                                                                                                                                                                                                                                                                                                                                                                 Cochrane
+                                                                                                                                       cRCT: cluster-randomised controlled trial; EDCTP: European & Developing Countries Clinical Trials Partnership; HIV: human immunodeficiency virus; iRCT: individual randomised
+                                                                                                                                       controlled trial; MTB: Mycobaterium tuberculosis; NHLBI: National Heart, Lung, and Blood Institute; NIH: National Institutes of Health; PLHIV: people living with HIV; RIF:
+                                                                                                                                       resistance to rifampin; SAMRC: South African Medical Research Council; TB: tuberculosis; UKMRC: United Kingdom Medical Research Council; US: United States; WHO: World
+                                                                                                                                       Health Organization
+
+
+
+
+                                                                                                                                                                                                                                                                                                                            Better health.
+                                                                                                                                                                                                                                                                                                                            Informed decisions.
+                                                                                                                                                                                                                                                                                                                            Trusted evidence.
+                                                                                                                                                                                                                                                                                                                       Cochrane Database of Systematic Reviews
+                                                                                              26
+         Cochrane               Trusted evidence.
+                                Informed decisions.
+         Library                Better health.                                                             Cochrane Database of Systematic Reviews
+
+
+
+
+Table 3. Descriptive summary of results from the included studies
+ Study           Type of             Lost-to-follow-up (n/N, %)                     Participant outcome results
+ identifica-     analysis &
+ tion            sample size         Interven-        Compari-      Overall (at     Critical outcomes            Important outcomes
+                                     tion arm         son arm       study end-
+ (study de-                                                         point)
+ sign)
+
+ XPEL-TB         ITT                 717/5273         433/4290      1150/9563       Mortality rate (cen-         6-month mortality risk: the
+ 2021(cRCT)                          (13.6%)          (10.1%)       (12.0%)         sored at 18 months):         overall unadjusted 6-month
+ [52, 53]        N = 10,644                                                         the adjusted rate ratio      mortality risk in the Xpert
+                                                                                    (aRR) was 0.77 (95% CI       MTB/RIF Ultra arm was 2.5%
+                 I = 5546
+                                                                                    0.47 to 1.28), comparing     (116 deaths among 4421 indi-
+                 C = 5098                                                           the Xpert MTB/RIF Ultra      viduals) compared with 3.1%
+                                                                                    arm (145 deaths/3655         (123 deaths among 3695 in-
+                 In the sec-                                                        person-years) with the       dividuals) in the smear mi-
+                 ondary                                                             smear microscopy arm         croscopy arm.
+                 analysis re-                                                       (154 deaths/3015 per-
+                 port:                                                              son-years)                   Time to TB diagnosis: ad-
+                                                                                                                 justed geometric mean ra-
+                 complete                                                                                        tio (days): 51% (95% CI 38 to
+                 case analysis                                                                                   61) lower in the intervention
+                                                                                                                 group
+                 N = 9563
+                                                                                                                 Time to TB treatment: ad-
+                 I = 5273                                                                                        justed geometric mean ra-
+                                                                                                                 tio (days): 65% (95% CI 44 to
+                 C = 4290                                                                                        79) lower in the intervention
+                                                                                                                 group
+
+ Aliasgar        Modified ITT        Not report-      Not report-   Not report-     Time to TB treatment,        Not reported
+ 2023                                ed               ed            ed              days:
+                 N = 584
+ (iRCT) [51]                                                                        same-day treat-
+                 I = 288                                                            ment (excluding cul-
+                                                                                    ture-based treatment
+                 C = 296
+                                                                                    initiation):
+
+                                                                                    HR: 3.0 (95% CI 1.2 to
+                                                                                    7.7), P = 0.02
+
+
+C: control; CI: confidence interval; HR: hazard ratio; I: intervention; iRCT: individually randomised controlled trial; ITT: intention-to-treat
+analysis; N: number; P: probability; TB: tuberculosis
+
+
+
+
+Impact of rapid nucleic acid amplification tests for tuberculosis on patient outcomes (Review)                                                   27
+Copyright © 2025 The Authors. Cochrane Database of Systematic Reviews published by John Wiley & Sons, Ltd. on behalf of The Cochrane
+Collaboration.
+

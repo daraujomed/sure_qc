@@ -1,0 +1,194 @@
+Fonte: https://www.cochrane.org (página selecting-studies-include-review-c39-c42.html)
+Acessado em: 2026-12-10 (BRT) pelo assistente de IA. Cópia textual para auditoria; não redistribuir.
+
+ 
+
+ Selecting studies to include in the review (C39-C42) | Cochrane 
+
+ Skip to main content
+
+ Our use of cookies 
+ We use necessary cookies to make our site work. We'd also like to set optional analytics cookies to help us improve it. We won't set optional cookies unless you enable them. Using this tool will set a cookie on your device to remember your preferences. You can always change your cookie preferences at any time by clicking on the 'Cookies settings' link in the footer of every page. For more detailed information about the cookies we use, see our Cookies page . 
+
+ Necessary cookies 
+ Necessary cookies enable core functionality such as security, network management, and accessibility. You may disable these by changing your browser settings, but this may affect how the website functions. 
+
+ Analytics 
+ We'd like to set cookies so we can analyse our website usage with Matomo , to help us to improve our website and content. The data is anonymised and not shared with any third party. For more information see our Cookies page . 
+
+ Accept all 
+ Configure 
+ Accept selected 
+
+ English Español فارسی Français Русский Hrvatski Deutsch Bahasa Malaysia ไทย 繁體中文 简体中文 Polski 
+
+ More languages 
+
+ Fewer languages 
+
+ About Cochrane translations 
+
+ Log in Cochrane Library 
+
+ Search form 
+
+ Search 
+
+ About us 
+
+ Our evidence 
+
+ Get involved 
+
+ Learn 
+
+ Products and services 
+
+ For authors 
+
+ Publish with us 
+
+ Handbooks and manuals 
+
+ Editorial policies 
+
+ Author support 
+
+ Methods in Cochrane 
+
+ Toggle navigation 
+ Toggle search 
+
+ Filters 
+ Close search ✖ 
+
+ Filters 
+ Evidence 
+ Our evidence 
+ Exclude our evidence 
+ Handbooks/Manuals 
+ Cochrane Handbook for Systematic Reviews of Interventions 
+ Methodological Expectations of Cochrane Intervention Reviews (MECIR) 
+ Cochrane Style Manual 
+ News 
+ News 
+ Exclude news 
+
+ Breadcrumb 
+
+ Home 
+
+ For authors 
+
+ Handbooks and manuals 
+
+ Methodological Quality Standards Manual (MECIR) 
+
+ Standards for the CONDUCT of new Cochrane Intervention Reviews (C1-C75) 
+
+ Performing the review (C24-C75) 
+
+ Selecting studies to include in the review (C39-C42) 
+
+ MECIR Manual
+
+       Key points and introduction
+
+            Development and consultation
+
+            Implementation of the Standards
+
+            Acknowledgements
+
+            Versions and changes to MECIR
+
+            How to cite the MECIR Standards
+
+       Standards for the CONDUCT of new Cochrane Intervention Reviews (C1-C75)
+
+            Key points and introduction
+
+            Developing the protocol of the review (C1-C23)
+
+                 Setting the research question to inform the scope of the review (C1-C4)
+
+                 Setting eligibility criteria for including studies in the review (C5-C13)
+
+                 Selecting outcomes to be addressed for studies included in the review (C14-C18)
+
+                 Planning the review methods at protocol stage (C19-C23)
+
+            Performing the review (C24-C75)
+
+                 Searching for studies (C24-C38)
+
+                 Selecting studies to include in the review (C39-C42)
+
+                 Collecting data from included studies (C43-C51)
+
+                 Assessing risk of bias in included studies (C52-C60)
+
+                 Synthesizing the results of included studies (C61-C73)
+
+                 Assessing the quality of evidence and summarizing the findings (C74-C75)
+
+                 Reference
+
+            Citation
+
+       Standards for planning and conduct of UPDATES of Cochrane Intervention Reviews (U1-U11)
+
+            Key points and introduction
+
+            Deciding on and performing an update (U1-U11)
+
+                 Conduct standards specific to updates (U6-U11)
+
+                 Planning the update (U1-U5)
+
+            Citation
+
+       Translations of the MECIR Standards
+
+            Key points and introduction
+
+            Japanese translation
+
+            Russian translation
+
+            Spanish translation
+
+ Table of contents 
+ Selecting studies to include in the review 
+
+ Selecting studies to include in the review Cochrane Training resources: selecting studies Cochrane Interactive Learning (CIL): module 4 - selecting studies and collecting data   Standard Rationale and elaboration Resources C39 Making inclusion decisions Mandatory     Use (at least) two people working independently to determine whether each study meets the eligibility criteria, and define in advance the process for resolving disagreements. Duplicating the study selection process reduces both the risk of making mistakes and the possibility that selection is influenced by a single person’s biases. The inclusion decisions should be based on the full texts of potentially eligible studies when possible, usually after an initial screen of titles and abstracts. It is desirable, but not mandatory, that two people undertake this initial screening, working independently. See Handbook   Section 4.6.4 C40 Excluding studies without useable data Mandatory     Include studies in the review irrespective of whether measured outcome data are reported in a ‘usable’ way. Systematic reviews typically should seek to include all relevant participants who have been included in eligible study designs of the relevant interventions and had the outcomes of interest measured. Reviews must not exclude studies solely on the basis of reporting of the outcome data, since this may introduce bias due to selective outcome reporting and risk undermining the systematic review process. While such studies cannot be included in meta-analyses, the implications of their omission should be considered. Note that studies may legitimately be excluded because outcomes were not measured . Furthermore, issues may be different for adverse effects outcomes, since the pool of studies may be much larger and it can be difficult to assess whether such outcomes were measured. See Handbook   Section 4.6.3 C41 Documenting decisions about records identified Mandatory     Document the selection process in sufficient detail to be able to complete a flow diagram and a table of ‘Characteristics of excluded studies’. Decisions should therefore be documented for all records identified by the search. Numbers of records are sufficient for exclusions based on initial screening of titles and abstracts. Broad categorizations are sufficient for records classed as potentially eligible during an initial screen. Studies listed in the table of ‘Characteristics of excluded studies’ should be those that a user might reasonably expect to find in the review. At least one explicit reason for their exclusion must be documented. Authors will need to decide for each review when to map records to studies (if multiple records refer to one study). Lists of included and excluded studies must be based on studies rather than records. See Handbook   Section 4.6.4 C42 Collating multiple reports Mandatory     Collate multiple reports of the same study, so that each study, rather than each report, is the unit of interest in the review. It is wrong to consider multiple reports of the same study as if they are multiple studies. Secondary reports of a study should not be discarded, however, since they may contain valuable information about the design and conduct. Review authors must choose and justify which report to use as a source for study results.  See Handbook   Sections 4.6.2 ; 5.2.1 
+
+ Trusted evidence. 
+ Informed decisions. 
+ Better health.
+
+ 11-13 Cavendish Square 
+ London 
+ W1G 0AN 
+ United Kingdom
+
+ Contact us 
+ News 
+ Press office 
+ About us 
+ Jobs 
+ Cochrane Library 
+
+ The Cochrane Collaboration is a charity (no. 1045921) and a company limited by guarantee (no. 03044323) registered in England & Wales. VAT registration number GB 718 2127 49. 
+
+ Copyright © 2026 The Cochrane Collaboration 
+
+ Website Terms & Conditions | Disclaimer | Privacy | Cookie policy | Cookie settings 
+
+ false 
+ 2025-06-26 
+ manual 
+ mecir 
+
+ -->
+
