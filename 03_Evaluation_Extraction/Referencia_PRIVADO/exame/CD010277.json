@@ -1,0 +1,533 @@
+{
+ "codigo": "CD010277",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Chest physiotherapy compared to no chest physiotherapy for children age ## days to",
+   "linhas": [
+    [
+     4,
+     "Chest physiotherapy for pneumonia in children (Review)"
+    ],
+    [
+     5,
+     "Time to clinical resolution"
+    ],
+    [
+     6,
+     "Adverse events"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.1 Mortality. ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Chisti 2015",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Corten 2017a",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Gebre 2024",
+     "L",
+     "gold+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Liu 2020",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Lukrafka 2012",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "McCollum 2019",
+     "L",
+     "hybrid+PMC",
+     "cluster?"
+    ],
+    [
+     "Paludo 2008",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Li 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Zhao 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Xue 2025",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ]
+   ],
+   "n": 10,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 5. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.2 Duration of hospital stay. Chest physiotherapy Usual care Mean Difference Mean Difference ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Li 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Paludo 2008",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Lukrafka 2012",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Corten 2017a",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Zhao 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Xue 2025",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Gebre 2024",
+     "L",
+     "gold+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Chisti 2015",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Liu 2020",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ]
+   ],
+   "n": 9,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 6. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.3 Duration of hospital stay – subgroup by age. Chest physiotherapy Usual care Mean Differenc",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Chisti 2015",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Corten 2017a",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Gebre 2024",
+     "L",
+     "gold+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Liu 2020",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Zhao 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Paludo 2008",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Li 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Lukrafka 2012",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Xue 2025",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Abdelbasset 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Huang 2025",
+     "F",
+     "n/e",
+     "cluster?"
+    ]
+   ],
+   "n": 11,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 7. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.4 Time to clinical resolution (fever). Chest physiotherapy Usual care Mean Difference Mean D",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Corten 2017a",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Huang 2025",
+     "F",
+     "n/e",
+     "cluster?"
+    ],
+    [
+     "Li 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Paludo 2008",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Xue 2025",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Chisti 2015",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Abdelbasset 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lukrafka 2012",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ]
+   ],
+   "n": 8,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 8. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.5 Time to clinical resolution (respiratory rate). Chest physiotherapy Usual care Mean Differ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Abdelbasset 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lukrafka 2012",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 9. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy; outcome: 1.6 Time to clinical resolution (SpO2). ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Abdelbasset 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Corten 2017a",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Liu 2020",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Paludo 2008",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Zhao 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Huang 2025",
+     "F",
+     "n/e",
+     "cluster?"
+    ],
+    [
+     "Li 2023",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Gebre 2024",
+     "L",
+     "gold+PMC,gold+PMC",
+     "cluster?"
+    ]
+   ],
+   "n": 8,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 10. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.6 Adverse events. ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Chisti 2015",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Corten 2017a",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Gebre 2024",
+     "L",
+     "gold+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Liu 2020",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "McCollum 2019",
+     "L",
+     "hybrid+PMC",
+     "cluster?"
+    ],
+    [
+     "Xue 2025",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ]
+   ],
+   "n": 6,
+   "livres": 2
+  }
+ ],
+ "refs": {
+  "Abdelbasset 2015": [
+   [
+    [],
+    [],
+    "Abdelbasset WK, Elnegamy TE. Effect of chest physical therapy on pediatrics hospitalized with pneumonia. International Journal of Health and Rehabilit"
+   ]
+  ],
+  "Chisti 2015": [
+   [
+    [],
+    [],
+    "Chisti MJ, Salam MA, Smith JH, Ahmed T, Pietroni MA, Shahunja KM, et al. Bubble continuous positive airway pressure for children with severe pneumonia"
+   ]
+  ],
+  "Corten 2017a": [
+   [
+    [
+     "10.1002/pri.1690"
+    ],
+    [],
+    "Corten L, Jelsma J, Human A, Rahim S, Morrow B. Assisted autogenic drainage in infants and young children hospitalised with uncomplicated pneumonia, a"
+   ]
+  ],
+  "Gebre 2024": [
+   [
+    [
+     "10.1016/S2214-109X(24)00032-9"
+    ],
+    [],
+    "Gebre M, Haile K, Duke T, Faruk MT, Kamal M, Kabir MF, et al. Effectiveness of bubble continuous positive airway pressure for treatment of children ag"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Feasibility and acceptability followed by effectiveness of bCPAP for treatment of children aged #-## months with severe pneumonia in Ethi"
+   ],
+   [
+    [
+     "10.3390/jcm11174934"
+    ],
+    [],
+    "Gebre M, Haile K, Duke T, Faruk MT, Kamal M, Kabir MF, et al. Effectiveness of bubble continuous positive airway pressure (BCPAP) for treatment of chi"
+   ]
+  ],
+  "Huang 2025": [
+   [
+    [
+     "10.29063/ajrh2025/"
+    ],
+    [],
+    "Huang Y, Bo Y. Effect of an airway clearance technique in the treatment of children with severe pneumonia. African Journal of Reproductive Health ####"
+   ]
+  ],
+  "Li 2023": [
+   [
+    [],
+    [],
+    "Li W, Liu T, Yao M, Yu R, Shu M, Zhang M, et al. Effect of interesting respiratory rehabilitation training for the treatment of refractory Mycoplasma "
+   ]
+  ],
+  "Liu 2020": [],
+  "Lukrafka 2012": [
+   [
+    [],
+    [],
+    "Lukrafka JL, Fuchs SC, Fischer GB, Flores JA, Fachel JM, Castro-Rodriguez JA. Chest physiotherapy in paediatric patients hospitalised with community-a"
+   ]
+  ],
+  "McCollum 2019": [
+   [
+    [
+     "10.1016/S2213-2600(19)30243-7"
+    ],
+    [],
+    "McCollum ED, Mvalo T, Eckerle M, Smith AG, Kondowe D, Makonokaya D, et al. Bubble continuous positive airway pressure for children with high-risk cond"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Effectiveness of bubble continuous positive airway pressure (CPAP) in reducing childhood pneumonia mortality in Malawi. http://clinicaltr"
+   ]
+  ],
+  "Paludo 2008": [
+   [
+    [],
+    [],
+    "Paludo C, Zhang L, Lincho CS, Lemos DV, Real GG, Bergamin JA. Chest physical therapy for children hospitalised with acute pneumonia: a randomised cont"
+   ]
+  ],
+  "Xue 2025": [
+   [
+    [],
+    [],
+    "Xue S, Lin K, Lin L, Zhou H, Dong L, Chen H, et al. Effectiveness of mechanical vibration-assisted sputum clearance in pediatric pneumonia: a randomiz"
+   ]
+  ],
+  "Zhao 2010": [
+   [
+    [],
+    [],
+    "Zhao SK. Nasal continuous positive airway pressure for the treatment of severe pneumonia in children from the plateau area: clinical analysis of ## ca"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

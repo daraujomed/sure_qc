@@ -1,0 +1,13 @@
+## CD001452 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Venepuncture compared to heel lance for term neonates for blood sampling, without 
+    
+ SoF 2: Summary of findings table - Venepuncture compared to heel lance for term neonates for blood sampling, who rece
+    
+ F1 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who did not receive a sweet-tas | ['Std. Mean Difference'] | n=3 livres=2
+     Kvist 2002[F]; Shah 1997[L]; Shrestha 2012[L]
+ F2 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who did not receive sweet-tasti | ['Risk Ratio'] | n=6 livres=2
+     Alcaraz Sanz 1998[?]; Eriksson 1999[F]; Kvist 2002[F]; Larsson 1998[F]; Ogawa 2005[L]; Shah 1997[L]
+ F3 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who received a sweet-tasting so | ['Std. Mean Difference'] | n=2 livres=1
+     Ogawa 2005[L]; Saththasivam 2009[?]
+ F4 Figure #. Forest plot of comparison: # Outcomes for venepuncture versu … DESFECHO: s for venepuncture versus heel lance in neonates who received a sweet-tasting so | ['Risk Ratio'] | n=2 livres=1
+     Ogawa 2005[L]; Saththasivam 2009[?]

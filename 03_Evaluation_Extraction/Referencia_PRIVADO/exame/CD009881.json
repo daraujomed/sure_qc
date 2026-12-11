@@ -1,0 +1,306 @@
+{
+ "codigo": "CD009881",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Mifepristone versus placebo for endometriosis",
+   "linhas": []
+  },
+  {
+   "n": "2",
+   "titulo": "Gestrinone versus danazol for endometriosis",
+   "linhas": [
+    [
+     2,
+     "Summary of findings #. Gestrinone versus danazol for endomet"
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "titulo": "Gestrinone versus a GnRH analogue (leuprorelin) for endometriosis",
+   "linhas": []
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 2. Forest plot of comparison: 1 Effectiveness of mifepristone versus placebo, patient-assessed outcomes, outcome: 1.1 Dysmenorrhoea at three months. ",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Carbonell 2016a",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 3. Mifepristone placebo Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Carbonell 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 4. Forest plot of comparison. 2 Mifepristone versus placebo, patient-assessed outcomes, outcome: 2.1 Amenorrhoea at three months. Mifepristone placebo Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Carbonell 2016a",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. Forest plot of comparison: side effects at three months, mifepristone versus placebo, patient-assessed outcomes, outcome: 2.2 Hot flushes at three months. ",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Carbonell 2016a",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 6. Mifepristone placebo Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Carbonell 2016a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Carbonell 2016b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Carbonell 2016c",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 7. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Fedele 1989",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 8. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Fedele 1989",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 9. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Fedele 1989",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 10. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Bromham 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Fedele 1989",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 11. Gestrinone Leuprorelin Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean SD Total Weight IV, Fixed, 95% CI IV, Fixed, 95% CI A B C D E F",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "GISG 1996",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 12. Forest plot of comparison: 7 Gestrinone versus leuprolin for six months: efficacy and side effects, outcome: 7.1 Painful periods, visual analogue scale. ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "GISG 1996",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 13. Forest plot of comparison: 7 Gestrinone versus leuprolin for six months: efficacy and side effects, outcome: 7.3 Pain on intercourse, visual analogue scale. ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "GISG 1996",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 14. Gestrinone Leuprorelin Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "GISG 1996",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Bromham 1995": [
+   [
+    [],
+    [],
+    "Bromham DR, Booker MW, Rose GL, Wardle PG, Newton JR. Updating the clinical experience in endometriosis - the European perspective. British Journal of"
+   ],
+   [
+    [],
+    [],
+    "Bromham DR, Booker MW, Rose GL, Wardle PG, Newton JR. A multicentre comparative study of gestrinone and danazol in the treatment of endometriosis. Jou"
+   ]
+  ],
+  "Carbonell 2016": [
+   [
+    [],
+    [],
+    "Carbonell JL, Riveron AM, Leonard Y, González J, Heredia B, Sánchez C. Mifepristone #.#, #, ## mg versus placebo in the treatment of endometriosis. Jo"
+   ]
+  ],
+  "Carbonell 2016a": [],
+  "Carbonell 2016b": [],
+  "Carbonell 2016c": [],
+  "Fedele 1989": [
+   [
+    [],
+    [],
+    "Fedele L, Arcaini L, Bianchi S, Viezzoli T, Arcaini L, Candiani GB. Gestrinone versus danazol in the treatment of endometriosis. Fertility and Sterili"
+   ]
+  ],
+  "GISG 1996": [
+   [
+    [],
+    [],
+    "Gestrinone Italian Study Group. Gestrinone versus a gonadotropin releasing hormone agonist for the treatment of pelvic pain associated with endometrio"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

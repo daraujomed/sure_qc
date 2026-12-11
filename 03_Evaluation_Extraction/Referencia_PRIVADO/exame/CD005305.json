@@ -1,0 +1,1047 @@
+{
+ "codigo": "CD005305",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Pulmonary rehabilitation versus usual care",
+   "linhas": [
+    [
+     22,
+     "Summary of findings #. Pulmonary rehabilitation versus usual"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.1 Hospital readmission (to end of follow-up) Pulmonary rehabilitation Usual care Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Behnke 2000",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cox 2018",
+     "L",
+     "diamond+PMC",
+     ""
+    ],
+    [
+     "Eaton 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Greening 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Johnson-Warrington 2016",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Kjærgaard 2020",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Man 2004",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Murphy 2005",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Seymour 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 13,
+   "livres": 5
+  },
+  {
+   "legenda": "Figure 5. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.7 Mortality Pulmonary rehabilitation Usual care Odds Ratio Odds Ratio Risk of Bias Study or Subgroup Events Total Ev",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Behnke 2000",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cox 2018",
+     "L",
+     "diamond+PMC",
+     ""
+    ],
+    [
+     "Greening 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Johnson-Warrington 2016",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Kjærgaard 2020",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "López-López 2018",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "López-López 2020",
+     "F",
+     "green,closed",
+     ""
+    ],
+    [
+     "López-López 2021",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "López-López 2021a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lu 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Machado 2025",
+     "L",
+     "green,bronze",
+     ""
+    ],
+    [
+     "Man 2004",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Mirza 2020",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Mohammed 2026",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Nava 1998",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Torres-Sánchez 2017",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Torres-Sánchez 2018",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Troosters 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 22,
+   "livres": 7
+  },
+  {
+   "legenda": "Figure 6. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.13 Health-related quality of life: St George's Respiratory Questionnaire ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Borges 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Daabis 2017",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Deepak 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Greening 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Liao 2021",
+     "L",
+     "diamond",
+     ""
+    ],
+    [
+     "Man 2004",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Murphy 2005",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Seymour 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 12,
+   "livres": 3
+  },
+  {
+   "legenda": "Figure 7. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.28 six-minute walk test Mean Difference Mean Difference Risk of Bias",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Behnke 2000",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Borges 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Carr 2009",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Cox 2018",
+     "L",
+     "diamond+PMC",
+     ""
+    ],
+    [
+     "Daabis 2017",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Deepak 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Eaton 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ghanem 2010",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "He 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kirsten 1998",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Knaut 2020",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Ko 2021",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Liao 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Liao 2021",
+     "L",
+     "diamond",
+     ""
+    ],
+    [
+     "Lu 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Mohammed 2026",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Nava 1998",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Troosters 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Troosters 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Zeng 2024",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 22,
+   "livres": 7
+  },
+  {
+   "legenda": "Figure 8. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.40 Hospital readmission (to end of follow-up) with separated new trial data Pulmonary rehabilitation Usual care Odds",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Behnke 2000",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Eaton 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Greening 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Man 2004",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Murphy 2005",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Seymour 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 9. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.41 Mortality with separated new trial data Pulmonary rehabilitation Usual care Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Behnke 2000",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Greening 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Man 2004",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Nava 1998",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Troosters 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 7,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 10. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.42 Health-related quality of life: SGRQ total with separated new trial data ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Borges 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Deepak 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Greening 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Man 2004",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Murphy 2005",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Seymour 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 11. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.43 six-minute walk test with separated new trial data ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Behnke 2000",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Borges 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Carr 2009",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Deepak 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Eaton 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "He 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kirsten 1998",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Ko 2016",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Liao 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nava 1998",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Troosters 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Troosters 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 13,
+   "livres": 1
+  }
+ ],
+ "refs": {
+  "Behnke 2000": [
+   [
+    [],
+    [],
+    "Behnke M, Taube C, Kirsten D, Lehnigk B, Jorres RA, Magnussen H. Home-based exercise is capable of preserving hospital-based improvements in severe ch"
+   ],
+   [
+    [],
+    [],
+    "Behnke M, Jorres RA, Kirsten D, Magnussen H. Clinical benefits of a combined hospital and home-based exercise programme over ## months in patients wit"
+   ]
+  ],
+  "Borges 2014": [
+   [
+    [],
+    [],
+    "Borges RC, Carvalho CR. Impact of resistance training in chronic obstructive pulmonary disease patients during periods of acute exacerbation. Archives"
+   ],
+   [
+    [],
+    [],
+    "Borges R, Carvalho CR. Effect of resistance training during hospitalization in the systemic inflammation, functional capacity and muscle strength in C"
+   ]
+  ],
+  "Carr 2009": [],
+  "Cox 2018": [
+   [
+    [
+     "10.3310/hta22110"
+    ],
+    [],
+    "Cox M, O'Connor C, Biggs K, Hind D, Bortolami O, Franklin M, et al. The feasibility of early pulmonary rehabilitation and activity after COPD exacerba"
+   ]
+  ],
+  "Daabis 2017": [],
+  "Deepak 2014": [
+   [
+    [],
+    [],
+    "Deepak TH, Mohapatra PR, Janmeja AK, Sood P, Gupta M. Outcome of pulmonary rehabilitation in patients after acute exacerbation of chronic obstructive "
+   ]
+  ],
+  "Eaton 2009": [
+   [
+    [],
+    [],
+    "Eaton T, Young P, Fergusson W, Moodie L, Zeng I, O'Kane F, et al. Does early pulmonary rehabilitation reduce acute health-care utilization in COPD pat"
+   ]
+  ],
+  "Ghanem 2010": [
+   [
+    [
+     "10.4103/1817-1737.58955"
+    ],
+    [],
+    "Ghanem M, Elaal EA, Mehany M, Tolba K. Home-based pulmonary rehabilitation program: effect on exercise tolerance and quality of life in chronic obstru"
+   ]
+  ],
+  "Greening 2014": [
+   [
+    [],
+    [],
+    "Greening NJ, Williams JE, Hussain SF, Harvey-Dunstan TC, Bankart MJ, Chaplin EJ, et al. An early rehabilitation intervention to enhance recovery durin"
+   ],
+   [
+    [],
+    [],
+    "Harvey-Dunstan T, Greening N, Williams J, Bankart J, Hussain S, Chaplin E, et al. Early pulmonary rehabilitation for exacerbations of chronic respirat"
+   ]
+  ],
+  "He 2015": [
+   [
+    [],
+    [],
+    "He M, Yu S, Wang L, Lv H, Qiu Z. Efficiency and safety of pulmonary rehabilitation in acute exacerbation of chronic obstructive pulmonary disease. Med"
+   ]
+  ],
+  "Johnson-Warrington 2016": [
+   [
+    [
+     "10.2147/COPD.S91253"
+    ],
+    [],
+    "Johnson-Warrington V, Rees K, Gelder C, Morgan MD, Singh SJ. Can a supported self-management program for COPD upon hospital discharge reduce readmissi"
+   ],
+   [
+    [],
+    [],
+    "Johnson-Warrington V, Rees K, Gelder C, Singh SJ. A supported self-management programme for chronic obstructive pulmonary disease (COPD) upon hospital"
+   ]
+  ],
+  "Kirsten 1998": [
+   [
+    [],
+    [],
+    "Kirsten DK, Taube C, Lehnigk B, Jorres RA, Magnussen H. Exercise training improves recovery in patients with COPD after an acute exacerbation. Respira"
+   ]
+  ],
+  "Kjærgaard 2020": [
+   [
+    [
+     "10.1183/23120541.00173-2019"
+    ],
+    [],
+    "Kjærgaard JL, Juhl CB, Lange P, Wilcke JT. Early pulmonary rehabilitation after acute exacerbation of COPD: a randomised controlled trial. ERJ Open Re"
+   ],
+   [
+    [
+     "10.1136/bmjresp-2020-000582"
+    ],
+    [],
+    "Kjærgaard J, Juhl CB, Lange P, Wilcke T. Adherence to early pulmonary rehabilitation after COPD exacerbation and risk of hospital readmission: a secon"
+   ]
+  ],
+  "Knaut 2020": [
+   [
+    [
+     "10.1155/2020/6492720"
+    ],
+    [],
+    "Knaut C, Bonfanti Mesquita C, Dourado VZ, de Godoy I, Tanni SE. Evaluation of inflammatory markers in patients undergoing a short-term aerobic exercis"
+   ],
+   [
+    [],
+    [],
+    "Knaut C, Mesquita CB, Margotto SS, Cezare TJ, Vale SS, Coelho LS, et al. Evaluation of aerobic exercise program during hospitalization in quality of l"
+   ],
+   [
+    [
+     "10.1183/1393003.congress-2017.PA4897"
+    ],
+    [],
+    "Knaut C, Bonfanti C, Margotto S, Cezare T, Prudente R, Dourado V, et al. Evaluation of aerobic exercise program during hospitalization in quality of l"
+   ]
+  ],
+  "Ko 2011": [
+   [
+    [],
+    [],
+    "Ko FW, Dai DL, Ngai J, Tung A, Ng S, Lai K, et al. Effect of early pulmonary rehabilitation on health care utilization and health status in patients h"
+   ]
+  ],
+  "Ko 2016": [
+   [
+    [
+     "10.1136/thoraxjnl-2016-208396"
+    ],
+    [],
+    "Ko F, Cheung NK, Rainer TH, Lum C, Wong I, Hui D. Comprehensive care programme for patients with chronic obstructive pulmonary disease: a randomized c"
+   ]
+  ],
+  "Ko 2021": [],
+  "Liao 2015": [
+   [
+    [],
+    [],
+    "Liao LY, Chen KM, Chung WS, Chien JY. Efficacy of a respiratory rehabilitation exercise training package in hospitalized elderly patients with acute e"
+   ]
+  ],
+  "Liao 2021": [
+   [
+    [
+     "10.21037/apm-21-2157"
+    ],
+    [],
+    "Liao S, Wang F, Lin Q, Jian F, Li Y, Zhong Q, et al. Effect of sitting and lying Liuzijue exercise for pulmonary rehabilitation in acute exacerbation "
+   ],
+   [
+    [],
+    [],
+    "Yi J, Wang F, Yue R, Lin Q, Ding R, Xie X, et al. Effect of sitting and lying Liuzijue for lung rehabilitation in acute exacerbation of chronic obstru"
+   ]
+  ],
+  "Lu 2020": [
+   [
+    [
+     "10.1111/crj.13164"
+    ],
+    [],
+    "Lu H, Liu N, Hu JY, Wang X, Li Y, Song M, et al. The effectiveness, safety and compliance of Zheng's supine rehabilitation exercise as a rehabilitatio"
+   ]
+  ],
+  "López-López 2018": [
+   [
+    [
+     "10.1016/j.medcli.2018.03.012"
+    ],
+    [],
+    "Lopez Lopez L, Granados Santiago M, Donaire Galindo M, Torres Sanchez I, Ortiz Rubio A, Valenza MC. Efficacy of combined electrostimulation in patient"
+   ]
+  ],
+  "López-López 2020": [
+   [
+    [
+     "10.1080/09638288.2019.1609099"
+    ],
+    [],
+    "Lopez-Lopez L, Valenza MC, Rodriguez-Torres J, TorresSanchez I, Granados-Santiago M, Valenza-Demet G. Results on health-related quality of life and fu"
+   ],
+   [
+    [
+     "10.1183/13993003.congress-2019.PA2893"
+    ],
+    [],
+    "López López L, Conde Valero A, Jiménez Lozano G, Granados Santiago M, Romero Fernández R, Valenza MC. Effects of a self-management program in exacerba"
+   ]
+  ],
+  "López-López 2021": [
+   [
+    [
+     "10.1080/09593985.2019.1694611"
+    ],
+    [],
+    "Lopez-Lopez L, Torres-Sanchez I, RodriguezTorres J, Cabrera-Martos I, Cahalin LP, Valenza MC. Randomized feasibility study of twice a day functional e"
+   ]
+  ],
+  "López-López 2021a": [],
+  "Machado 2025": [
+   [
+    [
+     "10.1136/thorax-2024-221760"
+    ],
+    [],
+    "Machado A, Dias C, Paixão C, Gonçalves AP, Burtin C, Marques A. Short-term effects of home-based pulmonary rehabilitation during outpatient-managed ex"
+   ],
+   [
+    [
+     "10.1183/09031936.00140507"
+    ],
+    [],
+    "Machado AF, Dias C, Paixao C, Goncalves AP, Burtin C, Marques A. Effects of home-based pulmonary rehabilitation on the symptoms of people with exacerb"
+   ],
+   [
+    [],
+    [],
+    "Machado A, Dias C, Goncalves AP, Burtin C, Marques A. Effects at #-months follow-up of pulmonary rehabilitation in outpatients with an exacerbation of"
+   ]
+  ],
+  "Man 2004": [],
+  "Mirza 2020": [],
+  "Mohammed 2026": [
+   [
+    [
+     "10.1007/s11845-026-04343-w"
+    ],
+    [],
+    "Mohammed M, Musa TH, Komolafe TE, Ibrahim FG, Gahamy HS, Kotb SF, et al. Efficacy of inpatient pulmonary rehabilitation in elderly patients with acute"
+   ]
+  ],
+  "Murphy 2005": [
+   [
+    [],
+    [],
+    "Murphy N, Bell C, Costello RW. Extending a home from hospital care programme for COPD exacerbations to include pulmonary rehabilitation. Respiratory M"
+   ]
+  ],
+  "Nava 1998": [
+   [
+    [],
+    [],
+    "Nava S. Rehabilitation of patients admitted to a respiratory intensive care unit. Archives of Physical Medicine and Rehabilitation ####;##(#):###-##."
+   ]
+  ],
+  "Seymour 2010": [
+   [
+    [],
+    [],
+    "Seymour JM, Moore L, Jolley CJ, Ward K, Creasey J, Steier JS, et al. Outpatient pulmonary rehabilitation following acute exacerbations of COPD. Thorax"
+   ]
+  ],
+  "Torres-Sánchez 2017": [],
+  "Torres-Sánchez 2018": [
+   [
+    [
+     "10.1080/09638288.2017.1323236"
+    ],
+    [],
+    "Torres-Sánchez I, Valenza MC, Cebrià i Iranzo MDÀ, López-López L, Moreno-Ramírez MP, Ortíz-Rubio A. Effects of different physical therapy programs on "
+   ]
+  ],
+  "Troosters 2002": [
+   [
+    [],
+    [],
+    "Troosters T, Gosselink R, Decramer M. Short- and long-term effects of outpatient rehabilitation in patients with chronic obstructive pulmonary disease"
+   ],
+   [
+    [],
+    [],
+    "Troosters T, Gosselink R, De Paepe K, Decramer M. Pulmonary rehabilitation improves survival in COPD patients with a recent severe acute exacerbation."
+   ]
+  ],
+  "Troosters 2010": [
+   [
+    [],
+    [],
+    "Troosters T, Probst VS, Crul T, Pitta F, Gayan-Ramirez G, Decramer M, et al. Resistance training prevents deterioration in quadriceps muscle function "
+   ]
+  ],
+  "Zeng 2024": [
+   [
+    [
+     "10.2340/jrm.v56.39953"
+    ],
+    [],
+    "Zeng Y, Wu Q, Chen Y, Cai S. Early comprehensive pulmonary rehabilitation for hospitalized patients with acute ex-acerbation of chronic obstructive pu"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

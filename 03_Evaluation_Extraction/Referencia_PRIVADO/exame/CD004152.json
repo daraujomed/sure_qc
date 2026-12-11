@@ -1,0 +1,501 @@
+{
+ "codigo": "CD004152",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Antibiotics compared to placebo/no antibiotics for people requiring dental implant",
+   "linhas": [
+    [
+     5,
+     "SUMMARY OF FINDINGS"
+    ],
+    [
+     5,
+     "Prosthesis failures"
+    ],
+    [
+     5,
+     "Postoperative infections"
+    ],
+    [
+     3,
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "titulo": "Summary of findings table - Single administration of antibiotics compared to multiple administration of antibi",
+   "linhas": [
+    [
+     5,
+     "Trusted evidence."
+    ],
+    [
+     5,
+     "Prosthesis failures"
+    ],
+    [
+     5,
+     "Postoperative infections"
+    ],
+    [
+     3,
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "titulo": "Preoperative antibiotics compared to postoperative antibiotics for people requiring dental implants",
+   "linhas": [
+    [
+     2,
+     "Patient or population: people requiring dental implants"
+    ],
+    [
+     2,
+     "Prosthesis failures"
+    ],
+    [
+     2,
+     "Postoperative infections"
+    ],
+    [
+     1,
+     "Adverse events"
+    ]
+   ]
+  },
+  {
+   "n": "4",
+   "titulo": "Different antibiotics: amoxicillin (# g) compared to clindamycin (### mg) for people requiring dental implants",
+   "linhas": []
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. Figure 4. Forest plot of antibiotics compared with placebo/no antibiotics: implant failures. Antibiotics No antibiotics Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Caiazzo 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nolan 2014",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Abu-Ta'a 2008",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Mascarenhas 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Hosseini 2015",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Esposito 2008a",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Momand 2022",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "Kashani 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Esposito 2010a",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Anitua 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 10,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 5. Figure 5. Forest plot of antibiotics compared with placebo/no antibiotics: prosthesis failures. Antibiotics No antibiotics Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Abu-Ta'a 2008",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Anitua 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Caiazzo 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Esposito 2008a",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Esposito 2010a",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Hosseini 2015",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Kashani 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Mascarenhas 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Momand 2022",
+     "L",
+     "hybrid+PMC",
+     ""
+    ]
+   ],
+   "n": 9,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 6. Figure 6. Forest plot of single administration of antibiotics compared with multiple administration of antibiotics: implant failures. Single administration Multiple administration Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Arduino 2015",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Caiazzo 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Durand 2021",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "El-Kholey 2014",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Tabrizi 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 7. Figure 7. Forest plot of single administration of antibiotics compared with multiple administration of antibiotics: prosthesis failures. Single administration Multiple administration Risk Ra",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Arduino 2015",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Caiazzo 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Durand 2021",
+     "L",
+     "hybrid+PMC",
+     ""
+    ],
+    [
+     "El-Kholey 2014",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Tabrizi 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 8. Figure 8. Forest plot of preoperative antibiotics compared with postoperative antibiotics: implant failures. Postoperative Preoperative Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Caiazzo 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Tabrizi 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 9. Figure 9. Forest plot of preoperative antibiotics compared with postoperative antibiotics: prosthesis failures. ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Caiazzo 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Tabrizi 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 10. Figure 10. Forest plot of amoxicillin (2 g) compared with clindamycin (600 mg): implant failures. Amoxicillin (2 g) Clindamycin (600 mg) Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Pradillo-Gallego 2024",
+     "F",
+     "green",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 11. Figure 11. Forest plot of amoxicillin (2 g) compared with clindamycin (600 mg): prosthesis failures. Amoxicillin (2 g) Clindamycin (600 mg) Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Pradillo-Gallego 2024",
+     "F",
+     "green",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Abu-Ta'a 2008": [
+   [
+    [],
+    [],
+    "Abu-Ta'a M, Quirynen M, Teughels W, van Steenberghe D. Asepsis during periodontal surgery involving oral implants and the usefulness of peri-operative"
+   ]
+  ],
+  "Anitua 2009": [
+   [
+    [],
+    [],
+    "Anitua E, Aguirre JJ, Gorosabel A, Barrio P, Errazquin JM, Román P, et al. A multicentre placebo-controlled randomised clinical trial of antibiotic pr"
+   ]
+  ],
+  "Arduino 2015": [
+   [
+    [],
+    [
+     "26021225"
+    ],
+    "Arduino PG, Tirone F, Schiorlin E, Esposito M. Single preoperative dose of prophylactic amoxicillin versus a #day postoperative course in dental impla"
+   ]
+  ],
+  "Caiazzo 2011": [
+   [
+    [],
+    [],
+    "Caiazzo A, Casavecchia P, Barone A, Brugnami F. A pilot study to determine the effectiveness of different amoxicillin regimens in implant surgery. Jou"
+   ]
+  ],
+  "Durand 2021": [
+   [
+    [
+     "10.1111/clr.13832"
+    ],
+    [],
+    "Durand R, Kersheh I, Marcotte S, Boudrias P, Schmittbuhl M, Cresson T, et al. Do postoperative antibiotics influence oneyear peri-implant crestal bone"
+   ]
+  ],
+  "El-Kholey 2014": [
+   [
+    [
+     "10.1016/j.ijom.2013.09.013"
+    ],
+    [],
+    "El-Kholey KE. Efficacy of two antibiotic regimens in the reduction of early dental implant failure: a pilot study. International Journal of Oral and M"
+   ]
+  ],
+  "Esposito 2008a": [
+   [
+    [],
+    [],
+    "Esposito M, Cannizzaro G, Bozzoli P, Consolo U, Felice P, Ferri V, et al. Efficacy of prophylactic antibiotics for dental implants: a multicentre plac"
+   ]
+  ],
+  "Esposito 2010a": [
+   [
+    [],
+    [
+     "20623038"
+    ],
+    "Esposito M, Cannizzaro G, Bozzoli P, Checchi L, Ferri V, Landriani S, et al. Effectiveness of prophylactic antibiotics at placement of dental implants"
+   ]
+  ],
+  "Hosseini 2015": [
+   [
+    [
+     "10.1563/aaid-joi-D-14-00075"
+    ],
+    [],
+    "Hosseini B, Byrd WC, Preisser JS, Khan A, Duggan D, Bencharit S. Effects of antibiotics on bone and soft-tissue healing following immediate single-too"
+   ]
+  ],
+  "Kashani 2019": [
+   [
+    [],
+    [],
+    "Kashani H, Hilon J, Rasoul MH, Friberg B. Influence of a single preoperative dose of antibiotics on the early implant failure rate. A randomized clini"
+   ]
+  ],
+  "Mascarenhas 2023": [
+   [
+    [],
+    [],
+    "Mascarenhas LS, Pedreira KL, Cosme FD, Oliveira AS, de Oliveira G, Azoubel MC, et al. Effect of antibiotic prophylaxis on early loss of implants insta"
+   ]
+  ],
+  "Momand 2022": [
+   [
+    [
+     "10.1111/cid.13068"
+    ],
+    [],
+    "Momand P, Becktor JP, Naimi-Akbar A, Tobin G, Götrick B. Effect of antibiotic prophylaxis in dental implant surgery: a multicenter placebo-controlled "
+   ]
+  ],
+  "Nolan 2014": [
+   [
+    [
+     "10.1111/clr.12124"
+    ],
+    [],
+    "Nolan R, Kemmoona M, Polyzois I, Claffey N. The influence of prophylactic antibiotic administration on post-operative morbidity in dental implant surg"
+   ]
+  ],
+  "Pradillo-Gallego 2024": [
+   [
+    [
+     "10.1007/s00784-024-06050-1"
+    ],
+    [],
+    "Pradillo-Gallego D, Manzano-Moreno FJ, Ocaña-Peinado FM, Olmedo-Gaya MV. Effects of clindamycin and amoxycillin as prophylaxis against early implant f"
+   ]
+  ],
+  "Tabrizi 2022": [
+   [
+    [],
+    [],
+    "Tabrizi R, Mobin F, Dehghanpour M, Torabi ZS. Comparison of three antibiotic protocols for prevention of infection in dental implant surgery: a random"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

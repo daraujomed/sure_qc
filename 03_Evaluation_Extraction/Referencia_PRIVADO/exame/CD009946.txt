@@ -1,0 +1,19 @@
+## CD009946 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Semi-recumbent position versus supine position
+    14:Semi-recumbent position versus supine position | 5:A semi-recumbent position, compared to a supine | 3:A semi-recumbent position, compared to a supine | 5:A semi-recumbent position, compared to a supine | 5:A semi-recumbent position, compared to a supine | 3:A semi-recumbent position, compared to a supine | 7:A semi-recumbent position, compared to a supine | 4:A semi-recumbent position, compared to a supine
+ SoF 2: Summary of findings table - Semi-recumbent position ##° to ##° versus < ##°
+    6:
+ SoF 3: Summary of findings table - Semi-recumbent ##° to ##° versus ##°
+    10:Semi-recumbent ##° to ##° versus ##° | 4:A semi-recumbent position at ##° to ##°, compared to | 1:A semi-recumbent position at ##° to ##°, compared to | 2:A semi-recumbent position at ##° to ##°, compared to | 2:A semi-recumbent position at ##° to ##°, compared to | 2:A semi-recumbent position at ##° to ##°, compared to | 10:A semi-recumbent position at ##° to ##°, compared to
+ SoF 4: Summary of findings table - Semi-recumbent position versus semi-recumbent lateral or lateral rotation position
+    6:Patient or population: ICU patients requiring mechanical ven | 1:Microbiologically confirmed | 1:VAP. | 2:Length of ICU | 2:Length of hospital stay (days) | 4:Duration of ventilation (days)
+ F1 Figure #. Figure #. Forest plot of clinically suspected VAP for semi-r … ecumbent position versus supine position *VAP: ventilator-associated pneumonia; IV: invers | ['Risk Ratio'] | n=13 livres=0
+     Cai 2006[?]; Chen 2016[?]; Drakulovic 1999[?]; Hang 2012[?]; Hu 2012[?]; Li 2015a[?]; Lin 2015[?]; Pan 2015[?]; Wang 2009[?]; Wei 2017[?]; Wu 2009[?]; Xie 2022[?]; Xue 2012[?]
+ F2 Figure #. Figure #. Forest plot of clinically suspected VAP for semi-r … ecumbent position ##° to ##° versus < ##° *VAP: ventilator-associated pneumonia; IV: inver | ['Risk Ratio'] | n=8 livres=0
+     Ghezeljeh 2017[?]; Keeley 2007[?]; Lu 2021[?]; Su 2014[?]; Wang 2009[?]; Wang 2016[?]; Wang 2019[?]; Xie 2022[?]
+ F3 Figure #. Figure #. Forest plot of clinically suspected VAP for semi-r … ecumbent position ##° to ##° versus ##° *VAP: ventilator-associated pneumonia; IV: inverse | ['Risk Ratio'] | n=10 livres=0
+     Ghezeljeh 2017[?]; Jiang 2016[?]; Leng 2012[?]; Li 2015a[?]; Lu 2021[?]; Su 2014[?]; Wang 2023[?]; Wei 2017[?]; Wei 2021[?]; Yu 2018[?]
+ F4 Figure #. Figure #. Forest plot of microbiologically confirmed VAP for …  semi-recumbent position ##° to ##° versus ##° *VAP: ventilator-associated pneumonia; IV:  | ['Risk Ratio'] | n=4 livres=0
+     Guner 2022[F]; Lan 2014[?]; Li 2022[?]; Lu 2018[?]
+ F5 Figure #. Figure #. Forest plot of clinically suspected VAP for semi-r … ecumbent position versus semi-recumbent lateral or lateral rotation position *VAP: ventila | ['Risk Ratio'] | n=6 livres=0
+     Chen 2016[?]; Gu 2010[?]; Huang 2020[?]; Li 2015b[?]; Pan 2015[?]; Zhou 2011[?]

@@ -1,0 +1,332 @@
+{
+ "codigo": "CD015538",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Any physical health first aid training versus another type of training or no train",
+   "linhas": [
+    [
+     12,
+     "First aid training for laypeople (Review)"
+    ],
+    [
+     2,
+     "Any physical health first aid training probably"
+    ],
+    [
+     2,
+     "Any physical health first aid training probably"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 2. First aid-related knowledge within one month after first aid training First aid training No first aid training RoM RoM Risk of Bias Study or Subgroup log[RoM] SE Total Total Weight IV, Rando",
+   "medida": [
+    "IV, Random",
+    "IV, Random"
+   ],
+   "estudos": [
+    [
+     "Ahn 2012a",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Ahn 2012b",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Choi 2013c",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Drescher 2014d",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Moore 1987e",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Moore 1987f",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Olumide 2015g",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Ponirou 2014g",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Sangowawa 2011g",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Williams 2018h",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ]
+   ],
+   "n": 10,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 3. First aid-related skills within one month after first aid training First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias Study or Subgroup log[RR] SE Total Total Weight",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beskind 2016a",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Beskind 2016b",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Bobrow 2011c",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Bobrow 2011d",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Bobrow 2011e",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Bollig 2009f",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Callejas 2004g",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Callejas 2004h",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Capone 2000i",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Godfred 2013j",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Godfred 2013k",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Goralnick 2018l",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Jorge-Soto 2016m",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Lynch 2005n",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2005o",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2005p",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2005q",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Monsieurs 2004r",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Panchal 2014s",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Reder 2006t",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Reder 2006u",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Reder 2006v",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ]
+   ],
+   "n": 22,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 4. First aid-related self-efficacy within one month after first aid training First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events To",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Drescher 2014a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "McIntyre 2021b",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. First aid-related willingness to help within one month after first aid training First aid training No first aid training RoM RoM Risk of Bias Study or Subgroup log[RoM] SE Total Total Weight",
+   "medida": [
+    "IV, Random",
+    "IV, Random"
+   ],
+   "estudos": [
+    [
+     "Choi 2013a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2010b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2010c",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Ahn 2012a": [],
+  "Ahn 2012b": [],
+  "Beskind 2016a": [],
+  "Beskind 2016b": [],
+  "Bobrow 2011c": [],
+  "Bobrow 2011d": [],
+  "Bobrow 2011e": [],
+  "Bollig 2009f": [],
+  "Callejas 2004g": [],
+  "Callejas 2004h": [],
+  "Capone 2000i": [],
+  "Choi 2013a": [],
+  "Choi 2013c": [],
+  "Drescher 2014a": [],
+  "Drescher 2014d": [],
+  "Godfred 2013j": [],
+  "Godfred 2013k": [],
+  "Goralnick 2018l": [],
+  "Jorge-Soto 2016m": [],
+  "Lynch 2005n": [],
+  "Lynch 2005o": [],
+  "Lynch 2005p": [],
+  "Lynch 2005q": [],
+  "Lynch 2010b": [],
+  "Lynch 2010c": [],
+  "McIntyre 2021b": [],
+  "Monsieurs 2004r": [],
+  "Moore 1987e": [],
+  "Moore 1987f": [],
+  "Olumide 2015g": [],
+  "Panchal 2014s": [],
+  "Ponirou 2014g": [],
+  "Reder 2006t": [],
+  "Reder 2006u": [],
+  "Reder 2006v": [],
+  "Sangowawa 2011g": [],
+  "Williams 2018h": []
+ },
+ "tema_excluido": false
+}

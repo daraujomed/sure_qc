@@ -1,0 +1,19 @@
+## CD007912 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Exercise compared to attention control/placebo for hip osteoarthritis
+    1:Exercise for osteoarthritis of the hip (Review) | 1:Exercise may have little to no effect on study
+ SoF 2: Summary of findings table - Exercise compared to no treatment/usual care/limited education for hip osteoarthri
+    7: | 6:Exercise may have little to no effect on study
+ SoF 3: Summary of findings table - exercise plus a co-intervention (A) vs. co-intervention (A) alone for hip osteoart
+    7:CI) | 7:Exercise plus a co-intervention (A) probably has | 4:Quality of life score | 2:Participant-reported treatment success | 6:Exercise plus a co-intervention (A) may have little | 6:Adverse events (at final follow-up)
+ F1 Figure #. Effect on pain immediately after treatment. Exercise Compara … tor Std. Mean Difference Std. Mean Difference | ['Std. Mean Difference'] | n=2 livres=0
+     Foley 2003[?]; Krauß 2014[?]
+ F2 Figure #. Effect on physical function immediately after treatment. Exe … rcise Comparator Std. Mean Difference Std. Mean Difference | ['Std. Mean Difference'] | n=2 livres=0
+     Foley 2003[?]; Krauß 2014[?]
+ F3 Figure #. Effect on study withdrawals at final follow-up. Exercise Com … parator Risk Ratio Risk Ratio | ['Risk Ratio'] | n=1 livres=0
+     Krauß 2014[?]
+ F4 Figure #. Effect on adverse events at final follow-up. Exercise Compar … ator Risk Ratio Risk Ratio | ['Risk Ratio'] | n=1 livres=0
+     Foley 2003[?]
+ F5 Figure #. Effect on quality of life immediately after treatment. Exerc … ise Comparator Std. Mean Difference Std. Mean Difference | ['Std. Mean Difference'] | n=6 livres=1
+     Tak 2005[?]; Fransen 2007[?]; French 2013[L]; Chopp-Hurley 2017[?]; Sandal 2019[?]; Weber 2024[?]
+ F6 Figure #. Effect on participant-reported treatment success immediately …  after treatment. Exercise Comparator Risk Ratio Risk Ratio | ['Risk Ratio'] | n=2 livres=0
+     Sandal 2019[?]; Thompson 2020[F]

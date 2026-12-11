@@ -1,0 +1,15 @@
+## CD005343 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Neoadjuvant chemotherapy (NACT) followed by interval cytoreductive surgery (ICRS) 
+    5:SUMMARY OF FINDINGS | 3:NACT followed by ICRS results in large reduction | 3:NACT followed by ICRS probably results in a | 5:NACT followed by ICRS probably results in a large | 3:NACT followed by ICRS probably results in a large
+ F1 Figure #. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Su … bgroup log[Hazard Ratio] SE Total Total Weight IV, Random, ##% CI IV, Random, ##% CI A B C | ['Hazard Ratio'] | n=1 livres=0
+     Onda 2016[?]
+ F2 Figure #. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Su … bgroup log[Hazard Ratio] SE Total Total Weight IV, Random, ##% CI IV, Random, ##% CI A B C | ['Hazard Ratio'] | n=1 livres=0
+     Onda 2016[?]
+ F3 Figure #. NACT PCRS Risk Ratio Risk Ratio Risk of Bias …  | ['Risk Ratio'] | n=1 livres=0
+     Onda 2016b[?]
+ F4 Figure #. NACT PCRS Risk Ratio Risk Ratio Risk of Bias …  | ['Risk Ratio'] | n=1 livres=0
+     Onda 2016[?]
+ F5 Figure #. NACT PCRS Risk Ratio Risk Ratio Risk of Bias …  | ['Risk Ratio'] | n=1 livres=0
+     Onda 2016[?]
+ F6 Figure #. NACT PCRS Mean Difference Mean Difference Risk of Bias Study … DESFECHO: )] SD [EORTC QLQ-C## score (higher = better outcome)] Total Mean [E | ['Mean Difference'] | n=0 livres=0
+     

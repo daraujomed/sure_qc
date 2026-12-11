@@ -1,0 +1,464 @@
+{
+ "codigo": "CD009273",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Planned early birth compared to expectant management for women with hypertensive",
+   "linhas": []
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. Forest plot (1.1 Composite maternal mortality and morbidity events) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total We",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beardmore-Gray 2023a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Broekhuijsen 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Chappell 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Koopmans 2009",
+     "L",
+     "closed,green,bronze,closed,closed",
+     ""
+    ],
+    [
+     "Magee 2024",
+     "L",
+     "gold+PMC,gold+PMC,gold+PMC,hybrid",
+     ""
+    ],
+    [
+     "Martin 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 5. Forest plot (1.2 Composite perinatal mortality and morbidity) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight I",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beardmore-Gray 2023a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Broekhuijsen 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Chappell 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Koopmans 2009",
+     "L",
+     "closed,green,bronze,closed,closed",
+     ""
+    ],
+    [
+     "Magee 2024",
+     "L",
+     "gold+PMC,gold+PMC,gold+PMC,hybrid",
+     ""
+    ],
+    [
+     "Martin 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 6. Forest plot (1.3 Maternal death) Planned early birth Expectant Management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Random,",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beardmore-Gray 2023a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Broekhuijsen 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Chappell 2019b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Koopmans 2009",
+     "L",
+     "closed,green,bronze,closed,closed",
+     ""
+    ],
+    [
+     "Magee 2024b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Martin 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 7. Forest plot (1.26 Fetal death) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Random, 9",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beardmore-Gray 2023a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Broekhuijsen 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Chappell 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Koopmans 2009",
+     "L",
+     "closed,green,bronze,closed,closed",
+     ""
+    ],
+    [
+     "Magee 2024",
+     "L",
+     "gold+PMC,gold+PMC,gold+PMC,hybrid",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 8. Forest plot (1.27 Neonatal death) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Random",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beardmore-Gray 2023a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Broekhuijsen 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Chappell 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Koopmans 2009",
+     "L",
+     "closed,green,bronze,closed,closed",
+     ""
+    ],
+    [
+     "Magee 2024",
+     "L",
+     "gold+PMC,gold+PMC,gold+PMC,hybrid",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 9. Forest plot (1.8 Caesarean section) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Rand",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beardmore-Gray 2023",
+     "L",
+     "green,gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Broekhuijsen 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Chappell 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Koopmans 2009",
+     "L",
+     "closed,green,bronze,closed,closed",
+     ""
+    ],
+    [
+     "Magee 2024",
+     "L",
+     "gold+PMC,gold+PMC,gold+PMC,hybrid",
+     ""
+    ],
+    [
+     "Martin 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 3
+  },
+  {
+   "legenda": "Figure 10. Forest plot (1.28 Admission to neonatal unit ) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95%",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Beardmore-Gray 2023",
+     "L",
+     "green,gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Broekhuijsen 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Chappell 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Koopmans 2009",
+     "L",
+     "closed,green,bronze,closed,closed",
+     ""
+    ],
+    [
+     "Magee 2024",
+     "L",
+     "gold+PMC,gold+PMC,gold+PMC,hybrid",
+     ""
+    ],
+    [
+     "Martin 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 3
+  }
+ ],
+ "refs": {
+  "Beardmore-Gray 2023": [
+   [
+    [],
+    [],
+    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al, CRADLE-# Study Group. Planned delivery or expectant management for late"
+   ],
+   [
+    [],
+    [],
+    "ISRCTN########. The CRADLE-# Trial: can planned early birth in pre-eclampsia (high BP in pregnancy) reduce pregnancy complications in India and Zambia"
+   ],
+   [
+    [],
+    [],
+    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al. Planned delivery or expectant management for late preterm pre-eclampsia"
+   ],
+   [
+    [
+     "10.1111/1471-0528.16720"
+    ],
+    [],
+    "Beardmore-Gray A, Vousden N, Silverio S, Sandall J, Chappell L, Shennan A. Planned early delivery for late preterm preeclampsia in a low and middle-in"
+   ],
+   [
+    [],
+    [],
+    "Beardore-Gray A. The acceptability of planned early delivery to women with pre-eclampsia in India and Zambia. Pregnancy Hypertension ####;##:S#. [DOI:"
+   ],
+   [
+    [],
+    [],
+    "CTRI/####/##/######. Planned early delivery versus expectant management in pregnat women having high blood pressure. https://trialsearch.who.int/Trial"
+   ],
+   [
+    [
+     "10.1186/s12978-021-01159-y"
+    ],
+    [],
+    "Beardmore-Gray A, Vousden N, Silverio SA, Charantimath U, Katageri G, Bellad M, et al. Planned early delivery for late preterm pre-eclampsia in a low-"
+   ],
+   [
+    [
+     "10.1186/s13063-020-04888-w"
+    ],
+    [],
+    "Beardmore-Gray A, Vousden N, Charantimath U, Katageri G, Bellad M, Kapembwa K, et al. Planned early delivery versus expectant management to reduce adv"
+   ]
+  ],
+  "Beardmore-Gray 2023a": [],
+  "Broekhuijsen 2015": [],
+  "Chappell 2019": [],
+  "Chappell 2019b": [],
+  "Koopmans 2009": [
+   [
+    [
+     "10.1016/S0140-6736(09)60736-4"
+    ],
+    [],
+    "Koopmans CM, Bijlenga D, Groen H, Vijgen SM, Aarnoudse JG, Bekedam DJ, et al. Induction of labour versus expectant monitoring for gestational hyperten"
+   ],
+   [
+    [
+     "10.1111/1471-0528.14028",
+     "10.1016/j.ejogrb.2017.01.021"
+    ],
+    [],
+    "Bernardes TP, Broekhuijsen K, Koopmans CM, Boers KE, van Wyk L, Tajik P, et al. Caesarean section rates and adverse neonatal outcomes after induction "
+   ],
+   [
+    [],
+    [],
+    ""
+   ],
+   [
+    [
+     "10.1097/01.ogx.0000363251.55157.f9"
+    ],
+    [],
+    "Koopmans CM, Bijlenga D, Groen H, Vijgen SM, Aarnoudse JG, Bekedam DJ, et al. Induction of labor versus expectant monitoring for gestational hypertens"
+   ],
+   [
+    [],
+    [],
+    "Angelini DJ. When to deliver: a new approach to gestational hypertension and mild pre-eclampsia. Medicine Today ####;##(##):##-#."
+   ],
+   [
+    [
+     "10.1016/j.ejogrb.2013.08.006"
+    ],
+    [],
+    "Hermes W, Koopmans CM, van Pampus MG, Franx A, Bloemenkamp KW, van der Post J, et al. Induction of labour or expectant monitoring in hypertensive preg"
+   ]
+  ],
+  "Magee 2024": [
+   [
+    [
+     "10.1371/journal.pmed.1004481"
+    ],
+    [],
+    "Magee LA, Kirkham K, Tohill S, Gkini E, Moakes CA, Dorling J, et al. Determining optimal timing of birth for women with chronic or gestational hyperte"
+   ],
+   [
+    [
+     "10.1186/s13063-022-06834-4"
+    ],
+    [],
+    "Magee LA, Tohill S, Kirkham K, Evans R, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to Induce Labour to Limit risk in pregnancy hype"
+   ],
+   [
+    [
+     "10.1371/journal.pmed.1001589"
+    ],
+    [],
+    "ISRCTN########. When to induce labour to limit risk in pregnancy hypertension. https://trialsearch.who.int/ Trial#.aspx?TrialID=ISRCTN######## (date o"
+   ],
+   [
+    [
+     "10.1016/j.preghy.2023.03.002"
+    ],
+    [],
+    "Kirkham K, Tohill S, Hutcheon JA, Dorling J, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to induce labour to limit risk in pregnancy"
+   ]
+  ],
+  "Magee 2024b": [],
+  "Martin 2014": [
+   [
+    [],
+    [],
+    "Martin JN, Owens MY, Thigpen B, Parrish MR, Keiser SD, Wallace K. OS###. Management of late preterm pregnancy complicated by mildpreeclampsia: a prosp"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

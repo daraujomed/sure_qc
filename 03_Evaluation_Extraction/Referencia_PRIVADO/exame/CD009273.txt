@@ -1,0 +1,17 @@
+## CD009273 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Planned early birth compared to expectant management for women with hypertensive
+    
+ F1 Figure #. Forest plot (#.# Composite maternal mortality and morbidity  … events) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study  | ['Risk Ratio'] | n=6 livres=2
+     Beardmore-Gray 2023a[?]; Broekhuijsen 2015[?]; Chappell 2019[?]; Koopmans 2009[L]; Magee 2024[L]; Martin 2014[?]
+ F2 Figure #. Forest plot (#.# Composite perinatal mortality and morbidity … ) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Sub | ['Risk Ratio'] | n=6 livres=2
+     Beardmore-Gray 2023a[?]; Broekhuijsen 2015[?]; Chappell 2019[?]; Koopmans 2009[L]; Magee 2024[L]; Martin 2014[?]
+ F3 Figure #. Forest plot (#.# Maternal death) Planned early birth Expecta … nt Management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Tot | ['Risk Ratio'] | n=6 livres=1
+     Beardmore-Gray 2023a[?]; Broekhuijsen 2015[?]; Chappell 2019b[?]; Koopmans 2009[L]; Magee 2024b[?]; Martin 2014[?]
+ F4 Figure #. Forest plot (#.## Fetal death) Planned early birth Expectant …  management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total | ['Risk Ratio'] | n=5 livres=2
+     Beardmore-Gray 2023a[?]; Broekhuijsen 2015[?]; Chappell 2019[?]; Koopmans 2009[L]; Magee 2024[L]
+ F5 Figure #. Forest plot (#.## Neonatal death) Planned early birth Expect … ant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events To | ['Risk Ratio'] | n=5 livres=2
+     Beardmore-Gray 2023a[?]; Broekhuijsen 2015[?]; Chappell 2019[?]; Koopmans 2009[L]; Magee 2024[L]
+ F6 Figure #. Forest plot (#.# Caesarean section) Planned early birth Expe … ctant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events  | ['Risk Ratio'] | n=6 livres=3
+     Beardmore-Gray 2023[L]; Broekhuijsen 2015[?]; Chappell 2019[?]; Koopmans 2009[L]; Magee 2024[L]; Martin 2014[?]
+ F7 Figure ##. Forest plot (#.## Admission to neonatal unit ) Planned earl … y birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events T | ['Risk Ratio'] | n=6 livres=3
+     Beardmore-Gray 2023[L]; Broekhuijsen 2015[?]; Chappell 2019[?]; Koopmans 2009[L]; Magee 2024[L]; Martin 2014[?]

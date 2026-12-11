@@ -847,3 +847,22 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - presença de "Supplementary material … Analyses".
   - **Reprovam no E5:** P1, P4, P35, P38, P39, P41, P54, P63, P64, P79, P91, P108, P155 e P175.
   - As outras 19 seguem para o exame completo.
+
+### D-059 — 2026-12-11 — Ferramenta de exame das revisões (versão 1)
+- **Status:** ✅ registro (14:08, horário de Brasília).
+- **Script:** `Referencia_PRIVADO/scripts/exame_ma.py`, SHA-256 `8e007aee5372aa6f8cb02d0a9d9474a4f5dab580a2ba27069622c1552abe5544`. Saídas em `Referencia_PRIVADO/exame/` (JSON e TXT por revisão), privadas.
+- **O que faz, para cada revisão,** sem exibir números de resultado (dígitos mascarados, exceto contagens de estudos):
+  - lista as tabelas *Summary of findings* com o número de estudos por desfecho;
+  - lista os gráficos de floresta legíveis no PDF, com legenda, medida e nome dos estudos;
+  - localiza as referências de cada estudo:
+    - no formato novo, pelas citações numeradas;
+    - no formato antigo, pela seção "References to studies included";
+  - consulta o acesso de cada referência no OpenAlex (D-034) pelo DOI ou pelo PMID. Quando a referência não tem nenhum dos dois, busca pelo título, aceitando a correspondência só com semelhança de pelo menos 0,6;
+  - marca cada ensaio como gratuito (L), fechado (F) ou não resolvido (?);
+  - sinaliza menções a desenho cluster ou crossover perto do nome do estudo;
+  - sinaliza os temas excluídos (TEA, Graves).
+- **Uso na decisão:**
+  - a ferramenta só organiza as evidências; a escolha da meta-análise-alvo segue o D-031 com o 4º requisito do D-058 e é feita pelo assistente lendo as saídas;
+  - **toda exclusão é conferida à mão** (D-042);
+  - todo ensaio "?" que possa mudar a decisão é resolvido à mão antes de decidir.
+- **Calibração:** testada na CD004631 e na CD015072. Três correções foram feitas antes de qualquer decisão: ordem das referências no texto bruto, nomes de estudo por sigla (como KEYNOTE-522) e referências sem DOI.

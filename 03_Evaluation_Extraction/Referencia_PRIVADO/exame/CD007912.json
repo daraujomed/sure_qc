@@ -1,0 +1,306 @@
+{
+ "codigo": "CD007912",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Exercise compared to attention control/placebo for hip osteoarthritis",
+   "linhas": [
+    [
+     1,
+     "Exercise for osteoarthritis of the hip (Review)"
+    ],
+    [
+     1,
+     "Exercise may have little to no effect on study"
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "titulo": "Summary of findings table - Exercise compared to no treatment/usual care/limited education for hip osteoarthri",
+   "linhas": [
+    [
+     7,
+     ""
+    ],
+    [
+     6,
+     "Exercise may have little to no effect on study"
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "titulo": "Summary of findings table - exercise plus a co-intervention (A) vs. co-intervention (A) alone for hip osteoart",
+   "linhas": [
+    [
+     7,
+     "CI)"
+    ],
+    [
+     7,
+     "Exercise plus a co-intervention (A) probably has"
+    ],
+    [
+     4,
+     "Quality of life score"
+    ],
+    [
+     2,
+     "Participant-reported treatment success"
+    ],
+    [
+     6,
+     "Exercise plus a co-intervention (A) may have little"
+    ],
+    [
+     6,
+     "Adverse events (at final follow-up)"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 3. Effect on pain immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Foley 2003",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Krauß 2014",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 4. Effect on physical function immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Foley 2003",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Krauß 2014",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. Effect on study withdrawals at final follow-up. Exercise Comparator Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Krauß 2014",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 6. Effect on adverse events at final follow-up. Exercise Comparator Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Foley 2003",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 7. Effect on quality of life immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Tak 2005",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Fransen 2007",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "French 2013",
+     "L",
+     "gold+PMC,closed",
+     ""
+    ],
+    [
+     "Chopp-Hurley 2017",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Sandal 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Weber 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 8. Effect on participant-reported treatment success immediately after treatment. Exercise Comparator Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Sandal 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Thompson 2020",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Chopp-Hurley 2017": [],
+  "Foley 2003": [
+   [
+    [],
+    [],
+    "Foley A, Halbert J, Hewitt T, Crotty M. Does hydrotherapy improve strength and physical function in patients with osteoarthritis - a randomised contro"
+   ]
+  ],
+  "Fransen 2007": [
+   [
+    [],
+    [],
+    "Fransen M, Nairn L, Winstanley J, Lam P, Edmonds J. The Physical Activity for Osteoarthritis Management (PAFORM) study. A randomised controlled clinic"
+   ]
+  ],
+  "French 2013": [
+   [
+    [],
+    [],
+    "French HP, Cusak T, Brennan A, Caffrey A, Conroy R, Cuddy V, et al. Exercise and manual physiotherapy arthritis "
+   ],
+   [
+    [],
+    [],
+    "French H, Cusack T, Brennan A, Caffrey A, Cuddy V, Fitzpatrick M, et al. Correction. Archives of Physical Medicine and Rehabilitation ####;##(#):###."
+   ],
+   [
+    [
+     "10.1186/1471-2474-10-9"
+    ],
+    [],
+    "French HP, Cusack T, Brennan A, White B, Gilsenan C, Fitzpatrick M, et al. Exercise and manual physiotherapy arthritis research trial (EMPART): a mult"
+   ],
+   [
+    [
+     "10.2522/ptj.20130173"
+    ],
+    [],
+    "French HP, Galvin R, Cusack T, McCarthy GM. Predictors of short-term outcome to exercise and manual therapy for people with hip osteoarthritis. Physic"
+   ],
+   [
+    [],
+    [],
+    "French H, Cusack T, Brennan A, Caffrey A, Cuddy V, Fitzpatrick M, et al. The effectiveness of exercise with and without manual therapy for hip osteoar"
+   ]
+  ],
+  "Krauß 2014": [],
+  "Sandal 2019": [
+   [
+    [],
+    [],
+    "Sandal LF, Thorlund JB, Moore AJ, Ulrich RS, Dieppe PA, Roos EM. Room for improvement: a randomised controlled trial with nested qualitative interview"
+   ]
+  ],
+  "Tak 2005": [
+   [
+    [],
+    [],
+    "Tak E, Staats P, Van Hespen A, Hopman-Rock A. The effects of an exercise program for older adults with osteoarthritis of the hip. Journal of Rheumatol"
+   ]
+  ],
+  "Thompson 2020": [
+   [
+    [
+     "10.1002/pmrj.12262"
+    ],
+    [],
+    "Thompson AR, Christopherson Z, Marshall LM, Carlson HL, Carlson NL. A pilot randomized controlled trial for aerobic and strengthening exercises on phy"
+   ],
+   [
+    [],
+    [],
+    "Carlson NL, Christopherson Z, Arnall E, Mohn S, Holton K, Marshall L, et al. A pilot study of the effects of strength and aerobic conditioning in pati"
+   ]
+  ],
+  "Weber 2024": [
+   [
+    [],
+    [],
+    "Weber F, Kloek C, Stuhrmann S, Blum Y, Grüneberg C, Veenhof C. Usability and preliminary effectiveness of an appbased physical activity and education "
+   ],
+   [
+    [],
+    [],
+    "Weber F, Stuhrmann S, Blum Y, Kloek C, Veenhof C, Gruneberg C. The usability and preliminary effectiveness of an app-based training and education prog"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

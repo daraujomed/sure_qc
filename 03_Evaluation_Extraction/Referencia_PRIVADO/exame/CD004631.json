@@ -1,0 +1,249 @@
+{
+ "codigo": "CD004631",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus trapeziectomy",
+   "linhas": [
+    [
+     4,
+     "Surgery for thumb (trapeziometacarpal joint) osteoarthritis "
+    ],
+    [
+     1,
+     "Treatment failure"
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "titulo": "Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus trapeziometacarpal joint rep",
+   "linhas": [
+    [
+     2,
+     "We are uncertain of the effects of"
+    ],
+    [
+     2,
+     "Settings: hospital; Norway, Austria, Spain"
+    ],
+    [
+     3,
+     "We are uncertain of the effects of"
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "titulo": "Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus haematoma distraction arthro",
+   "linhas": []
+  },
+  {
+   "n": "4",
+   "titulo": "Trapeziectomy with ligament reconstruction and tendon interposition (LRTI) versus trapeziectomy and interposit",
+   "linhas": [
+    [
+     2,
+     "Settings: hospital; Brazil, Italy, UK"
+    ],
+    [
+     2,
+     ""
+    ],
+    [
+     2,
+     "Pain"
+    ],
+    [
+     1,
+     "Trapeziectomy with LRTI may"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 3. Forest plot of comparison: 1 Trapeziectomy with ligament reconstruction and tendon interposition (T and LRTI) versus trapeziectomy (T), outcome: 1.1 Pain - 100 mm VAS (post-intervention) ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Belcher 2000",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "De Smet 2004",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Field 2007",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 4. Forest plot of comparison: 1 Trapeziectomy with ligament reconstruction and tendon interposition (T and LRTI) versus trapeziectomy (T), outcome: 1.5 Pain - number of participants with restin",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Gangopadhyay 2012",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Salem 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. Forest plot of comparison: 1 Trapeziectomy with ligament reconstruction and tendon interposition (T and LRTI) versus trapeziectomy (T), outcome: 1.11 Adverse events - number of participants ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Belcher 2000",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Field 2007",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Gangopadhyay 2012",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Salem 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 6. Forest plot of comparison: 1 Trapeziectomy with ligament reconstruction and tendon interposition (T and LRTI) versus trapeziectomy (T), outcome: 1.9 Strength - lateral (key) pinch strength (",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Belcher 2000",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Field 2007",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Gangopadhyay 2012",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Salem 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Belcher 2000": [
+   [
+    [],
+    [
+     "11058002"
+    ],
+    "Belcher HJ, Nicholl JE. A comparison of trapeziectomy with and without ligament reconstruction and tendon interposition. Journal of Hand Surgery ####;"
+   ]
+  ],
+  "De Smet 2004": [
+   [
+    [],
+    [
+     "15368619"
+    ],
+    "De Smet L, Sioen W, Spaepen D, Van Ransbeeck H. Treatment of basal joint arthritis of the thumb: trapeziectomy with or without tendon interposition/li"
+   ],
+   [
+    [],
+    [],
+    "De Smet L, Sioen W, Spaepen D. Changes in key pinch strength after excision of the trapezium and total joint arthroplasty. Journal of Hand Surgery ###"
+   ],
+   [
+    [],
+    [],
+    "De Smet L, Vanfleteren L, Sioen W, Spaepen D, Ransbeeck H. Ligament reconstruction/tendon interposition arthroplasty for thumb basal joint osteoarthri"
+   ]
+  ],
+  "Field 2007": [
+   [
+    [],
+    [
+     "17399871"
+    ],
+    "Field J, Buchanan D. To suspend or not to suspend: a randomised single blind trial of simple trapeziectomy versus trapeziectomy and flexor carpi radia"
+   ]
+  ],
+  "Gangopadhyay 2012": [
+   [
+    [],
+    [],
+    "Davis TR, Brady O, Dias JJ. Excision of the trapezium for osteoarthritis of the trapeziometacarpal joint: a study of the benefit of ligament reconstru"
+   ],
+   [
+    [],
+    [
+     "22305824"
+    ],
+    "Gangopadhyay S, McKenna H, Burke FD, Davis TR. Fiveto ##-year follow-up for treatment of trapeziometacarpal osteoarthritis: a prospective comparison o"
+   ],
+   [
+    [],
+    [],
+    "Davis TR, Brady O, Barton NJ, Lunn PG, Burke FD. Trapeziectomy alone, with tendon interposition or with ligament reconstruction. Journal of Hand Surge"
+   ]
+  ],
+  "Salem 2012": []
+ },
+ "tema_excluido": false
+}

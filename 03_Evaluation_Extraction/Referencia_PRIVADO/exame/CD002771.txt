@@ -1,0 +1,13 @@
+## CD002771 (novo) tema_excluido=False
+ SoF 1: Any kangaroo mother care versus conventional neonatal care
+    14:Any kangaroo mother care versus conventional neonatal care | 7:Weight (g) at discharge or | 9:The evidence is very uncertain about the | 6:Any breastfeeding at discharge or at ## to ## weeks' | 14:The evidence is very uncertain about the | 15:The evidence is very uncertain about the | 13:Trusted evidence.
+ F1 Figure #. Forest plot: In-hospital mortality or before ## to ## weeks' …  postmenstrual age Any KMC Conventional neonatal care Risk Ratio Risk Ratio Risk of Bias S | ['Risk Ratio'] | n=14 livres=3
+     Cattaneo 1998[?]; Charpak 1997[L]; Chi Luong 2016[?]; Coskun 2020[F]; Dumalag 2021[F]; Eka Pratiwi 2009[L]; Kadam 2005[F]; Kristoffersen 2023[L]; Mwendwa 2012[F]; Ricero-Luistro 2020[F]; Sloan 1994[F/cluster?]; Suman 2008[?]; Tumukunde 2024[?]; Worku 2005[F]
+ F2 Figure #. Sensitivity Analysis (Peto) - Outcome: In-hospital mortality … DESFECHO: In-hospital mortality or before ## to ## weeks' postmenstrual age Any KMC Conven | ['Peto Odds Ratio'] | n=14 livres=3
+     Cattaneo 1998[?]; Charpak 1997[L]; Chi Luong 2016[?]; Coskun 2020[F]; Dumalag 2021[F]; Eka Pratiwi 2009[L]; Kadam 2005[F]; Kristoffersen 2023[L]; Mwendwa 2012[F]; Ricero-Luistro 2020[F]; Sloan 1994[F/cluster?]; Suman 2008[?]; Tumukunde 2024[?]; Worku 2005[F]
+ F3 Figure #. Forest plot: Subgroup by KMC definition - Outcome: In-hospit … DESFECHO: In-hospital mortality or before ## to ## weeks' postmenstrual age Any KMC Conven | ['Risk Ratio'] | n=8 livres=2
+     Cattaneo 1998[?]; Charpak 1997[L]; Eka Pratiwi 2009[L]; Kadam 2005[F]; Mwendwa 2012[F]; Suman 2008[?]; Tumukunde 2024[?]; Worku 2005[F]
+ F4 Figure #. Forest plot: Subgroup by country income - Outcome: In-hospit … DESFECHO: In-hospital mortality or before ## to ## weeks' postmenstrual age Any KMC Conven | ['Risk Ratio'] | n=2 livres=0
+     Cattaneo 1998[?]; Kristoffersen 2023a[?]
+ F5 Figure #. Forest plot: nosocomial infection or sepsis (as defined in i … ndividual studies) at any time point Any KMC Conventional neonatal care Risk Ratio Risk Ra | ['Risk Ratio'] | n=15 livres=3
+     Ali 2009[?]; Boo 2007[F]; DeOcampo 2021[L]; Eka Pratiwi 2009[L]; Ghavane 2012[?]; Kadam 2005[F]; Kumbhojkar 2016[?]; Mohammadzadeh 2011[?]; Mwendwa 2012[F]; Ramadan 2025[L]; Ricero-Luistro 2020[F]; Simsek 2023[?]; Suman 2008[?]; Tumukunde 2024[?]; Wang 2022[F]

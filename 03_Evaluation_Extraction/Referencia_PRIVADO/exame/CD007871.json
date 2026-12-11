@@ -1,0 +1,2623 @@
+{
+ "codigo": "CD007871",
+ "formato": "antigo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Thromboelastography (TEG) or thromboelastometry (ROTEM) versus any comparison",
+   "linhas": [
+    [
+     20,
+     "SUMMARY OF FINDINGS"
+    ],
+    [
+     13,
+     "The TSA shows that ##% of the required information"
+    ],
+    [
+     19,
+     "The TSA showed a beneficial effect in favour of TEG/"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Analysis 1.1. Comparison 1: TEG or ROTEM versus any comparison, Outcome 1: Mortality; grouped by TEG or ROTEM TEG or ROTEM Control Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Eve",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Cao 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Gonzalez 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Royston 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Wang 2010",
+     "F",
+     "closed",
+     "cluster?"
+    ]
+   ],
+   "n": 8,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.2. Comparison 1: TEG or ROTEM versus any comparison, Outcome 2: Bleeding volume TEG or ROTEM Control Std. Mean Difference Std. Mean Difference Study or Subgroup Mean SD Total Mean SD Total ",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cao 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Chakraborty 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Haensig 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lumbreras-Marquez 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Vajter 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2010",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Westbrook 2009",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 18,
+   "livres": 3
+  },
+  {
+   "legenda": "Analysis 1.3. Comparison 1: TEG or ROTEM versus any comparison, Outcome 3: Patients receiving PRBCs; grouped by TEG or ROTEM ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.4. Comparison 1: TEG or ROTEM versus any comparison, Outcome 4: Patients receiving FFP; grouped by TEG or ROTEM ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.5. Comparison 1: TEG or ROTEM versus any comparison, Outcome 5: Patients receiving platelets; grouped by TEG or ROTEM ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.6. Comparison 1: TEG or ROTEM versus any comparison, Outcome 6: Surgical re-intervention; grouped by TEG or ROTEM ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Nuttal 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Royston 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 3
+  },
+  {
+   "legenda": "Analysis 1.7. Comparison 1: TEG or ROTEM versus any comparison, Outcome 7: Dialysis-dependent renal failure TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Haensig 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 1.8. Comparison 1: TEG or ROTEM versus any comparison, Outcome 8: Excessive bleeding events and massive haemorrhage transfusion protocol ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Baksaas-Aasen 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Jokinen 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.9. Comparison 1: TEG or ROTEM versus any comparison, Outcome 9: Length of hospital stay TEG or ROTEM Control Std. Mean Difference Std. Mean Difference Study or Subgroup Mean SD Total Mean S",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Baksaas-Aasen 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cao 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Chakraborty 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lumbreras-Marquez 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Westbrook 2009",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 12,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 2.1. Comparison 2: Subgroup: Adult vs paediatric patients, Outcome 1: Mortality; grouped by adults or paediatric patients TEG or ROTEM Control Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Baksaas-Aasen 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Buscher 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cao 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Gonzalez 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Haensig 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Royston 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Vajter 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2010",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 16,
+   "livres": 3
+  },
+  {
+   "legenda": "Analysis 2.2. Comparison 2: Subgroup: Adult vs paediatric patients, Outcome 2: Patients receiving PRBCs; grouped by adult or paediatric patients ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Baksaas-Aasen 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Jokinen 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Schaden 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 17,
+   "livres": 5
+  },
+  {
+   "legenda": "Analysis 2.3. Comparison 2: Subgroup: Adult vs paediatric patients, Outcome 3: Patients receiving FFP; grouped by adult or paediatric patients ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Jokinen 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Schaden 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 14,
+   "livres": 4
+  },
+  {
+   "legenda": "Analysis 2.4. Comparison 2: Subgroup: Adult vs paediatric patients, Outcome 4: Patients receiving platelets; grouped by adult or paediatric patients ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Jokinen 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Schaden 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 16,
+   "livres": 5
+  },
+  {
+   "legenda": "Analysis 3.1. Comparison 3: Subgroup: Procedure, Outcome 1: Mortality (cardiac surgery or trauma or postpartum haemorrhage or other) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Buscher 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Chakraborty 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Haensig 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Royston 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 10,
+   "livres": 4
+  },
+  {
+   "legenda": "Analysis 3.2. Comparison 3: Subgroup: Procedure, Outcome 2: Patients receiving PRBCs (cardiac surgery or trauma or postpartum haemorrhage or other) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 13,
+   "livres": 4
+  },
+  {
+   "legenda": "Analysis 3.3. Comparison 3: Subgroup: Procedure, Outcome 3: Patients receiving FFP (cardiac surgery or postpartum haemorrhage or other) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 11,
+   "livres": 4
+  },
+  {
+   "legenda": "Analysis 3.4. Comparison 3: Subgroup: Procedure, Outcome 4: Patients receiving platelets (cardiac surgery or postpartum haemorrhage or other) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 13,
+   "livres": 4
+  },
+  {
+   "legenda": "Analysis 4.1. Comparison 4: Subgroup: Major vs. minor bleeding, Outcome 1: Mortality; grouped by bleeding status TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Cao 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Vajter 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 4.2. Comparison 4: Subgroup: Major vs. minor bleeding, Outcome 2: Patients receiving PRBCs; grouped by bleeding status ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Schaden 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 13,
+   "livres": 5
+  },
+  {
+   "legenda": "Analysis 4.3. Comparison 4: Subgroup: Major vs. minor bleeding, Outcome 3: Patients receiving FFP; grouped by bleeding status ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 10,
+   "livres": 4
+  },
+  {
+   "legenda": "Analysis 4.4. Comparison 4: Subgroup: Major vs. minor bleeding, Outcome 4: Patients receiving platelets; grouped by bleeding status ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 12,
+   "livres": 4
+  },
+  {
+   "legenda": "Analysis 4.5. Comparison 4: Subgroup: Major vs. minor bleeding, Outcome 5: Surgical re-intervention; grouped by bleeding status ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nuttal 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Royston 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 5
+  },
+  {
+   "legenda": "Analysis 5.1. Comparison 5: Subgroup: Risk of bias, Outcome 1: Mortality; grouped by risk of bias (low, unclear or high) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Baksaas-Aasen 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.1. Comparison 6: TEG or ROTEM versus clinical judgement or usual care, Outcome 1: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Buscher 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Cao 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Royston 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Wang 2010",
+     "F",
+     "closed",
+     "cluster?"
+    ]
+   ],
+   "n": 9,
+   "livres": 3
+  },
+  {
+   "legenda": "Analysis 6.2. Comparison 6: TEG or ROTEM versus clinical judgement or usual care, Outcome 2: Patients receiving PRBCs ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.3. Comparison 6: TEG or ROTEM versus clinical judgement or usual care, Outcome 3: Patients receiving FFP ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.4. Comparison 6: TEG or ROTEM versus clinical judgement or usual care, Outcome 4: Patients receiving platelets ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Kultufan Turan 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Nakayama 2015",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Paniagua 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.5. Comparison 6: TEG or ROTEM versus clinical judgement or usual care, Outcome 5: Surgical re-intervention ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ak 2009",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Buscher 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Girdauskas 2010",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Royston 2001",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Shore-Lesserson 1999",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 5,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 7.1. Comparison 7: TEG or ROTEM versus SLT-guided transfusion, Outcome 1: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Baksaas-Aasen 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Chakraborty 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Gonzalez 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Haensig 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 7,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 7.2. Comparison 7: TEG or ROTEM versus SLT-guided transfusion, Outcome 2: Patients receiving PRBCs TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Baksaas-Aasen 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 7.3. Comparison 7: TEG or ROTEM versus SLT-guided transfusion, Outcome 3: Patients receiving FFP TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 7,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 7.4. Comparison 7: TEG or ROTEM versus SLT-guided transfusion, Outcome 4: Patients receiving platelets TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Khalaf-Adeli 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kodaka 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Kumar 2020",
+     "?",
+     "sem DOI/PMID",
+     "cluster?"
+    ],
+    [
+     "Rout 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Zhang 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 7,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 7.5. Comparison 7: TEG or ROTEM versus SLT-guided transfusion, Outcome 5: Surgical re-intervention TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Bonnet 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Haensig 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Karanjkar 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 8.1. Comparison 8: TEG or ROTEM + PFT versus clinical judgement or usual care, Outcome 1: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Vajter 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 8.2. Comparison 8: TEG or ROTEM + PFT versus clinical judgement or usual care, Outcome 2: Patients receiving FFP ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Cui 2010",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 9.1. Comparison 9: TEG or ROTEM + PFT versus SLT-guided transfusion, Outcome 1: Mortality TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 9.2. Comparison 9: TEG or ROTEM + PFT versus SLT- guided transfusion, Outcome 2: Patients receiving PRBCs ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Jokinen 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 9.3. Comparison 9: TEG or ROTEM + PFT versus SLT-guided transfusion, Outcome 3: Patients receiving FFP TEG or ROTEM Control Risk Ratio Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Jokinen 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 9.4. Comparison 9: TEG or ROTEM + PFT versus SLT- guided transfusion, Outcome 4: Patients receiving platelets ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Jokinen 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lehmann 2019",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 9.5. Comparison 9: TEG or ROTEM + PFT versus SLT- guided transfusion, Outcome 5: Surgical re-intervention ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Avidan 2004",
+     "L",
+     "bronze",
+     ""
+    ],
+    [
+     "Weber 2012",
+     "L",
+     "bronze",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  }
+ ],
+ "refs": {
+  "Ak 2009": [
+   [
+    [],
+    [
+     "19583608"
+    ],
+    "published data only (unpublished sought but not used)} Ak K, Isbir CS, Tetik S, Atalan N, Tekeli A, Aljodi M, et al. Thromboelastography-based transfu"
+   ]
+  ],
+  "Avidan 2004": [
+   [
+    [],
+    [
+     "14722166"
+    ],
+    "published data only (unpublished sought but not used)} Avidan MS, Alcock EL, Da Fonseca J, Ponte J, Desai JB, Despotis GJ, et al. Comparison of struct"
+   ]
+  ],
+  "Baksaas-Aasen 2021": [
+   [
+    [],
+    [],
+    "published data only} Baksaas-Aasen K, Gall LS, Stensballe J, Juffermans NP, Curry N, Maegele M, et al. Viscoelastic haemostatic assay augmented protoc"
+   ]
+  ],
+  "Bonnet 2019": [
+   [
+    [],
+    [],
+    "published data only} Bonnet A, Gilquin N, Steer N, Gazon M, Quattrone D, Pradat P, et al. The use of a thromboelastometry-based algorithm reduces the "
+   ]
+  ],
+  "Buscher 2017": [
+   [
+    [],
+    [],
+    "published data only} Buscher H, Zhang D, Nair P. A pilot, randomised controlled trial of a rotational thromboelastometry-based algorithm to treat blee"
+   ]
+  ],
+  "Cao 2016": [
+   [
+    [],
+    [],
+    "published data only} Cao X, Zhang X, Li Q. Efficacy of thromboelastography to monitor the clinical massive transfusion in scoliosis: a randomized cont"
+   ]
+  ],
+  "Chakraborty 2024": [
+   [
+    [],
+    [],
+    "published data only} Chakraborty S, Kapoor P, Rajashekar P, Devagourou V, Patidar G, Mathiyalagen P. Prospective Interventional cohort study using AII"
+   ]
+  ],
+  "Cui 2010": [
+   [
+    [],
+    [
+     "21092037"
+    ],
+    "published data only (unpublished sought but not used)} Cui Y, Hei F, Long C, Feng Z, Zhao J, Yan F, et al. Perioperative monitoring of thromboelastogr"
+   ]
+  ],
+  "Girdauskas 2010": [
+   [
+    [],
+    [
+     "20951260"
+    ],
+    "published data only (unpublished sought but not used)} Girdauskas E, Kempfert J, Kuntze T, Borger MA, Enders J, Fassl J, et al. Thromboelastometricall"
+   ]
+  ],
+  "Gonzalez 2016": [
+   [
+    [],
+    [],
+    "published data only} Gonzalez E, Moore EE, Moore HB, Chapman MP, Chin TL, Ghasabyan A, et al. Goal-directed hemostatic resuscitation of trauma-induced"
+   ]
+  ],
+  "Haensig 2019": [
+   [
+    [],
+    [],
+    "published data only} Haensig M, Kempfert J, Kempfert PM, Girdauskas E, Borger MA, Lehmann S. Thrombelastometry guided blood-component therapy after ca"
+   ]
+  ],
+  "Jokinen 2022": [
+   [
+    [],
+    [],
+    "published data only}##.####/j.bja.####.##.### Jokinen S, Kuitunen A, Uitila J, Yli-Hankala A. Thromboelastometry-guided treatment algorithm in postpar"
+   ]
+  ],
+  "Karanjkar 2019": [
+   [
+    [],
+    [],
+    "published data only} Karanjkar A, Kapoor PM, Sharan S, Bhardwaj V, Malik V, Hasija S, et al. A prospective randomized clinical trial of efficacy of al"
+   ]
+  ],
+  "Khalaf-Adeli 2020": [
+   [
+    [],
+    [],
+    "published data only} Khalaf-Adeli E, Pourfathollah AA, Noohi F, Alizadeh-Ghavidel A, Bakhshandeh-Abkenar H, Shamriz R, et al. Role of using a thromboe"
+   ]
+  ],
+  "Kodaka 2020": [
+   [
+    [],
+    [],
+    "published data only} Kodaka M, Ichikawa J, Ando K, Komori M. Thromboelastometry and a hemostasis management system are most beneficial for guiding hem"
+   ]
+  ],
+  "Kultufan Turan 2006": [
+   [
+    [],
+    [],
+    "published and unpublished data} Kultufan Turan S, Aydinli B, Ayik H, Yaar S, Kazanci D, Karadenz Ü, et al. The role of rotational thromboelastgraphy o"
+   ]
+  ],
+  "Kumar 2020": [
+   [
+    [],
+    [],
+    "published data only} Kumar M, Ahmad J, Maiwall R, Choudhury A, Bajpai M, Mitra LG, et al. Thromboelastography-guided blood component use in patients w"
+   ]
+  ],
+  "Lehmann 2019": [
+   [
+    [],
+    [],
+    "published data only}https://doi.org/##.####/ s#####-###-####-# Lehmann F, Rau J, Malcolm B, Sander M, Von Heymann C, Moormann T, et al. Why does a poi"
+   ]
+  ],
+  "Lumbreras-Marquez 2022": [
+   [
+    [],
+    [],
+    "published data only}##.####/ j.jogoh.####.###### Lumbreras-Marquez MI, Singh S, King CH, Nelson CI, Jespersen KN, Fields KG, et al. Rotational thrombo"
+   ]
+  ],
+  "Nakayama 2015": [
+   [
+    [],
+    [
+     "25303988"
+    ],
+    "published and unpublished data} Nakayama Y, Nakajima Y, Tanaka KA, Sessler DI, Maeda S, Lida J, et al. Thromboelastometry-guided intraoperative haemos"
+   ]
+  ],
+  "Nuttal 2001": [
+   [
+    [],
+    [
+     "11388527"
+    ],
+    "published data only (unpublished sought but not used)} Nuttall GA, Oliver WC, Santrach PJ, Bryant S, Dearani JA, Schaff HV, et al. Efficacy of a simpl"
+   ]
+  ],
+  "Paniagua 2011": [
+   [
+    [],
+    [],
+    "published and unpublished data} Paniagua P, Koller T, Requena T, Gil JM, Campos JM, Galan J. Randomized controlled trial to evaluate postoperative coa"
+   ]
+  ],
+  "Rout 2020": [
+   [
+    [],
+    [],
+    "published data only} Rout G, Shalimar, Gunjan D, Mahapatra SJ, Kedia S, Garg PK, et al. Thromboelastography-guided blood product transfusion in cirrho"
+   ]
+  ],
+  "Royston 2001": [
+   [
+    [],
+    [
+     "11573637"
+    ],
+    "published data only (unpublished sought but not used)} Royston D, Von Kier S. Reduced haemostatic factor transfusion using heparinase-modified thrombe"
+   ]
+  ],
+  "Schaden 2012": [
+   [
+    [],
+    [
+     "22719014"
+    ],
+    "published and unpublished data} Schaden E, Kimberger O, Kraincuk P, Baron DM, Metnitz PG, Kozek-Langenecker S. Perioperative treatment algorithm for b"
+   ]
+  ],
+  "Shore-Lesserson 1999": [
+   [
+    [],
+    [
+     "9972747"
+    ],
+    "published and unpublished data} Shore-Lesserson L, Manspeizer HE, DePerio M, Francis S, VelaCantos F, Ergin MA. Thromboelastography-guided transfusion"
+   ]
+  ],
+  "Vajter 2023": [
+   [
+    [],
+    [],
+    "published data only} Durila M, Vajter J, Garaj M, Pollert L, Berousek J, Vachtenheim J, et al. Rotational thromboelastometry reduces blood loss and bl"
+   ]
+  ],
+  "Wang 2010": [
+   [
+    [],
+    [
+     "20832550"
+    ],
+    "published data only (unpublished sought but not used)} Wang SC, Shieh JF, Chang KY, Chu YC, Liu CS, Loong CC. Thromboelastography-guided transfusion d"
+   ]
+  ],
+  "Weber 2012": [
+   [
+    [],
+    [
+     "22914710"
+    ],
+    "published and unpublished data} Weber CF, Goerlinger K, Meininger D, Herrmann E, Bingold T, Moritz A, et al. Point-of-care testing: a prospective, ran"
+   ]
+  ],
+  "Westbrook 2009": [
+   [
+    [],
+    [
+     "19117801"
+    ],
+    "published data only (unpublished sought but not used)} Westbrook AJ, Olsen J, Bailey M, Bates J, Scully M, Salamonsen RF. Protocol based on thromboela"
+   ]
+  ],
+  "Zhang 2022": [
+   [
+    [],
+    [],
+    "published data only}##.####/fphar.####.###### Zhang T, Feng H, Xiao W, Li J, Liu Q, Feng X, et al. Prophylactic administration of tranexamic acid comb"
+   ],
+   [
+    [],
+    [],
+    "Cochrane Database of Systematic Reviews  trial (NCT:########). Journal of Clinical and Experimental Hepatology ####;##(#):######."
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

@@ -1,0 +1,326 @@
+{
+ "codigo": "CD003953",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Fluconazole compared to amphotericin B for newborn infants with invasive fungal in",
+   "linhas": []
+  },
+  {
+   "n": "2",
+   "titulo": "Summary of findings table - Micafungin compared to amphotericin B for newborn infants with invasive fungal inf",
+   "linhas": [
+    [
+     2,
+     "Patient or population: newborn infants with invasive fungal "
+    ],
+    [
+     1,
+     "Composite outcome of"
+    ],
+    [
+     1,
+     "Length of hospital stay"
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "titulo": "Summary of findings table - Caspofungin compared to amphotericin B for newborn infants with invasive fungal in",
+   "linhas": []
+  },
+  {
+   "n": "4",
+   "titulo": "Summary of findings table - Micafungin compared to fluconazole for newborn infants with invasive fungal infect",
+   "linhas": [
+    [
+     1,
+     "Patient or population: newborn infants with invasive fungal "
+    ],
+    [
+     1,
+     "The evidence is very uncertain about the"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. Forest plot (1.1 Death (all-cause) prior to hospital discharge) Fluconazole Amphotericin B Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Driessen 1996",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. Forest plot (1.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation of the therapy) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Driessen 1996",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 6. Forest plot (1.4 Length of hospital stay) Fluconazole Amphotericin B Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean SD Total Weight IV, Fixed, 95% CI IV, F",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Driessen 1996",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 7. Forest plot (2.1 Death (all-cause) prior to hospital discharge) Micafungin Amphotericin B Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Benjamin 2018",
+     "L",
+     "green+PMC,hybrid+PMC,hybrid+PMC",
+     ""
+    ],
+    [
+     "Ibrahim 2025",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 8. Forest plot (2.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation of the therapy) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ibrahim 2025",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 9. Forest plot (2.4 Length of hospital stay) Micafungin Amphotericin B Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean SD Total Weight IV, Fixed, 95% CI IV, Fi",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Ibrahim 2025",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 10. Forest plot (3.1 Death (all-cause) prior to hospital discharge) Caspofungin Amphotericin B Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Kim 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Mohamed 2012",
+     "F",
+     "n/e,closed",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 11. Forest plot (3.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation of the therapy) ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Kim 2020",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Mohamed 2012",
+     "F",
+     "n/e,closed",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 12. Forest plot (4.1 Death (all-cause) prior to hospital discharge) Micafungin Fluconazole Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Leroux 2018",
+     "L",
+     "green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 13. Forest plot (4.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation) Micafungin Fluconazole Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Leroux 2018",
+     "L",
+     "green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  }
+ ],
+ "refs": {
+  "Benjamin 2018": [
+   [
+    [
+     "10.1097/INF.0000000000002209",
+     "10.1097/INF.0000000000001996"
+    ],
+    [
+     "29596222"
+    ],
+    "Benjamin DK Jr, Kaufman DA, Hope WW, Smith PB, Arrieta A, Manzoni P, et al. A phase # study of micafungin versus amphotericin B deoxycholate in infant"
+   ],
+   [
+    [],
+    [],
+    "NCT########. A phase #, randomized, double-blind, multi-center study to compare the efficacy and safety of micafungin versus amphotericin B deoxychola"
+   ]
+  ],
+  "Driessen 1996": [
+   [
+    [
+     "10.1097/00006454-199612000-00011"
+    ],
+    [
+     "8970221"
+    ],
+    "Driessen M, Ellis JB, Cooper PA, Wainer S, Muwazi F, Hahn D, et al. Fluconazole versus amphotericin B for the treatment of neonatal fungal septicemia:"
+   ]
+  ],
+  "Ibrahim 2025": [
+   [
+    [
+     "10.1186/s13052-025-01852-9"
+    ],
+    [
+     "40016807"
+    ],
+    "Ibrahim MJ, Mohammed Fathy MS, Ghobrial MA, Mohamed MH. Micafungin versus amphotericin B in treatment of invasive fungal infection in preterm neonates"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Micafungin versus amphotercine B in treatment of invasive fungal infection. https://clinicaltrials.gov/ study/NCT######## (first received"
+   ]
+  ],
+  "Kim 2020": [
+   [
+    [],
+    [
+     "31586424"
+    ],
+    "Kim J, Nakwa FL, Araujo Motta F, Liu H, Dorr MB, Anderson LJ, et al. A randomized, double-blind trial investigating the efficacy of caspofungin versus"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Safety, tolerability, and efficacy of caspofungin versus amphotericin B deoxycholate in the treatment of invasive candidiasis in neonates"
+   ]
+  ],
+  "Leroux 2018": [
+   [
+    [
+     "10.1111/bcp.13628"
+    ],
+    [
+     "29744900"
+    ],
+    "Leroux S, Jacqz-Aigrain E, Elie V, Legrand F, Barin-Le Guellec C, Aurich B, et al; FP# TINN (Treat Infections in NeoNates) consortium. Pharmacokinetic"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Fluconazole versus micafungin in neonates with suspected or culture-proven candidiasis: a randomized pharmacokinetic and safety study (TI"
+   ]
+  ],
+  "Mohamed 2012": [
+   [
+    [
+     "10.1093/tropej/"
+    ],
+    [
+     "21355042"
+    ],
+    "Mohamed WA, Ismail M. A randomized, double-blind, prospective study of caspofungin vs. amphotericin B for the treatment of invasive candidiasis in new"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

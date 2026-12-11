@@ -1,0 +1,712 @@
+{
+ "codigo": "CD002771",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Any kangaroo mother care versus conventional neonatal care",
+   "linhas": [
+    [
+     14,
+     "Any kangaroo mother care versus conventional neonatal care"
+    ],
+    [
+     7,
+     "Weight (g) at discharge or"
+    ],
+    [
+     9,
+     "The evidence is very uncertain about the"
+    ],
+    [
+     6,
+     "Any breastfeeding at discharge or at ## to ## weeks'"
+    ],
+    [
+     14,
+     "The evidence is very uncertain about the"
+    ],
+    [
+     15,
+     "The evidence is very uncertain about the"
+    ],
+    [
+     13,
+     "Trusted evidence."
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 2. Forest plot: In-hospital mortality or before 40 to 41 weeks' postmenstrual age Any KMC Conventional neonatal care Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Tot",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Cattaneo 1998",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Charpak 1997",
+     "L",
+     "closed,closed,closed,closed,closed,closed,bronze,bronze,closed,closed,green,green,green,closed,closed",
+     ""
+    ],
+    [
+     "Chi Luong 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Coskun 2020",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Dumalag 2021",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Eka Pratiwi 2009",
+     "L",
+     "diamond",
+     ""
+    ],
+    [
+     "Kadam 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Kristoffersen 2023",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Mwendwa 2012",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Ricero-Luistro 2020",
+     "F",
+     "green,green",
+     ""
+    ],
+    [
+     "Sloan 1994",
+     "F",
+     "closed,closed",
+     "cluster?"
+    ],
+    [
+     "Suman 2008",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Tumukunde 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Worku 2005",
+     "F",
+     "n/e,closed",
+     ""
+    ]
+   ],
+   "n": 14,
+   "livres": 3
+  },
+  {
+   "legenda": "Figure 3. Sensitivity Analysis (Peto) - Outcome: In-hospital mortality or before 40 to 41 weeks' postmenstrual age Any KMC Conventional neonatal care Peto Odds Ratio Peto Odds Ratio Risk of Bias Study",
+   "medida": [
+    "Peto Odds Ratio",
+    "Peto Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Cattaneo 1998",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Charpak 1997",
+     "L",
+     "closed,closed,closed,closed,closed,closed,bronze,bronze,closed,closed,green,green,green,closed,closed",
+     ""
+    ],
+    [
+     "Chi Luong 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Coskun 2020",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Dumalag 2021",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Eka Pratiwi 2009",
+     "L",
+     "diamond",
+     ""
+    ],
+    [
+     "Kadam 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Kristoffersen 2023",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Mwendwa 2012",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Ricero-Luistro 2020",
+     "F",
+     "green,green",
+     ""
+    ],
+    [
+     "Sloan 1994",
+     "F",
+     "closed,closed",
+     "cluster?"
+    ],
+    [
+     "Suman 2008",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Tumukunde 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Worku 2005",
+     "F",
+     "n/e,closed",
+     ""
+    ]
+   ],
+   "n": 14,
+   "livres": 3
+  },
+  {
+   "legenda": "Figure 4. Forest plot: Subgroup by KMC definition - Outcome: In-hospital mortality or before 40 to 41 weeks' postmenstrual age Any KMC Conventional neonatal care Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Cattaneo 1998",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Charpak 1997",
+     "L",
+     "closed,closed,closed,closed,closed,closed,bronze,bronze,closed,closed,green,green,green,closed,closed",
+     ""
+    ],
+    [
+     "Eka Pratiwi 2009",
+     "L",
+     "diamond",
+     ""
+    ],
+    [
+     "Kadam 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Mwendwa 2012",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Suman 2008",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Tumukunde 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Worku 2005",
+     "F",
+     "n/e,closed",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 5. Forest plot: Subgroup by country income - Outcome: In-hospital mortality or before 40 to 41 weeks' postmenstrual age Any KMC Conventional neonatal care Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Cattaneo 1998",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Kristoffersen 2023a",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 7. Forest plot: nosocomial infection or sepsis (as defined in individual studies) at any time point Any KMC Conventional neonatal care Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Event",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ali 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Boo 2007",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "DeOcampo 2021",
+     "L",
+     "diamond,bronze",
+     ""
+    ],
+    [
+     "Eka Pratiwi 2009",
+     "L",
+     "diamond",
+     ""
+    ],
+    [
+     "Ghavane 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Kadam 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Kumbhojkar 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Mohammadzadeh 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Mwendwa 2012",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Ramadan 2025",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Ricero-Luistro 2020",
+     "F",
+     "green,green",
+     ""
+    ],
+    [
+     "Simsek 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Suman 2008",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Tumukunde 2024",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2022",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 15,
+   "livres": 3
+  }
+ ],
+ "refs": {
+  "Ali 2009": [
+   [
+    [],
+    [],
+    "Ali SM, Sharma J, Sharma R, Alam S. Kangaroo mother care as compared to conventional care for low birth weight babies. Dicle Medical Journal ####;##(#"
+   ]
+  ],
+  "Boo 2007": [
+   [
+    [],
+    [
+     "17803670"
+    ],
+    "Boo NY, Jamli FM. Short duration of skin-to-skin contact: effects on growth and breastfeeding. Journal of Paediatrics and Child Health ####;##(##):###"
+   ]
+  ],
+  "Cattaneo 1998": [],
+  "Charpak 1997": [
+   [
+    [
+     "10.1542/peds.100.4.682"
+    ],
+    [
+     "9310525"
+    ],
+    "Charpak N, Ruiz-Pelaez JG, Figueroa de CZ, Charpak Y. Kangaroo mother versus traditional care for newborn infants </=#### grams: a randomized, control"
+   ],
+   [
+    [
+     "10.1080/87565641.2017.1422507"
+    ],
+    [
+     "29377735"
+    ],
+    "Ropars S, Tessier R, Charpak N, Uriza LF. The longterm effects of the kangaroo mother care intervention on cognitive functioning: results from a longi"
+   ],
+   [
+    [
+     "10.1542/peds.108.5.1072"
+    ],
+    [
+     "11694683"
+    ],
+    "Charpak N, Ruiz-Pelaez JG, Figueroa de CZ, Charpak Y. A randomized, controlled trial of kangaroo mother care: results of follow-up at # year of correc"
+   ],
+   [
+    [
+     "10.1542/peds.2016-2063"
+    ],
+    [
+     "27965377"
+    ],
+    "Charpak N, Tessier R, Ruiz JG, Hernandez JT, Uriza F, Villegas J, et al. Twenty-year follow-up of kangaroo mother care versus traditional care. Pediat"
+   ],
+   [
+    [
+     "10.1016/S0163-6383(03)00037-7"
+    ],
+    [],
+    "Tessier R, Cristo MB, Velez S, Giron M, Nadeau L, Figueroa Z, et al. Kangaroo mother care: a method for protecting high-risk low birth weight and prem"
+   ],
+   [
+    [],
+    [
+     "9685462"
+    ],
+    "Tessier R, Cristo M, Velez S, Giron M, de Calume ZF, Ruiz-Palaez JG, et al. Kangaroo mother care and the bonding hypothesis. Pediatrics ####;###(#):e#"
+   ],
+   [
+    [
+     "10.1515/jpm-2015-2002"
+    ],
+    [],
+    "Rosero L, Rodríguez E, Charpak N, Fernández S, Montealegre A. Quality of care of kangaroo mother care programs evaluated in ##### infants in Colombia."
+   ],
+   [
+    [
+     "10.1111/j.1651-2227.2009.01370.x"
+    ],
+    [
+     "19500083"
+    ],
+    "Tessier R, Charpak N, Giron M, Cristo M, de Calume ZF, Ruiz-Peláez JG. Kangaroo mother care, home environment and father involvement in the first year"
+   ],
+   [
+    [
+     "10.1159/000057942"
+    ],
+    [
+     "12006715"
+    ],
+    "Weller A, Rozin A, Goldstein A, Charpak N, Ruiz-Pelaez JG, Figueroa de Calume Z, et al. Longitudinal assessment of pituitary-thyroid axis and adrenal "
+   ]
+  ],
+  "Chi Luong 2016": [],
+  "Coskun 2020": [
+   [
+    [],
+    [
+     "31672261"
+    ],
+    "Coskun D, Gunay U. The effects of kangaroo care applied by Turkish mothers who have premature babies and cannot breastfeed on their stress levels and "
+   ]
+  ],
+  "DeOcampo 2021": [
+   [
+    [
+     "10.47895/amp.v55i9.3757"
+    ],
+    [],
+    "De Ocampo FS, Villanueva-Uy ME. A randomized controlled trial of intermittent kangaroo mother care versus conventional care in increasing the rate of "
+   ],
+   [
+    [
+     "10.1111/j.1440-1754.2012.02411.x"
+    ],
+    [],
+    "De Ocampo FS, Uy Ma E. A randomised controlled trial of kangaroo mother care (KMC) versus conventional care in increasing the rate of weight gain amon"
+   ],
+   [
+    [],
+    [],
+    "NCT########. A randomized, controlled trial of kangaroo mother care in increasing the rate of weight gain among low birth weight neonates admitted in "
+   ]
+  ],
+  "Dumalag 2021": [
+   [
+    [],
+    [],
+    "Dumalag JA, Villanueva-Uy ME, Raguindin PF. Prolactin level and breastmilk production among mothers of low-birthweight infants admitted to level II ne"
+   ],
+   [
+    [
+     "10.1089/bfm.2015.29009.abstracts"
+    ],
+    [],
+    "Raguindin PF, Uy ME, Dumalag JA. Prolactin level and breast milk volume among mothers of low birth weight infants admitted to level II neonatal intens"
+   ],
+   [
+    [],
+    [],
+    "ACTRN##############. Kangaroo mother care and its lactogenic effects [Prolactin level and breastmilk production among mothers of low birth weight infa"
+   ]
+  ],
+  "Eka Pratiwi 2009": [
+   [
+    [
+     "10.14238/pi49.5.2009.253-8"
+    ],
+    [],
+    "Eka Pratiwi I, Soetjiningsih S, Kardane IM. Effect of kangaroo method on the risk of hypothermia and duration of birth weight regain in low birth weig"
+   ]
+  ],
+  "Ghavane 2012": [],
+  "Kadam 2005": [
+   [
+    [
+     "10.1007/BF02760578"
+    ],
+    [
+     "15684446"
+    ],
+    "Kadam S, Binoy S, Kanbur W, Mondkar JA, Fernandez A. Feasibility of kangaroo mother care in Mumbai. Indian Journal of Pediatrics ####;##(#):##-#. [DOI"
+   ]
+  ],
+  "Kristoffersen 2023": [
+   [
+    [],
+    [
+     "36958792"
+    ],
+    "Kristoffersen L, Bergseng H, Engesland H, Bagstevold A, Aker K, Støen R. Skin-to-skin contact in the delivery room for very preterm infants: a randomi"
+   ]
+  ],
+  "Kristoffersen 2023a": [],
+  "Kumbhojkar 2016": [
+   [
+    [],
+    [],
+    "Kumbhojkar S, Mokase Y, Sarawade S. Kangaroo mother care (KMC): an alternative to conventional method of care for low birth weight babies. Internation"
+   ]
+  ],
+  "Mohammadzadeh 2011": [
+   [
+    [],
+    [],
+    "Mohammadzadeh A, Farhat A, Jafarzadeh M, Hasanzadeh L, Esmaeli H. Advantages of kangaroo mother care in less than #### grams low birth weight neonates"
+   ],
+   [
+    [],
+    [],
+    "IRCT############N. Comparison of Kangaroo mother care and conventional method in premature of less #### grams birth weight in weight gaining, clinical"
+   ]
+  ],
+  "Mwendwa 2012": [
+   [
+    [],
+    [
+     "26845812"
+    ],
+    "Mwendwa AC, Musoke RN, Wamalwa DC. Impact of partial kangaroo mother care on growth rates and duration of hospital stay of low birth weight infants at"
+   ]
+  ],
+  "Ramadan 2025": [
+   [
+    [
+     "10.1186/s12912-025-03088-8"
+    ],
+    [
+     "40241073"
+    ],
+    "Ramadan OM, Alshammari AM, Alruwaili AN, Elsharkawy NB, Alhaiti A, Baraka NI. Transforming neonatal nursing: a randomized controlled trial comparing k"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Early kangaroo mother care versus standard neonatal nursing practices: a randomized controlled trial on survival and nursing outcomes in "
+   ]
+  ],
+  "Ricero-Luistro 2020": [
+   [
+    [
+     "10.1055/a-1982-9599"
+    ],
+    [
+     "36539196"
+    ],
+    "Ricero-Luistro CP. Effectiveness of kangaroo mother care in reducing morbidity and mortality among preterm neonates on RAM Cannula continuous positive"
+   ]
+  ],
+  "Simsek 2023": [
+   [
+    [],
+    [],
+    ""
+   ]
+  ],
+  "Sloan 1994": [
+   [
+    [
+     "10.1016/s0140-6736(94)92341-8"
+    ],
+    [
+     "7916073"
+    ],
+    "Sloan NL, Camacho LW, Rojas EP, Stern C. Kangaroo mother method: randomised controlled trial of an  Cochrane Database of Systematic Reviews  alternati"
+   ]
+  ],
+  "Suman 2008": [
+   [
+    [],
+    [],
+    "Suman RP, Udani R, Nanavanti R. Kangaroo mother care low birth weight infants: a randomized controlled trial. Indian Pediatrics ####;##:##-##. [URL: #"
+   ],
+   [
+    [],
+    [],
+    "Udani RH, Ruchi N, Mauskar NA, Suman RT. KEM Kangaroo bag for kangaroo mother care. kangaroomothercare.org ####. [CENTRAL: CN-########] [URL: https://"
+   ]
+  ],
+  "Tumukunde 2024": [
+   [
+    [],
+    [],
+    "Tumukunde V, Medvedev MM, Tann CJ, Mambule I, Pitt C, Opondo C, et al. Effectiveness of kangaroo mother care before clinical stabilisation versus stan"
+   ]
+  ],
+  "Wang 2022": [
+   [
+    [
+     "10.1080/14767058.2021.1916460"
+    ],
+    [
+     "33910468"
+    ],
+    "Wang Y, Dong W, Zhang L, Zhang R. The effect of kangaroo mother care on aEEG activity and neurobehavior in preterm infants: a randomized controlled tr"
+   ],
+   [
+    [],
+    [],
+    "ChiCTR##########. Effect of kangaroo mother care on neurodevelopmental outcomes and repeated procedural pain  Kangaroo mother care to reduce morbidity"
+   ]
+  ],
+  "Worku 2005": [
+   [
+    [
+     "10.1093/tropej/"
+    ],
+    [
+     "15840760"
+    ],
+    "Worku B, Kassie A. Kangaroo mother care: a randomized controlled trial on effectiveness of early kangaroo mother care for the low birthweight infants "
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

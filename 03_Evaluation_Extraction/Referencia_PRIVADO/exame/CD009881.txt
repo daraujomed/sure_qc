@@ -1,0 +1,33 @@
+## CD009881 (novo) tema_excluido=False
+ SoF 1: Mifepristone versus placebo for endometriosis
+    
+ SoF 2: Gestrinone versus danazol for endometriosis
+    2:Summary of findings #. Gestrinone versus danazol for endomet
+ SoF 3: Gestrinone versus a GnRH analogue (leuprorelin) for endometriosis
+    
+ F1 Figure #. Forest plot of comparison: # Effectiveness of mifepristone v … DESFECHO: s, outcome: #.# Dysmenorrhoea at three months.  | ['Odds Ratio'] | n=1 livres=0
+     Carbonell 2016a[?]
+ F2 Figure #. Mifepristone placebo Odds Ratio Odds Ratio Risk of Bias …  | ['Odds Ratio'] | n=1 livres=0
+     Carbonell 2016[?]
+ F3 Figure #. Forest plot of comparison. # Mifepristone versus placebo, pa … DESFECHO: s, outcome: #.# Amenorrhoea at three months. Mifepristone placebo Odds Ratio Odd | ['Odds Ratio'] | n=1 livres=0
+     Carbonell 2016a[?]
+ F4 Figure #. Forest plot of comparison: side effects at three months, mif … DESFECHO: s, outcome: #.# Hot flushes at three months.  | ['Odds Ratio'] | n=1 livres=0
+     Carbonell 2016a[?]
+ F5 Figure #. Mifepristone placebo Odds Ratio Odds Ratio Risk of Bias …  | ['Odds Ratio'] | n=3 livres=0
+     Carbonell 2016a[?]; Carbonell 2016b[?]; Carbonell 2016c[?]
+ F6 Figure #. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias …  | ['Odds Ratio'] | n=1 livres=0
+     Fedele 1989[?]
+ F7 Figure #. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias …  | ['Odds Ratio'] | n=1 livres=0
+     Fedele 1989[?]
+ F8 Figure #. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias …  | ['Odds Ratio'] | n=1 livres=0
+     Fedele 1989[?]
+ F9 Figure ##. Gestrinone Danazol Odds Ratio Odds Ratio Risk of Bias …  | ['Odds Ratio'] | n=2 livres=0
+     Bromham 1995[?]; Fedele 1989[?]
+ F10 Figure ##. Gestrinone Leuprorelin Mean Difference Mean Difference Risk …  of Bias Study or Subgroup Mean SD Total Mean SD Total Weight IV, Fixed, ##% CI IV, Fixed, | ['Mean Difference'] | n=1 livres=0
+     GISG 1996[?]
+ F11 Figure ##. Forest plot of comparison: # Gestrinone versus leuprolin fo … DESFECHO: #.# Painful periods, visual analogue scale.  | ['Mean Difference'] | n=1 livres=0
+     GISG 1996[?]
+ F12 Figure ##. Forest plot of comparison: # Gestrinone versus leuprolin fo … DESFECHO: #.# Pain on intercourse, visual analogue scale.  | ['Mean Difference'] | n=1 livres=0
+     GISG 1996[?]
+ F13 Figure ##. Gestrinone Leuprorelin Odds Ratio Odds Ratio Risk of Bias …  | ['Odds Ratio'] | n=1 livres=0
+     GISG 1996[?]

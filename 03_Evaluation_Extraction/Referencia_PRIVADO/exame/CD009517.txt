@@ -1,0 +1,11 @@
+## CD009517 (novo) tema_excluido=False
+ SoF 1: Endometrial injury compared to control in women undergoing assisted reproductive techniques
+    8:Patient or population: women undergoing IVF or ICSI | 8:We do not know if endometrial injury has an effect on | 8:Endometrial injury may result in little to no difference | 1:We do not know if endometrial injury has an effect on
+ SoF 2: Two injuries compared to one injury in women undergoing assisted reproductive techniques
+    2:Patient or population: women undergoing IVF or ICSI | 2: | 2:
+ F1 Figure #. Forest plot of comparison: # Endometrial injury versus contr … DESFECHO: #.# Live birth per woman randomised (studies at low risk of selection bias and o | ['Odds Ratio'] | n=7 livres=0
+     Berntsen 2020[?]; Hilton 2019[?]; Lensen 2019[?]; Metwally 2021[?]; Olesen 2019[?]; Polanski 2015[?]; Yeung 2014[F]
+ F2 Figure #. Forest plot of comparison: # Endometrial injury versus contr … DESFECHO: #.# Miscarriage per woman randomised (studies at low risk of selection bias and  | ['Odds Ratio'] | n=7 livres=0
+     Berntsen 2020[?]; Hilton 2019[?]; Lensen 2019[?]; Metwally 2021[?]; Olesen 2019[?]; Polanski 2015[?]; Yeung 2014[F]
+ F3 Figure #. Forest plot of comparison: # Endometrial injury versus contr … DESFECHO: #.## Clinical pregnancy per woman randomised (studies at low risk of selection b | ['Odds Ratio'] | n=7 livres=0
+     Berntsen 2020[?]; Hilton 2019[?]; Lensen 2019[?]; Metwally 2021[?]; Olesen 2019[?]; Polanski 2015[?]; Yeung 2014[F]

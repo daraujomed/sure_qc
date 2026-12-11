@@ -1,0 +1,13 @@
+## CD012378 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary sy
+    2:Inositol for infertile women with polycystic ovary syndrome  | 2:Adverse events: miscarriage | 1:Adverse events: multiple | 3:No multiple pregnancies were recorded
+ SoF 2: Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary sy
+    2:Trusted evidence. | 2:Adverse events: miscarriage | 1:Adverse events: multiple | 3:No multiple pregnancies were recorded
+ SoF 3: Summary of findings table - Myo-inositol compared to another insulin-sensitising agent (metformin) in women wi
+    1:Live birth | 1:Setting: Healthcare setting | 1:Adverse event: multiple pregnancy not reported | 1:Clinical pregnancy
+ F1 Figure #. Myo-inositol versus placebo or no treatment as pre-treatment … DESFECHO: #.# Live birth. Inositol Placebo or no treatment Odds Ratio Odds Ratio Risk of B | ['Odds Ratio'] | n=2 livres=0
+     Agrawal 2019a[?]; Soufizadeh 2021b[?]
+ F2 Figure #. Myo-inositol versus placebo or no treatment as pre-treatment … DESFECHO: #.# Adverse event. Myo-inositol Placebo or no treatment Odds Ratio Odds Ratio Ri | ['Odds Ratio'] | n=2 livres=0
+     Artini 2013a[?]; Ciotta 2011b[?]
+ F3 Figure #. Myo-inositol versus placebo or no treatment as pre-treatment … DESFECHO: #.# Clinical pregnancy. Myo-inositol Placebo or no treatment Odds Ratio Odds Rat | ['Odds Ratio'] | n=3 livres=0
+     Artini 2013a[?]; Ciotta 2011b[?]; Yazdanpanah 2025c[?]

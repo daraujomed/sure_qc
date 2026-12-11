@@ -1,0 +1,134 @@
+{
+ "codigo": "CD005343",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Neoadjuvant chemotherapy (NACT) followed by interval cytoreductive surgery (ICRS) ",
+   "linhas": [
+    [
+     5,
+     "SUMMARY OF FINDINGS"
+    ],
+    [
+     3,
+     "NACT followed by ICRS results in large reduction"
+    ],
+    [
+     3,
+     "NACT followed by ICRS probably results in a"
+    ],
+    [
+     5,
+     "NACT followed by ICRS probably results in a large"
+    ],
+    [
+     3,
+     "NACT followed by ICRS probably results in a large"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Subgroup log[Hazard Ratio] SE Total Total Weight IV, Random, 95% CI IV, Random, 95% CI A B C D E F G",
+   "medida": [
+    "Hazard Ratio",
+    "Hazard Ratio"
+   ],
+   "estudos": [
+    [
+     "Onda 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Subgroup log[Hazard Ratio] SE Total Total Weight IV, Random, 95% CI IV, Random, 95% CI A B C D E F G",
+   "medida": [
+    "Hazard Ratio",
+    "Hazard Ratio"
+   ],
+   "estudos": [
+    [
+     "Onda 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 6. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Onda 2016b",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 7. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Onda 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 8. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Onda 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 9. NACT PCRS Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [EORTC QLQ-C30 score (higher = better outcome)] SD [EORTC QLQ-C30 score (higher = better outcome)] Total Mean [E",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [],
+   "n": 0,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Onda 2016": [],
+  "Onda 2016b": []
+ },
+ "tema_excluido": false
+}

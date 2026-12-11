@@ -1,0 +1,67 @@
+## CD015072 (antigo) tema_excluido=False
+ SoF 1: PD-# or PD-L# inhibitors plus neoadjuvant chemotherapy compared to neoadjuvant chemotherapy for early triple-n
+    6:Patient or population: people with early triple-negative bre | 4: | 3: | 2: | 3: | 5:SUMMARY OF FINDINGS | 4:
+ SoF 2: PD-# or PD-L# inhibitors plus adjuvant chemotherapy compared to adjuvant chemotherapy for early triple-negativ
+    1:Patient or population: people with early triple-negative bre | 1: | 1: | 1: | 1: | 1:
+ F1 Figure #. Forest plot showing the results of Analysis #.# to four deci … mal places. PD-#/PD-L# inhibitors plus NACT NACT Risk Difference Risk Difference | ['Risk Difference'] | n=0 livres=0
+     
+ F2 Figure #. Forest plot showing the results of Analysis #.# to four deci … mal places. PD-#/PD-L# inhibitors plus ACT ACT Risk Difference Risk Difference Study or Su | ['Risk Difference'] | n=0 livres=0
+     
+ F3 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Pathological complete response PD-#/PD-L# inhibitors plus NACT NACT Risk Rati | ['Risk Ratio'] | n=0 livres=0
+     
+ F4 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Event-free survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F5 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Overall survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F6 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Health-related quality of life PD-#/PD-L# inhibitors plus NACT NACT Mean Diff | ['Mean Difference'] | n=0 livres=0
+     
+ F7 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Any adverse events  | ['Odds Ratio'] | n=0 livres=0
+     
+ F8 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Serious adverse events  | ['Odds Ratio'] | n=0 livres=0
+     
+ F9 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Treatment-related deaths  | ['Risk Difference'] | n=0 livres=0
+     
+ F10 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Pathological comp | ['Risk Ratio'] | n=0 livres=0
+     
+ F11 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Event-free surviv | ['Hazard Ratio'] | n=0 livres=0
+     
+ F12 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Overall survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F13 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Health-related qu | ['Mean Difference'] | n=0 livres=0
+     
+ F14 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Any adverse event | ['Odds Ratio'] | n=0 livres=0
+     
+ F15 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Serious adverse e | ['Odds Ratio'] | n=0 livres=0
+     
+ F16 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Treatment-related | ['Risk Difference'] | n=0 livres=0
+     
+ F17 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Pathological complete response PD-#/PD-L# | ['Risk Ratio'] | n=0 livres=0
+     
+ F18 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Event-free survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F19 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Overall survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F20 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Pathological complete response PD-#/PD-L# inhibito | ['Risk Ratio'] | n=0 livres=0
+     
+ F21 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Event-free survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F22 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Pathological complete response PD-#/PD-L# i | ['Risk Ratio'] | n=0 livres=0
+     
+ F23 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Event-free survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F24 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: Serious adver | ['Odds Ratio'] | n=0 livres=0
+     
+ F25 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus neoadjuvant  … DESFECHO: #: E | ['Hazard Ratio'] | n=0 livres=0
+     
+ F26 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus adjuvant che … DESFECHO: #: Event-free survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F27 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus adjuvant che … DESFECHO: #: Overall survival  | ['Hazard Ratio'] | n=0 livres=0
+     
+ F28 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus adjuvant che … DESFECHO: #: Health-related quality of life PD-#/PD-L# inhibitors plus ACT ACT Mean Differ | ['Mean Difference'] | n=0 livres=0
+     
+ F29 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus adjuvant che … DESFECHO: #: Any adverse events  | ['Odds Ratio'] | n=0 livres=0
+     
+ F30 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus adjuvant che … DESFECHO: #: Serious adverse events  | ['Odds Ratio'] | n=0 livres=0
+     
+ F31 Analysis #.#. Comparison #: PD-# or PD-L# inhibitors plus adjuvant che … DESFECHO: #: Treatment-related deaths  | ['Risk Difference'] | n=0 livres=0
+     

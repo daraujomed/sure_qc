@@ -1,0 +1,381 @@
+{
+ "codigo": "CD007791",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Pharmacological treatment compared to placebo for people with Friedreich ataxia",
+   "linhas": [
+    [
+     3,
+     "Pharmacological treatments for Friedreich ataxia (Review)"
+    ],
+    [
+     2,
+     "Treatment-related adverse"
+    ],
+    [
+     6,
+     "TRAE."
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 2. Forest plot: change in score on ataxia rating scale after 12 months of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Cooper 2008",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2021",
+     "L",
+     "n/e,closed,n/e,green+PMC,green",
+     ""
+    ],
+    [
+     "Lynch 2022",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Mariotti 2003a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "MICONOS 2016b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "MICONOS 2016c",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "MICONOS 2016d",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Pandolfo 2022",
+     "L",
+     "gold+PMC,bronze",
+     ""
+    ],
+    [
+     "Saccà 2016",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 9,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 3. Forest plot: change in interventricular septal thickness in diastole after 12 months of treatment Treatment Placebo Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [mm] S",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Mariotti 2003",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Cooper 2008",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 4. Forest plot: change in activities of daily living after 12 months of treatment All treatments Placebo Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean SD Tot",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Lynch 2021a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Pandolfo 2022a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Saccà 2016a",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. Forest plot: change in upper limb dexterity after 12 months of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean SD Tota",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Lynch 2021",
+     "L",
+     "n/e,closed,n/e,green+PMC,green",
+     ""
+    ],
+    [
+     "Pandolfo 2022a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Saccà 2016",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 6. Forest plot:change in cardiopulmonary exercise testing after 12 months of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of Bias Study or Subgroup Mean SD Total M",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Lynch 2021a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2022a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Saccà 2016a",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 7. Forest plot: treatment-emergent adverse events with medication continued for the study period Treatment Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Lynch 2022",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Pandolfo 2022",
+     "L",
+     "gold+PMC,bronze",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 8. Forest plot: treatment-emergent adverse events (TEAE) leading to cessation of medication or death during the study period ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Cooper 2008",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2021a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Lynch 2022",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Mariotti 2003b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Pandolfo 2022",
+     "L",
+     "gold+PMC,bronze",
+     ""
+    ],
+    [
+     "Saccà 2016a",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 1
+  }
+ ],
+ "refs": {
+  "Cooper 2008": [],
+  "Lynch 2021": [
+   [
+    [
+     "10.1002/ana/25934"
+    ],
+    [],
+    "Lynch DR, Chin MP, Delatycki MB, Subramony SH, Corti M, Hoyle JC, et al. Safety and efficacy of omaveloxalone in Friedreich ataxia (MOXIe study). Anna"
+   ],
+   [
+    [
+     "10.1080/14737175.2024.2310617"
+    ],
+    [],
+    "Lynch D, Perlman S, Schadt K. Omaveloxolone for the treatment of Friedreich ataxia: clinical trial results and practical considerations. Expert Review"
+   ],
+   [
+    [],
+    [],
+    "Lynch DR, Farmer J, Hauser L, Blair I, Wang QQ, Mesaros C, et al. Safety, pharmacodynamics, and potential benefit of omaveloxolone in Friedreich ataxi"
+   ],
+   [
+    [
+     "10.1093/ndt/gfaa142.P022"
+    ],
+    [],
+    "Zaoui P, Chin M, Delatychi M, Guinti P, Goldsberry A, Merer C et al. Kidney effects in the MOXIE trial: a study of omavoloxolone in patients with Frie"
+   ],
+   [
+    [],
+    [],
+    "Subramony S, Lynch D, Delatycki M, Ferguson D, Goldsberry A, Khan S, et al. Assessment of cardiac safety in patients with Friedreich's ataxia in the M"
+   ],
+   [
+    [
+     "10.1002/ana.26808"
+    ],
+    [],
+    "Lynch D. Correction to safety and efficacy of omaveloxolone in Friedreich ataxia (MOXIe Study). Annals of Neurology ####;##(#):####. [DOI: ##.####/ana"
+   ],
+   [
+    [
+     "10.1002/mds.30070"
+    ],
+    [],
+    "Naghipour S, Corben L, Hulme A, Dottori M, Delatycki M, Lees JG, et al. Omaveloxolone for the treatment of Friedreich ataxia: efficacy, safety , and f"
+   ]
+  ],
+  "Lynch 2021a": [],
+  "Lynch 2022": [],
+  "Lynch 2022a": [],
+  "MICONOS 2016b": [],
+  "MICONOS 2016c": [],
+  "MICONOS 2016d": [],
+  "Mariotti 2003": [
+   [
+    [],
+    [
+     "12771264"
+    ],
+    "Mariotti C, Solari A, Torta D, Marano L, Fiorentini C, Di Donato S. Idebenone treatment in Friedreich patients: oneyear-long randomized placebo-contro"
+   ],
+   [
+    [],
+    [],
+    "Mariotti C. Idebenone trial [personal communication]. Email to: M Kearney # March ####."
+   ]
+  ],
+  "Mariotti 2003a": [],
+  "Mariotti 2003b": [],
+  "Pandolfo 2022": [
+   [
+    [
+     "10.1212/NXG.0000000000200034"
+    ],
+    [],
+    "Pandolfo M, Reetz K, Darling A, Rodriguez de Rivera FJ, Henry PG, Joers J, et al. Efficacy and safety of leriglitazone in patients with Friedreich ata"
+   ],
+   [
+    [
+     "10.1002/ana.26180"
+    ],
+    [],
+    "Pandolfo M, Darling A, Reetz K, Rivera F, Henry P, Lenhlet C, et al. Leriglitazone reduces iron accumulation in the dentate nucleus and improves furth"
+   ],
+   [
+    [],
+    [],
+    "Minoryx Therapeutics BE SA. Clinical study protocol, a double-blind, placebo-controlled study on the effects of MIN-### on biochemical, imaging, neuro"
+   ],
+   [
+    [],
+    [],
+    "Reis JD, Minoryx Therapeutics. LS mean change, standard deviation and mean of SARA, ADL, CCF [personal communication]. Email to: M Kearney # December "
+   ]
+  ],
+  "Pandolfo 2022a": [],
+  "Saccà 2016": [
+   [
+    [
+     "10.1002/mds.26552"
+    ],
+    [],
+    "Saccà F, Puorro G, Marsili A, Antenora A, Pane C, Casali C, et al. Long-term effect of epoetin alpfa on clinical and biochemical markers in Freidreich"
+   ]
+  ],
+  "Saccà 2016a": []
+ },
+ "tema_excluido": false
+}

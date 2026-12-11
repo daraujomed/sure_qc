@@ -1,0 +1,197 @@
+## CD004143 (antigo) tema_excluido=False
+ SoF 1: Combined continuous hormone therapy compared with placebo for peri- and postmenopausal women
+    1:Population: relatively healthy postmenopausal women | 1:Stroke | 1:Venous thromboembolism (DVT or PE) | 1:Breast cancer | 1:Any lung cancer | 1: | 1:
+ SoF 2: Oestrogen-only hormone therapy compared with placebo for peri- and postmenopausal women
+    1:Population: relatively healthy postmenopausal women (without | 1:Stroke | 1:Venous thromboembolism (DVT or PE) | 1:Assumed risk | 1:Lung cancer | 1:Gallbladder disease | 1:
+ F1 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from any cause: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=0
+     EPAT 2001[F]
+ F2 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from any cause: combined HT Combined HT Placebo Risk Ratio Risk Ratio R | ['Risk Ratio'] | n=2 livres=2
+     WHI 1998a[L]; WISDOM 2007[L]
+ F3 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from any cause: estrogen with or without sequential progesterone vagina | ['Risk Ratio'] | n=1 livres=1
+     ELITE 2014[L]
+ F4 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from coronary heart disease: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=0
+     EPAT 2001[F]
+ F5 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from coronary heart disease: combined continuous HT Combined continuous | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F6 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from coronary heart disease: combined sequential HT Combined sequential | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F7 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from stroke: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F8 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from stroke: combined continuous HT Combined continuous HT Placebo Risk | ['Risk Ratio'] | n=1 livres=1
+     WISDOM 2007[L]
+ F9 Analysis #.#. Comparison #: Peri or postmenopausal people without majo … DESFECHO: #: Death from stroke: combined sequential HT Combined sequential HT Placebo Risk | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F10 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from colorectal cancer: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F11 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from colorectal cancer: combined continuous HT combined continuous HT  | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F12 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from breast cancer: estrogen-only HT Estrogen only HT Placebo Risk Rat | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F13 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from breast cancer: combined continuous HT Combined continuous HT Plac | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F14 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from lung cancer: estrogen-only HT (moderate dose) Estrogen only HT Pl | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F15 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from lung cancer: combined continuous HT (moderate dose) Combined cont | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F16 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from lung cancer: combined sequential HT (low dose oestrogen) Combined | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F17 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Death from any cancer: combined continuous HT Combined continuous HT Placebo | ['Risk Ratio'] | n=1 livres=1
+     EPHT 2006[L]
+ F18 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Coronary events (MI or cardiac death): estrogen-only HT  | ['Risk Ratio'] | n=1 livres=0
+     EPAT 2001[F]
+ F19 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Coronary events (MI or cardiac death): combined continuous HT Combined conti | ['Risk Ratio'] | n=2 livres=2
+     WHI 1998a[L]; WISDOM 2007[L]
+ F20 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Coronary events (MI or cardiac death): combined sequential HT Combined seque | ['Risk Ratio'] | n=1 livres=0
+     PEPI 1995[?]
+ F21 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Coronary events (MI or cardiac death): estrogen with or without sequential p | ['Risk Ratio'] | n=1 livres=1
+     ELITE 2014[L]
+ F22 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Stroke: Estrogen only HT  | ['Risk Ratio'] | n=1 livres=0
+     EPAT 2001[F]
+ F23 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Stroke: combined continuous HT Combined continuous HT Placebo Risk Ratio Ris | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F24 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Stroke: combined sequential HT Combined sequential HT Placebo Risk Ratio Ris | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F25 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Transient ischaemic attack: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=0
+     EPAT 2001[F]
+ F26 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Transient ischaemic attack: combined sequential HT Combined sequential HT Pl | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F27 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Transient ischaemic attack: estrogen with or without sequential progesterone | ['Risk Ratio'] | n=1 livres=1
+     ELITE 2014[L]
+ F28 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Stroke or transient ischaemic attack: combined continuous HT (moderate dose) | ['Risk Ratio'] | n=1 livres=1
+     WISDOM 2007[L]
+ F29 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Venous thromboembolism (DVT or PE): estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F30 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Venous thromboembolism (DVT or PE): combined continuous HT Combined continuo | ['Risk Ratio'] | n=2 livres=2
+     WHI 1998a[L]; WISDOM 2007[L]
+ F31 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Venous thromboembolism (DVT or PE): combined sequential HT Combined sequenti | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F32 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Venous thromboembolism (DVT or PE): estrogen with or without sequential prog | ['Risk Ratio'] | n=1 livres=1
+     ELITE 2014[L]
+ F33 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Global cognitive function Mean Difference Mean Difference Risk of Bias | ['Mean Difference'] | n=1 livres=0
+     Yaffe 2006[F]
+ F34 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Probable dementia: Estrogen only Combined continuous HT Placebo Risk Ratio R | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998[L]
+ F35 Analysis #.##. Comparison #: Peri or postmenopausal people without maj … DESFECHO: ##: Probable dementia: Combined continuous HT  | ['Odds Ratio'] | n=1 livres=1
+     WHI 1998[L]
+ F36 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from any cause: estrogen-only HT  | ['Risk Ratio'] | n=2 livres=1
+     ERA 2000[L]; WAVE 2002[?]
+ F37 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from any cause: estrogen-only or combined sequential HT estrogen-only o | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F38 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from any cause: combined continuous HT Combined continuous HT Placebo R | ['Risk Ratio'] | n=2 livres=1
+     ERA 2000[L]; WAVE 2002[?]
+ F39 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from coronary heart disease: estrogen-only HT  | ['Risk Ratio'] | n=2 livres=1
+     ERA 2000[L]; WAVE 2002[?]
+ F40 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from coronary heart disease: estrogen-only or combined sequential HT HT | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F41 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from coronary heart disease: combined continuous HT Combined continuous | ['Risk Ratio'] | n=1 livres=0
+     HERS 1998[F/cluster?]
+ F42 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from stroke: estrogen-only or combined sequential HT HT (estrogen-only  | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F43 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Death from cancer: combined continuous HT Combined continuous HT Placebo Risk | ['Risk Ratio'] | n=1 livres=0
+     HERS 1998[F/cluster?]
+ F44 Analysis #.#. Comparison #: Peri or postmenopausal people with cardiov … DESFECHO: #: Coronary event (MI or cardiac death): estrogen-only HT  | ['Risk Ratio'] | n=2 livres=1
+     ERA 2000[L]; WAVE 2002[?]
+ F45 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Coronary event (MI or cardiac death): estrogen-only or combined sequential H | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F46 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Coronary event (MI or cardiac death): combined continuous HT Combined contin | ['Risk Ratio'] | n=1 livres=0
+     HERS 1998[F/cluster?]
+ F47 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Stroke (first or recurrent): estrogen-only HT (mod dose) Estrogen-only HT (m | ['Risk Ratio'] | n=1 livres=0
+     WAVE 2002[?]
+ F48 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Stroke (first or recurrent): estrogen-only HT or combined sequential HT (est | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F49 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Stroke (first or recurrent): combined continuous HT (mod dose oestrogen) Com | ['Risk Ratio'] | n=1 livres=0
+     EVTET 2000[F]
+ F50 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Transient ischaemic attack: estrogen-only HT (mod dose) Estrogen-only HT (mo | ['Risk Ratio'] | n=1 livres=1
+     ESPRIT 2002[L]
+ F51 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Transient ischaemic attack: estrogen-only or combined sequential HT HT (estr | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F52 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Transient ischaemic attack: combined continuous HT Combined continuous HT Pl | ['Risk Ratio'] | n=1 livres=0
+     HERS 1998[F/cluster?]
+ F53 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Stroke or transient ischaemic attack: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     ERA 2000[L]
+ F54 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Stroke or transient ischaemic attack: combined continuous HT Combined contin | ['Risk Ratio'] | n=1 livres=1
+     ERA 2000[L]
+ F55 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: VTE (first or recurrent PE or DVT): estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     ESPRIT 2002[L]
+ F56 Analysis #.##. Comparison #: Peri or postmenopausal people with cardio … DESFECHO: ##: Venous thromboembolism (first or recurrent PE or DVT): combined continuous H | ['Risk Ratio'] | n=1 livres=0
+     HERS 1998[F/cluster?]
+ F57 Analysis #.#. Comparison #: Peri or postmenopausal people with dementi … DESFECHO: #: Worsening of dementia on treatment (by ADCS-CGIC score): estrogen-only HT Est | ['Risk Ratio'] | n=2 livres=2
+     Mulnard 2000[L]; Barakat 2006[L]
+ F58 Analysis #.#. Comparison #: Peri or post menopausal people post surger … DESFECHO: #: Death from any cause: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     Barakat 2006[L]
+ F59 Analysis #.#. Comparison #: Peri or post menopausal people post surger … DESFECHO: #: Death from endometrial cancer: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     Barakat 2006[L]
+ F60 Analysis #.#. Comparison #: Peri or post menopausal people post surger … DESFECHO: #: Death from CHD: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     Barakat 2006[L]
+ F61 Analysis #.#. Comparison #: Peri or postmenopausal people hospitalised … DESFECHO: #: Death from any cause: combined sequential HT Combined sequential HT Placebo R | ['Risk Ratio'] | n=1 livres=0
+     Nachtigall 1979[F]
+ F62 Analysis #.#. Comparison #: Peri or postmenopausal people hospitalised … DESFECHO: #: Coronary events (myocardial infarction): combined sequential HT Combined sequ | ['Risk Ratio'] | n=1 livres=0
+     Nachtigall 1979[F]
+ F63 Analysis #.#. Comparison #: Peri or postmenopausal people hospitalised … DESFECHO: #: Venous thromboembolism (DVT or PE): combined sequential HT Combined sequentia | ['Risk Ratio'] | n=1 livres=0
+     Nachtigall 1979[F]
+ F64 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Breast cancer: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Rati | ['Risk Ratio'] | n=1 livres=0
+     Notelovitz 2002[F]
+ F65 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Breast cancer: estrogen-only or combined HT HT (estrogen-only or combined seq | ['Odds Ratio'] | n=3 livres=2
+     Greenspan 2005[F]; WHI 1998a[L]; WISDOM 2007[L]
+ F66 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Breast cancer: combined continuous HT Combined continuous HT Placebo Risk Rat | ['Risk Ratio'] | n=2 livres=2
+     WHI 1998a[L]; WISDOM 2007[L]
+ F67 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Breast cancer: combined sequential HT Combined sequential HT Placebo Risk Rat | ['Risk Ratio'] | n=1 livres=0
+     PEPI 1995[?]
+ F68 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Breast cancer: estrogen with or without sequential progesterone vaginal gel E | ['Risk Ratio'] | n=1 livres=1
+     ELITE 2014[L]
+ F69 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Colorectal cancer: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk  | ['Risk Ratio'] | n=1 livres=0
+     PEPI 1995[?]
+ F70 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Colorectal cancer: estrogen-only or combined HT HT (estrogen-only or combined | ['Odds Ratio'] | n=3 livres=2
+     Greenspan 2005[F]; WHI 1998a[L]; WISDOM 2007[L]
+ F71 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Colorectal cancer: combined continuous HT Combined continuous HT Placebo Risk | ['Risk Ratio'] | n=2 livres=2
+     WHI 1998a[L]; WISDOM 2007[L]
+ F72 Analysis #.#. Comparison #: All peri or postmenopausal people , Outcom … DESFECHO: #: Colorectal cancer: combined sequential HT Combined sequential HT Placebo Risk | ['Risk Ratio'] | n=1 livres=0
+     PEPI 1995[?]
+ F73 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Colorectal cancer: estrogen with or without sequential progesterone vaginal  | ['Risk Ratio'] | n=1 livres=1
+     ELITE 2014[L]
+ F74 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Lung cancer: estrogen-only HT (moderate dose) Estrogen-only HT (mod dose) Pl | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F75 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Lung cancer: combined continuous HT (mod dose oestrogen) Combined continuous | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F76 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Lung cancer: combined sequential HT Combined sequential HT Placebo Odds Rati | ['Odds Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F77 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Endometrial cancer: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=0
+     PEPI 1995[?]
+ F78 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Endometrial cancer: combined continuous HT (mode dose estrogen) Combined con | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998[L]
+ F79 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Endometrial cancer: combined sequential HT Combined sequential HT Placebo Ri | ['Risk Ratio'] | n=1 livres=0
+     Ferenczy 2002[F]
+ F80 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Recurrent endometrial cancer: estrogen-only HT  | ['Risk Ratio'] | n=1 livres=1
+     Barakat 2006[L]
+ F81 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Ovarian cancer: combined continuous HT Combined continuous HT Placebo Risk R | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F82 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Ovarian cancer: estrogen with or without sequential progesterone vaginal gel | ['Risk Ratio'] | n=1 livres=1
+     ELITE 2014[L]
+ F83 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Gallbladder disease requiring surgery: estrogen-only HT  | ['Risk Ratio'] | n=2 livres=1
+     ERA 2000[L]; PEPI 1995[?]
+ F84 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Gallbladder disease requiring surgery: combined continuous HT Combined conti | ['Risk Ratio'] | n=4 livres=2
+     ERA 2000[L]; HERS 1998[F/cluster?]; PEPI 1995[?]; WHI 1998[L]
+ F85 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Gallbladder disease requiring surgery: combined sequential HT Combined seque | ['Risk Ratio'] | n=1 livres=0
+     PEPI 1995[?]
+ F86 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Hip fractures: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Rat | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F87 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Hip fractures: estrogen-only or combined sequential HT HT (estrogen-only or  | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F88 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Hip fractures: combined continuous HT Combined continuous HT Placebo Risk Ra | ['Risk Ratio'] | n=2 livres=2
+     WHI 1998[L]; WISDOM 2007[L]
+ F89 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Hip fractures: combined sequential HT Combined sequential HT Placebo Risk Ra | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]
+ F90 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Vertebral fractures: estrogen-only HT Estrogen only HT Placebo Risk Ratio Ri | ['Risk Ratio'] | n=1 livres=1
+     WHI 1998a[L]
+ F91 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: Vertebral fractures: combined continuous HT Combined continuous HT Placebo R | ['Risk Ratio'] | n=1 livres=0
+     HERS 1998[F/cluster?]
+ F92 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: All clinical fractures: estrogen-only HT (moderate dose) Estrogen-only HT (m | ['Risk Ratio'] | n=1 livres=1
+     ESPRIT 2002[L]
+ F93 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: All clinical fractures: estrogen-only or combined HT HT (estrogen-only or co | ['Risk Ratio'] | n=2 livres=0
+     Greenspan 2005[F]; WEST 2001[?]
+ F94 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: All clinical fractures: estrogen-only or combined sequential HT HT (estrogen | ['Risk Ratio'] | n=1 livres=0
+     WEST 2001[?]
+ F95 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: All clinical fractures: combined continuous HT Combined continuous HT Placeb | ['Risk Ratio'] | n=1 livres=1
+     WISDOM 2007[L]
+ F96 Analysis #.##. Comparison #: All peri or postmenopausal people , Outco … DESFECHO: ##: All clinical fractures: combined sequential HT Combined sequential HT Placeb | ['Risk Ratio'] | n=1 livres=0
+     Tierney 2009[?]

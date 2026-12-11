@@ -1,0 +1,157 @@
+{
+ "codigo": "CD012378",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary sy",
+   "linhas": [
+    [
+     2,
+     "Inositol for infertile women with polycystic ovary syndrome "
+    ],
+    [
+     2,
+     "Adverse events: miscarriage"
+    ],
+    [
+     1,
+     "Adverse events: multiple"
+    ],
+    [
+     3,
+     "No multiple pregnancies were recorded"
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "titulo": "Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary sy",
+   "linhas": [
+    [
+     2,
+     "Trusted evidence."
+    ],
+    [
+     2,
+     "Adverse events: miscarriage"
+    ],
+    [
+     1,
+     "Adverse events: multiple"
+    ],
+    [
+     3,
+     "No multiple pregnancies were recorded"
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "titulo": "Summary of findings table - Myo-inositol compared to another insulin-sensitising agent (metformin) in women wi",
+   "linhas": [
+    [
+     1,
+     "Live birth"
+    ],
+    [
+     1,
+     "Setting: Healthcare setting"
+    ],
+    [
+     1,
+     "Adverse event: multiple pregnancy not reported"
+    ],
+    [
+     1,
+     "Clinical pregnancy"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. Myo-inositol versus placebo or no treatment as pre-treatment to IVF in women with PCOS, outcome: 2.1 Live birth. Inositol Placebo or no treatment Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Agrawal 2019a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Soufizadeh 2021b",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 5. Myo-inositol versus placebo or no treatment as pre-treatment to IVF in women with PCOS, outcome: 2.2 Adverse event. Myo-inositol Placebo or no treatment Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Artini 2013a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Ciotta 2011b",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 6. Myo-inositol versus placebo or no treatment as pre-treatment to IVF in women with PCOS, outcome: 2.4 Clinical pregnancy. Myo-inositol Placebo or no treatment Odds Ratio Odds Ratio Risk of Bi",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Artini 2013a",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Ciotta 2011b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Yazdanpanah 2025c",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Agrawal 2019a": [],
+  "Artini 2013a": [],
+  "Ciotta 2011b": [],
+  "Soufizadeh 2021b": [],
+  "Yazdanpanah 2025c": []
+ },
+ "tema_excluido": false
+}

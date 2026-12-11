@@ -1,0 +1,11 @@
+## CD015538 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Any physical health first aid training versus another type of training or no train
+    12:First aid training for laypeople (Review) | 2:Any physical health first aid training probably | 2:Any physical health first aid training probably
+ F1 Figure #. First aid-related knowledge within one month after first aid …  training First aid training No first aid training RoM RoM Risk of Bias Study or Subgroup  | ['IV, Random'] | n=10 livres=0
+     Ahn 2012a[?/cluster?]; Ahn 2012b[?/cluster?]; Choi 2013c[?]; Drescher 2014d[?]; Moore 1987e[?/cluster?]; Moore 1987f[?/cluster?]; Olumide 2015g[?/cluster?]; Ponirou 2014g[?/cluster?]; Sangowawa 2011g[?/cluster?]; Williams 2018h[?/cluster?]
+ F2 Figure #. First aid-related skills within one month after first aid tr … aining First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias Study o | ['Risk Ratio'] | n=22 livres=0
+     Beskind 2016a[?/cluster?]; Beskind 2016b[?/cluster?]; Bobrow 2011c[?]; Bobrow 2011d[?]; Bobrow 2011e[?]; Bollig 2009f[?/cluster?]; Callejas 2004g[?]; Callejas 2004h[?]; Capone 2000i[?]; Godfred 2013j[?]; Godfred 2013k[?]; Goralnick 2018l[?/cluster?]; Jorge-Soto 2016m[?/cluster?]; Lynch 2005n[?]; Lynch 2005o[?]; Lynch 2005p[?]; Lynch 2005q[?]; Monsieurs 2004r[?]; Panchal 2014s[?/cluster?]; Reder 2006t[?/cluster?]; Reder 2006u[?/cluster?]; Reder 2006v[?/cluster?]
+ F3 Figure #. First aid-related self-efficacy within one month after first …  aid training First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias  | ['Risk Ratio'] | n=2 livres=0
+     Drescher 2014a[?]; McIntyre 2021b[?/cluster?]
+ F4 Figure #. First aid-related willingness to help within one month after …  first aid training First aid training No first aid training RoM RoM Risk of Bias Study or | ['IV, Random'] | n=3 livres=0
+     Choi 2013a[?]; Lynch 2010b[?]; Lynch 2010c[?]

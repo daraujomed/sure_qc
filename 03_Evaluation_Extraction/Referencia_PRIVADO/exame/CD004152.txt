@@ -1,0 +1,25 @@
+## CD004152 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Antibiotics compared to placebo/no antibiotics for people requiring dental implant
+    5:SUMMARY OF FINDINGS | 5:Prosthesis failures | 5:Postoperative infections | 3:
+ SoF 2: Summary of findings table - Single administration of antibiotics compared to multiple administration of antibi
+    5:Trusted evidence. | 5:Prosthesis failures | 5:Postoperative infections | 3:
+ SoF 3: Preoperative antibiotics compared to postoperative antibiotics for people requiring dental implants
+    2:Patient or population: people requiring dental implants | 2:Prosthesis failures | 2:Postoperative infections | 1:Adverse events
+ SoF 4: Different antibiotics: amoxicillin (# g) compared to clindamycin (### mg) for people requiring dental implants
+    
+ F1 Figure #. Figure #. Forest plot of antibiotics compared with placebo/n … o antibiotics: implant failures. Antibiotics No antibiotics Risk Ratio Risk Ratio Risk of  | ['Risk Ratio'] | n=10 livres=1
+     Caiazzo 2011[?]; Nolan 2014[F]; Abu-Ta'a 2008[?]; Mascarenhas 2023[?]; Hosseini 2015[F]; Esposito 2008a[?]; Momand 2022[L]; Kashani 2019[?]; Esposito 2010a[F]; Anitua 2009[?]
+ F2 Figure #. Figure #. Forest plot of antibiotics compared with placebo/n … o antibiotics: prosthesis failures. Antibiotics No antibiotics Risk Ratio Risk Ratio Risk  | ['Risk Ratio'] | n=9 livres=1
+     Abu-Ta'a 2008[?]; Anitua 2009[?]; Caiazzo 2011[?]; Esposito 2008a[?]; Esposito 2010a[F]; Hosseini 2015[F]; Kashani 2019[?]; Mascarenhas 2023[?]; Momand 2022[L]
+ F3 Figure #. Figure #. Forest plot of single administration of antibiotic … s compared with multiple administration of antibiotics: implant failures. Single administr | ['Risk Ratio'] | n=5 livres=1
+     Arduino 2015[F]; Caiazzo 2011[?]; Durand 2021[L]; El-Kholey 2014[F]; Tabrizi 2022[?]
+ F4 Figure #. Figure #. Forest plot of single administration of antibiotic … s compared with multiple administration of antibiotics: prosthesis failures. Single admini | ['Risk Ratio'] | n=5 livres=1
+     Arduino 2015[F]; Caiazzo 2011[?]; Durand 2021[L]; El-Kholey 2014[F]; Tabrizi 2022[?]
+ F5 Figure #. Figure #. Forest plot of preoperative antibiotics compared w … ith postoperative antibiotics: implant failures. Postoperative Preoperative Risk Ratio Ris | ['Risk Ratio'] | n=2 livres=0
+     Caiazzo 2011[?]; Tabrizi 2022[?]
+ F6 Figure #. Figure #. Forest plot of preoperative antibiotics compared w … ith postoperative antibiotics: prosthesis failures.  | ['Risk Ratio'] | n=2 livres=0
+     Caiazzo 2011[?]; Tabrizi 2022[?]
+ F7 Figure ##. Figure ##. Forest plot of amoxicillin (# g) compared with c … lindamycin (### mg): implant failures. Amoxicillin (# g) Clindamycin (### mg) Risk Ratio R | ['Risk Ratio'] | n=1 livres=0
+     Pradillo-Gallego 2024[F]
+ F8 Figure ##. Figure ##. Forest plot of amoxicillin (# g) compared with c … lindamycin (### mg): prosthesis failures. Amoxicillin (# g) Clindamycin (### mg) Risk Rati | ['Risk Ratio'] | n=1 livres=0
+     Pradillo-Gallego 2024[F]

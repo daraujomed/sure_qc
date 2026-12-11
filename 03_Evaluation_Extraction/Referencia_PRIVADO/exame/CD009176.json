@@ -1,0 +1,588 @@
+{
+ "codigo": "CD009176",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Daily sedation interruption (DSI) versus sedation management without DSI for critically ill adults and childre",
+   "linhas": [
+    [
+     16,
+     "SUMMARY OF FINDINGS"
+    ],
+    [
+     8,
+     "DSI may have no effect on accidental removal"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 4. Forest plot of the main comparison for the outcome of duration of mechanical ventilation (log days) DSI No DSI Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [log days] ",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Anifantaki 2009",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Azis 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Binnekade 2009",
+     "L",
+     "gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Curley 2015",
+     "L",
+     "green+PMC,green+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "De Wit 2008",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Girard 2008",
+     "L",
+     "closed,green+PMC",
+     "cluster?"
+    ],
+    [
+     "Guo 2012",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Gupta 2012",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Huang 2017",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Kress 2000",
+     "L",
+     "bronze,closed",
+     "cluster?"
+    ],
+    [
+     "Mehta 2008",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Mehta 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Nassar 2014",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Verlaat 2014",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Vet 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Weisbrodt 2011",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Xu 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Yilmaz 2010",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 18,
+   "livres": 5
+  },
+  {
+   "legenda": "Figure 5. Forest plot of the main comparison for the outcome of mortality DSI No DSI Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Anifantaki 2009",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Bassuoni 2012",
+     "L",
+     "green+PMC",
+     "cluster?"
+    ],
+    [
+     "De Wit 2008",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Guo 2012",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Gupta 2012",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Huang 2017",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Mehta 2008",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Mehta 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Nassar 2014",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Tanios 2019",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Verlaat 2014",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Weisbrodt 2011",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Yilmaz 2010",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 13,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 6. Forest plot of the main comparison for the outcome of ICU length of stay DSI No DSI Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [log days] SD [log days] Total Mean [l",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Anifantaki 2009",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Binnekade 2009",
+     "L",
+     "gold+PMC",
+     "cluster?"
+    ],
+    [
+     "Curley 2015",
+     "L",
+     "green+PMC,green+PMC,gold+PMC",
+     "cluster?"
+    ],
+    [
+     "De Wit 2008",
+     "?",
+     "sem referência localizada",
+     "cluster?"
+    ],
+    [
+     "Girard 2008",
+     "L",
+     "closed,green+PMC",
+     "cluster?"
+    ],
+    [
+     "Guo 2012",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Gupta 2012",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Huang 2017",
+     "F",
+     "closed",
+     "cluster?"
+    ],
+    [
+     "Kress 2000",
+     "L",
+     "bronze,closed",
+     "cluster?"
+    ],
+    [
+     "Mehta 2008",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "Mehta 2012",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Nassar 2014",
+     "L",
+     "gold+PMC",
+     ""
+    ],
+    [
+     "Olsen 2020",
+     "L",
+     "bronze,gold+PMC,gold+PMC",
+     ""
+    ],
+    [
+     "Tanios 2019",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Verlaat 2014",
+     "F",
+     "green",
+     ""
+    ],
+    [
+     "Vet 2016",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Weisbrodt 2011",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Yilmaz 2010",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 18,
+   "livres": 6
+  }
+ ],
+ "refs": {
+  "Anifantaki 2009": [],
+  "Azis 2016": [],
+  "Bassuoni 2012": [
+   [
+    [],
+    [
+     "25885608"
+    ],
+    "Bassuoni AS, Elgebaly AS, Eldabaa AA, Elhafz AA. Patientventilator asynchrony during daily interruption of sedation versus no sedation protocol. Anest"
+   ]
+  ],
+  "Binnekade 2009": [
+   [
+    [
+     "10.1186/cc7560"
+    ],
+    [],
+    "Binnekade J, Wilde R, Slooter AJ, Sluijs J, Beenen O, Schultz MJ, et al. Multicenter randomized trial of sedation using daily wake-up calls, bispectra"
+   ],
+   [
+    [],
+    [],
+    "NL-OMON#####. Costs and effects of strategies to prevent oversedation in Intensive Care patients. https:// onderzoekmetmensen.nl/en/trial/##### ####."
+   ],
+   [
+    [],
+    [],
+    "ISRCTN########. Costs and effects of strategies to prevent oversedation in Intensive Care patients. https:// www.isrctn.com/ISRCTN######## (first post"
+   ]
+  ],
+  "Curley 2015": [
+   [
+    [
+     "10.1001/jama.2014.18399"
+    ],
+    [
+     "25602358"
+    ],
+    "Curley MA, Wypij D, Watson RS, Grant MJ, Asaro LA, Cheifetz IM, et al. Protocolized sedation vs usual care in pediatric patients mechanically ventilat"
+   ],
+   [
+    [],
+    [
+     "30558653"
+    ],
+    "Curley MA, Gedeit RG, Dodson BL, Amling JK, Soetenga DJ, Corriveau CO, et al. Methods in the design and implementation of the Randomized Evaluation of"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Sedation management in pediatric patients with acute respiratory failure (The RESTORE Study). https://clinicaltrials.gov/study/NCT#######"
+   ]
+  ],
+  "De Wit 2008": [],
+  "Girard 2008": [
+   [
+    [],
+    [
+     "18191684"
+    ],
+    "Girard TD, Kress JP, Fuchs BD, Thomason JW, Schweickert WD, Pun BT, et al. Efficacy and safety of a paired sedation and ventilator weaning protocol fo"
+   ],
+   [
+    [],
+    [],
+    "NCT########. ABC trial: Awakening and Breathing Controlled. https://clinicaltrials.gov/study/NCT######## (first posted ## November ####)."
+   ],
+   [
+    [],
+    [
+     "20299535"
+    ],
+    "Jackson JC, Girard TD, Gordon SM, Thompson JL, Shintani AK, Thomason JW, et al. Long-term cognitive and psychological outcomes in the Awakening and Br"
+   ]
+  ],
+  "Guo 2012": [
+   [
+    [],
+    [
+     "22748455"
+    ],
+    "Guo JY, Deng Q, Guo XS, Liu SQ, Zhang YH, He ZJ, et al. Sedation with simulative circadian rhythm in mechanically ventilation patients in intensive ca"
+   ]
+  ],
+  "Gupta 2012": [
+   [
+    [],
+    [
+     "21283046"
+    ],
+    "Gupta K, Gupta VK, Jayashree M, Singhi S. Randomized controlled trial of interrupted versus continuous sedative infusions in ventilated children. Pedi"
+   ]
+  ],
+  "Huang 2017": [
+   [
+    [],
+    [
+     "28297813"
+    ],
+    "Huang JB, Lan CQ, Li HY, Chen L, Pan JG, Chen LL, et al. Clinical application and evaluation of an early non-sedation protocol for critically ill resp"
+   ]
+  ],
+  "Kress 2000": [
+   [
+    [],
+    [
+     "10816184"
+    ],
+    "Kress JP, Pohlman AS, O'Connor MF, Hall JB. Daily interruption of sedative infusions in critically ill patients undergoing mechanical ventilation. New"
+   ],
+   [
+    [],
+    [],
+    "Kress J, Pohlman A, O'Connor M, Hall J. The impact of daily discontinuation of continuous sedative infusions on duration of mechanical ventilation and"
+   ],
+   [
+    [],
+    [
+     "14525802"
+    ],
+    "Kress JP, Gehlbach B, Lacy M, Pliskin N, Pohlman AS, et al. The long-term psychological effects of daily sedative interruption on critically ill patie"
+   ]
+  ],
+  "Mehta 2008": [
+   [
+    [],
+    [
+     "18552687"
+    ],
+    "Mehta S, Burry L, Martinez-Motta C, Stewart T, Hallett D, McDonald E, et al. A randomized trial of daily awakening in critically ill patients managed "
+   ],
+   [
+    [],
+    [
+     "20889289"
+    ],
+    "Ethier C, Burry L, Martinez-Motta C, Tirgari S, Jiang D, McDonald E, et al. Recall of intensive care unit stay in patients managed with a sedation pro"
+   ]
+  ],
+  "Mehta 2012": [],
+  "Nassar 2014": [
+   [
+    [],
+    [
+     "24900938"
+    ],
+    "Nassar AP Jr, Park M. Daily sedative interruption versus intermittent sedation in mechanically ventilated critically ill patients: a randomized trial."
+   ]
+  ],
+  "Olsen 2020": [
+   [
+    [],
+    [
+     "32068366"
+    ],
+    "Olsen HT, Nedergaard HK, Strøm T, Oxlund J, Wian KA, Ytrebø LM, et al. Nonsedation or light sedation in critically ill, mechanically ventilated patien"
+   ],
+   [
+    [],
+    [
+     "25528350"
+    ],
+    "Toft P, Olsen HT, Jørgensen HK, Strøm T, Nibro HL, Oxlund J, et al. Non-sedation versus sedation with a daily wake-up trial in critically ill patients"
+   ],
+   [
+    [],
+    [
+     "26201718"
+    ],
+    "Nedergaard HK, Jensen HI, Lauridsen JT, Sjøgaard G, Toft P. Non-sedation versus sedation with a daily wake-up trial in critically ill patients receivi"
+   ]
+  ],
+  "Tanios 2019": [
+   [
+    [],
+    [
+     "31228760"
+    ],
+    "Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK, Youssef F, et al. Analgesia-first sedation in critically ill adults: a U.S. pilot, randomized contro"
+   ],
+   [
+    [],
+    [],
+    "Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK, Youssef F, et al. Analgesia-first sedation, protocol-directed sedation (PS), or PS with daily sedati"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Pilot study on pairing sedation strategies and weaning. https://clinicaltrials.gov/expert-search? term=NCT######## (first posted ## Augus"
+   ]
+  ],
+  "Verlaat 2014": [
+   [
+    [],
+    [
+     "23980693"
+    ],
+    "Verlaat CW, Heesen GP, Vet NJ, De Hoog M, Van der Hoeven JG, Kox M, et al. Randomized controlled trial of daily interruption of sedatives in criticall"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Effects of daily interruption of sedatives in critically ill children. https://clinicaltrials.gov/study/ NCT######## (first posted # Marc"
+   ]
+  ],
+  "Vet 2016": [],
+  "Weisbrodt 2011": [
+   [
+    [],
+    [
+     "21724628"
+    ],
+    "Weisbrodt L, McKinley S, Marshall A, Cole L, Seppelt I, Delaney A. Daily interruption of sedation in patients receiving mechanical ventilation. Americ"
+   ],
+   [
+    [],
+    [],
+    "ACTRN##############. A randomised, placebo controlled, trial evaluating the impact of a routine daily interruption, versus adhoc interruption, to cont"
+   ]
+  ],
+  "Xu 2016": [
+   [
+    [],
+    [],
+    "Xu J, Zhang X, Haian TC. Influence of daily wake-up intervention model on clinical effect and adverse events in patients with mechanical ventilation a"
+   ]
+  ],
+  "Yilmaz 2010": [
+   [
+    [],
+    [
+     "21153945"
+    ],
+    "Yilmaz C, Kelebek Girgin N, Ozdemir N, Kutlay O. The effect of nursing-implemented sedation on the duration of mechanical ventilation in the ICU [Yogu"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

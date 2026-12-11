@@ -1,0 +1,625 @@
+{
+ "codigo": "CD009946",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Semi-recumbent position versus supine position",
+   "linhas": [
+    [
+     14,
+     "Semi-recumbent position versus supine position"
+    ],
+    [
+     5,
+     "A semi-recumbent position, compared to a supine"
+    ],
+    [
+     3,
+     "A semi-recumbent position, compared to a supine"
+    ],
+    [
+     5,
+     "A semi-recumbent position, compared to a supine"
+    ],
+    [
+     5,
+     "A semi-recumbent position, compared to a supine"
+    ],
+    [
+     3,
+     "A semi-recumbent position, compared to a supine"
+    ],
+    [
+     7,
+     "A semi-recumbent position, compared to a supine"
+    ],
+    [
+     4,
+     "A semi-recumbent position, compared to a supine"
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "titulo": "Summary of findings table - Semi-recumbent position ##° to ##° versus < ##°",
+   "linhas": [
+    [
+     6,
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "3",
+   "titulo": "Summary of findings table - Semi-recumbent ##° to ##° versus ##°",
+   "linhas": [
+    [
+     10,
+     "Semi-recumbent ##° to ##° versus ##°"
+    ],
+    [
+     4,
+     "A semi-recumbent position at ##° to ##°, compared to"
+    ],
+    [
+     1,
+     "A semi-recumbent position at ##° to ##°, compared to"
+    ],
+    [
+     2,
+     "A semi-recumbent position at ##° to ##°, compared to"
+    ],
+    [
+     2,
+     "A semi-recumbent position at ##° to ##°, compared to"
+    ],
+    [
+     2,
+     "A semi-recumbent position at ##° to ##°, compared to"
+    ],
+    [
+     10,
+     "A semi-recumbent position at ##° to ##°, compared to"
+    ]
+   ]
+  },
+  {
+   "n": "4",
+   "titulo": "Summary of findings table - Semi-recumbent position versus semi-recumbent lateral or lateral rotation position",
+   "linhas": [
+    [
+     6,
+     "Patient or population: ICU patients requiring mechanical ven"
+    ],
+    [
+     1,
+     "Microbiologically confirmed"
+    ],
+    [
+     1,
+     "VAP."
+    ],
+    [
+     2,
+     "Length of ICU"
+    ],
+    [
+     2,
+     "Length of hospital stay (days)"
+    ],
+    [
+     4,
+     "Duration of ventilation (days)"
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 5. Figure 5. Forest plot of clinically suspected VAP for semi-recumbent position versus supine position *VAP: ventilator-associated pneumonia; IV: inverse variance; CI: confidence interval; HKS",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Cai 2006",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Chen 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Drakulovic 1999",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Hang 2012",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Hu 2012",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Li 2015a",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lin 2015",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Pan 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wei 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wu 2009",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Xie 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Xue 2012",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 13,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 6. Figure 6. Forest plot of clinically suspected VAP for semi-recumbent position 30° to 45° versus < 30° *VAP: ventilator-associated pneumonia; IV: inverse variance; CI: confidence interval; HK",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ghezeljeh 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Keeley 2007",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lu 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Su 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2019",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Xie 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 8,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 7. Figure 7. Forest plot of clinically suspected VAP for semi-recumbent position 40° to 45° versus 30° *VAP: ventilator-associated pneumonia; IV: inverse variance; CI: confidence interval; HKSJ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ghezeljeh 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Jiang 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Leng 2012",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Li 2015a",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lu 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Su 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wang 2023",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wei 2017",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Wei 2021",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Yu 2018",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 10,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 8. Figure 8. Forest plot of microbiologically confirmed VAP for semi-recumbent position 40° to 45° versus 30° *VAP: ventilator-associated pneumonia; IV: inverse variance; CI: confidence interva",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Guner 2022",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Lan 2014",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Li 2022",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Lu 2018",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 0
+  },
+  {
+   "legenda": "Figure 9. Figure 9. Forest plot of clinically suspected VAP for semi-recumbent position versus semi-recumbent lateral or lateral rotation position *VAP: ventilator-associated pneumonia; IV: inverse va",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Chen 2016",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Gu 2010",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Huang 2020",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Li 2015b",
+     "?",
+     "sem referência localizada",
+     ""
+    ],
+    [
+     "Pan 2015",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Zhou 2011",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Cai 2006": [
+   [
+    [],
+    [],
+    "Cai F. Effect of different body position on ventilation-related pneumonia [不同体位对呼吸机相关性肺炎的影响]. Qilu Huli Zazhi [Journal of Qilu Nursing] ####;##(#A):##"
+   ]
+  ],
+  "Chen 2016": [
+   [
+    [],
+    [],
+    "Chen LL, Zhu XL, Zhang M, Huang GZ, Zhang J. Effect of different positions on mechanical ventilation associated pneumonia among ICU patients [不同体位对ICU"
+   ]
+  ],
+  "Drakulovic 1999": [],
+  "Ghezeljeh 2017": [
+   [
+    [],
+    [],
+    "Ghezeljeh TN, Kalhor L, Moghadam OM, Lahiji MN, Haghani H. The comparison of the effect of the head of bed elevation to ## and ## degreess on the inci"
+   ],
+   [
+    [],
+    [],
+    "IRCT#############N#. Comparing the effect of head of bed elevation ## and ## degree on incidence of Ventilator Associated Pneumonia in patients admitt"
+   ]
+  ],
+  "Gu 2010": [
+   [
+    [],
+    [],
+    "Gu YQ, Jin WJ, Yin YQ, Shen QF. Relation between improved body position and incidence of ventilation associated pneumonia [改良式体位与呼吸机相关性肺炎发⽣率的关 系]. Zho"
+   ]
+  ],
+  "Guner 2022": [
+   [
+    [
+     "10.1111/nicc.12633"
+    ],
+    [],
+    "Guner CK, Kutluturkan S. Role of head-of-bed elevation in preventing ventilator-associated pneumonia bed elevation and pneumonia. Nursing in Critical "
+   ]
+  ],
+  "Hang 2012": [
+   [
+    [],
+    [],
+    "Hang HF, Gu R. Semirecumbent position for the prevention of ventilator-associated pneumonia [半坐卧位在预防呼吸机相 关性肺炎中的应⽤]. Huli Shijian Yu Yanjiu [Nursing Pr"
+   ]
+  ],
+  "Hu 2012": [
+   [
+    [],
+    [],
+    "Hu H. Posture management for the prevention of ventilatorassociated pneumonia [体位护理预防机械通⽓相关性肺 炎的影响]. Yiyao Qianyan [Journal of Frontiers of Medicine] "
+   ]
+  ],
+  "Huang 2020": [
+   [
+    [],
+    [],
+    "Huang XL. Effect of postural care on ventilator-associated pneumonia in mechanically ventilated patients in the ICU [半坐 卧位在预防呼吸机相关性肺炎中的应⽤]. Shiyong Li"
+   ]
+  ],
+  "Jiang 2016": [
+   [
+    [],
+    [],
+    "Jiang QX, Liu J, Liu YX. Effects of semirecumbent positions of different degrees on mechanical ventilation and prevention of complications for ventila"
+   ]
+  ],
+  "Keeley 2007": [
+   [
+    [],
+    [],
+    "Keeley L. Reducing the risk of ventilator-acquired pneumonia through head of bed elevation. Nursing in Critical Care ####;##(#):###-##. "
+   ]
+  ],
+  "Lan 2014": [
+   [
+    [],
+    [],
+    "Lan SP, Jiang QL, Lan YL. Effects of head-of-bed angle on ventilator-associated pneumonia in patients with severe bronchial asthma [床头⾓度对重度⽀⽓管哮喘患者呼吸机 "
+   ]
+  ],
+  "Leng 2012": [
+   [
+    [],
+    [],
+    "Leng YX, Yi M, Nie CY. ## degree is more appropriate for the critically ill patients receiving mechanical ventilation. Unpublished but Part of Results"
+   ]
+  ],
+  "Li 2015a": [
+   [
+    [],
+    [],
+    "Li FQ, Gao S, Yang Y, Zhan YX, Huang YP. Effects of different angles of semirecumbent postions on critically ill patients undergoing mechanical ventil"
+   ]
+  ],
+  "Li 2015b": [],
+  "Li 2022": [
+   [
+    [],
+    [],
+    "Li MZ, Wang YQ, Cai MH. Effects of ##° bed-of-head evelation on mechanical ventilation pateints with severe traumatic brain injury [床头抬⾼##°对重症颅脑损伤术后机械"
+   ]
+  ],
+  "Lin 2015": [],
+  "Lu 2018": [
+   [
+    [],
+    [],
+    "Lu CJ, Huang H, Li CL, Liu XH. Effect of bed head angle on ventilator-associated pneumonia and pressure ulcers in invasive ventilator patients [床头⾓度对有"
+   ]
+  ],
+  "Lu 2021": [
+   [
+    [],
+    [],
+    "Lu YF, Lu LX, Xie SQ. Clinical study on the prevention of ventilator-associated pneumonia using different head-of-bed elevation angles [不同床头⾼度预防呼吸机相关性"
+   ]
+  ],
+  "Pan 2015": [
+   [
+    [],
+    [],
+    "Pan GY. The influence of different body position nursing care of ventilator associated pneumonia [不同体位护理对呼 吸机相关性肺炎的影响]. Zhongguo Yixue Chuangxin [Medi"
+   ]
+  ],
+  "Su 2014": [
+   [
+    [],
+    [],
+    "Su HQ, Lu JC, Gu WQ, Huang SP. Effect of bed head elevation angle on the incidence of ventilator-associated pneumonia [床头抬⾼⾓度对呼吸机相关性肺炎发⽣率的 影响]. Huli S"
+   ]
+  ],
+  "Wang 2009": [
+   [
+    [],
+    [],
+    "Wang WQ, Zhang XJ, Wang YL, Wu K. Decreasing the risk of ventilator-associated pneumonia through head of bed elevation [床头⾓度对插管机械通⽓患者呼吸机相关性肺炎发病率的影 响]."
+   ]
+  ],
+  "Wang 2016": [
+   [
+    [],
+    [],
+    "Wang XY. Clinical analysis of the effect of bed head elevation on the incidence of ventilator-associated pneumonia [床头抬 ⾼对呼吸机相关性肺炎发⽣率影响的临床分析]. Yixue X"
+   ]
+  ],
+  "Wang 2019": [],
+  "Wang 2023": [
+   [
+    [],
+    [],
+    "Wang XT, Xu GP, Xie PH. Effects of different bed head elevation angles on the incidence and prognosis of ventilatorassociated pneumonia in mechanicall"
+   ]
+  ],
+  "Wei 2017": [
+   [
+    [],
+    [],
+    "Wei J, Liao H, Song X. Effect of bed angles on postoperative mechanical ventilation in patients with intracranial tumors [床头抬⾼⾓度在颅脑肿瘤患者术后机械通⽓中的应⽤]. Zh"
+   ]
+  ],
+  "Wei 2021": [
+   [
+    [],
+    [],
+    "Wei YJ, Gao Y, Liu LS. Effects of different head-ofbed elevation angles on intra-abdominal pressure, gastroesophageal reflux, and pressure ulcers in e"
+   ]
+  ],
+  "Wu 2009": [],
+  "Xie 2022": [
+   [
+    [],
+    [],
+    "Xie PH, XU GP. Effects of flat lying position and different bed head elevation angles on the incidence and prognosis of ventilator-associated pneumoni"
+   ]
+  ],
+  "Xue 2012": [
+   [
+    [],
+    [],
+    "Xue FQ, Lin MY. The effects of different positions for the prevention of ventilator-associated pneumonia [不同体位在预 防呼吸机相关性肺炎的效果评价]. Qiqihaer Yixueyuan X"
+   ]
+  ],
+  "Yu 2018": [
+   [
+    [],
+    [],
+    "Yu P, Huang JH. Effects of different bed head elevation angles on ventilator-associated pneumonia and pressure ulcers in mechanically ventilated patie"
+   ]
+  ],
+  "Zhou 2011": [
+   [
+    [],
+    [],
+    "Zhou W. Influence of different positions of mechanical ventilation in patients on reflux of stomach contents [机械 通⽓时患者体位对患者胃内容物反流的影响]. Jiefangjun Huli"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

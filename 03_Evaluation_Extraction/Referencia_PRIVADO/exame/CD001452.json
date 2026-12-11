@@ -1,0 +1,218 @@
+{
+ "codigo": "CD001452",
+ "formato": "novo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Summary of findings table - Venepuncture compared to heel lance for term neonates for blood sampling, without ",
+   "linhas": []
+  },
+  {
+   "n": "2",
+   "titulo": "Summary of findings table - Venepuncture compared to heel lance for term neonates for blood sampling, who rece",
+   "linhas": []
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Figure 5. Forest plot of comparison: 1 Outcomes for venepuncture versus heel lance in neonates who did not receive a sweet-tasting solution: 1.1 Pain scores for venepuncture versus heel lance. ",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Kvist 2002",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Shah 1997",
+     "L",
+     "bronze+PMC,bronze+PMC",
+     ""
+    ],
+    [
+     "Shrestha 2012",
+     "L",
+     "diamond",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 6. Forest plot of comparison: 1 Outcomes for venepuncture versus heel lance in neonates who did not receive sweet-tasting solution: 1.2 Need for more than one skin puncture for venepuncture ver",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Alcaraz Sanz 1998",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "Eriksson 1999",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Kvist 2002",
+     "F",
+     "closed",
+     ""
+    ],
+    [
+     "Larsson 1998",
+     "F",
+     "closed,closed,closed",
+     ""
+    ],
+    [
+     "Ogawa 2005",
+     "L",
+     "bronze+PMC,bronze+PMC",
+     ""
+    ],
+    [
+     "Shah 1997",
+     "L",
+     "bronze+PMC,bronze+PMC",
+     ""
+    ]
+   ],
+   "n": 6,
+   "livres": 2
+  },
+  {
+   "legenda": "Figure 7. Forest plot of comparison: 2 Outcomes for venepuncture versus heel lance in neonates who received a sweet-tasting solution: 2.1 Pain scores for venepuncture versus heel lance. ",
+   "medida": [
+    "Std. Mean Difference",
+    "Std. Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Ogawa 2005",
+     "L",
+     "bronze+PMC,bronze+PMC",
+     ""
+    ],
+    [
+     "Saththasivam 2009",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  },
+  {
+   "legenda": "Figure 8. Forest plot of comparison: 1 Outcomes for venepuncture versus heel lance in neonates who received a sweet-tasting solution: 2.2 Need for more than one skin puncture for venepuncture versus h",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ogawa 2005",
+     "L",
+     "bronze+PMC,bronze+PMC",
+     ""
+    ],
+    [
+     "Saththasivam 2009",
+     "?",
+     "sem referência localizada",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  }
+ ],
+ "refs": {
+  "Alcaraz Sanz 1998": [
+   [
+    [],
+    [],
+    "Alcaraz Sanz MD, Castán Laborda N, Casanovas Cuquet E, Vives Vidal A. Pain associated with neonatal test: puncture in the heel vs. in the hand [Dolor "
+   ]
+  ],
+  "Eriksson 1999": [
+   [
+    [],
+    [
+     "10463785"
+    ],
+    "Eriksson M, Gradin M, Schollin J. Oral glucose and venepuncture reduce blood sampling pain in newborns. Early Human Development ####;##(#):###-#. [DOI"
+   ]
+  ],
+  "Kvist 2002": [
+   [
+    [
+     "10.1177/010740830202200405"
+    ],
+    [],
+    "Kvist LJ, Jonsson K, Tornestrand BM, Edwinson Mansson M. Can venepuncture reduce the pain of neonatal PKU-sampling? A randomised study. Nordic Journal"
+   ]
+  ],
+  "Larsson 1998": [
+   [
+    [
+     "10.1542/peds.101.5.882"
+    ],
+    [
+     "9565419"
+    ],
+    "Larsson BA, Tannfeldt G, Lagercrantz H, Olsson GL. Venipuncture is more effective and less painful than heel lancing for blood tests in neonates. Pedi"
+   ],
+   [
+    [],
+    [
+     "9722789"
+    ],
+    "Rao G. Venipuncture or heel lancing for neonatal blood testing. Journal of Family Practice ####;##(#):##-#. [PMID: #######] "
+   ]
+  ],
+  "Ogawa 2005": [
+   [
+    [
+     "10.1136/adc.2004.069328"
+    ],
+    [
+     "15871991"
+    ],
+    "Ogawa S, Ogihara T, Fujiwara E, Ito K, Nakano M, Nakayama S, et al. Venepuncture is preferable to heel lance for blood sampling in term neonates. Arch"
+   ]
+  ],
+  "Saththasivam 2009": [],
+  "Shah 1997": [
+   [
+    [
+     "10.1136/fn.77.2.f143"
+    ],
+    [
+     "9377140"
+    ],
+    "Shah VS, Taddio A, Bennett S, Speidel BD. Neonatal pain response to heel stick vs venepuncture for routine blood sampling. Archives of Disease in Chil"
+   ]
+  ],
+  "Shrestha 2012": [
+   [
+    [
+     "10.3126/jnps.v32i2.5477"
+    ],
+    [],
+    "Shrestha M, Adhikari RK. Comparison of pain response to venepuncture versus heel lance blood sampling in term neonates. Journal of Nepal Paediatric So"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}

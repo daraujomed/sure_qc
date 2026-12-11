@@ -1,0 +1,2411 @@
+{
+ "codigo": "CD004143",
+ "formato": "antigo",
+ "sof": [
+  {
+   "n": "1",
+   "titulo": "Combined continuous hormone therapy compared with placebo for peri- and postmenopausal women",
+   "linhas": [
+    [
+     1,
+     "Population: relatively healthy postmenopausal women"
+    ],
+    [
+     1,
+     "Stroke"
+    ],
+    [
+     1,
+     "Venous thromboembolism (DVT or PE)"
+    ],
+    [
+     1,
+     "Breast cancer"
+    ],
+    [
+     1,
+     "Any lung cancer"
+    ],
+    [
+     1,
+     ""
+    ],
+    [
+     1,
+     ""
+    ]
+   ]
+  },
+  {
+   "n": "2",
+   "titulo": "Oestrogen-only hormone therapy compared with placebo for peri- and postmenopausal women",
+   "linhas": [
+    [
+     1,
+     "Population: relatively healthy postmenopausal women (without"
+    ],
+    [
+     1,
+     "Stroke"
+    ],
+    [
+     1,
+     "Venous thromboembolism (DVT or PE)"
+    ],
+    [
+     1,
+     "Assumed risk"
+    ],
+    [
+     1,
+     "Lung cancer"
+    ],
+    [
+     1,
+     "Gallbladder disease"
+    ],
+    [
+     1,
+     ""
+    ]
+   ]
+  }
+ ],
+ "florestas": [
+  {
+   "legenda": "Analysis 1.1. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 1: Death from any cause: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "EPAT 2001",
+     "F",
+     "closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.2. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 2: Death from any cause: combined HT Combined HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 1.3. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 3: Death from any cause: estrogen with or without sequential progesterone vaginal gel Estrogen with or",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.4. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 4: Death from coronary heart disease: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "EPAT 2001",
+     "F",
+     "closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.5. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 5: Death from coronary heart disease: combined continuous HT Combined continuous HT Placebo Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.6. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 6: Death from coronary heart disease: combined sequential HT Combined sequential HT Placebo Risk Ratio",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.7. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 7: Death from stroke: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.8. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 8: Death from stroke: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.9. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 9: Death from stroke: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.10. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 10: Death from colorectal cancer: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.11. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 11: Death from colorectal cancer: combined continuous HT combined continuous HT Placebo Risk Ratio Ri",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.12. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 12: Death from breast cancer: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Ratio Risk of",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.13. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 13: Death from breast cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk R",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.14. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 14: Death from lung cancer: estrogen-only HT (moderate dose) Estrogen only HT Placebo Risk Ratio Risk",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.15. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 15: Death from lung cancer: combined continuous HT (moderate dose) Combined continuous HT (moderate d",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.16. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 16: Death from lung cancer: combined sequential HT (low dose oestrogen) Combined sequential HT (low d",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.17. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 17: Death from any cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Rati",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "EPHT 2006",
+     "L",
+     "gold+PMC,gold+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.18. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 18: Coronary events (MI or cardiac death): estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "EPAT 2001",
+     "F",
+     "closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.19. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 19: Coronary events (MI or cardiac death): combined continuous HT Combined continuous HT Placebo Risk",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 1.20. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 20: Coronary events (MI or cardiac death): combined sequential HT Combined sequential HT Placebo Risk",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.21. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 21: Coronary events (MI or cardiac death): estrogen with or without sequential progesterone vaginal g",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.22. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 22: Stroke: Estrogen only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "EPAT 2001",
+     "F",
+     "closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.23. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 23: Stroke: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.24. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 24: Stroke: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.25. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 25: Transient ischaemic attack: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "EPAT 2001",
+     "F",
+     "closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.26. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 26: Transient ischaemic attack: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.27. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 27: Transient ischaemic attack: estrogen with or without sequential progesterone vaginal gel Estrogen",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.28. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 28: Stroke or transient ischaemic attack: combined continuous HT (moderate dose) Combined continuous ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.29. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 29: Venous thromboembolism (DVT or PE): estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.30. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 30: Venous thromboembolism (DVT or PE): combined continuous HT Combined continuous HT Placebo Risk Ra",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 1.31. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 31: Venous thromboembolism (DVT or PE): combined sequential HT Combined sequential HT Placebo Risk Ra",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.32. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 32: Venous thromboembolism (DVT or PE): estrogen with or without sequential progesterone vaginal gel ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.33. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 33: Global cognitive function Mean Difference Mean Difference Risk of Bias",
+   "medida": [
+    "Mean Difference",
+    "Mean Difference"
+   ],
+   "estudos": [
+    [
+     "Yaffe 2006",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 1.34. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 34: Probable dementia: Estrogen only Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bia",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 1.35. Comparison 1: Peri or postmenopausal people without major health problems , Outcome 35: Probable dementia: Combined continuous HT ",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.1. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 1: Death from any cause: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.2. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 2: Death from any cause: estrogen-only or combined sequential HT estrogen-only or combined sequential HT",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.3. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 3: Death from any cause: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Ris",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.4. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 4: Death from coronary heart disease: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.5. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 5: Death from coronary heart disease: estrogen-only or combined sequential HT HT (estrogen-only or combi",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.6. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 6: Death from coronary heart disease: combined continuous HT Combined continuous HT Placebo Risk Ratio R",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "cluster?"
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.7. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 7: Death from stroke: estrogen-only or combined sequential HT HT (estrogen-only or combined sequential H",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.8. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 8: Death from cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk o",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "cluster?"
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.9. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 9: Coronary event (MI or cardiac death): estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "WAVE 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.10. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 10: Coronary event (MI or cardiac death): estrogen-only or combined sequential HT HT (estrogen-only or ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.11. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 11: Coronary event (MI or cardiac death): combined continuous HT Combined continuous HT Placebo Risk Ra",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "cluster?"
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.12. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 12: Stroke (first or recurrent): estrogen-only HT (mod dose) Estrogen-only HT (mod dose) Placebo Risk R",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WAVE 2002",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.13. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 13: Stroke (first or recurrent): estrogen-only HT or combined sequential HT (estrogen-only or combined ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.14. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 14: Stroke (first or recurrent): combined continuous HT (mod dose oestrogen) Combined continuous HT (mo",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "EVTET 2000",
+     "F",
+     "closed,closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.15. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 15: Transient ischaemic attack: estrogen-only HT (mod dose) Estrogen-only HT (mod dose) Placebo Risk Ra",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.16. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 16: Transient ischaemic attack: estrogen-only or combined sequential HT HT (estrogen-only or combined s",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.17. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 17: Transient ischaemic attack: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk R",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "cluster?"
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 2.18. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 18: Stroke or transient ischaemic attack: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.19. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 19: Stroke or transient ischaemic attack: combined continuous HT Combined continuous HT Placebo Risk Ra",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.20. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 20: VTE (first or recurrent PE or DVT): estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 2.21. Comparison 2: Peri or postmenopausal people with cardiovascular disease , Outcome 21: Venous thromboembolism (first or recurrent PE or DVT): combined continuous HT Combined continuous H",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "cluster?"
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 3.1. Comparison 3: Peri or postmenopausal people with dementia, Outcome 1: Worsening of dementia on treatment (by ADCS-CGIC score): estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk R",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Mulnard 2000",
+     "L",
+     "bronze,bronze",
+     ""
+    ],
+    [
+     "Barakat 2006",
+     "L",
+     "bronze,bronze",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 4.1. Comparison 4: Peri or post menopausal people post surgery for early- stage endometrial cancer , Outcome 1: Death from any cause: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Barakat 2006",
+     "L",
+     "bronze,bronze",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 4.2. Comparison 4: Peri or post menopausal people post surgery for early- stage endometrial cancer , Outcome 2: Death from endometrial cancer: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Barakat 2006",
+     "L",
+     "bronze,bronze",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 4.3. Comparison 4: Peri or post menopausal people post surgery for early-stage endometrial cancer , Outcome 3: Death from CHD: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Barakat 2006",
+     "L",
+     "bronze,bronze",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 5.1. Comparison 5: Peri or postmenopausal people hospitalised with chronic illness , Outcome 1: Death from any cause: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Rat",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Nachtigall 1979",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 5.2. Comparison 5: Peri or postmenopausal people hospitalised with chronic illness , Outcome 2: Coronary events (myocardial infarction): combined sequential HT Combined sequential HT Placebo ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Nachtigall 1979",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 5.3. Comparison 5: Peri or postmenopausal people hospitalised with chronic illness , Outcome 3: Venous thromboembolism (DVT or PE): combined sequential HT Combined sequential HT placebo Risk ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Nachtigall 1979",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.1. Comparison 6: All peri or postmenopausal people , Outcome 1: Breast cancer: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Notelovitz 2002",
+     "F",
+     "closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.2. Comparison 6: All peri or postmenopausal people , Outcome 2: Breast cancer: estrogen-only or combined HT HT (estrogen-only or combined sequential HT) Placebo Odds Ratio Odds Ratio Risk o",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Greenspan 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.3. Comparison 6: All peri or postmenopausal people , Outcome 3: Breast cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Eve",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.4. Comparison 6: All peri or postmenopausal people , Outcome 4: Breast cancer: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Eve",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.5. Comparison 6: All peri or postmenopausal people , Outcome 5: Breast cancer: estrogen with or without sequential progesterone vaginal gel Estrogen with or without sequential progesterone ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.6. Comparison 6: All peri or postmenopausal people , Outcome 6: Colorectal cancer: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.7. Comparison 6: All peri or postmenopausal people , Outcome 7: Colorectal cancer: estrogen-only or combined HT HT (estrogen-only or combined HT) Placebo Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Greenspan 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 3,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.8. Comparison 6: All peri or postmenopausal people , Outcome 8: Colorectal cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.9. Comparison 6: All peri or postmenopausal people , Outcome 9: Colorectal cancer: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.10. Comparison 6: All peri or postmenopausal people , Outcome 10: Colorectal cancer: estrogen with or without sequential progesterone vaginal gel Estrogen with or without sequential progest",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.11. Comparison 6: All peri or postmenopausal people , Outcome 11: Lung cancer: estrogen-only HT (moderate dose) Estrogen-only HT (mod dose) Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.12. Comparison 6: All peri or postmenopausal people , Outcome 12: Lung cancer: combined continuous HT (mod dose oestrogen) Combined continuous HT (moderate dose) Placebo Risk Ratio Risk Rat",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.13. Comparison 6: All peri or postmenopausal people , Outcome 13: Lung cancer: combined sequential HT Combined sequential HT Placebo Odds Ratio Odds Ratio Risk of Bias",
+   "medida": [
+    "Odds Ratio",
+    "Odds Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.14. Comparison 6: All peri or postmenopausal people , Outcome 14: Endometrial cancer: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.15. Comparison 6: All peri or postmenopausal people , Outcome 15: Endometrial cancer: combined continuous HT (mode dose estrogen) Combined continuous HT (moderate dose) Placebo Risk Ratio R",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.16. Comparison 6: All peri or postmenopausal people , Outcome 16: Endometrial cancer: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Ferenczy 2002",
+     "F",
+     "closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.17. Comparison 6: All peri or postmenopausal people , Outcome 17: Recurrent endometrial cancer: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Barakat 2006",
+     "L",
+     "bronze,bronze",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.18. Comparison 6: All peri or postmenopausal people , Outcome 18: Ovarian cancer: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.19. Comparison 6: All peri or postmenopausal people , Outcome 19: Ovarian cancer: estrogen with or without sequential progesterone vaginal gel Estrogen with or without sequential progestero",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ELITE 2014",
+     "L",
+     "bronze,bronze,closed,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.20. Comparison 6: All peri or postmenopausal people , Outcome 20: Gallbladder disease requiring surgery: estrogen-only HT ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.21. Comparison 6: All peri or postmenopausal people , Outcome 21: Gallbladder disease requiring surgery: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ERA 2000",
+     "L",
+     "bronze+PMC,bronze,green+PMC,green+PMC,closed,closed,closed,closed",
+     ""
+    ],
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "cluster?"
+    ],
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ],
+    [
+     "WHI 1998",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 4,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.22. Comparison 6: All peri or postmenopausal people , Outcome 22: Gallbladder disease requiring surgery: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "PEPI 1995",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.23. Comparison 6: All peri or postmenopausal people , Outcome 23: Hip fractures: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.24. Comparison 6: All peri or postmenopausal people , Outcome 24: Hip fractures: estrogen-only or combined sequential HT HT (estrogen-only or combined sequential HT) Placebo Risk Ratio Risk",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.25. Comparison 6: All peri or postmenopausal people , Outcome 25: Hip fractures: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ],
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 2
+  },
+  {
+   "legenda": "Analysis 6.26. Comparison 6: All peri or postmenopausal people , Outcome 26: Hip fractures: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.27. Comparison 6: All peri or postmenopausal people , Outcome 27: Vertebral fractures: estrogen-only HT Estrogen only HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WHI 1998a",
+     "L",
+     "hybrid+PMC,closed,closed,bronze+PMC,green+PMC,bronze,green+PMC,green+PMC,green+PMC,closed,bronze,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC,bronze+PMC,closed,green+PMC,green+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.28. Comparison 6: All peri or postmenopausal people , Outcome 28: Vertebral fractures: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "HERS 1998",
+     "F",
+     "closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed,closed",
+     "cluster?"
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.29. Comparison 6: All peri or postmenopausal people , Outcome 29: All clinical fractures: estrogen-only HT (moderate dose) Estrogen-only HT (mod dose) Placebo Risk Ratio Risk Ratio Risk of ",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "ESPRIT 2002",
+     "L",
+     "bronze+PMC,closed",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.30. Comparison 6: All peri or postmenopausal people , Outcome 30: All clinical fractures: estrogen-only or combined HT HT (estrogen-only or combined HT) Placebo Risk Ratio Risk Ratio Risk o",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Greenspan 2005",
+     "F",
+     "closed,closed",
+     ""
+    ],
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 2,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.31. Comparison 6: All peri or postmenopausal people , Outcome 31: All clinical fractures: estrogen-only or combined sequential HT HT (estrogen-only or combined sequential HT) Placebo Risk R",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WEST 2001",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  },
+  {
+   "legenda": "Analysis 6.32. Comparison 6: All peri or postmenopausal people , Outcome 32: All clinical fractures: combined continuous HT Combined continuous HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "WISDOM 2007",
+     "L",
+     "gold+PMC",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 1
+  },
+  {
+   "legenda": "Analysis 6.33. Comparison 6: All peri or postmenopausal people , Outcome 33: All clinical fractures: combined sequential HT Combined sequential HT Placebo Risk Ratio Risk Ratio Risk of Bias",
+   "medida": [
+    "Risk Ratio",
+    "Risk Ratio"
+   ],
+   "estudos": [
+    [
+     "Tierney 2009",
+     "?",
+     "sem DOI/PMID",
+     ""
+    ]
+   ],
+   "n": 1,
+   "livres": 0
+  }
+ ],
+ "refs": {
+  "Barakat 2006": [
+   [
+    [
+     "10.1200/JCO.2005.02.8464"
+    ],
+    [
+     "16446331"
+    ],
+    "published data only} Barakat RR, Bundy BN, Spirtos NM, Bell J, Mannel RS. Randomized double-blind trial of estrogen replacement therapy versus placebo"
+   ]
+  ],
+  "ELITE 2014": [
+   [
+    [
+     "10.1016/j.maturitas.2006.01.012"
+    ],
+    [
+     "16504428"
+    ],
+    "published and unpublished data}  trial (IRSRCTN########). Maturitas ####;##:###-##. [DOI: ##.####/j.maturitas.####.##.###] [PMID: ########]"
+   ],
+   [
+    [
+     "10.1016/j.maturitas.2005.05.001"
+    ],
+    [
+     "16055284"
+    ],
+    "Vorobjov S, Hovi S, Veerus P, Pisarev H, Rahu M, Hemminki E. Treatment adherence in the Estonian postmenopausal hormone therapy (EPHT) trial (ISRCTN##"
+   ]
+  ],
+  "ERA 2000": [
+   [
+    [
+     "10.1212/WNL.0000000000002980"
+    ],
+    [],
+    "published data only}  Henderson VW, St John JA, Hodis HN, McCleary CA, Stanczyk FZ, Shoupe D, et al. Cognitive effects of estradiol after menopause - "
+   ],
+   [
+    [],
+    [
+     "10954759"
+    ],
+    "* Herrington DM, Reboussin DM, Brosnihan KB, Sharp PC, Shumaker SA, Snyder TE, et al. Effects of oestrogen replacement on the progression of coronary "
+   ],
+   [
+    [
+     "10.1097/GME.0000000000000343"
+    ],
+    [
+     "25380275"
+    ],
+    "Hodis HN, Mack MJ, Shoupe D, Azen SP, Stanczyk FZ, HwangLevine J, et al. Methods and baseline cardiovascular data from the Early versus Late Intervent"
+   ],
+   [
+    [
+     "10.1016/s0197-2456(00)00054-4"
+    ],
+    [
+     "10822123"
+    ],
+    "Herrington DM, Reboussin DM, Potvin Klein K, Sharp PC, Shumaker SA, Snyder TE, et al. The estrogen replacement and atherosclerosis (ERA) study: study "
+   ],
+   [
+    [
+     "10.1080/13697130008500132"
+    ],
+    [
+     "11910581"
+    ],
+    "* Hodis HN, Mack MJ, Shoupe D, Azen SP, Stanczyk FZ, et al. Testing the menopausal hormone therapy timing hypothesis: the Early versus Late Interventi"
+   ]
+  ],
+  "ESPRIT 2002": [
+   [
+    [],
+    [
+     "27028912"
+    ],
+    "published data only}  Hodis HN, Mack WJ, Henderson VW, Shoupe D, Budoff MJ, Hwang-leving J, et al. Vascular effects of early versus late postmenopausa"
+   ],
+   [
+    [
+     "10.1111/1471-0528.12598"
+    ],
+    [],
+    "Cherry N, McNamee R, Heagerty A, Kitchener H, Hannaford P. Long-term safety of unopposed estrogen used by women surviving myocardial infarction: ##-ye"
+   ],
+   [
+    [],
+    [],
+    "Mack WJ, Hodis HN, St John JA, McCleary CA, Stanczyk FZ, Shoupe D, et al. Cognitive outcomes from the early versus late intervention trial with estrad"
+   ]
+  ],
+  "EPAT 2001": [
+   [
+    [
+     "10.7326/0003-4819-135-11-200112040-00005"
+    ],
+    [
+     "11730394"
+    ],
+    "published data only} * Hodis HN, Mack WJ, Lobo RA, Shoupe D, Sevanian A, Mahrer PR, et al. Estrogen in the prevention of atherosclerosis: a randomized"
+   ],
+   [
+    [
+     "10.1097/01.GME.0000153934.76086.A4"
+    ],
+    [],
+    "Karim R, Mack WJ, Lobo RA, Hwang J, Liu C, Liu C. Determinants of the effect of estrogen on the progression of subclinical atherosclerosis: Estrogen i"
+   ]
+  ],
+  "EPHT 2006": [
+   [
+    [
+     "10.1186/1472-6874-8-5"
+    ],
+    [
+     "18366766"
+    ],
+    "published data only} Veerus P, Fischer K, Hovi SL, Karro H, Rahu M, Hemminki E. Symptom reporting and quality of life in the Estonian Postmenopausal H"
+   ]
+  ],
+  "EVTET 2000": [
+   [
+    [],
+    [
+     "11703344"
+    ],
+    "published data only} Hoibraaten E, Mowinckel MC, de Ronde H, Bertina RG, Sandset PM. Hormone replacement therapy and acquired resistance to activated "
+   ],
+   [
+    [
+     "10.1055/s-0037-1615717"
+    ],
+    [
+     "11372667"
+    ],
+    "Hoibraaten E, Qvigstad E, Andersen IO, Mowinckel MC, Sandset PM. The effects of hormone replacement therapy (HRT) on hemostatic variables in women wit"
+   ],
+   [
+    [],
+    [
+     "11154141"
+    ],
+    "* Hoibraaten E, Qvigstad E, Andersen TO, Mowinckel MC, Sandset PM. Increased risk of recurrent venous thromboembolism during hormone replacement thera"
+   ],
+   [
+    [],
+    [],
+    "* Veerus P, Hovi S, Fischer K, Rahu M, Hakama M, Hemminki E. Results from the Estonian postmenopausal hormone therapy Long-term hormone therapy for pe"
+   ]
+  ],
+  "Ferenczy 2002": [
+   [
+    [],
+    [
+     "11974556"
+    ],
+    "published data only} Ferenczy A, Gelfand MM, Van de Weijer PH, Rioux JE. Endometrial safety and bleeding patterns during a #-year study of # or # mg #"
+   ]
+  ],
+  "Greenspan 2005": [
+   [
+    [
+     "10.1016/j.amjmed.2005.03.004"
+    ],
+    [
+     "16271907"
+    ],
+    "published data only} Greenspan SL, Resnick NM, Parker RA. The effect of hormone replacement on physical performance in community-dwelling elderly wome"
+   ]
+  ],
+  "HERS 1998": [
+   [
+    [
+     "10.1161/01.cir.0000019406.74017.b2"
+    ],
+    [
+     "12081988"
+    ],
+    "published data only}  Cochrane Database of Systematic Reviews  Replacement Study (HERS). Circulation ####;###(##):####-#. [DOI: ##.####/##.cir.#######"
+   ],
+   [
+    [
+     "10.1097/GME.0000000000001230"
+    ],
+    [
+     "30358724"
+    ],
+    "Huang AJ, Sawaya GF, Vittinghoff E, Lin F, Grady D. Hot flushes, coronary heart disease, and hormone therapy in postmenopausal women. Menopause (New Y"
+   ],
+   [
+    [
+     "10.1001/jama.288.1.58"
+    ],
+    [
+     "12090863"
+    ],
+    "Hulley S, Furberg C, Barrett-Connor E, Cauley J, Grady D, Haskell, et al. Noncardiovascular disease outcomes during #.# years of hormone therapy. Jour"
+   ],
+   [
+    [],
+    [
+     "15642574"
+    ],
+    "Bibbins-Domingo K, Lin F, Vittinghoff E, Barrett-Connor E, Hulley SB, Grady D. Effect of hormone therapy among women with heart failure and coronary a"
+   ],
+   [
+    [
+     "10.1001/jama.280.7.605"
+    ],
+    [
+     "9718051"
+    ],
+    "Hulley S, Grady D, Bush T, Furberg C, Herrington D, Riggs B, et al. Randomized trial of estrogen plus progestin for secondary prevention of coronary h"
+   ],
+   [
+    [
+     "10.1161/01.ATV.0000033514.79653.04"
+    ],
+    [
+     "12377751"
+    ],
+    "Byington RP, Furberg CD, Herrington DM, Herd JA, Hunninghake D, Lowery M, et al. Effect of oestrogen plus progestin on progression of carotid atherosc"
+   ],
+   [
+    [
+     "10.1016/s0002-9149(03)00121-8"
+    ],
+    [
+     "12686345"
+    ],
+    "Khan MA, Hlatky MA, Liu MW, Lin F, Rogers WJ, Shlipak MG. Effect of postmenopausal hormone therapy on coronary heart disease events after percutaneous"
+   ],
+   [
+    [
+     "10.1016/s0197-2456(98)00010-5"
+    ],
+    [
+     "9683309"
+    ],
+    "Grady D, Applegate W, Bush T, Furberg C, Riggs B, Hulley SB. Heart and Estrogen/progestin Replacement Study (HERS): design, methods and baseline chara"
+   ],
+   [
+    [
+     "10.1001/jama.288.1.49"
+    ],
+    [
+     "12090862"
+    ],
+    "* Grady D, Herrington D, Bittner V, Blumenthal R, Davidson M, Hlatky M, et al. Cardiovascular disease outcomes during #.# years of hormone therapy. Jo"
+   ],
+   [
+    [
+     "10.7326/0003-4819-132-9-200005020-00002"
+    ],
+    [
+     "10787361"
+    ],
+    "Grady D, Wenger NK, Herrington D, Khan S, Furberg C, Hunninghake D, et al. Postmenopausal hormone therapy increases risk for venous thromboembolic dis"
+   ],
+   [
+    [],
+    [
+     "12459399"
+    ],
+    "Grady D, Yaffe K, Kristof M, Lin F, Richards C, Barrett-Connor E. Effect of postmenopausal hormone therapy on cognitive function: the Heart and Estrog"
+   ],
+   [
+    [
+     "10.1016/s0002-8703(98)70191-7"
+    ],
+    [
+     "9665228"
+    ],
+    "Herrington DM, Fong J, Sempos CT, Black DM, Schrott HG, Rautaharju P, et al. Comparison of the Heart and Oestrogen Replacement Study (HERS) cohort wit"
+   ],
+   [
+    [
+     "10.1161/01.cir.103.5.638"
+    ],
+    [
+     "11156873"
+    ],
+    "Herrington DM, Vittinghoff E, Lin F, Fong J, Harris F, Hunninghake D, et al. Statin therapy, cardiovascular events and total mortality in the Heart an"
+   ],
+   [
+    [
+     "10.7326/0003-4819-135-7-200110020-00008"
+    ],
+    [
+     "11578152"
+    ],
+    "Simon JA, Hunninghake DB, Agarwal SK, Lin F, Cauley JA, Ireland CC, et al. Effect of estrogen plus progestin on risk for biliary tract surgery in post"
+   ],
+   [
+    [],
+    [],
+    "Vandenbroucke JP. Hormone replacement therapy for secondary prevention of coronary heart disease. JAMA ####;###(#):###-#. [DOI: ##-####/pubs.JAMAISSN-"
+   ],
+   [
+    [
+     "10.7326/0003-4819-138-2-200301210-00007"
+    ],
+    [
+     "12529088"
+    ],
+    "Vittinghoff E, Shlipak MG, Varosy PD, Furberg CD, Ireland CC, Khan SS, et al. Risk factors and secondary prevention in women with heart disease: the H"
+   ]
+  ],
+  "Mulnard 2000": [
+   [
+    [
+     "10.1001/jama.283.8.1007"
+    ],
+    [
+     "10697060"
+    ],
+    "published data only} Mulnard R, Cotman C, Kawas C, Van Dyck C, Sano M, Doody R, et al. Estrogen replacement therapy for treatment of mild to moderate "
+   ]
+  ],
+  "Nachtigall 1979": [
+   [
+    [
+     "10.1097/00006250-197907000-00017"
+    ],
+    [
+     "221871"
+    ],
+    "published data only} Nachtigall LE, Nachtigall RH, Nachtigall RD, Beckman EM. Estrogen replacement therapy II: a prospective study in the relationship"
+   ]
+  ],
+  "Notelovitz 2002": [
+   [
+    [
+     "10.1097/00042192-200209000-00007"
+    ],
+    [
+     "12218723"
+    ],
+    "published data only} Notelovitz M, John VA, Good WR. Effectiveness of Alora estradiol matrix transdermal delivery system in improving lumbar bone mine"
+   ]
+  ],
+  "PEPI 1995": [
+   [
+    [],
+    [],
+    "published data only} Barrett-Connor E, Slone S, Greendale G, Kritz-Silverstein D, Espeland M, Johnson SR, et al. The postmenopausal estrogen/ progesti"
+   ]
+  ],
+  "Tierney 2009": [
+   [
+    [],
+    [],
+    "published data only} Tierney MC, Oh P, Moineddin R, Greenblatt EM, Snow WG, Fisher RH, et al. A randomized double-blind trial of the effects of hormon"
+   ]
+  ],
+  "WAVE 2002": [
+   [
+    [],
+    [],
+    "published data only} Bittner V, Tripputi M, Hsia J, Gupta H, Steffes M. Remnant-like lipoproteins, hormone therapy and angiographic and clinical outco"
+   ]
+  ],
+  "WEST 2001": [
+   [
+    [],
+    [],
+    "published data only} Kernan WN, Brass LM, Viscoli CM, Sarrel PM, Makuch R, Horowitz RI. Estrogen after ischemic stroke: clinical basis and design of t"
+   ]
+  ],
+  "WHI 1998": [
+   [
+    [
+     "10.1093/gerona/glz208"
+    ],
+    [],
+    "published data only} Anderson GL, Chlebowski RT, Aragaki AK, Kuller LH, Manson JE, Gass M, et al. Conjugated equine oestrogen and breast cancer incide"
+   ],
+   [
+    [],
+    [],
+    "Barnabei VM, Cochrane BB, Aragaki AK, Nygaard I, Willliams RS, McGovernn PG, et al. Menopausal symptoms and treatmentrelated effects of estrogen and p"
+   ],
+   [
+    [
+     "10.1158/1538-7445.SABCS19-GS5-00"
+    ],
+    [],
+    "Chlebowski RT, Anderon GL, Gass M, Lane DS, Aragaki AK, Kuller LH, et al. Estrogen plus progestin and breast cancer incidence and mortality in postmen"
+   ],
+   [
+    [],
+    [],
+    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE, Stefanick ML, Pan K et al. Association of menopausal hormone therapy with breast cancer incidence a"
+   ],
+   [
+    [
+     "10.1097/01.ogx.0000723348.06789.02"
+    ],
+    [],
+    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE, Stefanick ML, Pan K, et al. Association of menopausal hormone therapy with breast cancer incidence "
+   ],
+   [
+    [
+     "10.1001/jama.2020.9482"
+    ],
+    [],
+    "Chlebowski RT, Anderson GL, Aragaki AK, Manson JE, Stefanick ML, Pan K, et al. Association of menopausal hormone therapy with breast cancer incidence "
+   ],
+   [
+    [
+     "10.1016/j.cllc.2015.09.004"
+    ],
+    [],
+    "Chlebowski RT, Anderson GL, Manson JE, Schwartz AG, Wakelee H, Gass M, et al. Lung cancer among postmenopausal women treated with estrogen alone in th"
+   ],
+   [
+    [
+     "10.1016/j.jalz.2016.06.340"
+    ],
+    [],
+    "Cochrane Database of Systematic Reviews  Cirillo DJ, Wallace RB, Rodabough RJ, Greenland P, Lacroix AZ, Limacher MC, et al. Effect of estrogen therapy"
+   ],
+   [
+    [
+     "10.1093/gerona/glw156"
+    ],
+    [],
+    "Espeland MA, Rapp SR, Manson JE, Goveas JS, Shumaker SA, Hayden KM, et al. Long-term effects on cognitive trajectories of postmenopausal hormone thera"
+   ],
+   [
+    [
+     "10.1093/gerona/glw156"
+    ],
+    [],
+    "Espeland MA, Rapp SR, Manson JE, Goveas JS, Shumaker SA, Hayden KM, et al. Long-term effects on cognitive trajectories of postmenopausal hormone thera"
+   ],
+   [
+    [
+     "10.1001/jama.2017.11217"
+    ],
+    [],
+    "Espeland MA, Rapp SR, Shumaker SA, Brunner R, Manson JE, Sherwin BB, et al. Conjugated equine estrogens and global cognitive function in postmenopausa"
+   ],
+   [
+    [
+     "10.1016/j.cardfail.2019.09.006"
+    ],
+    [],
+    "Hsia J, Langer RD, Manson JE, Keller L, Johnson KC, Hendrix SL, et al. Conjugated equine estrogens and coronary heart disease. Archives of Internal Me"
+   ],
+   [
+    [
+     "10.1002/jbmr.4206"
+    ],
+    [],
+    "Lorentzon M, Johansson H, Harvey N, Liu E, Vandenput L, Crandall C, et al. Hormone therapy reduces the risk of fracture regardless of baseline FRAX pr"
+   ],
+   [
+    [],
+    [],
+    "Lorentzon M, Johansson H, Harvey NC, Liu E, Crandall J, McCloskey EV, et al. Hormone therapy reduces the risk of fracture in fallers and in non-faller"
+   ],
+   [
+    [],
+    [],
+    "Lorentzon M, Johansson H, Harvey NC, Liu E, Vandenput L, Crandall CJ, et al. Hormone therapy decreases the risk of fracture both in fallers and nonfal"
+   ],
+   [
+    [
+     "10.7326/M19-0274"
+    ],
+    [],
+    "Manson JE, Aragaki AK, Bassuk SS, Chlebowski RT, Anderson GL, Rossouw JE, et al. Menopausal estrogen-alone therapy and health outcomes in women with a"
+   ],
+   [
+    [
+     "10.1001/jama.2017.11217"
+    ],
+    [],
+    "Manson JE, Aragaki AK, Rossouw JE, Anderson GL, Prentice RL, LaCroix AZ, et al. Menopausal hormone therapy and long-term all-cause and cause-specific "
+   ],
+   [
+    [
+     "10.1002/jbmr.3070"
+    ],
+    [],
+    "Manson JE, Hsia J, Johnson KC, Rossouw JE, Assaf AR, Lasser NL, et al. Estrogen plus progestin and the risk of coronary heart disease. New England Med"
+   ],
+   [
+    [
+     "10.1097/GME.0000000000000997"
+    ],
+    [],
+    "Pavlovic J, Hedlin H, Yang J, Jiang X, Robbins J, Schnatz PF. The relationship between migraine, cardiovascular disease (CVD) and hormone therapy (HT)"
+   ],
+   [
+    [],
+    [],
+    "Poornima IG, Mackey RH, Allison MA, Manson JE, Carr JJ, LaMonte MJ, et al. Coronary artery calcification (CAC) and posttrial cardiovascular events and"
+   ],
+   [
+    [
+     "10.1093/aje/kwn090"
+    ],
+    [],
+    "Prentice RL, Chlebowski RT, Stefanick ML, Manson JE, Langer RD, Pettinger M, et al. Conjugated equine estrogens and breast cancer risk in the Women's "
+   ],
+   [
+    [
+     "10.1093/aje/kwn090"
+    ],
+    [],
+    "Prentice RL, Chlebowski RT, Stefanick ML, Manson JE, Langer RD, Pettinger M, et al. Conjugated equine estrogens and breast cancer risk in the Women's "
+   ],
+   [
+    [],
+    [
+     "25852020"
+    ],
+    "Prentice RL, Pettinger M, Beresford SA, Wactawski-Wende J, Hubbell FA, Stefanick ML, et al. Colorectal cancer in relation to postmenopausal estrogen a"
+   ],
+   [
+    [
+     "10.1097/GME.0000000000000783"
+    ],
+    [],
+    "Shufelt C, Merz CN, Pettinger MB, Choi L, Chlebowski R, Liu S. Estrogen-alone therapy and invasive breast cancer incidence by dose, formulation, and r"
+   ],
+   [
+    [
+     "10.1097/GME.0000000000000775"
+    ],
+    [],
+    "Shumaker SA, Legault C, Kuller L, Rapp SR, Thal L, Fillit H, et al. Conjugated equine estrogens and incidence of probable dementia and mild cognitive "
+   ],
+   [
+    [
+     "10.1210/jc.2016-3270"
+    ],
+    [],
+    "Tang J, Spaunhurst KM, Chlebowski RT, Wactawski-Wende J, Keiser E, Thomas F, et al. Menopausal hormone therapy and risks of melanoma and non melanoma "
+   ],
+   [
+    [],
+    [],
+    "Long-term hormone therapy for perimenopausal and postmenopausal women (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & "
+   ]
+  ],
+  "WISDOM 2007": [
+   [
+    [],
+    [],
+    "published data only} Vickers MR, MacLennan AH, Lawton B, Ford D, Martin J, Meredith SK, et al. Main morbidities recorded in the women's international "
+   ],
+   [
+    [
+     "10.1186/1472-6874-7-2"
+    ],
+    [],
+    "* Vickers MR, Martin J, Meade TW, WISDOM Study Team. The women's international study of long duration oestrogen after menopause (WISDOM): a randomised"
+   ],
+   [
+    [],
+    [],
+    "Welton AJ, Vickers MR, Kim J, Ford D, Lawton BA, MacLennan AH, et al, Wisdom Team. Health related quality of life after combined hormone replacement t"
+   ]
+  ],
+  "Yaffe 2006": [
+   [
+    [
+     "10.1001/archneur.63.7.945"
+    ],
+    [],
+    "published data only} * Yaffe K, Vittinghoff E, Ensrud KE, Johnson KC, Diem S, Hanes V, et al. Effects of ultra-low-dose transdermal estradiol on cogni"
+   ]
+  ]
+ },
+ "tema_excluido": false
+}
