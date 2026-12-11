@@ -1,4 +1,15 @@
-  File "/home/user/sure_qc/03_Evaluation_Extraction/Referencia_PRIVADO/scripts/exame_ma.py", line 77
-    mm=re.match(r'^(\d{1,3})\. ([A-Za-z*'].*)',l)
-                                         ^
-SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+## CD005343 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Neoadjuvant chemotherapy (NACT) followed by interval cytoreductive surgery (ICRS) 
+    5:SUMMARY OF FINDINGS | 3:NACT followed by ICRS results in large reduction | 3:NACT followed by ICRS probably results in a | 5:NACT followed by ICRS probably results in a large | 3:NACT followed by ICRS probably results in a large
+ F1 Figure #. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Su … bgroup log[Hazard Ratio] SE Total Total Weight IV, Random, ##% CI IV, Random, ##% CI A B C | ['Hazard Ratio'] | n=5 livres=4
+     TRUST[L]; SCORPION[L]; EORTC-55971[L]; CHORUS[L]; Onda 2016[F]
+ F2 Figure #. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Su … bgroup log[Hazard Ratio] SE Total Total Weight IV, Random, ##% CI IV, Random, ##% CI A B C | ['Hazard Ratio'] | n=6 livres=4
+     EORTC-55971[L]; CHORUS[L]; Onda 2016[F]; SCORPION[L]; TRUST[L]; Important outcomes[?]
+ F3 Figure #. NACT PCRS Risk Ratio Risk Ratio Risk of Bias …  | ['Risk Ratio'] | n=5 livres=4
+     CHORUS[L]; EORTC-55971[L]; Onda 2016b[F]; SCORPION[L]; TRUST[L]
+ F4 Figure #. NACT PCRS Risk Ratio Risk Ratio Risk of Bias …  | ['Risk Ratio'] | n=7 livres=4
+     Onda 2016[F]; SCORPION[L]; TRUST[L]; EORTC-55971[L]; CHORUS[L]; SCORPIONe[?]; SCORPIONf[?]
+ F5 Figure #. NACT PCRS Risk Ratio Risk Ratio Risk of Bias …  | ['Risk Ratio'] | n=6 livres=4
+     CHORUS[L]; SCORPION[L]; TRUST[L]; EORTC-55971[L]; Onda 2016[F]; Bowel resection (Analysis 1.8.2)[?]
+ F6 Figure #. NACT PCRS Mean Difference Mean Difference Risk of Bias Study … DESFECHO: )] SD [EORTC QLQ-C## score (higher = better outcome)] Total Mean [E | ['Mean Difference'] | n=3 livres=3
+     CHORUS[L]; EORTC-55971[L]; SCORPION[L]

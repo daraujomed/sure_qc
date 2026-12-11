@@ -1,4 +1,29 @@
-  File "/home/user/sure_qc/03_Evaluation_Extraction/Referencia_PRIVADO/scripts/exame_ma.py", line 77
-    mm=re.match(r'^(\d{1,3})\. ([A-Za-z*'].*)',l)
-                                         ^
-SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+## CD003953 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Fluconazole compared to amphotericin B for newborn infants with invasive fungal in
+    
+ SoF 2: Summary of findings table - Micafungin compared to amphotericin B for newborn infants with invasive fungal inf
+    2:Patient or population: newborn infants with invasive fungal  | 1:Composite outcome of | 1:Length of hospital stay
+ SoF 3: Summary of findings table - Caspofungin compared to amphotericin B for newborn infants with invasive fungal in
+    
+ SoF 4: Summary of findings table - Micafungin compared to fluconazole for newborn infants with invasive fungal infect
+    1:Patient or population: newborn infants with invasive fungal  | 1:The evidence is very uncertain about the
+ F1 Figure #. Forest plot (#.# Death (all-cause) prior to hospital dischar … ge) Fluconazole Amphotericin B Risk Ratio Risk Ratio Risk of Bias | ['Risk Ratio'] | n=2 livres=0
+     Driessen 1996[F]; Important outcomes[?]
+ F2 Figure #. Forest plot (#.# Adverse reactions attributed to the antifun … gal agent that resulted in discontinuation of the therapy)  | ['Risk Ratio'] | n=3 livres=0
+     Driessen 1996[F]; Gastrointestinal disturbance[?]; metabolism.[?]
+ F3 Figure #. Forest plot (#.# Length of hospital stay) Fluconazole Amphot … ericin B Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean | ['Mean Difference'] | n=1 livres=0
+     Driessen 1996[F]
+ F4 Figure #. Forest plot (#.# Death (all-cause) prior to hospital dischar … ge) Micafungin Amphotericin B Risk Ratio Risk Ratio Risk of Bias | ['Risk Ratio'] | n=3 livres=2
+     Benjamin 2018[L]; Ibrahim 2025[L]; Important outcomes[?]
+ F5 Figure #. Forest plot (#.# Adverse reactions attributed to the antifun … gal agent that resulted in discontinuation of the therapy)  | ['Risk Ratio'] | n=2 livres=1
+     Ibrahim 2025[L]; Attribution to the study drug was unclear.[?]
+ F6 Figure #. Forest plot (#.# Length of hospital stay) Micafungin Amphote … ricin B Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean  | ['Mean Difference'] | n=3 livres=1
+     Ibrahim 2025[L]; Escalation of antifungal therapy[?/cluster?]; Caspofungin versus amphotericin B[?]
+ F7 Figure ##. Forest plot (#.# Death (all-cause) prior to hospital discha … rge) Caspofungin Amphotericin B Risk Ratio Risk Ratio Risk of Bias | ['Risk Ratio'] | n=2 livres=0
+     Kim 2020[F]; Mohamed 2012[F]
+ F8 Figure ##. Forest plot (#.# Adverse reactions attributed to the antifu … ngal agent that resulted in discontinuation of the therapy)  | ['Risk Ratio'] | n=4 livres=0
+     Kim 2020[F]; Mohamed 2012[F]; Thrombophlebitis[?]; respectively. None led to discontinuation.[?]
+ F9 Figure ##. Forest plot (#.# Death (all-cause) prior to hospital discha … rge) Micafungin Fluconazole Risk Ratio Risk Ratio Risk of Bias | ['Risk Ratio'] | n=1 livres=1
+     Leroux 2018[L]
+ F10 Figure ##. Forest plot (#.# Adverse reactions attributed to the antifu … ngal agent that resulted in discontinuation) Micafungin Fluconazole Risk Ratio Risk Ratio  | ['Risk Ratio'] | n=11 livres=1
+     Leroux 2018[L]; Reporting biases[?]; azoles or echinocandins.[?]; those prespecified, were not sought.[?]; Registration and protocol[?]; 23 September 2026[?]; have not change[?/cluster?,crossover?]; 17 April 2012[?]; [PMID: 37786961][?]; [PMID: 29561508][?]; s11046-011-9498-3] [PMID: 22076411][?]

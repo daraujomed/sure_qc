@@ -1,4 +1,11 @@
-  File "/home/user/sure_qc/03_Evaluation_Extraction/Referencia_PRIVADO/scripts/exame_ma.py", line 77
-    mm=re.match(r'^(\d{1,3})\. ([A-Za-z*'].*)',l)
-                                         ^
-SyntaxError: closing parenthesis ']' does not match opening parenthesis '('
+## CD015538 (novo) tema_excluido=False
+ SoF 1: Summary of findings table - Any physical health first aid training versus another type of training or no train
+    12:First aid training for laypeople (Review) | 2:Any physical health first aid training probably | 2:Any physical health first aid training probably
+ F1 Figure #. First aid-related knowledge within one month after first aid …  training First aid training No first aid training RoM RoM Risk of Bias Study or Subgroup  | ['IV, Random'] | n=11 livres=3
+     Ahn 2012a[F/cluster?]; Ahn 2012b[F/cluster?]; Choi 2013c[L]; Drescher 2014d[?]; Moore 1987e[F/cluster?]; Moore 1987f[F/cluster?]; Olumide 2015g[F/cluster?]; Ponirou 2014g[L/cluster?]; Sangowawa 2011g[F/cluster?]; Williams 2018h[L/cluster?]; First aid training for laypeople (Review)[?/cluster?]
+ F2 Figure #. First aid-related skills within one month after first aid tr … aining First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias Study o | ['Risk Ratio'] | n=23 livres=5
+     Beskind 2016a[F/cluster?]; Beskind 2016b[F/cluster?]; Bobrow 2011c[F]; Bobrow 2011d[F]; Bobrow 2011e[F]; Bollig 2009f[F/cluster?]; Callejas 2004g[F]; Callejas 2004h[F]; Capone 2000i[F]; Godfred 2013j[L]; Godfred 2013k[L]; Goralnick 2018l[L/cluster?]; Jorge-Soto 2016m[L/cluster?]; Lynch 2005n[F]; Lynch 2005o[F]; Lynch 2005p[F]; Lynch 2005q[F]; Monsieurs 2004r[F]; Panchal 2014s[L/cluster?]; Reder 2006t[F/cluster?]; Reder 2006u[F/cluster?]; Reder 2006v[F/cluster?]; First aid training for laypeople (Review)[?/cluster?]
+ F3 Figure #. First aid-related self-efficacy within one month after first …  aid training First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias  | ['Risk Ratio'] | n=4 livres=1
+     Drescher 2014a[?]; McIntyre 2021b[L/cluster?]; month after training[?/cluster?]; First aid training for laypeople (Review)[?/cluster?]
+ F4 Figure #. First aid-related willingness to help within one month after …  first aid training First aid training No first aid training RoM RoM Risk of Bias Study or | ['IV, Random'] | n=6 livres=1
+     Choi 2013a[L]; Lynch 2010b[F]; Lynch 2010c[F]; Cost or cost-effectiveness[?]; First aid training for laypeople (Review)[?/cluster?]; Reporting biases[?]

@@ -866,3 +866,68 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - **toda exclusão é conferida à mão** (D-042);
   - todo ensaio "?" que possa mudar a decisão é resolvido à mão antes de decidir.
 - **Calibração:** testada na CD004631 e na CD015072. Três correções foram feitas antes de qualquer decisão: ordem das referências no texto bruto, nomes de estudo por sigla (como KEYNOTE-522) e referências sem DOI.
+
+### D-060 — 2026-12-11 — Incidente de mascaramento na conferência da CD007912
+- **Status:** ⚠️ incidente com medida corretiva (14:37, horário de Brasília). Erro do assistente.
+- **O que aconteceu:** ao conferir a estrutura de subgrupos da CD007912 (P113; análises 1.1, 1.2 e 1.5), um comando mascarou só as sequências de 2 ou mais dígitos, e não todos os dígitos, como exige a regra. Apareceram na saída da ferramenta, que fica visível na transcrição da sessão:
+  - os números de eventos dos dois braços do ensaio **Krauß 2014** no subgrupo 1.5.1 (retiradas do estudo, exercício contra controle de atenção), o único ensaio desse subgrupo;
+  - a parte inteira das estimativas e dos IC dos subtotais dos subgrupos das análises 1.1, 1.2 e 1.5;
+  - a parte inteira do teste de diferença entre subgrupos da análise 1.1.
+- **Alcance:** só um ensaio teve dado por braço exposto (Krauß 2014, retiradas). Os subtotais são estimativas combinadas e não são extraídos pelo pesquisador. Não se sabe se o pesquisador viu a saída. Ele foi avisado na mensagem seguinte e orientado a não abrir as saídas das ferramentas.
+- **Medida conservadora** (pode ser revertida pelo pesquisador antes da extração): o par **Krauß 2014 × retiradas** sai da avaliação. A MA-alvo 2 da CD007912 fica com 3 ensaios gratuitos (French 2013, Thompson 2020 e Weber 2024), margem mínima. O par Krauß 2014 × dor (MA-alvo 1) continua.
+- **Mudança de procedimento:** toda saída que leia `texto_pdf/`, `exame/` ou os arquivos privados passa por máscara de **todos** os dígitos (`sed 's/[0-9]/#/g'`). Máscaras parciais estão proibidas. Contagens de estudos só aparecem pelas ferramentas já registradas (D-059).
+- **Registro por transparência:** nesta mesma etapa, uma consulta ao PubMed exibiu os resumos de 2 artigos de ensaios (a análise conjunta EORTC 55971/CHORUS e o SCORPION) com os resultados publicados pelos próprios autores. Não são números da referência Cochrane, e a fonte é a mesma que o pesquisador vai ler na extração.
+
+### D-061 — 2026-12-11 — Correção da ferramenta de exame e reprocessamento
+- **Status:** ✅ correção (14:38, horário de Brasília). Erro do assistente, sem efeito em decisões.
+- **O erro:** a última alteração em `exame_ma.py` (aceitar referências que começam com minúscula, como "van Hoogenhuijze") introduziu um erro de sintaxe (aspas na expressão regular). O reprocessamento em segundo plano falhou em 11 revisões. A falha só gravou a mensagem de erro no TXT; os JSON anteriores, gerados pela versão correta anterior, não foram sobrescritos.
+- **Correção:** aspas corrigidas. As 20 revisões já examinadas foram reprocessadas, todas sem erro.
+- **Comparação, gráfico a gráfico, com a versão anterior** (n e ensaios gratuitos):
+  - só a CD007912 mudou: van Baar passou a gratuito, mas está no subgrupo 1.1.3 (SoF 3), fora da MA-alvo; a decisão não muda;
+  - a CD004631 (P26) e a CD004152 (P62) deram JSON idêntico: as exclusões ficam reconfirmadas, como pedia a pendência da correção das referências com minúscula.
+- **Versão atual da ferramenta:** `Referencia_PRIVADO/scripts/exame_ma.py`, SHA-256 `b4d815cdb88197ec2e02eae2c990c658d88732043c05408b580a34b931eb7e94`. Mudanças desde a versão 1 do D-059 (`8e007aee…`):
+  - leitura de gráficos longos (até 450 linhas, parando no próximo gráfico, na legenda da análise ou na próxima figura), porque gráficos grandes eram cortados em 80 linhas;
+  - nomes com letra de nota no fim ("Ahn 2012a") buscados também sem a letra;
+  - texto da referência guardado com até 400 caracteres, em vez de 150, para a busca por título;
+  - referências que começam com minúscula;
+  - correção das aspas.
+- **Efeito conhecido:** a leitura às vezes passa do fim do gráfico e captura "estudos" falsos, como títulos de seção. Por isso toda decisão é tomada na leitura manual das saídas.
+
+### D-062 — 2026-12-11 — Convenções de leitura da v1.2 usadas no exame
+- **Status:** ✅ regra operacional do assistente (14:39, horário de Brasília). Não altera o texto congelado da v1.2: registra como o assistente leu casos que o texto não detalha. O pesquisador pode revisar qualquer item; uma mudança de leitura vale para todas as revisões, inclusive as já examinadas.
+- **1. Quase-ECR:** não contam para os 3 ECR do E2 ("ensaios randomizados"). Se estiverem na MA-alvo e forem gratuitos, podem gerar pares; o desenho é conferido na montagem de R.
+- **2. O que não é texto completo (E4 a):**
+  - resumo de congresso;
+  - registro de ensaio (ClinicalTrials.gov, EU-CTR) e comunicado de empresa;
+  - artigo de protocolo publicado antes dos resultados (não pode conter o dado: aplicação antecipada do E4 b, só quando é evidente pela própria referência).
+- **3. Ensaio sem DOI nem PMID** e ausente do OpenAlex e do PMC também na busca por título: não gratuito pelo instrumento do D-034. Não é falha de acesso: é resultado negativo do instrumento.
+- **4. Subgrupos por comparação sem total geral:** quando o gráfico só tem subtotais (a revisão não combinou as comparações) e o SoF é por comparação, a meta-análise é o subtotal da comparação do SoF. O "total geral" do D-031 é aplicado no nível em que a revisão combinou os dados. Usado na CD007912.
+- **5. Desfecho não combinado:** gráfico sem estimativa combinada ("Not pooled" no SoF, sem coluna de peso) não é meta-análise e não serve como MA-alvo (E2 pede uma meta-análise). Usado na CD010277.
+- **6. E3 pelo tipo de dado por ensaio no gráfico:**
+  - dicotômico = eventos e N por braço;
+  - contínuo = média, DP e N por braço, inclusive em escala transformada (por exemplo, log);
+  - **variância inversa genérica** (log[RR], log[RoM], log[HR], MD ou SMD com EP por ensaio) fica fora, porque é estimativa por ensaio, como os "tempo até o evento" e "estimativas ajustadas" que a v1.2 deixa para ciclos seguintes.
+  - **Efeitos:** CD005343 (sobrevida em HR), CD015538 (A45) e a MA-alvo 2 da CD005305 (SGRQ em MD com EP) saem. As MA-alvo de todas as elegíveis do lote 4 foram conferidas pelo cabeçalho do gráfico e são eventos/N ou média/DP/N. CD012023 e CD014889 serão conferidas na montagem de R.
+- **7. Braços do mesmo ensaio** (linhas a/b/c) contam como 1 ensaio no E2 e no E4. Ensaios por conglomerados e crossover saem da MA-alvo antes da contagem (D-031).
+
+### D-063 — 2026-12-11 — Resultado do exame do lote 4 (janela principal) e reexame da A45
+- **Status:** ✅ registro de execução (14:40, horário de Brasília). Registro privado por revisão: `Selecao_PRIVADO/18_exame_lote4_e_ampliacao.md`, SHA-256 `6d27d44c8291a90415e7b7bdd6487f3f732c1183e6d0232b6c7f333ff601be8e`.
+- **Lote 4, 33 revisões:**
+  - **14 excluídas por E5**, sem nenhum gráfico de floresta no PDF (D-058);
+  - **9 excluídas no exame:** P26, P50, P62, P130, P138, P158, P182, P192 e P222 (E2, E4 ou ambos; motivos no registro privado);
+  - **9 elegíveis:** P44, P45, P46, P53, P66, P113, P120, P121 e P163;
+  - **1 elegível provisória:** P218. As 2 MA-alvo dependem de 2 ensaios cujo único texto gratuito é uma análise conjunta de dados individuais e uma carta. É provável que esses textos não tragam o dado (E4 b). Se cair na montagem de R, segue-se a ordem do SoF; se nada sobrar, a revisão é excluída.
+- **A45 (CD015538), reexame do D-058:** continua excluída, agora pelo motivo correto (E2/E3). O PDF tem 4 gráficos legíveis, mas as meta-análises com 3 ou mais ECR estão em variância inversa genérica (D-062, item 6).
+- **Ajustes:** CD007912, menos 1 par (D-060); CD005305, sem MA-alvo 2 (D-062, item 6).
+- **Unicidade de ensaios:** nenhum nome de ensaio gratuito se repete entre as 10 revisões do lote 4 com MA-alvo. A conferência por DOI ou registro com a CD012023 e a CD014889 fica para a montagem de R.
+- **Pares** (1 ensaio gratuito × 1 desfecho), ainda sujeitos ao E4 (b)/(c) na montagem de R:
+  - lote 4, elegíveis: **67 pares** em 9 revisões;
+  - P218, provisória: 6 pares;
+  - já selecionadas antes (CD012023 e CD014889): 9 pares;
+  - **acumulado: 76 pares em 11 revisões**, ou 82 em 12 com a provisória.
+  - Referência do plano: 268 pares; piloto interno com pelo menos 134 pares e 10 revisões.
+- **Próximo passo:** as 77 revisões da ampliação, na ordem sorteada. Antes, o pesquisador decide a regra única do E5 para revisões (pendência do D-056).
+  - **Fatos levantados para a decisão:**
+    - das 9 revisões da janela principal aceitas em 2026-12-11 pela cópia aberta no PMC, o OpenAlex dá "green" para 7, "hybrid" para 1 e "bronze" para 1 (a CD012023);
+    - as 7 "green" são a revisão de desenvolvimento (CD010216) e 6 revisões já excluídas por E2 ou E4;
+    - na ampliação, 251 revisões "green" que não são protocolo foram excluídas pelo E5.

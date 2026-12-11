@@ -74,7 +74,7 @@ if novo:
     if st:
         cur=None
         for l in RL[st[-1]+1:]:
-            mm=re.match(r'^(\d{1,3})\. ([A-Za-z*'].*)',l)
+            mm=re.match(r"^(\d{1,3})\. ([A-Za-z*'].*)",l)
             if mm and int(mm.group(1)) not in reflist: cur=int(mm.group(1)); reflist[cur]=mm.group(2); continue
             if cur: reflist[cur]+=' '+l
     for n in allnames:

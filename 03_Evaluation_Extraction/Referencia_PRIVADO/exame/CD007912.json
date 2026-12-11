@@ -137,8 +137,8 @@
     ],
     [
      "van Baar 1998",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~bronze+PMC",
      "cluster?"
     ],
     [
@@ -161,8 +161,8 @@
     ],
     [
      "de Sire 2023",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      "cluster?"
     ],
     [
@@ -173,7 +173,7 @@
     ]
    ],
    "n": 17,
-   "livres": 8
+   "livres": 9
   },
   {
    "legenda": "Figure 4. Effect on physical function immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
@@ -250,8 +250,8 @@
     ],
     [
      "van Baar 1998",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~bronze+PMC",
      "cluster?"
     ],
     [
@@ -274,8 +274,8 @@
     ],
     [
      "de Sire 2023",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      "cluster?"
     ],
     [
@@ -286,7 +286,7 @@
     ]
    ],
    "n": 17,
-   "livres": 8
+   "livres": 9
   },
   {
    "legenda": "Figure 5. Effect on study withdrawals at final follow-up. Exercise Comparator Risk Ratio Risk Ratio",
@@ -363,8 +363,8 @@
     ],
     [
      "de Sire 2023",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      "cluster?"
     ],
     [
@@ -464,8 +464,8 @@
     ],
     [
      "van Baar 1998",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~bronze+PMC",
      "cluster?"
     ],
     [
@@ -488,7 +488,7 @@
     ]
    ],
    "n": 16,
-   "livres": 7
+   "livres": 8
   },
   {
    "legenda": "Figure 7. Effect on quality of life immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
@@ -547,8 +547,8 @@
     ],
     [
      "de Sire 2023",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      "cluster?"
     ],
     [
@@ -771,7 +771,7 @@
    [
     [],
     [],
-    "Fransen M, Nairn L, Winstanley J, Lam P, Edmonds J. The Physical Activity for Osteoarthritis Management (PAFORM) study. A randomised controlled clinical trial evaluating hydrotherapy and Tai Chi classes. Arthritis Care & Research ####;##:###-##.  ##. van Baar ME, Dekker J, Oostendorp RA, Bijl D, Voorn TB, Bijlsma JW. Effectiveness of exercise in patients with osteoarthritis of hip or knee: nine mo"
+    "Fransen M, Nairn L, Winstanley J, Lam P, Edmonds J. The Physical Activity for Osteoarthritis Management (PAFORM) study. A randomised controlled clinical trial evaluating hydrotherapy and Tai Chi classes. Arthritis Care & Research ####;##:###-##. "
    ]
   ],
   "French 2013": [
@@ -926,7 +926,7 @@
    [
     [],
     [],
-    "Carlson NL, Christopherson Z, Arnall E, Mohn S, Holton K, Marshall L, et al. A pilot study of the effects of strength and aerobic conditioning in patients with hip osteoarthritis. In: Osteoarthritis and Cartilage. Vol. ##. ####:S###. ##. van Baar ME, Dekker J, Oostendorp RA, Bijl D, Voorn TB, Lemmens JA, et al. The effectiveness of exercise therapy in patients with osteoarthritis of the hip or kne"
+    "Carlson NL, Christopherson Z, Arnall E, Mohn S, Holton K, Marshall L, et al. A pilot study of the effects of strength and aerobic conditioning in patients with hip osteoarthritis. In: Osteoarthritis and Cartilage. Vol. ##. ####:S###."
    ]
   ],
   "Weber 2024": [
@@ -946,7 +946,7 @@
    [
     [],
     [],
-    ""
+    "de Sire A, Marotta N, Spano R, Fasano S, Sgro M, Lippi L, et al. Efficacy of proprioceptive neuromuscular facilitation on functioning in patients with bilateral hip osteoarthritis: A pilot randomized controlled trial. Journal of Back and Musculoskeletal Rehabilitation ####;##:###-##. [DOI: ##.####/ BMR-######]"
    ]
   ],
   "detection bias).": [],
@@ -957,12 +957,12 @@
    [
     [],
     [],
-    ""
+    "van Baar ME, Dekker J, Oostendorp RA, Bijl D, Voorn TB, Lemmens JA, et al. The effectiveness of exercise therapy in patients with osteoarthritis of the hip or knee: a randomized clinical trial. Journal of Rheumatology ####;##:####-#. "
    ],
    [
     [],
     [],
-    ""
+    "van Baar ME, Dekker J, Oostendorp RA, Bijl D, Voorn TB, Bijlsma JW. Effectiveness of exercise in patients with osteoarthritis of hip or knee: nine months' follow up. Annals of the Rheumatic Diseases ####;##:####-##. "
    ]
   ]
  },
