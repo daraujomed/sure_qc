@@ -688,3 +688,30 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - O envio pelo navegador aceita até 100 arquivos por vez e até 25 MB por arquivo. Um .zip com os 80 PDFs provavelmente passaria desse limite.
   - Depois do envio, **não clicar** nos arquivos, porque o GitHub mostra uma prévia do PDF.
 - **Processamento:** o assistente move os arquivos para `Referencia_PRIVADO/fontes_revisoes/`, como somente leitura e com hashes, e registra o recebimento.
+
+### D-052 — 2026-12-11 — Avaliação crítica dos critérios v1.1, a pedido do pesquisador
+- **Status:** ✅ avaliação feita pelo assistente (10:49, horário de Brasília). ⏳ Correções aguardam decisão do pesquisador.
+- **Documento avaliado:** `Criterios_Selecao_Referencia_v1.1_CONGELADO.md`, a pedido do pesquisador: classificar os problemas, sem ampliar o escopo, e dizer se o documento basta para a próxima etapa.
+- **Próxima etapa considerada:** retomar a seleção com os 80 PDFs e montar R das revisões de avaliação.
+- **Problemas críticos que impedem a próxima etapa:**
+  1. **Não há regra contra duplicidade de revisões e de ensaios.**
+     - Evidência: a ampliação 1 já contém **duas versões anteriores (pub9 e pub10) da própria revisão de desenvolvimento** (CD010216, revisão "viva"). Elas foram excluídas na etapa 1 só porque não eram gratuitas no editor, e não por alguma regra. As ampliações por ano tornam outras versões e a sobreposição de ensaios entre revisões cada vez mais prováveis.
+     - Consequência: o mesmo ensaio pode ser extraído duas vezes pelo pesquisador. A segunda extração H0 não é independente (memória), e os pares ficam duplicados.
+  2. **O E4 não exige que o texto gratuito contenha o dado usado em R.**
+     - A regra conta o ensaio como gratuito se alguma publicação dele for aberta. Mas a revisão Cochrane pode ter usado outro relatório ou dados não publicados.
+     - Consequência: um "erro" é registrado em H0 e H2 que não é erro de extração. Isso classifica mal o desfecho principal e distorce p0, que define δ e o tamanho final.
+- **Crítico, mas não impede a próxima etapa** (precisa ser resolvido antes da extração das revisões de avaliação): 3. a operacionalização do desfecho principal está incompleta.
+  - Falta definir quem adjudica e quando, a tolerância para arredondamentos e conversões e o tratamento quando R está errado.
+  - O D-019 só diz "sempre que possível sem identificação da camada". O D-043 adiou os detalhes para o plano de análise.
+- **Necessário para a execução** (antes da extração das revisões de avaliação): 4. o D-026, item 3 (todas as chamadas da Camada 2 numa janela de 48 h), é incompatível com o D-045 (sem prazo) e com o D-047 (o piloto interno exige H2 do primeiro bloco antes de existir o restante). O SOP precisa ajustar isso.
+- **Desejáveis:**
+  - o tamanho é calculado pelo McNemar exato com efeito de desenho, mas a análise usa Obuchowski. É uma aproximação padrão; deve ser declarada;
+  - o alvo de inferência é um único extrator;
+  - a âncora de Buscemi é medida em itens de dado, e o desfecho do estudo é o par.
+- **Opcionais:**
+  - a "diferença relativa de 21,7%" de Buscemi pode significar 18% ou 22%, sem consequência para R = 20%;
+  - p01 = 0,01 não aparece no cenário de planejamento;
+  - o piloto contínuo do D-033 não é citado;
+  - a expressão "desfechos críticos" convive com a regra de ordem do SoF.
+- **Fora do escopo:** outros módulos, outros tipos de dado, ensaios cluster e crossover, múltiplos extratores e outros modelos.
+- **Conclusão:** o documento **não basta** para retomar a seleção nem para montar R enquanto faltarem as regras dos itens 1 e 2. As correções mínimas exigem a v1.2, aprovada pelo pesquisador antes de examinar qualquer PDF novo. O download dos PDFs não está impedido.
