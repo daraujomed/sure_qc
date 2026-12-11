@@ -771,3 +771,45 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - Em relação ao rascunho, mudaram só duas linhas: o cabeçalho de versão e a linha de aprovação da seção 7.
   - Os arquivos da v1.0, da v1.1 e o rascunho da v1.2 continuam guardados, sem alteração.
 - **Vigência:** a v1.2 substitui a v1.1 a partir de agora. Também se aplica, retroativamente, às revisões já selecionadas, antes de qualquer extração.
+
+### D-056 — 2026-12-11 — Unicidade aplicada; correções do acesso (E5) na etapa 1 das duas janelas; lote 4
+- **Status:** ✅ registro de execução (13:33, horário de Brasília). Nenhum PDF de revisão foi examinado.
+- **1. Unicidade (v1.2), aplicada a todas as candidatas:**
+  - Para comparar pelo número CD, os DOIs dos 231 registros da janela principal foram obtidos no OpenAlex (230) e no Europe PMC (1). Arquivo: `Selecao_PRIVADO/entradas_prefiltro/janela_principal_doi.tsv`, SHA-256 `a2768c264f16a89d05a110ea61b9b7483948e9fe049f0c13a40d24f2809b9ab1`. Script: `Referencia_PRIVADO/scripts/doi_por_pmid.py`, SHA-256 `a86548744a9133962c86e0983410f8e1c255b18402df9fbb0a573c967e592f8b`.
+  - **Resultado:**
+    - nenhuma das 80 revisões da lista completa repete outra, a revisão de desenvolvimento ou as duas já selecionadas;
+    - as versões anteriores da CD010216 (A122, A177) já estavam excluídas e agora também o são por duplicidade;
+    - a P144 é uma versão anterior da P142 (CD016275); já estava excluída e agora também o é por duplicidade;
+    - os três casos do item 2 abaixo.
+- **2. Erro de acesso na etapa 1 da ampliação (D-036):**
+  - **O erro:** 19 registros que o OpenAlex não devolveu pela busca por PMID ficaram sem dados e foram excluídos como "não gratuitos". Isso é **falha de acesso convertida em exclusão**, o que contraria a regra do D-042 (posterior à etapa 1, mas vigente).
+  - **Reconsulta pelo DOI** (PubMed para o DOI, OpenAlex para o acesso; script `Referencia_PRIVADO/scripts/oa_por_doi.py`, SHA-256 `67c01787ed1edd7c0681cf4c79f47fab6ec8b397fbe385e386fdf7eae49d7a2b`; resultado em `entradas_prefiltro/reconsulta_19_resultado.tsv`, SHA-256 `68bba069180b509055d8a02609d082013f781b7c4aee4b7510c76bd2ce26c84e`):
+    - **11 protocolos:** o resumo começa com "This is a protocol", conferido à mão;
+    - **5 revisões "green":** excluídas pelo E5, agora com base em dados;
+    - **3 revisões gratuitas (bronze):** A337 (CD004143.pub6), A367 (CD005343.pub7) e A432 (CD015072.pub2). Todas têm versão posterior na janela principal (P158, P218 e P44), que vem antes na ordem sorteada e voltou a ser candidata no item 3. Por isso, são **excluídas por duplicidade** (v1.2). O pré-filtro v2.1 já tinha sido rodado nelas antes da checagem de duplicidade (`14_prefiltro_v2.1_reconsulta_saida.txt`, SHA-256 `c8699aff07f9a123ddba46db42f5d78abde5b1b9ea59b55b2079a0494c1795f0`), mas esse resultado não é usado.
+- **3. Erro de instrumento no acesso da janela principal (D-028):**
+  - **O erro:**
+    - no D-028, o E5 da janela principal foi verificado pelo indicador de acesso aberto do Europe PMC, porque o caminho de acesso previsto na época era o XML do Europe PMC;
+    - depois do D-030, o caminho passou a ser o download do PDF no site da Cochrane pelo pesquisador, e a ampliação (D-036) usou o OpenAlex (gold, hybrid, bronze ou diamond). Esse instrumento foi validado na prática: 90 de 90 PDFs pedidos foram baixados;
+    - a janela principal **não foi refeita** com o novo instrumento.
+  - **Consequência:** 37 revisões pós-corte, gratuitas no site do editor, ficaram excluídas, e justamente na janela prioritária do E1.
+  - **Correção:** o E5 da janela principal foi refeito com o mesmo instrumento da ampliação (arquivo `entradas_prefiltro/janela_principal_37_gratuitas.tsv`, SHA-256 `12ac04a9d18a9bb573cb0f30d2826d76132f870a6dafea7cc15b3c75098a2aad`).
+    - **4 excluídas por tipo**, pelo título completo, conferido à mão: P16 (prognóstico), P94 (rede, NMA), P100 (revisão de mapeamento) e P203 (overview).
+    - **33 passaram pelo pré-filtro v2.1** (`15_prefiltro_v2.1_janela_principal_saida.txt`, SHA-256 `d16ec86bcfb0eec94534f83abd377adae8a31791f3b007a054badd62c366d1f3`): 31 PEDIR-PDF e 2 EXCLUI-E2. Na conferência manual, as duas exclusões caíram:
+      - **P35:** o pré-filtro tomou "Two included trials also performed economic analyses" como o total de ensaios, mas a revisão inclui oito. **Novo tipo de erro do pré-filtro:** contagem de um subconjunto. A conferência manual (D-042) o pegou.
+      - **P182:** dois ECR publicados mais ECR não publicados. Há dúvida, e na dúvida o PDF é pedido.
+    - **Resultado:** 33 PDFs pedidos no **lote 4**.
+  - **Não mudam:** as 7 revisões da janela principal que já seguiam (acesso aberto no PMC pelo Europe PMC).
+  - **Efeito sobre a ampliação (D-035):** o acionamento da ampliação foi antecipado por esse erro. Como as candidatas da ampliação ficam depois na ordem sorteada, a correção não muda quais revisões vêm primeiro, e a ampliação continua válida.
+- **Registros atualizados** (anotações "D-056" nas linhas afetadas, sem apagar o status anterior):
+  - `03_triagem_etapa1.md`: 38 linhas, novo SHA-256 `f8bda576fc72a81c61546c2fa9a81d394d86c812ef0c13637c070eb19dbc3693`;
+  - `09_ampliacao_etapa1.md`: 19 linhas, novo SHA-256 `3fa55227b93ddcca155568455c4b3696c1d6d1602c7b1f771bb99d3a462f2596`.
+- **Lote 4** (transferência mascarada, D-030):
+  - 33 links em ordem de código CD: `03_Evaluation_Extraction/Lote4_janela_principal_links.txt`, SHA-256 `c3a43d28c91160b752e5fb00a45921bf6731bf5a3758a577f0ce24535a20f935`;
+  - ordem sorteada (privado): `Selecao_PRIVADO/16_lote4_ordem.md`, SHA-256 `65ba5f20341d8969b7e0a5fb4f806a5d8100b97b8f076cc63a09c9eacf9f0736`;
+  - script: `Referencia_PRIVADO/scripts/links_lote4_D056.py`, SHA-256 `466a47dd218f9f71cc95f8e70f64c7c64e133b49e59d1389ebe231dc7562a0a0`.
+- **Ordem de exame:** a seleção segue a ordem sorteada (procedimento, item 2), e as candidatas da janela principal vêm antes das da ampliação. O exame começa pelos 33 do lote 4 e continua com os 77 já recebidos. Total: **110 PDFs**.
+- **Pendência identificada (não afeta o lote 4):** a operacionalização do E5 para revisões não é a mesma nas duas janelas.
+  - Na janela principal, foram aceitas revisões com cópia aberta no PMC, mesmo quando o OpenAlex dava "green".
+  - Na ampliação, todo "green" foi excluído.
+  - O assistente vai propor ao pesquisador uma regra única antes de chegar às candidatas da ampliação.

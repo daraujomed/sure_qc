@@ -14,7 +14,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A7 | 40226892 | 10.1002/14651858.cd014417 | green | Exercise for low back pain in adolescents and children | excluído: protocolo |
 | A8 | 41312797 | 10.1002/14651858.cd013705.pub4 | hybrid | Rapid, point-of-care antigen and molecular-based tests for diagnosis of SARS-CoV-2 infection | excluído: tipo (DTA/prognóstico/NMA/editorial) |
 | A9 | 40459001 | 10.1002/14651858.cd015669 | green | Exercise interventions for the treatment of lower limb lymphoedema after treatment for gynaecologica | excluído: protocolo |
-| A10 | 40207669 |  | None |  | excluído (E5): não gratuito no editor |
+| A10 | 40207669 | 10.1002/14651858.CD016139 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A11 | 41123035 | 10.1002/14651858.cd015464.pub2 | green | Riboflavin supplements for blood pressure lowering in adults | excluído (E5): não gratuito no editor |
 | A12 | 41700575 | 10.1002/14651858.cd006448.pub2 | green | Interventions for fatigue management after traumatic brain injury | excluído (E5): não gratuito no editor |
 | A13 | 42037591 | 10.1002/14651858.cd015111.pub2 | green | Vitamin D for preventing acute respiratory infections in children up to five years of age | excluído (E5): não gratuito no editor |
@@ -34,7 +34,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A27 | 40237463 | 10.1002/14651858.cd015551.pub2 | green | Vaccines for preventing infections in adults with solid tumours | excluído (E5): não gratuito no editor |
 | A28 | 41147546 | 10.1002/14651858.cd015381.pub2 | bronze | Molnupiravir for treating COVID-19 | segue |
 | A29 | 40122135 | 10.1002/14651858.cd015543.pub2 | green | Truenat MTB assays for pulmonary tuberculosis and rifampicin resistance in adults | excluído (E5): não gratuito no editor |
-| A30 | 39912411 |  | None |  | excluído (E5): não gratuito no editor |
+| A30 | 39912411 | 10.1002/14651858.CD016122 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A31 | 40464275 | 10.1002/14651858.cd013764.pub2 | hybrid | The use of telemedicine services for medical abortion | segue |
 | A32 | 41700592 | 10.1002/14651858.cd013695.pub2 | green | Intravenous chemotherapy versus intra-arterial chemotherapy for retinoblastoma | excluído (E5): não gratuito no editor |
 | A33 | 40377137 | 10.1002/14651858.cd010583.pub6 | green | Prophylactic abdominal drainage for pancreatic surgery | excluído (E5): não gratuito no editor |
@@ -55,7 +55,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A48 | 40704566 | 10.1002/14651858.cd012426.pub2 | green | Transcranial laser therapy for acute ischaemic stroke | excluído (E5): não gratuito no editor |
 | A49 | 41909998 | 10.1002/14651858.cd016335 | green | Midline catheter versus peripheral intravenous catheter for intravenous treatment in hospitalized ch | excluído: protocolo |
 | A50 | 41537428 | 10.1002/14651858.cd016298 | green | Anti-vascular endothelial growth factor (anti-VEGF) agents for neovascular age-related macular degen | excluído: protocolo |
-| A51 | 40377145 |  | None |  | excluído (E5): não gratuito no editor |
+| A51 | 40377145 | 10.1002/14651858.CD016155 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A52 | 41159588 | 10.1002/14651858.cd015990 | green | Antibiotic prophylaxis for transperineal prostate biopsy | excluído: protocolo |
 | A53 | 40433848 | 10.1002/14651858.cd016145 | green | Community-based interventions for the prevention or management of dental caries in children | excluído: protocolo |
 | A54 | 41114449 | 10.1002/14651858.cd002042.pub6 | green | Transfusion thresholds and other strategies for guiding red blood cell transfusion | excluído (E5): não gratuito no editor |
@@ -73,12 +73,12 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A66 | 40530762 | 10.1002/14651858.cd015343.pub2 | hybrid | Interventions for helping people recognise early signs of recurrence in bipolar disorder | excluído: protocolo |
 | A67 | 40530582 | 10.1002/14651858.cd015269 | green | Cupping therapy for chronic non-specific low back pain | excluído: protocolo |
 | A68 | 40421607 | 10.1002/14651858.cd014964.pub2 | green | Ultrasound guidance versus anatomical landmarks for neuraxial anaesthesia in adults | excluído (E5): não gratuito no editor |
-| A69 | 40420832 |  | None |  | excluído (E5): não gratuito no editor |
+| A69 | 40420832 | 10.1002/14651858.CD016048 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A70 | 40678933 | 10.1002/14651858.cd009235.pub4 | green | Automated versus non-automated weaning for reducing the duration of mechanical ventilation for criti | excluído (E5): não gratuito no editor |
 | A71 | 41143337 | 10.1002/14651858.cd016024 | green | Intratracheal instillation of corticosteroids combined with surfactant for preventing chronic lung d | excluído: protocolo |
 | A72 | 41960697 | 10.1002/14651858.cd016122.pub2 | green | Penetrating versus non-penetrating mesh fixation in laparoscopic groin hernia repair | excluído (E5): não gratuito no editor |
 | A73 | 42047247 | 10.1002/14651858.cd014901.pub2 | green | Early versus late surgical start times for on-pump cardiac surgery | excluído (E5): não gratuito no editor |
-| A74 | 41740630 |  | None |  | excluído (E5): não gratuito no editor |
+| A74 | 41740630 | 10.1002/14651858.CD015266.pub2 | green |  | excluído (E5): não gratuito no editor → excluído (E5): não gratuito no editor (reconsulta D-056 pelo DOI: green) |
 | A75 | 40326575 | 10.1002/14651858.cd015304 | green | Clinical outcomes of out-of-office versus in-office blood pressure monitoring in adults with hyperte | excluído: protocolo |
 | A76 | 40193137 | 10.1002/14651858.cd012925.pub2 | green | Digital tracking, provider decision support systems, and targeted client communication via mobile de | excluído (E5): não gratuito no editor |
 | A77 | 41251249 | 10.1002/14651858.cd002769.pub6 | bronze | Non-invasive ventilation for cystic fibrosis | segue |
@@ -88,7 +88,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A81 | 40767473 | 10.1002/14651858.cd014726 | green | Non-invasive mechanical ventilation for chronic hypoventilation in myotonic dystrophy | excluído: protocolo |
 | A82 | 41589916 | 10.1002/14651858.cd007798.pub6 | bronze | Clinically indicated removal versus routine removal of peripheral venous catheters | segue |
 | A83 | 41025421 | 10.1002/14651858.cd008940.pub4 | bronze | Pharmacotherapies for cannabis dependence | segue |
-| A84 | 39991854 |  | None |  | excluído (E5): não gratuito no editor |
+| A84 | 39991854 | 10.1002/14651858.CD016192 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A85 | 40193219 | 10.1002/14651858.cd010290.pub4 | bronze | Gonadotrophins for ovulation induction in women with polycystic ovarian syndrome | segue |
 | A86 | 40728007 | 10.1002/14651858.cd002112.pub2 | green | Desmopressin for nocturnal enuresis in children | excluído (E5): não gratuito no editor |
 | A87 | 39918122 | 10.1002/14651858.cd015783 | green | Prognostic value of blood eosinophils for predicting survival and treatment outcomes in people with  | excluído: protocolo |
@@ -130,14 +130,14 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A123 | 41574662 | 10.1002/14651858.cd016320 | green | Bipolar coagulation techniques versus the clamp-crush technique for elective liver resection | excluído: protocolo |
 | A124 | 40066941 | 10.1002/14651858.cd014802.pub2 | green | Neuroprotective effect of sulfonylurea drugs for people with ischemic stroke | excluído (E5): não gratuito no editor |
 | A125 | 42029175 | 10.1002/14651858.cd016349 | green | Cognitive behavioural therapeutics for insomnia symptoms in the perimenopause through to the early p | excluído: protocolo |
-| A126 | 39945317 |  | None |  | excluído (E5): não gratuito no editor |
+| A126 | 39945317 | 10.1002/14651858.CD016220 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A127 | 40637164 | 10.1002/14651858.cd015968 | green | Digital health, technology-driven or technology-assisted interventions for the management of obesity | excluído (E5): não gratuito no editor |
 | A128 | 41960703 | 10.1002/14651858.cd016280 | green | Contralaterally controlled functional electrical stimulation for upper limb motor impairment in peop | excluído: protocolo |
 | A129 | 41733114 | 10.1002/14651858.cd007131.pub5 | bronze | Interventions to promote patient utilisation of cardiac rehabilitation | segue |
 | A130 | 40152354 | 10.1002/14651858.cd015313.pub2 | green | Mucolytics for children with chronic suppurative lung disease | excluído (E5): não gratuito no editor |
 | A131 | 41757592 | 10.1002/14651858.cd015470.pub2 | green | Laparoscopic versus open repair for paediatric inguinal hernia | excluído (E5): não gratuito no editor |
 | A132 | 39820897 | 10.1002/14651858.cd014845.pub2 | green | Calorie (energy) labelling for changing selection and consumption of food or alcohol | excluído (E5): não gratuito no editor |
-| A133 | 39777614 |  | None |  | excluído (E5): não gratuito no editor |
+| A133 | 39777614 | 10.1002/14651858.CD016058.pub2 | green |  | excluído (E5): não gratuito no editor → excluído (E5): não gratuito no editor (reconsulta D-056 pelo DOI: green) |
 | A134 | 39776382 | 10.1002/14651858.cd015300 | green | Yoga as an adjunctive therapy for rheumatoid arthritis | excluído: protocolo |
 | A135 | 41542871 | 10.1002/14651858.cd014654 | green | Exercise training for adults with chronic kidney disease not requiring dialysis | excluído: protocolo |
 | A136 | 40130828 | 10.1002/14651858.cd015455 | green | Generalized Anxiety Disorder 7-item (GAD-7) and 2-item (GAD-2) scales for detecting anxiety disorder | excluído (E5): não gratuito no editor |
@@ -213,13 +213,13 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A206 | 41587762 | 10.1002/14651858.cd015234.pub2 | green | Methods of induction of labour: a network meta-analysis | excluído (E5): não gratuito no editor |
 | A207 | 41700601 | 10.1002/14651858.cd016333 | green | Risk scoring for the primary prevention of cardiovascular disease | excluído: protocolo |
 | A208 | 40116344 | 10.1002/14651858.cd015909 | green | Perioperative glucocorticoid supplementation in pituitary surgery | excluído: protocolo |
-| A209 | 40130784 |  | None |  | excluído (E5): não gratuito no editor |
+| A209 | 40130784 | 10.1002/14651858.CD000259.pub4 | green |  | excluído (E5): não gratuito no editor → excluído (E5): não gratuito no editor (reconsulta D-056 pelo DOI: green) |
 | A210 | 40331515 | 10.1002/14651858.cd015124.pub2 | green | Prognostic factors for return to work in breast cancer survivors | excluído (E5): não gratuito no editor |
 | A211 | 40787733 | 10.1002/14651858.cd015855 | green | Non-targeted immunosuppressive and immunomodulatory therapies for idiopathic inflammatory myopathies | excluído (E5): não gratuito no editor |
 | A212 | 40792483 | 10.1002/14651858.cd014428.pub2 | green | Telerehabilitation for neck pain | excluído (E5): não gratuito no editor |
 | A213 | 40548426 | 10.1002/14651858.cd013278.pub3 | green | Early treatment versus expectant management of hemodynamically significant patent ductus arteriosus  | excluído (E5): não gratuito no editor |
 | A214 | 40747800 | 10.1002/14651858.cd016196 | hybrid | Scalp cooling for the prevention of chemotherapy-induced alopecia in women with early breast cancer | excluído: protocolo |
-| A215 | 40035316 |  | None |  | excluído (E5): não gratuito no editor |
+| A215 | 40035316 | 10.1002/14651858.CD016085 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A216 | 40178137 | 10.1002/14651858.cd015145.pub2 | green | Transversus abdominis plane (TAP) blocks for prevention of postoperative pain in women undergoing la | excluído (E5): não gratuito no editor |
 | A217 | 40767504 | 10.1002/14651858.cd015123.pub2 | green | Natalizumab for multiple sclerosis | excluído (E5): não gratuito no editor |
 | A218 | 40214287 | 10.1002/14651858.cd010168.pub5 | bronze | Abdominal drainage to prevent intra-peritoneal abscess after appendectomy for complicated appendicit | segue |
@@ -253,7 +253,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A246 | 39945386 | 10.1002/14651858.cd013614.pub2 | green | Tumor necrosis factor (TNF) inhibitors for psoriatic arthritis | excluído (E5): não gratuito no editor |
 | A247 | 40497447 | 10.1002/14651858.cd003511.pub6 | bronze | Progestogen for preventing miscarriage | segue |
 | A248 | 41224205 | 10.1002/14651858.cd014808.pub2 | green | Colchicine for the secondary prevention of cardiovascular events | excluído (E5): não gratuito no editor |
-| A249 | 41036681 |  | None |  | excluído (E5): não gratuito no editor |
+| A249 | 41036681 | 10.1002/14651858.CD016299 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A250 | 41494148 | 10.1002/14651858.cd015378.pub2 | green | Total and partial knee arthroplasty versus non-surgical interventions of the knee for moderate to se | excluído (E5): não gratuito no editor |
 | A251 | 40552569 | 10.1002/14651858.cd015524.pub2 | green | Silymarin for adults with metabolic dysfunction-associated steatotic liver disease | excluído (E5): não gratuito no editor |
 | A252 | 41773552 | 10.1002/14651858.cd012965.pub3 | hybrid | Magnesium sulphate for acute bronchiolitis in children under two years of age | segue |
@@ -269,10 +269,10 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A262 | 40492485 | 10.1002/14651858.cd016070.pub2 | bronze | Parallel use of low-complexity automated nucleic acid amplification tests and lateral flow urine lip | segue |
 | A263 | 41609003 | 10.1002/14651858.cd016321 | green | Diagnostic tests for autism spectrum disorder (ASD) in preschool children | excluído: protocolo |
 | A264 | 41065080 | 10.1002/14651858.cd015698.pub2 | green | Intraperitoneal chemotherapy for gastric cancer | excluído (E5): não gratuito no editor |
-| A265 | 41263273 |  | None |  | excluído (E5): não gratuito no editor |
+| A265 | 41263273 | 10.1002/14651858.CD013550.pub2 | green |  | excluído (E5): não gratuito no editor → excluído (E5): não gratuito no editor (reconsulta D-056 pelo DOI: green) |
 | A266 | 39912443 | 10.1002/14651858.cd008469.pub3 | bronze | Home-based educational interventions for children with asthma | segue |
 | A267 | 40232122 | 10.1002/14651858.cd014837 | green | Training to increase parental participation in the care of infants in neonatal units | excluído: protocolo |
-| A268 | 39912450 |  | None |  | excluído (E5): não gratuito no editor |
+| A268 | 39912450 | 10.1002/14651858.CD016096 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A269 | 40643582 | 10.1002/14651858.cd014509.pub2 | green | Post-extubation use of non-invasive respiratory support in preterm infants: a network meta-analysis | excluído (E5): não gratuito no editor |
 | A270 | 40145549 | 10.1002/14651858.cd007895.pub3 | green | Effect of adrenergic agonist oral decongestants on blood pressure | excluído (E5): não gratuito no editor |
 | A271 | 40342086 | 10.1002/14651858.cd006140.pub3 | bronze | Sustained-Release Naltrexone For Opioid Dependence | segue |
@@ -290,7 +290,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A283 | 40337980 | 10.1002/14651858.cd003594.pub7 | bronze | Interventions for idiopathic steroid-resistant nephrotic syndrome in children | segue |
 | A284 | 39927516 | 10.1002/14651858.cd015790.pub2 | bronze | Self-management interventions for quality of life in adults with visual impairment | segue |
 | A285 | 40052535 | 10.1002/14651858.cd015083.pub2 | green | Models of care for managing non-specific low back pain | excluído (E5): não gratuito no editor |
-| A286 | 40990196 |  | None |  | excluído (E5): não gratuito no editor |
+| A286 | 40990196 | 10.1002/14651858.CD006742.pub3 | green |  | excluído (E5): não gratuito no editor → excluído (E5): não gratuito no editor (reconsulta D-056 pelo DOI: green) |
 | A287 | 41090479 | 10.1002/14651858.cd013801.pub2 | green | Immunoglobulin for myasthenia gravis | excluído (E5): não gratuito no editor |
 | A288 | 40704556 | 10.1002/14651858.cd014935.pub2 | bronze | Corticosteroids for treatment of leptospirosis | segue |
 | A289 | 41979115 | 10.1002/14651858.cd016125 | green | Post-exposure prophylaxis with antibiotics to prevent sexually transmitted infections | excluído: protocolo |
@@ -340,8 +340,8 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A333 | 40626411 | 10.1002/14651858.cd016098 | green | Complement inhibitors for myasthenia gravis in adults | excluído: protocolo |
 | A334 | 41161687 | 10.1002/14651858.cd016018 | green | Tirzepatide for adults living with obesity | excluído (E5): não gratuito no editor |
 | A335 | 40292717 | 10.1002/14651858.cd016180 | green | Higher initial doses of surfactant for the prevention or treatment of respiratory distress syndrome  | excluído: protocolo |
-| A336 | 40613388 |  | None |  | excluído (E5): não gratuito no editor |
-| A337 | 41307293 |  | None |  | excluído (E5): não gratuito no editor |
+| A336 | 40613388 | 10.1002/14651858.CD016106 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
+| A337 | 41307293 | 10.1002/14651858.CD004143.pub6 | bronze |  | excluído (E5): não gratuito no editor → excluído: duplicidade (v1.2; reconsulta D-056: bronze, versão posterior na janela principal, P158, vem antes na ordem) |
 | A338 | 42011794 | 10.1002/14651858.cd016200 | green | Lung transplant in people with cystic fibrosis and nontuberculous mycobacteria infection | excluído (E5): não gratuito no editor |
 | A339 | 40421698 | 10.1002/14651858.cd015140.pub2 | bronze | Adjuvant epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors (TKIs) for the treatment | segue |
 | A340 | 39817593 | 10.1002/14651858.cd015936 | green | Transtracheal ultrasound for identifying endotracheal intubation in adults | excluído: protocolo |
@@ -371,7 +371,7 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A364 | 40028776 | 10.1002/14651858.cd007310.pub3 | green | Cervical preparation for dilation and evacuation at 12 to 24 weeks gestation | excluído (E5): não gratuito no editor |
 | A365 | 40110896 | 10.1002/14651858.cd013835.pub2 | bronze | Sex as a prognostic factor for mortality in adults with acute symptomatic pulmonary embolism | excluído: tipo (DTA/prognóstico/NMA/editorial) |
 | A366 | 40673402 | 10.1002/14651858.cd002052.pub4 | bronze | Intravenous midazolam infusion for sedation of infants in the neonatal intensive care unit | segue |
-| A367 | 39927569 |  | None |  | excluído (E5): não gratuito no editor |
+| A367 | 39927569 | 10.1002/14651858.CD005343.pub7 | bronze |  | excluído (E5): não gratuito no editor → excluído: duplicidade (v1.2; reconsulta D-056: bronze, versão posterior na janela principal, P218, vem antes na ordem) |
 | A368 | 41065416 | 10.1002/14651858.cd000028.pub4 | bronze | Pharmacotherapy for hypertension in adults 60 years or older | segue |
 | A369 | 40232221 | 10.1002/14651858.cd013430.pub2 | hybrid | Factors that influence acceptance of human papillomavirus (HPV) vaccination for adolescents: a quali | segue |
 | A370 | 41757603 | 10.1002/14651858.cd005470.pub4 | green | Tailored interventions to address determinants of practice | excluído (E5): não gratuito no editor |
@@ -434,9 +434,9 @@ E5 (etapa 1): passa se `oa_status` ∈ {gold, hybrid, bronze, diamond} (gratuito
 | A427 | 40686418 | 10.1002/14651858.cd016179 | green | Implementation interventions to promote healthcare professional uptake of evidence-based opioid pres | excluído: protocolo |
 | A428 | 41614550 | 10.1002/14651858.cd016319 | green | No mesh fixation versus mesh fixation in laparoscopic groin hernia repair | excluído: protocolo |
 | A429 | 41784088 | 10.1002/14651858.cd003308.pub3 | green | High vs low dose conventional phototherapy for neonatal jaundice | excluído (E5): não gratuito no editor |
-| A430 | 41041886 |  | None |  | excluído (E5): não gratuito no editor |
+| A430 | 41041886 | 10.1002/14651858.CD016304 |  |  | excluído (E5): não gratuito no editor → excluído: protocolo (reconsulta D-056 pelo DOI; resumo conferido) |
 | A431 | 41705996 | 10.1002/14651858.cd014217.pub2 | green | Folic acid supplementation and malaria susceptibility and severity among people taking antifolate an | excluído (E5): não gratuito no editor |
-| A432 | 41670015 |  | None |  | excluído (E5): não gratuito no editor |
+| A432 | 41670015 | 10.1002/14651858.CD015072.pub2 | bronze |  | excluído (E5): não gratuito no editor → excluído: duplicidade (v1.2; reconsulta D-056: bronze, versão posterior na janela principal, P44, vem antes na ordem) |
 | A433 | 41568755 | 10.1002/14651858.cd016276 | green | Weight management for chronic low back pain | excluído: protocolo |
 | A434 | 41626685 | 10.1002/14651858.cd016323 | green | High-flow nasal cannula use for respiratory support in children for indications other than acute bro | excluído: protocolo |
 | A435 | 40995847 | 10.1002/14651858.cd016137 | green | Conservative interventions for managing exercise-related musculoskeletal groin pain | excluído: protocolo |

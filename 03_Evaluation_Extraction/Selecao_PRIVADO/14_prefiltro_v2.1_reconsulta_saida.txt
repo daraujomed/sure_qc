@@ -1,0 +1,3 @@
+A337 PMC13543657 | k_incluídos_resumo=24 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A367 PMC13417669 | k_incluídos_resumo=5 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
+A432 PMC13192319 | k_incluídos_resumo=7 | XML indisponível (HTTP 500) | veredito=PEDIR-PDF
