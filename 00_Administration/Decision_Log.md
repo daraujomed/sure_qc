@@ -813,3 +813,15 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - Na janela principal, foram aceitas revisões com cópia aberta no PMC, mesmo quando o OpenAlex dava "green".
   - Na ampliação, todo "green" foi excluído.
   - O assistente vai propor ao pesquisador uma regra única antes de chegar às candidatas da ampliação.
+
+### D-057 — 2026-12-11 — Recebimento do lote 4
+- **Status:** ✅ registro de execução (14:01, horário de Brasília).
+- O pesquisador enviou os 33 PDFs do lote 4 pelo repositório às 13:59 e 14:00 (commits `fda0ded` e `f08b07f`).
+- **Conferência de identidade, sem exame de conteúdo:**
+  - os 33 são PDF válidos;
+  - o DOI das duas primeiras páginas, lido por programa sem exibir nada além dele, coincide com o código e a versão pedidos nos 33;
+  - não há arquivo faltante, extra ou trocado.
+- **Arquivamento:**
+  - os PDFs foram movidos com `git mv` para `Referencia_PRIVADO/fontes_revisoes/`, somente leitura;
+  - foram acrescentadas 33 linhas ao `SHA256SUMS.txt`, que passou a ter 129 linhas; a conferência das 129 deu OK.
+- **Próximo passo:** exame na ordem sorteada (v1.2, procedimento, item 2), começando pelas 33 revisões da janela principal e seguindo para as 77 da ampliação.
