@@ -18,20 +18,20 @@
    "estudos": [
     [
      "Beardmore-Gray 2023a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "green,titulo~closed,gold+PMC,gold+PMC",
      ""
     ],
     [
      "Broekhuijsen 2015",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,green,green,closed,closed,titulo~bronze",
      ""
     ],
     [
      "Chappell 2019",
      "L",
-     "n/e,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
+     "n/e,titulo~diamond+PMC,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
      ""
     ],
     [
@@ -60,7 +60,7 @@
     ]
    ],
    "n": 7,
-   "livres": 3
+   "livres": 5
   },
   {
    "legenda": "Figure 5. Forest plot (1.2 Composite perinatal mortality and morbidity) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight I",
@@ -71,20 +71,20 @@
    "estudos": [
     [
      "Beardmore-Gray 2023a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "green,titulo~closed,gold+PMC,gold+PMC",
      ""
     ],
     [
      "Broekhuijsen 2015",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,green,green,closed,closed,titulo~bronze",
      ""
     ],
     [
      "Chappell 2019",
      "L",
-     "n/e,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
+     "n/e,titulo~diamond+PMC,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
      ""
     ],
     [
@@ -113,7 +113,7 @@
     ]
    ],
    "n": 7,
-   "livres": 3
+   "livres": 5
   },
   {
    "legenda": "Figure 6. Forest plot (1.3 Maternal death) Planned early birth Expectant Management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Random,",
@@ -124,20 +124,20 @@
    "estudos": [
     [
      "Beardmore-Gray 2023a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "green,titulo~closed,gold+PMC,gold+PMC",
      ""
     ],
     [
      "Broekhuijsen 2015",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,green,green,closed,closed,titulo~bronze",
      ""
     ],
     [
      "Chappell 2019b",
-     "?",
-     "sem referência localizada",
+     "L",
+     "n/e,titulo~diamond+PMC,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
      ""
     ],
     [
@@ -148,8 +148,8 @@
     ],
     [
      "Magee 2024b",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC,gold+PMC,gold+PMC,hybrid",
      ""
     ],
     [
@@ -160,7 +160,7 @@
     ]
    ],
    "n": 6,
-   "livres": 1
+   "livres": 5
   },
   {
    "legenda": "Figure 7. Forest plot (1.26 Fetal death) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Random, 9",
@@ -171,20 +171,20 @@
    "estudos": [
     [
      "Beardmore-Gray 2023a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "green,titulo~closed,gold+PMC,gold+PMC",
      ""
     ],
     [
      "Broekhuijsen 2015",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,green,green,closed,closed,titulo~bronze",
      ""
     ],
     [
      "Chappell 2019",
      "L",
-     "n/e,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
+     "n/e,titulo~diamond+PMC,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
      ""
     ],
     [
@@ -207,7 +207,7 @@
     ]
    ],
    "n": 6,
-   "livres": 3
+   "livres": 5
   },
   {
    "legenda": "Figure 8. Forest plot (1.27 Neonatal death) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Random",
@@ -218,20 +218,20 @@
    "estudos": [
     [
      "Beardmore-Gray 2023a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "green,titulo~closed,gold+PMC,gold+PMC",
      ""
     ],
     [
      "Broekhuijsen 2015",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,green,green,closed,closed,titulo~bronze",
      ""
     ],
     [
      "Chappell 2019",
      "L",
-     "n/e,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
+     "n/e,titulo~diamond+PMC,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
      ""
     ],
     [
@@ -254,7 +254,7 @@
     ]
    ],
    "n": 6,
-   "livres": 3
+   "livres": 5
   },
   {
    "legenda": "Figure 9. Forest plot (1.8 Caesarean section) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95% CI IV, Rand",
@@ -271,14 +271,14 @@
     ],
     [
      "Broekhuijsen 2015",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,green,green,closed,closed,titulo~bronze",
      ""
     ],
     [
      "Chappell 2019",
      "L",
-     "n/e,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
+     "n/e,titulo~diamond+PMC,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
      ""
     ],
     [
@@ -313,7 +313,7 @@
     ]
    ],
    "n": 8,
-   "livres": 4
+   "livres": 5
   },
   {
    "legenda": "Figure 10. Forest plot (1.28 Admission to neonatal unit ) Planned early birth Expectant management Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events Total Weight IV, Random, 95%",
@@ -330,14 +330,14 @@
     ],
     [
      "Broekhuijsen 2015",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,green,green,closed,closed,titulo~bronze",
      ""
     ],
     [
      "Chappell 2019",
      "L",
-     "n/e,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
+     "n/e,titulo~diamond+PMC,hybrid+PMC,green,hybrid,green+PMC,hybrid+PMC,closed,gold+PMC,titulo~hybrid+PMC,gold+PMC",
      ""
     ],
     [
@@ -426,7 +426,7 @@
     ]
    ],
    "n": 17,
-   "livres": 4
+   "livres": 5
   }
  ],
  "refs": {
@@ -436,52 +436,149 @@
    [
     [],
     [],
-    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al, CRADLE-# Study Group. Planned delivery or expectant management for late"
+    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al, CRADLE-# Study Group. Planned delivery or expectant management for late preterm preeclampsia in low-income and middle-income countries (CRADLE-#): a multicentre, open-label, randomised controlled trial. Lancet ####;###(#####):###-##. [DOI: ##.####/ S####-####(##)#####-#]"
    ],
    [
     [],
     [],
-    "ISRCTN########. The CRADLE-# Trial: can planned early birth in pre-eclampsia (high BP in pregnancy) reduce pregnancy complications in India and Zambia"
+    "ISRCTN########. The CRADLE-# Trial: can planned early birth in pre-eclampsia (high BP in pregnancy) reduce pregnancy complications in India and Zambia, compared to watchful waiting? https://trialsearch.who.int/Trial#.aspx? TrialID=ISRCTN######## (date of registration ## November ####)."
    ],
    [
     [],
     [],
-    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al. Planned delivery or expectant management for late preterm pre-eclampsia"
+    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al. Planned delivery or expectant management for late preterm pre-eclampsia in low-income and middle-income countries (CRADLE-#): a multicentre, open-label, "
    ],
    [
     [
      "10.1111/1471-0528.16720"
     ],
     [],
-    "Beardmore-Gray A, Vousden N, Silverio S, Sandall J, Chappell L, Shennan A. Planned early delivery for late preterm preeclampsia in a low and middle-in"
+    "Beardmore-Gray A, Vousden N, Silverio S, Sandall J, Chappell L, Shennan A. Planned early delivery for late preterm preeclampsia in a low and middle-income setting: a feasibility study. BJOG ####;###(#):e##. [DOI: ##.####/####-####.#####] "
    ],
    [
     [],
     [],
-    "Beardore-Gray A. The acceptability of planned early delivery to women with pre-eclampsia in India and Zambia. Pregnancy Hypertension ####;##:S#. [DOI:"
+    "Beardore-Gray A. The acceptability of planned early delivery to women with pre-eclampsia in India and Zambia. Pregnancy Hypertension ####;##:S#. [DOI: ##.####/ j.preghy.####.##.###] "
    ],
    [
     [],
     [],
-    "CTRI/####/##/######. Planned early delivery versus expectant management in pregnat women having high blood pressure. https://trialsearch.who.int/Trial"
+    "CTRI/####/##/######. Planned early delivery versus expectant management in pregnat women having high blood pressure. https://trialsearch.who.int/Trial#.aspx? TrialID=CTRI/####/##/###### (date of registration ## January ####)."
    ],
    [
     [
      "10.1186/s12978-021-01159-y"
     ],
     [],
-    "Beardmore-Gray A, Vousden N, Silverio SA, Charantimath U, Katageri G, Bellad M, et al. Planned early delivery for late preterm pre-eclampsia in a low-"
+    "Beardmore-Gray A, Vousden N, Silverio SA, Charantimath U, Katageri G, Bellad M, et al. Planned early delivery for late preterm pre-eclampsia in a low- and middle-income setting: a feasibility study. Reproductive Health ####;##(#):###. [DOI: ##.####/s#####-###-#####-y]"
    ],
    [
     [
      "10.1186/s13063-020-04888-w"
     ],
     [],
-    "Beardmore-Gray A, Vousden N, Charantimath U, Katageri G, Bellad M, Kapembwa K, et al. Planned early delivery versus expectant management to reduce adv"
+    "Beardmore-Gray A, Vousden N, Charantimath U, Katageri G, Bellad M, Kapembwa K, et al. Planned early delivery versus expectant management to reduce adverse pregnancy outcomes in pre-eclampsia in a low- and middle-income setting: study protocol for a randomised controlled trial (CRADLE-# Trial). Trials ####;##(#):###. [DOI: ##.####/s#####-###-#####-w]"
    ]
   ],
-  "Beardmore-Gray 2023a": [],
-  "Broekhuijsen 2015": [],
+  "Beardmore-Gray 2023a": [
+   [
+    [],
+    [],
+    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al, CRADLE-# Study Group. Planned delivery or expectant management for late preterm preeclampsia in low-income and middle-income countries (CRADLE-#): a multicentre, open-label, randomised controlled trial. Lancet ####;###(#####):###-##. [DOI: ##.####/ S####-####(##)#####-#]"
+   ],
+   [
+    [],
+    [],
+    "ISRCTN########. The CRADLE-# Trial: can planned early birth in pre-eclampsia (high BP in pregnancy) reduce pregnancy complications in India and Zambia, compared to watchful waiting? https://trialsearch.who.int/Trial#.aspx? TrialID=ISRCTN######## (date of registration ## November ####)."
+   ],
+   [
+    [],
+    [],
+    "Beardmore-Gray A, Vousden N, Seed PT, Vwalika B, Chinkoyo S, Sichone V, et al. Planned delivery or expectant management for late preterm pre-eclampsia in low-income and middle-income countries (CRADLE-#): a multicentre, open-label, "
+   ],
+   [
+    [
+     "10.1111/1471-0528.16720"
+    ],
+    [],
+    "Beardmore-Gray A, Vousden N, Silverio S, Sandall J, Chappell L, Shennan A. Planned early delivery for late preterm preeclampsia in a low and middle-income setting: a feasibility study. BJOG ####;###(#):e##. [DOI: ##.####/####-####.#####] "
+   ],
+   [
+    [],
+    [],
+    "Beardore-Gray A. The acceptability of planned early delivery to women with pre-eclampsia in India and Zambia. Pregnancy Hypertension ####;##:S#. [DOI: ##.####/ j.preghy.####.##.###] "
+   ],
+   [
+    [],
+    [],
+    "CTRI/####/##/######. Planned early delivery versus expectant management in pregnat women having high blood pressure. https://trialsearch.who.int/Trial#.aspx? TrialID=CTRI/####/##/###### (date of registration ## January ####)."
+   ],
+   [
+    [
+     "10.1186/s12978-021-01159-y"
+    ],
+    [],
+    "Beardmore-Gray A, Vousden N, Silverio SA, Charantimath U, Katageri G, Bellad M, et al. Planned early delivery for late preterm pre-eclampsia in a low- and middle-income setting: a feasibility study. Reproductive Health ####;##(#):###. [DOI: ##.####/s#####-###-#####-y]"
+   ],
+   [
+    [
+     "10.1186/s13063-020-04888-w"
+    ],
+    [],
+    "Beardmore-Gray A, Vousden N, Charantimath U, Katageri G, Bellad M, Kapembwa K, et al. Planned early delivery versus expectant management to reduce adverse pregnancy outcomes in pre-eclampsia in a low- and middle-income setting: study protocol for a randomised controlled trial (CRADLE-# Trial). Trials ####;##(#):###. [DOI: ##.####/s#####-###-#####-w]"
+   ]
+  ],
+  "Broekhuijsen 2015": [
+   [
+    [],
+    [],
+    "Broekhuijsen K, van Baaren GJ, van Pampus MG, Ganzevoort W, Sikkema JM, Woiski MD, et al, HYPITAT-II study group. Immediate delivery versus expectant monitoring for hypertensive disorders of pregnancy between ## and ## weeks of gestation (HYPITAT-II): an open-label, randomised controlled trial. Lancet ####;###(####):####-###. [DOI: ##.####/ S####-####(##)#####-X]"
+   ],
+   [
+    [
+     "10.1016/j.preghy.2019.08.164"
+    ],
+    [],
+    "Zwertbroek EF, Zwertbroek J, Franssen MT, Broekhuijsen K, Scherjon S, Mol BW, et al. Neonatal developmental and behavioral outcomes of immediate delivery versus expectant monitoring in mild hypertensive disorders of pregnancy: #year outcomes of the HYPITAT II trial. Pregnancy Hypertension ####;##:S##. [DOI: ##.####/j.preghy.####.##.###]"
+   ],
+   [
+    [
+     "10.1097/01.ogx.0000472156.82018.61",
+     "10.1111/1471-0528.13957"
+    ],
+    [],
+    "Broekhuijsen K, Van Baaren G-J, Van Pampus MG, Ganzevoort W, Sikkema JM, Woiski MD, et al. Immediate delivery versus expectant monitoring for hypertensive disorders of pregnancy between ## and ## weeks of gestation (HYPITAT-II): an open-label, randomised controlled trial. Obstetrical & Gynecological Survey ####;##(##):###-#. [DOI: ##.####/##.ogx.##########.#####.##] ##. van Baaren GJ, Broekhuijsen"
+   ],
+   [
+    [],
+    [],
+    ""
+   ],
+   [
+    [
+     "10.1016/j.preghy.2018.08.108"
+    ],
+    [],
+    "Zwertbroek E, Franssen M, Broekhuijsen K, Langenveld J, Ganzevoort W, Scherjon S, et al. ###. Neonatal developmental  Planned early birth versus expectant management for hypertensive disorders from ## weeks' gestation to term (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  and "
+   ],
+   [
+    [],
+    [],
+    "Zwertbroek EF, Zwertbroek J, Broekhuijsen K, Franssen MT, Ganzevoort W, Langenveld J, et al, HYPITAT-II Study Group. Neonatal developmental and behavioral outcomes of immediate delivery versus expectant monitoring in mild hypertensive disorders of pregnancy: #-year outcomes of the HYPITAT II trial. European Journal of Obstetrics, Gynecology, and Reproductive Biology ####;###:###-#. [DOI: ##.####/ "
+   ],
+   [
+    [
+     "10.1136/ebmed-2015-110219"
+    ],
+    [],
+    "Thangaratinam S. Immediate delivery in women with nonsevere hypertensive disorders at ##-## weeks' gestation does not reduce maternal complications, and increases neonatal risks more than under expectant management. Evidence-based Medicine ####;##(#):###-#. [DOI: ##.####/ebmed-####-######]"
+   ],
+   [
+    [],
+    [],
+    "Zwertbroek EF, Franssen MT, Broekhuijsen K, Langenveld J, Bremer H, Ganzevoort W, et al. Neonatal developmental and behavioral outcomes of immediate delivery versus expectant monitoring in mild hypertensive disorders of pregnancy: #-year outcomes of the HYPITAT-II trial. American Journal of Obstetrics and Gynecology ####;###(#):###.e#-###.e##. [DOI: ##.####/ j.ajog.####.##.###]"
+   ]
+  ],
   "CR: none known.": [],
   "Chappell 2019": [
    [
@@ -489,87 +586,171 @@
      "10.1111/1471-0528.12-15703"
     ],
     [],
-    "Chappell L, Linsell L, Marlow N, Green M, Juszczak E, Shennan A. Planned delivery or expectant management for late preterm pre-eclampsia: a randomised"
+    "Chappell L, Linsell L, Marlow N, Green M, Juszczak E, Shennan A. Planned delivery or expectant management for late preterm pre-eclampsia: a randomised controlled trial (PHOENIX). BJOG ####;###:###. [DOI: ##.####/####-####.##-#####]"
    ],
    [
     [],
     [],
-    "Chappell LC, Brocklehurst P, Green M, Hardy P, Hunter R, Beardmore-Gray A, et al. Planned delivery for pre-eclampsia between ## and ## weeks of gestat"
+    "Chappell LC, Brocklehurst P, Green M, Hardy P, Hunter R, Beardmore-Gray A, et al. Planned delivery for pre-eclampsia between ## and ## weeks of gestation: the PHOENIX RCT. Health Technology Assessment ####;##(##):#-##. [DOI: ##.####/ CWWH####]"
    ],
    [
     [
      "10.1161/HYPERTENSIONAHA.121.17171"
     ],
     [],
-    "McCarthy FP, O'Driscoll JM, Seed PT, Placzek A, Gill C, Sparkes J, et al. Multicenter cohort study, with a nested randomized comparison, to examine th"
+    "McCarthy FP, O'Driscoll JM, Seed PT, Placzek A, Gill C, Sparkes J, et al. Multicenter cohort study, with a nested randomized comparison, to examine the cardiovascular impact of preterm preeclampsia. Hypertension ####;##(#):####-##. [DOI: ##.####/HYPERTENSIONAHA.###.#####]"
    ],
    [
     [
      "10.1097/01.ogx.0000654100.43794.55"
     ],
     [],
-    "Chappell LC, Brocklehurst P, Green ME, Hunter R, Hardy P, Juszczak E, et al. Planned early delivery or expectant management for late preterm pre-eclam"
+    "Chappell LC, Brocklehurst P, Green ME, Hunter R, Hardy P, Juszczak E, et al. Planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX): a randomized Ccontrolled trial. Obstetrical & Gynecological Survey ####;##(#):##-#. [DOI: ##.####/##.ogx.##########.#####.##]"
    ],
    [
     [],
     [],
-    "ISRCTN########. PHOENIX - Pre-eclampsia in HOspital: early iNductIon or eXpectant management. https:// www.isrctn.com/ISRCTN######## (registered ## No"
+    "ISRCTN########. PHOENIX - Pre-eclampsia in HOspital: early iNductIon or eXpectant management. https:// www.isrctn.com/ISRCTN######## (registered ## November ####)."
    ],
    [
     [
      "10.1016/j.preghy.2021.10.002"
     ],
     [],
-    "Fleminger J, Duhig K, Seed PT, Brocklehurst P, Green M, Juszczak E, et al. Factors influencing perinatal outcomes in women with preterm preeclampsia: "
+    "Fleminger J, Duhig K, Seed PT, Brocklehurst P, Green M, Juszczak E, et al. Factors influencing perinatal outcomes in women with preterm preeclampsia: a secondary analysis of the PHOENIX trial. Pregnancy Hypertension ####;##:##-#. [DOI: ##.####/j.preghy.####.##.###]  Cochrane Database of Systematic Reviews "
    ],
    [
     [
      "10.1007/s43032-020-00176-9"
     ],
     [],
-    "McCarthy F, O'Driscoll J, Seed P, Marber M, Placzek A, Poston L, et al. Mechanisms of action of intervention in the PHOENIX trial: in women with prete"
+    "McCarthy F, O'Driscoll J, Seed P, Marber M, Placzek A, Poston L, et al. Mechanisms of action of intervention in the PHOENIX trial: in women with preterm preeclampsia does planned delivery improve postpartum maternal cardiac function through attenuation of myocardial ischaemia at time of disease (PHOEBE study)? Reproductive Sciences (Thousand Oaks, Calif) ####;##(#):##A. [DOI: ##.####/s#####-###-##"
    ],
    [
     [
      "10.1111/1471-0528.17167"
     ],
     [],
-    "Beardmore-Gray A, Greenland M, Linsell L, Juszczak E, Hardy P, Placzek A, et al, PHOENIX Study Group. Two-year follow-up of infant and maternal outcom"
+    "Beardmore-Gray A, Greenland M, Linsell L, Juszczak E, Hardy P, Placzek A, et al, PHOENIX Study Group. Two-year follow-up of infant and maternal outcomes after planned early delivery or expectant management for late preterm preeclampsia (PHOENIX): a randomised controlled trial. BJOG ####;###(##):####-##. [DOI: ##.####/####-####.#####]"
    ],
    [
     [
      "10.1016/j.preghy.2021.07.019"
     ],
     [],
-    "Beardmore-Gray A, Greenland M, Hunter R, Juszczak E, Linsell L, Placzek A, et al. Y-###. Two-year infant and maternal outcomes after planned delivery "
+    "Beardmore-Gray A, Greenland M, Hunter R, Juszczak E, Linsell L, Placzek A, et al. Y-###. Two-year infant and maternal outcomes after planned delivery or expectant management for late preterm pre-eclampsia (PHOENIX): a randomised controlled trial. Pregnancy Hypertension ####;##:e##. [DOI: ##.####/j.preghy.####.##.###]"
    ],
    [
     [
      "10.1007/s41669-022-00355-1"
     ],
     [],
-    "Hunter R, Beardmore-Gray A, Greenland M, Linsell L, Juszczak E, Hardy P, et al. Cost-utility analysis of planned early delivery or expectant managemen"
+    "Hunter R, Beardmore-Gray A, Greenland M, Linsell L, Juszczak E, Hardy P, et al. Cost-utility analysis of planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX). PharmacoEconomics - Open ####;#(#):###-##. [DOI: ##.####/s#####-###-#####-#]"
    ],
    [
     [],
     [],
-    "Rohan A, Lake E, Roth CK. Planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX): a randomised controlled trial. Towa"
+    "Rohan A, Lake E, Roth CK. Planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX): a randomised controlled trial. Toward Evidence-Based Practice. MCN, The American Journal of Maternal/Child Nursing ####;##(#):###-#. [DOI: ##.####/ NMC.################]"
    ],
    [
     [
      "10.1186/s13063-018-3150-1"
     ],
     [],
-    "Chappell LC, Green M, Marlow N, Sandall J, Hunter R, Robson S, et al. Planned delivery or expectant management for late preterm pre-eclampsia: study p"
+    "Chappell LC, Green M, Marlow N, Sandall J, Hunter R, Robson S, et al. Planned delivery or expectant management for late preterm pre-eclampsia: study protocol for a randomised controlled trial (PHOENIX trial). Trials ####;##(#):##. [DOI: ##.####/s#####-###-####-#]"
    ],
    [
     [],
     [],
-    "Cook R, Lyon-Maris J, Davidson P, NIHR Dissemination Centre. Planned earlier delivery for late pre-eclampsia may be better for mothers. BMJ ####;###:l"
+    "Cook R, Lyon-Maris J, Davidson P, NIHR Dissemination Centre. Planned earlier delivery for late pre-eclampsia may be better for mothers. BMJ ####;###:l####. [DOI: ##.####/ bmj.l####]"
    ]
   ],
   "Chappell 2019; Koopmans 2009).": [],
-  "Chappell 2019b": [],
+  "Chappell 2019b": [
+   [
+    [
+     "10.1111/1471-0528.12-15703"
+    ],
+    [],
+    "Chappell L, Linsell L, Marlow N, Green M, Juszczak E, Shennan A. Planned delivery or expectant management for late preterm pre-eclampsia: a randomised controlled trial (PHOENIX). BJOG ####;###:###. [DOI: ##.####/####-####.##-#####]"
+   ],
+   [
+    [],
+    [],
+    "Chappell LC, Brocklehurst P, Green M, Hardy P, Hunter R, Beardmore-Gray A, et al. Planned delivery for pre-eclampsia between ## and ## weeks of gestation: the PHOENIX RCT. Health Technology Assessment ####;##(##):#-##. [DOI: ##.####/ CWWH####]"
+   ],
+   [
+    [
+     "10.1161/HYPERTENSIONAHA.121.17171"
+    ],
+    [],
+    "McCarthy FP, O'Driscoll JM, Seed PT, Placzek A, Gill C, Sparkes J, et al. Multicenter cohort study, with a nested randomized comparison, to examine the cardiovascular impact of preterm preeclampsia. Hypertension ####;##(#):####-##. [DOI: ##.####/HYPERTENSIONAHA.###.#####]"
+   ],
+   [
+    [
+     "10.1097/01.ogx.0000654100.43794.55"
+    ],
+    [],
+    "Chappell LC, Brocklehurst P, Green ME, Hunter R, Hardy P, Juszczak E, et al. Planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX): a randomized Ccontrolled trial. Obstetrical & Gynecological Survey ####;##(#):##-#. [DOI: ##.####/##.ogx.##########.#####.##]"
+   ],
+   [
+    [],
+    [],
+    "ISRCTN########. PHOENIX - Pre-eclampsia in HOspital: early iNductIon or eXpectant management. https:// www.isrctn.com/ISRCTN######## (registered ## November ####)."
+   ],
+   [
+    [
+     "10.1016/j.preghy.2021.10.002"
+    ],
+    [],
+    "Fleminger J, Duhig K, Seed PT, Brocklehurst P, Green M, Juszczak E, et al. Factors influencing perinatal outcomes in women with preterm preeclampsia: a secondary analysis of the PHOENIX trial. Pregnancy Hypertension ####;##:##-#. [DOI: ##.####/j.preghy.####.##.###]  Cochrane Database of Systematic Reviews "
+   ],
+   [
+    [
+     "10.1007/s43032-020-00176-9"
+    ],
+    [],
+    "McCarthy F, O'Driscoll J, Seed P, Marber M, Placzek A, Poston L, et al. Mechanisms of action of intervention in the PHOENIX trial: in women with preterm preeclampsia does planned delivery improve postpartum maternal cardiac function through attenuation of myocardial ischaemia at time of disease (PHOEBE study)? Reproductive Sciences (Thousand Oaks, Calif) ####;##(#):##A. [DOI: ##.####/s#####-###-##"
+   ],
+   [
+    [
+     "10.1111/1471-0528.17167"
+    ],
+    [],
+    "Beardmore-Gray A, Greenland M, Linsell L, Juszczak E, Hardy P, Placzek A, et al, PHOENIX Study Group. Two-year follow-up of infant and maternal outcomes after planned early delivery or expectant management for late preterm preeclampsia (PHOENIX): a randomised controlled trial. BJOG ####;###(##):####-##. [DOI: ##.####/####-####.#####]"
+   ],
+   [
+    [
+     "10.1016/j.preghy.2021.07.019"
+    ],
+    [],
+    "Beardmore-Gray A, Greenland M, Hunter R, Juszczak E, Linsell L, Placzek A, et al. Y-###. Two-year infant and maternal outcomes after planned delivery or expectant management for late preterm pre-eclampsia (PHOENIX): a randomised controlled trial. Pregnancy Hypertension ####;##:e##. [DOI: ##.####/j.preghy.####.##.###]"
+   ],
+   [
+    [
+     "10.1007/s41669-022-00355-1"
+    ],
+    [],
+    "Hunter R, Beardmore-Gray A, Greenland M, Linsell L, Juszczak E, Hardy P, et al. Cost-utility analysis of planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX). PharmacoEconomics - Open ####;#(#):###-##. [DOI: ##.####/s#####-###-#####-#]"
+   ],
+   [
+    [],
+    [],
+    "Rohan A, Lake E, Roth CK. Planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX): a randomised controlled trial. Toward Evidence-Based Practice. MCN, The American Journal of Maternal/Child Nursing ####;##(#):###-#. [DOI: ##.####/ NMC.################]"
+   ],
+   [
+    [
+     "10.1186/s13063-018-3150-1"
+    ],
+    [],
+    "Chappell LC, Green M, Marlow N, Sandall J, Hunter R, Robson S, et al. Planned delivery or expectant management for late preterm pre-eclampsia: study protocol for a randomised controlled trial (PHOENIX trial). Trials ####;##(#):##. [DOI: ##.####/s#####-###-####-#]"
+   ],
+   [
+    [],
+    [],
+    "Cook R, Lyon-Maris J, Davidson P, NIHR Dissemination Centre. Planned earlier delivery for late pre-eclampsia may be better for mothers. BMJ ####;###:l####. [DOI: ##.####/ bmj.l####]"
+   ]
+  ],
   "Composite perinatal outcome": [],
   "DISCUSSION": [],
   "Health resource use dat": [],
@@ -581,7 +762,7 @@
      "10.1016/S0140-6736(09)60736-4"
     ],
     [],
-    "Koopmans CM, Bijlenga D, Groen H, Vijgen SM, Aarnoudse JG, Bekedam DJ, et al. Induction of labour versus expectant monitoring for gestational hyperten"
+    "Koopmans CM, Bijlenga D, Groen H, Vijgen SM, Aarnoudse JG, Bekedam DJ, et al. Induction of labour versus expectant monitoring for gestational hypertension or mild pre-eclampsia after ## weeks' gestation (HYPITAT): a multicentre, open-label randomised controlled trial. Lancet ####;###(####):###-##. [DOI: ##.####/S####-####(##)#####-#]"
    ],
    [
     [
@@ -589,7 +770,7 @@
      "10.1016/j.ejogrb.2017.01.021"
     ],
     [],
-    "Bernardes TP, Broekhuijsen K, Koopmans CM, Boers KE, van Wyk L, Tajik P, et al. Caesarean section rates and adverse neonatal outcomes after induction "
+    "Bernardes TP, Broekhuijsen K, Koopmans CM, Boers KE, van Wyk L, Tajik P, et al. Caesarean section rates and adverse neonatal outcomes after induction of labour versus expectant management in women with an unripe cervix: a secondary analysis of the HYPITAT and DIGITAT trials. BJOG ####;###(#):####-#. [DOI: ##.####/####-####.#####] ##. van der Tuuk K, Tajik P, Koopmans CM, van den Berg PP, Mol BW, v"
    ],
    [
     [],
@@ -601,7 +782,7 @@
      "10.1097/01.ogx.0000363251.55157.f9"
     ],
     [],
-    "Koopmans CM, Bijlenga D, Groen H, Vijgen SM, Aarnoudse JG, Bekedam DJ, et al. Induction of labor versus expectant monitoring for gestational hypertens"
+    "Koopmans CM, Bijlenga D, Groen H, Vijgen SM, Aarnoudse JG, Bekedam DJ, et al. Induction of labor versus expectant monitoring for gestational hypertension or mild preeclampsia after ## weeks' gestation (hypitat): a multicentre, open-label randomized controlled trial. Obstetrical & Gynecological Survey ####;##(##):###-#. [DOI: ##.####/##.ogx.##########.#####.f#]"
    ],
    [
     [],
@@ -613,7 +794,7 @@
      "10.1016/j.ejogrb.2013.08.006"
     ],
     [],
-    "Hermes W, Koopmans CM, van Pampus MG, Franx A, Bloemenkamp KW, van der Post J, et al. Induction of labour or expectant monitoring in hypertensive preg"
+    "Hermes W, Koopmans CM, van Pampus MG, Franx A, Bloemenkamp KW, van der Post J, et al. Induction of labour or expectant monitoring in hypertensive pregnancy disorders at term: do women's postpartum cardiovascular risk factors differ between the two strategies? European Journal of Obstetrics, Gynecology, and Reproductive Biology ####;###(#):##-#. [DOI: ##.####/j.ejogrb.####.##.###]"
    ]
   ],
   "Magee 2024": [
@@ -622,36 +803,65 @@
      "10.1371/journal.pmed.1004481"
     ],
     [],
-    "Magee LA, Kirkham K, Tohill S, Gkini E, Moakes CA, Dorling J, et al. Determining optimal timing of birth for women with chronic or gestational hyperte"
+    "Magee LA, Kirkham K, Tohill S, Gkini E, Moakes CA, Dorling J, et al. Determining optimal timing of birth for women with chronic or gestational hypertension at term: The WILL (When to Induce Labour to Limit risk in pregnancy hypertension) randomised trial. PLOS Medicine ####;##(##):e#######. [DOI: ##.####/journal.pmed.#######]"
    ],
    [
     [
      "10.1186/s13063-022-06834-4"
     ],
     [],
-    "Magee LA, Tohill S, Kirkham K, Evans R, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to Induce Labour to Limit risk in pregnancy hype"
+    "Magee LA, Tohill S, Kirkham K, Evans R, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to Induce Labour to Limit risk in pregnancy hypertension): a multicentre randomised controlled trial - adaptations to deliver a timing-ofbirth trial during the COVID-## international pandemic. Trials ####;##(#):###. [DOI: ##.####/s#####-###-#####-#]"
    ],
    [
     [
      "10.1371/journal.pmed.1001589"
     ],
     [],
-    "ISRCTN########. When to induce labour to limit risk in pregnancy hypertension. https://trialsearch.who.int/ Trial#.aspx?TrialID=ISRCTN######## (date o"
+    "ISRCTN########. When to induce labour to limit risk in pregnancy hypertension. https://trialsearch.who.int/ Trial#.aspx?TrialID=ISRCTN######## (date of registration # December ####).  Cochrane Database of Systematic Reviews  settings: the miniPIERS (Pre-eclampsia Integrated Estimate of RiSk) multi-country prospective cohort study. PLOS Medicine ####;##(#):e#######. [DOI: ##.####/journal.pmed.#####"
    ],
    [
     [
      "10.1016/j.preghy.2023.03.002"
     ],
     [],
-    "Kirkham K, Tohill S, Hutcheon JA, Dorling J, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to induce labour to limit risk in pregnancy"
+    "Kirkham K, Tohill S, Hutcheon JA, Dorling J, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to induce labour to limit risk in pregnancy hypertension): protocol for a multicentre randomised trial. Pregnancy Hypertension ####;##:##-##. [DOI: ##.####/j.preghy.####.##.###] "
    ]
   ],
-  "Magee 2024b": [],
+  "Magee 2024b": [
+   [
+    [
+     "10.1371/journal.pmed.1004481"
+    ],
+    [],
+    "Magee LA, Kirkham K, Tohill S, Gkini E, Moakes CA, Dorling J, et al. Determining optimal timing of birth for women with chronic or gestational hypertension at term: The WILL (When to Induce Labour to Limit risk in pregnancy hypertension) randomised trial. PLOS Medicine ####;##(##):e#######. [DOI: ##.####/journal.pmed.#######]"
+   ],
+   [
+    [
+     "10.1186/s13063-022-06834-4"
+    ],
+    [],
+    "Magee LA, Tohill S, Kirkham K, Evans R, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to Induce Labour to Limit risk in pregnancy hypertension): a multicentre randomised controlled trial - adaptations to deliver a timing-ofbirth trial during the COVID-## international pandemic. Trials ####;##(#):###. [DOI: ##.####/s#####-###-#####-#]"
+   ],
+   [
+    [
+     "10.1371/journal.pmed.1001589"
+    ],
+    [],
+    "ISRCTN########. When to induce labour to limit risk in pregnancy hypertension. https://trialsearch.who.int/ Trial#.aspx?TrialID=ISRCTN######## (date of registration # December ####).  Cochrane Database of Systematic Reviews  settings: the miniPIERS (Pre-eclampsia Integrated Estimate of RiSk) multi-country prospective cohort study. PLOS Medicine ####;##(#):e#######. [DOI: ##.####/journal.pmed.#####"
+   ],
+   [
+    [
+     "10.1016/j.preghy.2023.03.002"
+    ],
+    [],
+    "Kirkham K, Tohill S, Hutcheon JA, Dorling J, Gkini E, Moakes CA, et al, WILL Trial Study Group. WILL (When to induce labour to limit risk in pregnancy hypertension): protocol for a multicentre randomised trial. Pregnancy Hypertension ####;##:##-##. [DOI: ##.####/j.preghy.####.##.###] "
+   ]
+  ],
   "Martin 2014": [
    [
     [],
     [],
-    "Martin JN, Owens MY, Thigpen B, Parrish MR, Keiser SD, Wallace K. OS###. Management of late preterm pregnancy complicated by mildpreeclampsia: a prosp"
+    "Martin JN, Owens MY, Thigpen B, Parrish MR, Keiser SD, Wallace K. OS###. Management of late preterm pregnancy complicated by mildpreeclampsia: a prospective randomized trial. Pregnancy Hypertension ####;#(#):###. [DOI: ##.####/ j.preghy.####.##.###]"
    ]
   ],
   "disorders of pregnancy (HDP).": [],

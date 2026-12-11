@@ -96,14 +96,14 @@
     ],
     [
      "Abu-Ta'a 2008",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
      "Mascarenhas 2023",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -114,8 +114,8 @@
     ],
     [
      "Esposito 2008a",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -138,8 +138,8 @@
     ],
     [
      "Anitua 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -155,14 +155,14 @@
    "estudos": [
     [
      "Abu-Ta'a 2008",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
      "Anitua 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -173,8 +173,8 @@
     ],
     [
      "Esposito 2008a",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -197,8 +197,8 @@
     ],
     [
      "Mascarenhas 2023",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -268,8 +268,8 @@
     ],
     [
      "Tabrizi 2022",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -315,8 +315,8 @@
     ],
     [
      "Tabrizi 2022",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -356,8 +356,8 @@
     ],
     [
      "Tabrizi 2022",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -385,8 +385,8 @@
     ],
     [
      "Tabrizi 2022",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -439,14 +439,14 @@
    [
     [],
     [],
-    "Abu-Ta'a M, Quirynen M, Teughels W, van Steenberghe D. Asepsis during periodontal surgery involving oral implants and the usefulness of peri-operative"
+    "Abu-Ta'a M, Quirynen M, Teughels W, van Steenberghe D. Asepsis during periodontal surgery involving oral implants and the usefulness of peri-operative antibiotics: a prospective, randomized, controlled clinical trial. Journal of Clinical Periodontology ####;##(#):##-##."
    ]
   ],
   "Anitua 2009": [
    [
     [],
     [],
-    "Anitua E, Aguirre JJ, Gorosabel A, Barrio P, Errazquin JM, Román P, et al. A multicentre placebo-controlled randomised clinical trial of antibiotic pr"
+    "Anitua E, Aguirre JJ, Gorosabel A, Barrio P, Errazquin JM, Román P, et al. A multicentre placebo-controlled randomised clinical trial of antibiotic prophylaxis for placement of single dental implants. European Journal of Oral Implantology ####;#(#):###-##."
    ]
   ],
   "Arduino 2015": [
@@ -455,14 +455,14 @@
     [
      "26021225"
     ],
-    "Arduino PG, Tirone F, Schiorlin E, Esposito M. Single preoperative dose of prophylactic amoxicillin versus a #day postoperative course in dental impla"
+    "Arduino PG, Tirone F, Schiorlin E, Esposito M. Single preoperative dose of prophylactic amoxicillin versus a #day postoperative course in dental implant surgery: a twocentre randomised controlled trial. European Journal of Oral Implantology ####;#(#):###-#. [PMID: ########]"
    ]
   ],
   "Caiazzo 2011": [
    [
     [],
     [],
-    "Caiazzo A, Casavecchia P, Barone A, Brugnami F. A pilot study to determine the effectiveness of different amoxicillin regimens in implant surgery. Jou"
+    "Caiazzo A, Casavecchia P, Barone A, Brugnami F. A pilot study to determine the effectiveness of different amoxicillin regimens in implant surgery. Journal of Oral Implantology ####;##:###-#."
    ]
   ],
   "Critical outcomes": [],
@@ -472,7 +472,7 @@
      "10.1111/clr.13832"
     ],
     [],
-    "Durand R, Kersheh I, Marcotte S, Boudrias P, Schmittbuhl M, Cresson T, et al. Do postoperative antibiotics influence oneyear peri-implant crestal bone"
+    "Durand R, Kersheh I, Marcotte S, Boudrias P, Schmittbuhl M, Cresson T, et al. Do postoperative antibiotics influence oneyear peri-implant crestal bone remodelling and morbidity? A  Cochrane Database of Systematic Reviews  double-blinded randomized clinical trial. Clinical Oral Implants Research ####;##(##):####-##. [DOI: ##.####/clr.#####]"
    ]
   ],
   "El-Kholey 2014": [
@@ -481,14 +481,14 @@
      "10.1016/j.ijom.2013.09.013"
     ],
     [],
-    "El-Kholey KE. Efficacy of two antibiotic regimens in the reduction of early dental implant failure: a pilot study. International Journal of Oral and M"
+    "El-Kholey KE. Efficacy of two antibiotic regimens in the reduction of early dental implant failure: a pilot study. International Journal of Oral and Maxillofacial Surgery ####;##(#):###-##. [DOI: ##.####/j.ijom.####.##.###]"
    ]
   ],
   "Esposito 2008a": [
    [
     [],
     [],
-    "Esposito M, Cannizzaro G, Bozzoli P, Consolo U, Felice P, Ferri V, et al. Efficacy of prophylactic antibiotics for dental implants: a multicentre plac"
+    "Esposito M, Cannizzaro G, Bozzoli P, Consolo U, Felice P, Ferri V, et al. Efficacy of prophylactic antibiotics for dental implants: a multicentre placebo-controlled randomised clinical trial. European Journal of Oral Implantology ####;#(#):##-##."
    ]
   ],
   "Esposito 2010a": [
@@ -497,7 +497,7 @@
     [
      "20623038"
     ],
-    "Esposito M, Cannizzaro G, Bozzoli P, Checchi L, Ferri V, Landriani S, et al. Effectiveness of prophylactic antibiotics at placement of dental implants"
+    "Esposito M, Cannizzaro G, Bozzoli P, Checchi L, Ferri V, Landriani S, et al. Effectiveness of prophylactic antibiotics at placement of dental implants: a pragmatic multicenter placebo-  Interventions for replacing missing teeth: antibiotic prophylaxis for dental implant placement without bone augmentation procedures (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & So"
    ]
   ],
   "Hosseini 2015": [
@@ -506,7 +506,7 @@
      "10.1563/aaid-joi-D-14-00075"
     ],
     [],
-    "Hosseini B, Byrd WC, Preisser JS, Khan A, Duggan D, Bencharit S. Effects of antibiotics on bone and soft-tissue healing following immediate single-too"
+    "Hosseini B, Byrd WC, Preisser JS, Khan A, Duggan D, Bencharit S. Effects of antibiotics on bone and soft-tissue healing following immediate single-tooth implant placement into sites with apical pathology. Journal of Oral Implantology ####;##(#):e###-##. [DOI: ##.####/aaid-joi-D-##-#####]"
    ]
   ],
   "Important outcomes": [],
@@ -514,14 +514,14 @@
    [
     [],
     [],
-    "Kashani H, Hilon J, Rasoul MH, Friberg B. Influence of a single preoperative dose of antibiotics on the early implant failure rate. A randomized clini"
+    "Kashani H, Hilon J, Rasoul MH, Friberg B. Influence of a single preoperative dose of antibiotics on the early implant failure rate. A randomized clinical trial. Clinical Implant Dentistry and Related Research ####;##(#):###-##. [DOI: ##.####/ cid.#####]"
    ]
   ],
   "Mascarenhas 2023": [
    [
     [],
     [],
-    "Mascarenhas LS, Pedreira KL, Cosme FD, Oliveira AS, de Oliveira G, Azoubel MC, et al. Effect of antibiotic prophylaxis on early loss of implants insta"
+    "Mascarenhas LS, Pedreira KL, Cosme FD, Oliveira AS, de Oliveira G, Azoubel MC, et al. Effect of antibiotic prophylaxis on early loss of implants installed by unexperienced operators. Journal of Oral Implantology ####;##(#):###-##. [DOI: ##.####/ aaid-joi-D-##-#####]"
    ]
   ],
   "Momand 2022": [
@@ -530,7 +530,7 @@
      "10.1111/cid.13068"
     ],
     [],
-    "Momand P, Becktor JP, Naimi-Akbar A, Tobin G, Götrick B. Effect of antibiotic prophylaxis in dental implant surgery: a multicenter placebo-controlled "
+    "Momand P, Becktor JP, Naimi-Akbar A, Tobin G, Götrick B. Effect of antibiotic prophylaxis in dental implant surgery: a multicenter placebo-controlled double-blinded randomized clinical trial. Clinical Implant Dentistry and Related Research ####;##(#):###-##. [DOI: ##.####/cid.#####]"
    ]
   ],
   "Nolan 2014": [
@@ -539,7 +539,7 @@
      "10.1111/clr.12124"
     ],
     [],
-    "Nolan R, Kemmoona M, Polyzois I, Claffey N. The influence of prophylactic antibiotic administration on post-operative morbidity in dental implant surg"
+    "Nolan R, Kemmoona M, Polyzois I, Claffey N. The influence of prophylactic antibiotic administration on post-operative morbidity in dental implant surgery. A prospective double blind randomized controlled clinical trial. Clinical Oral Implants Research ####;##(#):###-#. [DOI: ##.####/clr.#####]"
    ]
   ],
   "Postoperative infections": [],
@@ -549,7 +549,7 @@
      "10.1007/s00784-024-06050-1"
     ],
     [],
-    "Pradillo-Gallego D, Manzano-Moreno FJ, Ocaña-Peinado FM, Olmedo-Gaya MV. Effects of clindamycin and amoxycillin as prophylaxis against early implant f"
+    "Pradillo-Gallego D, Manzano-Moreno FJ, Ocaña-Peinado FM, Olmedo-Gaya MV. Effects of clindamycin and amoxycillin as prophylaxis against early implant failure: doubleblinded randomized clinical trial. Clinical Oral Investigations ####;##(##):###. [DOI: ##.####/s#####-###-#####-#]"
    ]
   ],
   "Prosthesis failures": [],
@@ -557,7 +557,7 @@
    [
     [],
     [],
-    "Tabrizi R, Mobin F, Dehghanpour M, Torabi ZS. Comparison of three antibiotic protocols for prevention of infection in dental implant surgery: a random"
+    "Tabrizi R, Mobin F, Dehghanpour M, Torabi ZS. Comparison of three antibiotic protocols for prevention of infection in dental implant surgery: a randomized clinical trial. Journal of Craniomaxillofacial Surgery ####;##(#):###-#. [DOI: ##.####/ j.jcms.####.##.###]"
    ]
   ],
   "both benefit and harm.": [],

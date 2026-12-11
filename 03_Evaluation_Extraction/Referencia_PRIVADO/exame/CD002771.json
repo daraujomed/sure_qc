@@ -47,8 +47,8 @@
    "estudos": [
     [
      "Cattaneo 1998",
-     "?",
-     "sem referência localizada",
+     "F",
+     "n/e,closed",
      ""
     ],
     [
@@ -59,8 +59,8 @@
     ],
     [
      "Chi Luong 2016",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
@@ -90,7 +90,7 @@
     [
      "Kristoffersen 2023",
      "L",
-     "gold+PMC",
+     "gold+PMC,gold+PMC",
      ""
     ],
     [
@@ -142,8 +142,8 @@
    "estudos": [
     [
      "Cattaneo 1998",
-     "?",
-     "sem referência localizada",
+     "F",
+     "n/e,closed",
      ""
     ],
     [
@@ -154,8 +154,8 @@
     ],
     [
      "Chi Luong 2016",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
@@ -185,7 +185,7 @@
     [
      "Kristoffersen 2023",
      "L",
-     "gold+PMC",
+     "gold+PMC,gold+PMC",
      ""
     ],
     [
@@ -237,8 +237,8 @@
    "estudos": [
     [
      "Cattaneo 1998",
-     "?",
-     "sem referência localizada",
+     "F",
+     "n/e,closed",
      ""
     ],
     [
@@ -291,14 +291,14 @@
     ],
     [
      "Dumalag 2021a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Kristoffersen 2023a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC,gold+PMC",
      ""
     ],
     [
@@ -309,19 +309,19 @@
     ],
     [
      "Chi Luong 2016a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Sloan 1994b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      "cluster?"
     ]
    ],
    "n": 14,
-   "livres": 3
+   "livres": 4
   },
   {
    "legenda": "Figure 5. Forest plot: Subgroup by country income - Outcome: In-hospital mortality or before 40 to 41 weeks' postmenstrual age Any KMC Conventional neonatal care Risk Ratio Risk Ratio Risk of Bias",
@@ -332,14 +332,14 @@
    "estudos": [
     [
      "Cattaneo 1998",
-     "?",
-     "sem referência localizada",
+     "F",
+     "n/e,closed",
      ""
     ],
     [
      "Kristoffersen 2023a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC,gold+PMC",
      ""
     ],
     [
@@ -362,20 +362,20 @@
     ],
     [
      "Sloan 1994b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      "cluster?"
     ],
     [
      "Chi Luong 2016a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Dumalag 2021a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -416,7 +416,7 @@
     ]
    ],
    "n": 14,
-   "livres": 3
+   "livres": 4
   },
   {
    "legenda": "Figure 7. Forest plot: nosocomial infection or sepsis (as defined in individual studies) at any time point Any KMC Conventional neonatal care Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Event",
@@ -469,8 +469,8 @@
     ],
     [
      "Mohammadzadeh 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -525,7 +525,7 @@
    [
     [],
     [],
-    "Ali SM, Sharma J, Sharma R, Alam S. Kangaroo mother care as compared to conventional care for low birth weight babies. Dicle Medical Journal ####;##(#"
+    "Ali SM, Sharma J, Sharma R, Alam S. Kangaroo mother care as compared to conventional care for low birth weight babies. Dicle Medical Journal ####;##(#):###-##. [URL: https:// dergipark.org.tr/tr/download/article-file/#####]"
    ]
   ],
   "Boo 2007": [
@@ -534,10 +534,20 @@
     [
      "17803670"
     ],
-    "Boo NY, Jamli FM. Short duration of skin-to-skin contact: effects on growth and breastfeeding. Journal of Paediatrics and Child Health ####;##(##):###"
+    "Boo NY, Jamli FM. Short duration of skin-to-skin contact: effects on growth and breastfeeding. Journal of Paediatrics and Child Health ####;##(##):###-#. [DOI: ##.####/ j.####-####.####.#####.x] [PMID: ########]"
    ]
   ],
-  "Cattaneo 1998": [],
+  "Cattaneo 1998": [
+   [
+    [
+     "10.1080/080352598750031653"
+    ],
+    [
+     "9764894"
+    ],
+    "Cattaneo A, Davanzo R, Worku B, Surjono A, Echeverria M, Bedri A, et al. Kangaroo mother care for low birthweight infants: a randomized controlled trial in different settings. Acta Paediatrica ####;##(#):###-##. [DOI: ##.####/##################] [PMID: #######]"
+   ]
+  ],
   "Charpak 1997": [
    [
     [
@@ -546,7 +556,7 @@
     [
      "9310525"
     ],
-    "Charpak N, Ruiz-Pelaez JG, Figueroa de CZ, Charpak Y. Kangaroo mother versus traditional care for newborn infants </=#### grams: a randomized, control"
+    "Charpak N, Ruiz-Pelaez JG, Figueroa de CZ, Charpak Y. Kangaroo mother versus traditional care for newborn infants </=#### grams: a randomized, controlled trial. Pediatrics ####;###(#):###-#. [DOI: ##.####/peds.###.#.###] [PMID: #######]"
    ],
    [
     [
@@ -555,7 +565,7 @@
     [
      "29377735"
     ],
-    "Ropars S, Tessier R, Charpak N, Uriza LF. The longterm effects of the kangaroo mother care intervention on cognitive functioning: results from a longi"
+    "Ropars S, Tessier R, Charpak N, Uriza LF. The longterm effects of the kangaroo mother care intervention on cognitive functioning: results from a longitudinal study. Developmental Neuropsychology ####;##(#):##-##. [DOI: ##.####/########.####.#######] [PMID: ########]  Cochrane Database of Systematic Reviews "
    ],
    [
     [
@@ -564,7 +574,7 @@
     [
      "11694683"
     ],
-    "Charpak N, Ruiz-Pelaez JG, Figueroa de CZ, Charpak Y. A randomized, controlled trial of kangaroo mother care: results of follow-up at # year of correc"
+    "Charpak N, Ruiz-Pelaez JG, Figueroa de CZ, Charpak Y. A randomized, controlled trial of kangaroo mother care: results of follow-up at # year of corrected age. Pediatrics ####;###(#):####-#. [DOI: ##.####/peds.###.#.####] [PMID: ########]"
    ],
    [
     [
@@ -573,28 +583,28 @@
     [
      "27965377"
     ],
-    "Charpak N, Tessier R, Ruiz JG, Hernandez JT, Uriza F, Villegas J, et al. Twenty-year follow-up of kangaroo mother care versus traditional care. Pediat"
+    "Charpak N, Tessier R, Ruiz JG, Hernandez JT, Uriza F, Villegas J, et al. Twenty-year follow-up of kangaroo mother care versus traditional care. Pediatrics ####;###(#):e########. [DOI: ##.####/peds.####-####] [PMID: ########]"
    ],
    [
     [
      "10.1016/S0163-6383(03)00037-7"
     ],
     [],
-    "Tessier R, Cristo MB, Velez S, Giron M, Nadeau L, Figueroa Z, et al. Kangaroo mother care: a method for protecting high-risk low birth weight and prem"
+    "Tessier R, Cristo MB, Velez S, Giron M, Nadeau L, Figueroa Z, et al. Kangaroo mother care: a method for protecting high-risk low birth weight and premature infants against developmental delay. Infant Behavior & Development ####;##:###-##. [DOI: ##.####/S####-####(##)#####-#]"
    ],
    [
     [],
     [
      "9685462"
     ],
-    "Tessier R, Cristo M, Velez S, Giron M, de Calume ZF, Ruiz-Palaez JG, et al. Kangaroo mother care and the bonding hypothesis. Pediatrics ####;###(#):e#"
+    "Tessier R, Cristo M, Velez S, Giron M, de Calume ZF, Ruiz-Palaez JG, et al. Kangaroo mother care and the bonding hypothesis. Pediatrics ####;###(#):e##. [DOI: ##.####/ peds.###.#.e##] [PMID: #######]"
    ],
    [
     [
      "10.1515/jpm-2015-2002"
     ],
     [],
-    "Rosero L, Rodríguez E, Charpak N, Fernández S, Montealegre A. Quality of care of kangaroo mother care programs evaluated in ##### infants in Colombia."
+    "Rosero L, Rodríguez E, Charpak N, Fernández S, Montealegre A. Quality of care of kangaroo mother care programs evaluated in ##### infants in Colombia. Journal of Perinatal Medicine ####;##:S#. [ABSTRACT: O-####] [DOI: ##.####/jpm-####-####]"
    ],
    [
     [
@@ -603,7 +613,7 @@
     [
      "19500083"
     ],
-    "Tessier R, Charpak N, Giron M, Cristo M, de Calume ZF, Ruiz-Peláez JG. Kangaroo mother care, home environment and father involvement in the first year"
+    "Tessier R, Charpak N, Giron M, Cristo M, de Calume ZF, Ruiz-Peláez JG. Kangaroo mother care, home environment and father involvement in the first year of life: a randomized controlled study. Acta Paediatrica ####;##(#):####-##. [DOI: ##.####/j.####-####.####.#####.x] [PMID: ########]"
    ],
    [
     [
@@ -612,18 +622,38 @@
     [
      "12006715"
     ],
-    "Weller A, Rozin A, Goldstein A, Charpak N, Ruiz-Pelaez JG, Figueroa de Calume Z, et al. Longitudinal assessment of pituitary-thyroid axis and adrenal "
+    "Weller A, Rozin A, Goldstein A, Charpak N, Ruiz-Pelaez JG, Figueroa de Calume Z, et al. Longitudinal assessment of pituitary-thyroid axis and adrenal function in preterm infants raised by ‘kangaroo mother care’. Hormone Research in Paediatrics ####;##(#-#):##-#. [DOI: ##.####/#########] [PMID: ########]"
    ]
   ],
-  "Chi Luong 2016": [],
-  "Chi Luong 2016a": [],
+  "Chi Luong 2016": [
+   [
+    [
+     "10.1111/apa.13164"
+    ],
+    [
+     "26303808"
+    ],
+    "Chi Luong K, Long Nguyen T, Huynh Thi DH, Carrara HP, Bergman NJ. Newly born low birthweight infants stabilise better in skin-to-skin contact than when separated from their mothers: a randomised controlled trial. Acta Paediatrica ####;###(#):###-##. [DOI: ##.####/apa.#####] [PMID: ########]"
+   ]
+  ],
+  "Chi Luong 2016a": [
+   [
+    [
+     "10.1111/apa.13164"
+    ],
+    [
+     "26303808"
+    ],
+    "Chi Luong K, Long Nguyen T, Huynh Thi DH, Carrara HP, Bergman NJ. Newly born low birthweight infants stabilise better in skin-to-skin contact than when separated from their mothers: a randomised controlled trial. Acta Paediatrica ####;###(#):###-##. [DOI: ##.####/apa.#####] [PMID: ########]"
+   ]
+  ],
   "Coskun 2020": [
    [
     [],
     [
      "31672261"
     ],
-    "Coskun D, Gunay U. The effects of kangaroo care applied by Turkish mothers who have premature babies and cannot breastfeed on their stress levels and "
+    "Coskun D, Gunay U. The effects of kangaroo care applied by Turkish mothers who have premature babies and cannot breastfeed on their stress levels and amount of milk production. Journal of Pediatric Nursing ####;##:e##-##. [DOI: ##.####/ j.pedn.####.##.###] [PMID: ########]"
    ]
   ],
   "DeOcampo 2021": [
@@ -632,48 +662,66 @@
      "10.47895/amp.v55i9.3757"
     ],
     [],
-    "De Ocampo FS, Villanueva-Uy ME. A randomized controlled trial of intermittent kangaroo mother care versus conventional care in increasing the rate of "
+    "De Ocampo FS, Villanueva-Uy ME. A randomized controlled trial of intermittent kangaroo mother care versus conventional care in increasing the rate of weight gain among low-birthweight neonates. Acta Medica Philippina ####;##(#):###-#. [DOI: ##.#####/amp.v##i#.####]"
    ],
    [
     [
      "10.1111/j.1440-1754.2012.02411.x"
     ],
     [],
-    "De Ocampo FS, Uy Ma E. A randomised controlled trial of kangaroo mother care (KMC) versus conventional care in increasing the rate of weight gain amon"
+    "De Ocampo FS, Uy Ma E. A randomised controlled trial of kangaroo mother care (KMC) versus conventional care in increasing the rate of weight gain among low birthweight (LBW) neonates. Journal of Paediatrics and Child Health ####;## Suppl #(Suppl #):##. [DOI: ##.####/j.####-####.####.#####.x]"
    ],
    [
     [],
     [],
-    "NCT########. A randomized, controlled trial of kangaroo mother care in increasing the rate of weight gain among low birth weight neonates admitted in "
+    "NCT########. A randomized, controlled trial of kangaroo mother care in increasing the rate of weight gain among low birth weight neonates admitted in level II neonatal intensive care unit of the philippine general Hospital. https://  Kangaroo mother care to reduce morbidity and mortality in low birthweight infants (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons"
    ]
   ],
   "Dumalag 2021": [
    [
     [],
     [],
-    "Dumalag JA, Villanueva-Uy ME, Raguindin PF. Prolactin level and breastmilk production among mothers of low-birthweight infants admitted to level II ne"
+    "Dumalag JA, Villanueva-Uy ME, Raguindin PF. Prolactin level and breastmilk production among mothers of low-birthweight infants admitted to level II neonatal intensive care unit. Acta Medica Philippina ####;##(#):###–#. [DOI: ##.#####/ amp.v##i#.####]"
    ],
    [
     [
      "10.1089/bfm.2015.29009.abstracts"
     ],
     [],
-    "Raguindin PF, Uy ME, Dumalag JA. Prolactin level and breast milk volume among mothers of low birth weight infants admitted to level II neonatal intens"
+    "Raguindin PF, Uy ME, Dumalag JA. Prolactin level and breast milk volume among mothers of low birth weight infants admitted to level II neonatal intensive care unit who underwent kangaroo mother care. Breastfeeding Medicine ####;## Suppl #(Suppl #):S#. [DOI: ##.####/bfm.####.#####.abstracts]"
    ],
    [
     [],
     [],
-    "ACTRN##############. Kangaroo mother care and its lactogenic effects [Prolactin level and breastmilk production among mothers of low birth weight infa"
+    "ACTRN##############. Kangaroo mother care and its lactogenic effects [Prolactin level and breastmilk production among mothers of low birth weight infants admitted to level II neonatal intensive care unit of the philippine general hospital who underwent kangaroo mother care]. https://anzctr.org.au/ ACTRN##############.aspx (first received ## February ####)."
    ]
   ],
-  "Dumalag 2021a": [],
+  "Dumalag 2021a": [
+   [
+    [],
+    [],
+    "Dumalag JA, Villanueva-Uy ME, Raguindin PF. Prolactin level and breastmilk production among mothers of low-birthweight infants admitted to level II neonatal intensive care unit. Acta Medica Philippina ####;##(#):###–#. [DOI: ##.#####/ amp.v##i#.####]"
+   ],
+   [
+    [
+     "10.1089/bfm.2015.29009.abstracts"
+    ],
+    [],
+    "Raguindin PF, Uy ME, Dumalag JA. Prolactin level and breast milk volume among mothers of low birth weight infants admitted to level II neonatal intensive care unit who underwent kangaroo mother care. Breastfeeding Medicine ####;## Suppl #(Suppl #):S#. [DOI: ##.####/bfm.####.#####.abstracts]"
+   ],
+   [
+    [],
+    [],
+    "ACTRN##############. Kangaroo mother care and its lactogenic effects [Prolactin level and breastmilk production among mothers of low birth weight infants admitted to level II neonatal intensive care unit of the philippine general hospital who underwent kangaroo mother care]. https://anzctr.org.au/ ACTRN##############.aspx (first received ## February ####)."
+   ]
+  ],
   "Eka Pratiwi 2009": [
    [
     [
      "10.14238/pi49.5.2009.253-8"
     ],
     [],
-    "Eka Pratiwi I, Soetjiningsih S, Kardane IM. Effect of kangaroo method on the risk of hypothermia and duration of birth weight regain in low birth weig"
+    "Eka Pratiwi I, Soetjiningsih S, Kardane IM. Effect of kangaroo method on the risk of hypothermia and duration of birth weight regain in low birth weight infants: a randomized controlled trial. Paediatrica Indonesiana ####;##(#):###-#. [DOI: ##.#####/pi##.#.####.###-#]"
    ]
   ],
   "Ghavane 2012": [
@@ -682,17 +730,17 @@
     [
      "23016710"
     ],
-    "Ghavane S, Murki S, Subramanian S, Gaddam P, Kandraju H, Thumalla, et al. Kangaroo mother care in kangaroo ward for improving the growth and breastfee"
+    "Ghavane S, Murki S, Subramanian S, Gaddam P, Kandraju H, Thumalla, et al. Kangaroo mother care in kangaroo ward for improving the growth and breastfeeding outcomes when reaching term gestational age in very low birth weight infants. Acta Paediatrica ####;###(##):e###-#. [DOI: ##.####/ apa.#####] [PMID: ########]  Kangaroo mother care to reduce morbidity and mortality in low birthweight infants (Re"
    ],
    [
     [],
     [],
-    "CTRI/####/##/######. Role of skin to skin contact(KMC) by the mother in comparison with incubator care in the care of a newborn baby with birth weight"
+    "CTRI/####/##/######. Role of skin to skin contact(KMC) by the mother in comparison with incubator care in the care of a newborn baby with birth weight less than ####grams [RCT of kangaroo mother care for improving the growth outcomes at ## weeks of gestational age in VLBW infants]. https:// trialsearch.who.int/Trial#.aspx?TrialID=CTRI/####/##/###### (first received ## April ####)."
    ],
    [
     [],
     [],
-    "Subramanian S, Gavvhane S, Murki S, Gaddam P. Effect of kangaroo mother care (KMC) in comparison with conventional method of care (CMC) on growth and "
+    "Subramanian S, Gavvhane S, Murki S, Gaddam P. Effect of kangaroo mother care (KMC) in comparison with conventional method of care (CMC) on growth and breast feeding in very low birth weight (VLBW) infants at ## weeks of gestational age: a randomized controlled trial. In: Pediatric Academic Societies; #### April ##-May #; Boston (MA). ####."
    ],
    [
     [
@@ -701,7 +749,7 @@
     [
      "28208965"
     ],
-    "Gavhane S, Eklare D, Mohammad H. Long term outcomes of kangaroo mother care in very low birth weight infants. Journal of Clinical and Diagnostic Resea"
+    "Gavhane S, Eklare D, Mohammad H. Long term outcomes of kangaroo mother care in very low birth weight infants. Journal of Clinical and Diagnostic Research ####;##(##):SC##-#. [DOI: ##.####/JCDR/####/#####.####] [PMID: ########]"
    ]
   ],
   "Kadam 2005": [
@@ -712,7 +760,7 @@
     [
      "15684446"
     ],
-    "Kadam S, Binoy S, Kanbur W, Mondkar JA, Fernandez A. Feasibility of kangaroo mother care in Mumbai. Indian Journal of Pediatrics ####;##(#):##-#. [DOI"
+    "Kadam S, Binoy S, Kanbur W, Mondkar JA, Fernandez A. Feasibility of kangaroo mother care in Mumbai. Indian Journal of Pediatrics ####;##(#):##-#. [DOI: ##.####/BF########] [PMID: ########]"
    ]
   ],
   "Kristoffersen 2023": [
@@ -721,27 +769,59 @@
     [
      "36958792"
     ],
-    "Kristoffersen L, Bergseng H, Engesland H, Bagstevold A, Aker K, Støen R. Skin-to-skin contact in the delivery room for very preterm infants: a randomi"
+    "Kristoffersen L, Bergseng H, Engesland H, Bagstevold A, Aker K, Støen R. Skin-to-skin contact in the delivery room for very preterm infants: a randomised clinical trial. BMJ Paediatrics Open ####;#(#):e######. [DOI: ##.####/ bmjpo-####-######] [PMID: ########]"
+   ],
+   [
+    [],
+    [
+     "40238094"
+    ],
+    "Kristoffersen L, Stoen R, Bergseng H, Flottorp ST, Mageroy G, Grunewaldt KH, et al. Immediate skinto-skin contact in very preterm neonates and early childhood neurodevelopment: a randomized clinical trial. JAMA Network Open ####;#(#):e######. [DOI: ##.####/ jamanetworkopen.####.####] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Skin-to-skin after delivery in preterm infants born at ##-## weeks of gestation [Skin-to-skin after delivery in preterm infants born at ##-## weeks of gestation. A randomized controlled trial]. https://clinicaltrials.gov/study/NCT######## (first posted #### December ##)."
    ]
   ],
-  "Kristoffersen 2023a": [],
+  "Kristoffersen 2023a": [
+   [
+    [],
+    [
+     "36958792"
+    ],
+    "Kristoffersen L, Bergseng H, Engesland H, Bagstevold A, Aker K, Støen R. Skin-to-skin contact in the delivery room for very preterm infants: a randomised clinical trial. BMJ Paediatrics Open ####;#(#):e######. [DOI: ##.####/ bmjpo-####-######] [PMID: ########]"
+   ],
+   [
+    [],
+    [
+     "40238094"
+    ],
+    "Kristoffersen L, Stoen R, Bergseng H, Flottorp ST, Mageroy G, Grunewaldt KH, et al. Immediate skinto-skin contact in very preterm neonates and early childhood neurodevelopment: a randomized clinical trial. JAMA Network Open ####;#(#):e######. [DOI: ##.####/ jamanetworkopen.####.####] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Skin-to-skin after delivery in preterm infants born at ##-## weeks of gestation [Skin-to-skin after delivery in preterm infants born at ##-## weeks of gestation. A randomized controlled trial]. https://clinicaltrials.gov/study/NCT######## (first posted #### December ##)."
+   ]
+  ],
   "Kumbhojkar 2016": [
    [
     [],
     [],
-    "Kumbhojkar S, Mokase Y, Sarawade S. Kangaroo mother care (KMC): an alternative to conventional method of care for low birth weight babies. Internation"
+    "Kumbhojkar S, Mokase Y, Sarawade S. Kangaroo mother care (KMC): an alternative to conventional method of care for low birth weight babies. International Journal of Health Sciences and Research ####;#(#):##-##. [URL: https://www.ijhsr.org/ IJHSR_Vol.#_Issue.#_March####/#.pdf]"
    ]
   ],
   "Mohammadzadeh 2011": [
    [
     [],
     [],
-    "Mohammadzadeh A, Farhat A, Jafarzadeh M, Hasanzadeh L, Esmaeli H. Advantages of kangaroo mother care in less than #### grams low birth weight neonates"
+    "Mohammadzadeh A, Farhat A, Jafarzadeh M, Hasanzadeh L, Esmaeli H. Advantages of kangaroo mother care in less than #### grams low birth weight neonates. Medical Journal of the Islamic Republic of Iran ####;##(#):##–#. [URL: https:// mjiri.iums.ac.ir/article-#-###-en.pdf]"
    ],
    [
     [],
     [],
-    "IRCT############N. Comparison of Kangaroo mother care and conventional method in premature of less #### grams birth weight in weight gaining, clinical"
+    "IRCT############N. Comparison of Kangaroo mother care and conventional method in premature of less #### grams birth weight in weight gaining, clinical cyanosis, mother confidence, hospitalization and nosocomial infections. https:// trialsearch.who.int/Trial#.aspx?TrialID=IRCT############N## (first posted ## February ####)."
    ]
   ],
   "Mwendwa 2012": [
@@ -750,7 +830,7 @@
     [
      "26845812"
     ],
-    "Mwendwa AC, Musoke RN, Wamalwa DC. Impact of partial kangaroo mother care on growth rates and duration of hospital stay of low birth weight infants at"
+    "Mwendwa AC, Musoke RN, Wamalwa DC. Impact of partial kangaroo mother care on growth rates and duration of hospital stay of low birth weight infants at the Kenyatta National Hospital, Nairobi. East African Medical Journal ####;##(#):##-#. [PMID: ########]"
    ]
   ],
   "Ramadan 2025": [
@@ -761,12 +841,12 @@
     [
      "40241073"
     ],
-    "Ramadan OM, Alshammari AM, Alruwaili AN, Elsharkawy NB, Alhaiti A, Baraka NI. Transforming neonatal nursing: a randomized controlled trial comparing k"
+    "Ramadan OM, Alshammari AM, Alruwaili AN, Elsharkawy NB, Alhaiti A, Baraka NI. Transforming neonatal nursing: a randomized controlled trial comparing kangaroo care and standard protocols for survival in preterm infants with respiratory distress syndrome. BMC Nursing ####;##(#):###. [DOI: ##.####/s#####-###-#####-#] [PMID: ########]"
    ],
    [
     [],
     [],
-    "NCT########. Early kangaroo mother care versus standard neonatal nursing practices: a randomized controlled trial on survival and nursing outcomes in "
+    "NCT########. Early kangaroo mother care versus standard neonatal nursing practices: a randomized controlled trial on survival and nursing outcomes in preterm infants (<#### g) with mild to moderate respiratory distress. https://clinicaltrials.gov/ study/NCT######## (first posted ## November ####)."
    ]
   ],
   "Ricero-Luistro 2020": [
@@ -777,7 +857,7 @@
     [
      "36539196"
     ],
-    "Ricero-Luistro CP. Effectiveness of kangaroo mother care in reducing morbidity and mortality among preterm neonates on RAM Cannula continuous positive"
+    "Ricero-Luistro CP. Effectiveness of kangaroo mother care in reducing morbidity and mortality among preterm neonates on RAM Cannula continuous positive airway pressure: a randomized controlled trial. Current Pediatric Research ####;##(#):##. [EMBASE: ##########]  Cochrane Database of Systematic Reviews  ##. Şimşek DC, Aydın M, Günay U. Does kangaroo care have an effect on transition time from gavag"
    ]
   ],
   "Simsek 2023": [
@@ -795,39 +875,49 @@
     [
      "7916073"
     ],
-    "Sloan NL, Camacho LW, Rojas EP, Stern C. Kangaroo mother method: randomised controlled trial of an  Cochrane Database of Systematic Reviews  alternati"
+    "Sloan NL, Camacho LW, Rojas EP, Stern C. Kangaroo mother method: randomised controlled trial of an  Cochrane Database of Systematic Reviews  alternative method of care for stabilised low-birthweight infants. Maternidad Isidro Ayora Study Team. Lancet ####;###(####):###-#. [DOI: ##.####/s####-####(##)#####-#] [PMID: #######]"
    ]
   ],
-  "Sloan 1994b": [],
+  "Sloan 1994b": [
+   [
+    [
+     "10.1016/s0140-6736(94)92341-8"
+    ],
+    [
+     "7916073"
+    ],
+    "Sloan NL, Camacho LW, Rojas EP, Stern C. Kangaroo mother method: randomised controlled trial of an  Cochrane Database of Systematic Reviews  alternative method of care for stabilised low-birthweight infants. Maternidad Isidro Ayora Study Team. Lancet ####;###(####):###-#. [DOI: ##.####/s####-####(##)#####-#] [PMID: #######]"
+   ]
+  ],
   "Suman 2008": [
    [
     [],
     [],
-    "Suman RP, Udani R, Nanavanti R. Kangaroo mother care low birth weight infants: a randomized controlled trial. Indian Pediatrics ####;##:##-##. [URL: #"
+    "Suman RP, Udani R, Nanavanti R. Kangaroo mother care low birth weight infants: a randomized controlled trial. Indian Pediatrics ####;##:##-##. [URL: ########https:// www.indianpediatrics.net/jan####/##.pdf]"
    ],
    [
     [],
     [],
-    "Udani RH, Ruchi N, Mauskar NA, Suman RT. KEM Kangaroo bag for kangaroo mother care. kangaroomothercare.org ####. [CENTRAL: CN-########] [URL: https://"
+    "Udani RH, Ruchi N, Mauskar NA, Suman RT. KEM Kangaroo bag for kangaroo mother care. kangaroomothercare.org ####. [CENTRAL: CN-########] [URL: https:// kangaroomothercare.org/wp-content/uploads/####/##/RekhaUdani-#.pdf]"
    ]
   ],
   "Tumukunde 2024": [
    [
     [],
     [],
-    "Tumukunde V, Medvedev MM, Tann CJ, Mambule I, Pitt C, Opondo C, et al. Effectiveness of kangaroo mother care before clinical stabilisation versus stan"
+    "Tumukunde V, Medvedev MM, Tann CJ, Mambule I, Pitt C, Opondo C, et al. Effectiveness of kangaroo mother care before clinical stabilisation versus standard care among neonates at five hospitals in Uganda (OMWaNA): a parallel-group, individually randomised controlled trial and economic evaluation. Lancet ####;###(#####):####-##. Erratum in Lancet. #### Jun #;###(#####):####. doi: ##.####/ S####-####"
    ],
    [
     [],
     [],
-    "NCT########. Kangaroo mother care among unstable low birth weight neonates in Africa [Kangaroo mother care before stabilisation amongst low birth weig"
+    "NCT########. Kangaroo mother care among unstable low birth weight neonates in Africa [Kangaroo mother care before stabilisation amongst low birth weight neonates in Africa (OMWaNA)]. https://clinicaltrials.gov/show/NCT######## (first posted ## June ####)."
    ],
    [
     [],
     [
      "39083500"
     ],
-    "Tumukunde VS, Katongole J, Namukwaya S, Medvedev MM, Nyirenda M, Tann CJ, et al. Kangaroo mother care prior to clinical stabilisation: implementation "
+    "Tumukunde VS, Katongole J, Namukwaya S, Medvedev MM, Nyirenda M, Tann CJ, et al. Kangaroo mother care prior to clinical stabilisation: implementation barriers and facilitators reported by caregivers and health care providers in Uganda. PLOS Global Public Health ####;#(#):e#######. [DOI: ##.####/ journal.pgph.#######] [PMID: ########]"
    ],
    [
     [
@@ -836,7 +926,7 @@
     [
      "37301974"
     ],
-    "Medvedev MM, Tumukunde V, Kirabo-Nagemi C, Greco G, Mambule I, Katumba K, et al. Process and costs for readiness to safely implement immediate kangaro"
+    "Medvedev MM, Tumukunde V, Kirabo-Nagemi C, Greco G, Mambule I, Katumba K, et al. Process and costs for readiness to safely implement immediate kangaroo mother care: a mixed methods evaluation from the OMWaNA trial at five hospitals in Uganda. BMC Health Services Research ####;##(#):###. [DOI: ##.####/s#####-###-#####-z] [PMID: ########]"
    ],
    [
     [
@@ -845,7 +935,7 @@
     [
      "32005286"
     ],
-    "Medvedev MM, Tumukunde V, Mambule I, Tann CJ, Waiswa P, Canter RR, et al. Operationalising kangaroo Mother care before stabilisation amongst low birth"
+    "Medvedev MM, Tumukunde V, Mambule I, Tann CJ, Waiswa P, Canter RR, et al. Operationalising kangaroo Mother care before stabilisation amongst low birth Weight Neonates in Africa (OMWaNA): protocol for a randomised controlled trial to examine mortality impact in Uganda. Trials ####;##(#):###. [DOI: ##.####/s#####-###-####-#] [PMID: ########]"
    ]
   ],
   "Wang 2022": [
@@ -856,12 +946,12 @@
     [
      "33910468"
     ],
-    "Wang Y, Dong W, Zhang L, Zhang R. The effect of kangaroo mother care on aEEG activity and neurobehavior in preterm infants: a randomized controlled tr"
+    "Wang Y, Dong W, Zhang L, Zhang R. The effect of kangaroo mother care on aEEG activity and neurobehavior in preterm infants: a randomized controlled trial. Journal of Maternal-Fetal & Neonatal Medicine ####;##(##):####-#. [DOI: ##.####/########.####.#######] [PMID: ########]"
    ],
    [
     [],
     [],
-    "ChiCTR##########. Effect of kangaroo mother care on neurodevelopmental outcomes and repeated procedural pain  Kangaroo mother care to reduce morbidity"
+    "ChiCTR##########. Effect of kangaroo mother care on neurodevelopmental outcomes and repeated procedural pain  Kangaroo mother care to reduce morbidity and mortality in low birthweight infants (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  in premature infants. https://trialsea"
    ]
   ],
   "Worku 2005": [
@@ -872,7 +962,7 @@
     [
      "15840760"
     ],
-    "Worku B, Kassie A. Kangaroo mother care: a randomized controlled trial on effectiveness of early kangaroo mother care for the low birthweight infants "
+    "Worku B, Kassie A. Kangaroo mother care: a randomized controlled trial on effectiveness of early kangaroo mother care for the low birthweight infants in Addis Ababa, Ethiopia. Journal of Tropical Pediatrics ####;##(#):##-#. [DOI: ##.####/tropej/ fmh###] [PMID: ########]"
    ]
   ]
  },

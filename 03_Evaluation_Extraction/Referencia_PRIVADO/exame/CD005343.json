@@ -39,37 +39,37 @@
    "estudos": [
     [
      "TRUST",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "SCORPION",
      "L",
-     "bronze,hybrid",
+     "titulo~bronze,titulo~bronze,bronze,titulo~closed,hybrid",
      ""
     ],
     [
      "EORTC-55971",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~closed,titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "CHORUS",
-     "F",
-     "titulo~closed,titulo~closed",
+     "L",
+     "titulo~closed,titulo~bronze,titulo~closed,titulo~closed",
      ""
     ],
     [
      "Onda 2016",
      "F",
-     "closed",
+     "titulo~closed,closed,titulo~closed",
      ""
     ]
    ],
    "n": 5,
-   "livres": 1
+   "livres": 4
   },
   {
    "legenda": "Figure 5. NACT PCRS Hazard Ratio Hazard Ratio Risk of Bias Study or Subgroup log[Hazard Ratio] SE Total Total Weight IV, Random, 95% CI IV, Random, 95% CI A B C D E F G",
@@ -80,32 +80,32 @@
    "estudos": [
     [
      "EORTC-55971",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~closed,titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "CHORUS",
-     "F",
-     "titulo~closed,titulo~closed",
+     "L",
+     "titulo~closed,titulo~bronze,titulo~closed,titulo~closed",
      ""
     ],
     [
      "Onda 2016",
      "F",
-     "closed",
+     "titulo~closed,closed,titulo~closed",
      ""
     ],
     [
      "SCORPION",
      "L",
-     "bronze,hybrid",
+     "titulo~bronze,titulo~bronze,bronze,titulo~closed,hybrid",
      ""
     ],
     [
      "TRUST",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~bronze",
      ""
     ],
     [
@@ -116,7 +116,7 @@
     ]
    ],
    "n": 6,
-   "livres": 1
+   "livres": 4
   },
   {
    "legenda": "Figure 6. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
@@ -127,37 +127,37 @@
    "estudos": [
     [
      "CHORUS",
-     "F",
-     "titulo~closed,titulo~closed",
+     "L",
+     "titulo~closed,titulo~bronze,titulo~closed,titulo~closed",
      ""
     ],
     [
      "EORTC-55971",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~closed,titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "Onda 2016b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed,closed,titulo~closed",
      ""
     ],
     [
      "SCORPION",
      "L",
-     "bronze,hybrid",
+     "titulo~bronze,titulo~bronze,bronze,titulo~closed,hybrid",
      ""
     ],
     [
      "TRUST",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~bronze",
      ""
     ]
    ],
    "n": 5,
-   "livres": 1
+   "livres": 4
   },
   {
    "legenda": "Figure 7. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
@@ -169,31 +169,31 @@
     [
      "Onda 2016",
      "F",
-     "closed",
+     "titulo~closed,closed,titulo~closed",
      ""
     ],
     [
      "SCORPION",
      "L",
-     "bronze,hybrid",
+     "titulo~bronze,titulo~bronze,bronze,titulo~closed,hybrid",
      ""
     ],
     [
      "TRUST",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "EORTC-55971",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~closed,titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "CHORUS",
-     "F",
-     "titulo~closed,titulo~closed",
+     "L",
+     "titulo~closed,titulo~bronze,titulo~closed,titulo~closed",
      ""
     ],
     [
@@ -210,7 +210,7 @@
     ]
    ],
    "n": 7,
-   "livres": 1
+   "livres": 4
   },
   {
    "legenda": "Figure 8. NACT PCRS Risk Ratio Risk Ratio Risk of Bias",
@@ -221,32 +221,32 @@
    "estudos": [
     [
      "CHORUS",
-     "F",
-     "titulo~closed,titulo~closed",
+     "L",
+     "titulo~closed,titulo~bronze,titulo~closed,titulo~closed",
      ""
     ],
     [
      "SCORPION",
      "L",
-     "bronze,hybrid",
+     "titulo~bronze,titulo~bronze,bronze,titulo~closed,hybrid",
      ""
     ],
     [
      "TRUST",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "EORTC-55971",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~closed,titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "Onda 2016",
      "F",
-     "closed",
+     "titulo~closed,closed,titulo~closed",
      ""
     ],
     [
@@ -257,7 +257,7 @@
     ]
    ],
    "n": 6,
-   "livres": 1
+   "livres": 4
   },
   {
    "legenda": "Figure 9. NACT PCRS Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [EORTC QLQ-C30 score (higher = better outcome)] SD [EORTC QLQ-C30 score (higher = better outcome)] Total Mean [E",
@@ -268,25 +268,25 @@
    "estudos": [
     [
      "CHORUS",
-     "F",
-     "titulo~closed,titulo~closed",
+     "L",
+     "titulo~closed,titulo~bronze,titulo~closed,titulo~closed",
      ""
     ],
     [
      "EORTC-55971",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~green,titulo~closed,titulo~bronze,titulo~bronze",
      ""
     ],
     [
      "SCORPION",
      "L",
-     "bronze,hybrid",
+     "titulo~bronze,titulo~bronze,bronze,titulo~closed,hybrid",
      ""
     ]
    ],
    "n": 3,
-   "livres": 1
+   "livres": 3
   }
  ],
  "refs": {
@@ -295,12 +295,12 @@
    [
     [],
     [],
-    "Kehoe S, Hook J, Nankivell M, Jayson GC, Kitchener H, Lopes T, et al. Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian"
+    "Kehoe S, Hook J, Nankivell M, Jayson GC, Kitchener H, Lopes T, et al. Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian cancer (CHORUS): an open-label, randomised, controlled, non-inferiority trial. Lancet ####;###(####):###-##."
    ],
    [
     [],
     [],
-    "Law K, Murray C, Kehoe S. CHORUS - a randomised study to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with a"
+    "Law K, Murray C, Kehoe S. CHORUS - a randomised study to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with advanced epithelial ovarian, primary peritoneal or fallopian tube carcinoma. In: Annual Meeting of the British Gynaecological Cancer Society; #### Nov ##-Dec #; Manchester, UK. ####:##."
    ],
    [
     [],
@@ -310,64 +310,64 @@
    [
     [],
     [],
-    "NCT########. A randomized feasibility trial to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with advanced ep"
+    "NCT########. A randomized feasibility trial to determine the impact of timing of surgery and chemotherapy in newly diagnosed patients with advanced epithelial ovarian, primary peritoneal or fallopian tube carcinoma. https:// clinicaltrials.gov/study/NCT######## first posted #### (accessed # July ####)NCT########. "
    ],
    [
     [],
     [],
-    "Vergote I, Coens C, Nankivell M, Kristensen GB, Parmar MK, Ehlen T, et al. Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian "
+    "Vergote I, Coens C, Nankivell M, Kristensen GB, Parmar MK, Ehlen T, et al. Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian cancers: pooled analysis of individual patient data from the EORTC ##### and CHORUS trials. Lancet Oncology ####;##:####-#."
    ],
    [
     [],
     [],
-    "Kehoe S, Hook J, Nankivell M. Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC CHORUS trial. Journal "
+    "Kehoe S, Hook J, Nankivell M. Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC CHORUS trial. Journal of Clinical Oncology ####;## Suppl(##):Abstract ####."
    ],
    [
     [],
     [],
-    "Kehoe S. Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC chorus trial. International Journal of Gyne"
+    "Kehoe S. Chemotherapy or upfront surgery for newly diagnosed advanced ovarian cancer: results from the MRC chorus trial. International Journal of Gynecological Cancer (##th International Meeting of the European Society of Gynaecological Oncology, ESGO; #### Oct ##-##; Liverpool, UK) ####;##:##."
    ]
   ],
   "EORTC-55971": [
    [
     [],
     [],
-    "Vergote I, Trope CG, Amant F, Kristensen GB, Ehlen T, Johnson N, et al. Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer"
+    "Vergote I, Trope CG, Amant F, Kristensen GB, Ehlen T, Johnson N, et al. Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer. New England Journal of Medicine ####;###(##):###-##."
    ],
    [
     [],
     [],
-    "Vergote I, Amant F, Kristensen G, Ehlen T, Reed NS, Casado A. Primary surgery or neoadjuvant chemotherapy followed by interval debulking surgery in ad"
+    "Vergote I, Amant F, Kristensen G, Ehlen T, Reed NS, Casado A. Primary surgery or neoadjuvant chemotherapy followed by interval debulking surgery in advanced ovarian cancer. European Journal of Cancer ####;## Suppl #(Suppl #):S##-##."
    ],
    [
     [],
     [],
-    "Vergote I, Tropé CG, Amant F, Ehlen T, Reed NS, Casado A. Neoadjuvant chemotherapy is the better treatment option in some patients with stage IIIc to "
+    "Vergote I, Tropé CG, Amant F, Ehlen T, Reed NS, Casado A. Neoadjuvant chemotherapy is the better treatment option in some patients with stage IIIc to IV ovarian cancer. Journal of Clinical Oncology ####;##(##):####-#."
    ],
    [
     [],
     [],
-    "Vergote I, Coens C, Nankivell M, Kristensen GB, Parmar MK, Ehlen T, et al. Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian "
+    "Vergote I, Coens C, Nankivell M, Kristensen GB, Parmar MK, Ehlen T, et al. Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian cancers: pooled analysis of individual patient data from the EORTC ##### and CHORUS trials. Lancet Oncology ####;##:####-#."
    ],
    [
     [],
     [],
-    "Verleye L, Ottevanger PB, Kristensen GB, Ehlen T, Johnson N, Van der Burg ME, et al. Quality of pathology reports for advanced ovarian cancer: are we "
+    "Verleye L, Ottevanger PB, Kristensen GB, Ehlen T, Johnson N, Van der Burg ME, et al. Quality of pathology reports for advanced ovarian cancer: are we missing essential information? An audit of ### pathology reports from the EORTCGCG #####/NCIC-CTG OV## neoadjuvant trial. European Journal of Cancer ####;##(#):##-##."
    ],
    [
     [],
     [],
-    "Greimel E, Kristensen G, Vergote I, Hoskins P, Van der Burg ME, Casado Herraez A, et al. Quality of life in advanced ovarian cancer patients: a random"
+    "Greimel E, Kristensen G, Vergote I, Hoskins P, Van der Burg ME, Casado Herraez A, et al. Quality of life in advanced ovarian cancer patients: a randomized phase III study comparing upfront debulking surgery versus neo-adjuvant chemotherapy. International Journal of Gynecological Cancer ####;##:S###."
    ],
    [
     [],
     [],
-    "Greimel E, Kristensen GB, Van der Burg ME, Coronado P, Rustin G, Del Rio AS, et al. Quality of life of advanced ovarian cancer patients in the randomi"
+    "Greimel E, Kristensen GB, Van der Burg ME, Coronado P, Rustin G, Del Rio AS, et al. Quality of life of advanced ovarian cancer patients in the randomized phase III study comparing  Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley &"
    ],
    [
     [],
     [],
-    "NCT########. Randomized phase III study comparing upfront debulking surgery versus neo-adjuvant chemotherapy in patients with Stage IIIc or IV epithel"
+    "NCT########. Randomized phase III study comparing upfront debulking surgery versus neo-adjuvant chemotherapy in patients with Stage IIIc or IV epithelial ovarian carcinoma. Intergroup Study (EORTC #####/NCIC OV##). https:// clinicaltrials.gov/study/NCT######## first posted #### (accessed # Jul ####)."
    ]
   ],
   "Important outcomes": [],
@@ -375,71 +375,99 @@
    [
     [],
     [],
-    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Nakamura K, et al. Comparison of treatment invasiveness between upfront debulking surgery versus i"
+    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Nakamura K, et al. Comparison of treatment invasiveness between upfront debulking surgery versus interval debulking surgery following neoadjuvant chemotherapy for stage III/IV ovarian, tubal, and peritoneal cancers in a phase III randomised trial: Japan Clinical Oncology Group Study JCOG####. European Journal of Cancer ####;##:##-##."
    ],
    [
     [],
     [],
-    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al; Japan Clinical Oncology Group. Comparison of survival between primary debulking su"
+    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al; Japan Clinical Oncology Group. Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial. European Journal of Cancer ####;###:###-##."
    ],
    [
     [],
     [],
-    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Takehara K, et al. Comparison of survival between upfront primary debulking surgery versus neoadju"
+    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Takehara K, et al. Comparison of survival between upfront primary debulking surgery versus neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomized trial: JCOG####. Journal of Clinical Oncology ####;##:## Suppl."
    ],
    [
     [
      "10.1016/j.ejca.2020.02.020"
     ],
     [],
-    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al. Comparison of survival between primary debulking surgery and neoadjuvant chemother"
+    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al. Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/ IV ovarian, tubal and peritoneal cancers in phase III randomised trial. European Journal of Cancer ####;###:###-##. [DOI: ##.####/j.ejca.####.##.###]"
    ],
    [
     [],
     [],
-    "Onda T, Matsumoto K, Shibata T, Sato A, Fukuda H, Konishi I, et al. Phase III trial of upfront debulking surgery versus neoadjuvant chemotherapy for s"
+    "Onda T, Matsumoto K, Shibata T, Sato A, Fukuda H, Konishi I, et al. Phase III trial of upfront debulking surgery versus neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers: Japan Clinical Oncology Group Study JCOG####. Japanese Journal of Clinical Oncology ####;##(#):##-#."
    ]
   ],
-  "Onda 2016b": [],
+  "Onda 2016b": [
+   [
+    [],
+    [],
+    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Nakamura K, et al. Comparison of treatment invasiveness between upfront debulking surgery versus interval debulking surgery following neoadjuvant chemotherapy for stage III/IV ovarian, tubal, and peritoneal cancers in a phase III randomised trial: Japan Clinical Oncology Group Study JCOG####. European Journal of Cancer ####;##:##-##."
+   ],
+   [
+    [],
+    [],
+    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al; Japan Clinical Oncology Group. Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial. European Journal of Cancer ####;###:###-##."
+   ],
+   [
+    [],
+    [],
+    "Onda T, Satoh T, Saito T, Kasamatsu T, Nakanishi T, Takehara K, et al. Comparison of survival between upfront primary debulking surgery versus neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomized trial: JCOG####. Journal of Clinical Oncology ####;##:## Suppl."
+   ],
+   [
+    [
+     "10.1016/j.ejca.2020.02.020"
+    ],
+    [],
+    "Onda T, Satoh T, Ogawa G, Saito T, Kasamatsu T, Nakanishi T, et al. Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/ IV ovarian, tubal and peritoneal cancers in phase III randomised trial. European Journal of Cancer ####;###:###-##. [DOI: ##.####/j.ejca.####.##.###]"
+   ],
+   [
+    [],
+    [],
+    "Onda T, Matsumoto K, Shibata T, Sato A, Fukuda H, Konishi I, et al. Phase III trial of upfront debulking surgery versus neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers: Japan Clinical Oncology Group Study JCOG####. Japanese Journal of Clinical Oncology ####;##(#):##-#."
+   ]
+  ],
   "SCORPION": [
    [
     [],
     [],
-    "Fagotti A, Ferrandina G, Vizzielli G, Fanfani F, Gallotta V, Chiantera V, et al. Phase III randomised clinical trial comparing primary surgery versus "
+    "Fagotti A, Ferrandina G, Vizzielli G, Fanfani F, Gallotta V, Chiantera V, et al. Phase III randomised clinical trial comparing primary surgery versus neoadjuvant chemotherapy in advanced epithelial ovarian cancer with high tumour load (SCORPION trial): final analysis of peri-operative outcome. European Journal of Cancer ####;##:##-##."
    ],
    [
     [],
     [],
-    "NCT########. Surgical complications related to primary or interval debulking in ovarian neoplasm. https:// clinicaltrials.gov/study/NCT######## first "
+    "NCT########. Surgical complications related to primary or interval debulking in ovarian neoplasm. https:// clinicaltrials.gov/study/NCT######## first posted ## October ####."
    ],
    [
     [],
     [],
-    "Fagotti A, Ferrandina MG, Vizzielli G, Pasciuto T, Fanfani F, Gallotta V, et al. Randomized trial of primary debulking surgery versus neoadjuvant chem"
+    "Fagotti A, Ferrandina MG, Vizzielli G, Pasciuto T, Fanfani F, Gallotta V, et al. Randomized trial of primary debulking surgery versus neoadjuvant chemotherapy for advanced epithelial ovarian cancer (SCORPION-NCT########). International Journal of Gynecological Cancer ####;##(##):####-##. [DOI: ##.####/ ijgc-####-######]  Cochrane Database of Systematic Reviews "
    ],
    [
     [],
     [],
-    "Fagotti A, Ferrandina MG, Vizzielli G, Pasciuto T, Fanfani F, Gallotta V, et al. Randomized trial of primary debulking surgery versus neoadjuvant chem"
+    "Fagotti A, Ferrandina MG, Vizzielli G, Pasciuto T, Fanfani F, Gallotta V, et al. Randomized trial of primary debulking surgery versus neoadjuvant chemotherapy for advanced epithelial ovarian cancer (SCORPION-NCT########). International Journal of Gynecological Cancer ####;##(##):####-##. [DOI: ##.####/ ijgc-####-######]"
    ],
    [
     [
      "10.1136/ijgc-2022-ESGO.849"
     ],
     [],
-    "Marchetti C, Scambia G, Giannarelli D, Vizzielli G, Ferrandina MG, Tortorella L, et al. Quality of life in patients with advanced ovarian cancer after"
+    "Marchetti C, Scambia G, Giannarelli D, Vizzielli G, Ferrandina MG, Tortorella L, et al. Quality of life in patients with advanced ovarian cancer after primary debulking surgery versus neoadjuvant chemotherapy: results from the randomized SCORPION trial. International Journal of Gynecological Cancer ####;##:A###-A###. [DOI: ##.####/ijgc-####-ESGO.###]"
    ],
    [
     [],
     [],
-    "Fagotti A, Vizzielli G, Ferrandina G, Fanfani F, Gallotta V, Chiantera V, et al. Survival analyses from a randomized trial of primary debulking surger"
+    "Fagotti A, Vizzielli G, Ferrandina G, Fanfani F, Gallotta V, Chiantera V, et al. Survival analyses from a randomized trial of primary debulking surgery versus neoadjuvant chemotherapy for advanced epithelial ovarian cancer with high tumor load (SCORPION trial). Journal of Clinical Oncology ####;##(## Suppl):####."
    ],
    [
     [
      "10.1111/1471-0528.17558"
     ],
     [],
-    "Marchetti C, Giannarelli D, Vizzielli G, Ferrandina MG, Tortorella L, Fanfani F, et al. Quality of life in patients with advanced ovarian cancer after"
+    "Marchetti C, Giannarelli D, Vizzielli G, Ferrandina MG, Tortorella L, Fanfani F, et al. Quality of life in patients with advanced ovarian cancer after primary debulking surgery versus neoadjuvant chemotherapy: results from the randomised SCORPION trial (NCT########). BJOG ####;###(##):####-##. [DOI: ##.####/####-####.#####]"
    ]
   ],
   "SCORPIONe": [],
@@ -448,22 +476,22 @@
    [
     [],
     [],
-    "Mahner S, Heitz F, Salehi S, Reuss A, Guyon F, Bois AD, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov##"
+    "Mahner S, Heitz F, Salehi S, Reuss A, Guyon F, Bois AD, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov##/AGO-OVAR OP#). Journal of Clinical Oncology ####;##(##):LBA####. [DOI: #.####/ JCO.####.##.##_suppl.LBA####] "
    ],
    [
     [],
     [],
-    "Mahner S, Heitz F, Burges A, Reuss A, Kramer B, Schmalfeldt B, et al. Role of neoadjuvant chemotherapy in advanced ovarian cancer: TRUST-trial of radi"
+    "Mahner S, Heitz F, Burges A, Reuss A, Kramer B, Schmalfeldt B, et al. Role of neoadjuvant chemotherapy in advanced ovarian cancer: TRUST-trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov##/ AGO-OVAR OP#). In: Oncology Research and Treatment Conference (Jahrestagung der Deutschen, Osterreichischen und Schweizerischen); Annual Meeting of German, Austrian and Swiss Societ"
    ],
    [
     [],
     [],
-    "Reuss A, Du Bois A, Harter P, Fotopoulou C, Sehouli J, Aletti G, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (E"
+    "Reuss A, Du Bois A, Harter P, Fotopoulou C, Sehouli J, Aletti G, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov##/agoOVAR OP#). International Journal of Gynecological Cancer ####;##(#):####-##."
    ],
    [
     [],
     [],
-    "Mahner S, Heitz F, Burges A, Reuss A, Kraemer B, Schmalfeldt B, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (EN"
+    "Mahner S, Heitz F, Burges A, Reuss A, Kraemer B, Schmalfeldt B, et al. TRUST: trial of radical upfront surgical therapy in advanced ovarian cancer (ENGOT ov##/AGO-OVAR OP#). Journal of Clinical Oncology (Annual Meeting of the American Society of Clinical Oncology, ASCO, ####; United States ### ####) ####;##(## Suppl #):-."
    ]
   ]
  },

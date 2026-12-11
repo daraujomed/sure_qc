@@ -23,8 +23,8 @@
    "estudos": [
     [
      "Behnke 2000",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~closed",
      ""
     ],
     [
@@ -35,14 +35,14 @@
     ],
     [
      "Eaton 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Greening 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed",
      ""
     ],
     [
@@ -60,13 +60,13 @@
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -83,8 +83,8 @@
     ],
     [
      "Man 2004",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze+PMC",
      ""
     ],
     [
@@ -107,7 +107,7 @@
     ]
    ],
    "n": 14,
-   "livres": 7
+   "livres": 10
   },
   {
    "legenda": "Figure 5. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.7 Mortality Pulmonary rehabilitation Usual care Odds Ratio Odds Ratio Risk of Bias Study or Subgroup Events Total Ev",
@@ -118,8 +118,8 @@
    "estudos": [
     [
      "Behnke 2000",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~closed",
      ""
     ],
     [
@@ -130,8 +130,8 @@
     ],
     [
      "Greening 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed",
      ""
     ],
     [
@@ -149,13 +149,13 @@
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -190,8 +190,8 @@
     ],
     [
      "López-López 2021a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "green,gold+PMC",
      ""
     ],
     [
@@ -208,14 +208,14 @@
     ],
     [
      "Man 2004",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze+PMC",
      ""
     ],
     [
      "Mirza 2020",
-     "?",
-     "sem referência localizada",
+     "L",
+     "hybrid,n/e",
      ""
     ],
     [
@@ -244,8 +244,8 @@
     ],
     [
      "Troosters 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -256,7 +256,7 @@
     ]
    ],
    "n": 23,
-   "livres": 8
+   "livres": 13
   },
   {
    "legenda": "Figure 6. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.13 Health-related quality of life: St George's Respiratory Questionnaire ",
@@ -268,37 +268,37 @@
     [
      "Borges 2014",
      "F",
-     "titulo~closed",
+     "titulo~closed,titulo~closed",
      ""
     ],
     [
      "Daabis 2017",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold",
      ""
     ],
     [
      "Deepak 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~diamond",
      ""
     ],
     [
      "Greening 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed",
      ""
     ],
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -321,8 +321,8 @@
     ],
     [
      "Man 2004",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze+PMC",
      ""
     ],
     [
@@ -339,7 +339,7 @@
     ]
    ],
    "n": 12,
-   "livres": 5
+   "livres": 9
   },
   {
    "legenda": "Figure 7. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.28 six-minute walk test Mean Difference Mean Difference Risk of Bias",
@@ -350,20 +350,20 @@
    "estudos": [
     [
      "Behnke 2000",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~closed",
      ""
     ],
     [
      "Borges 2014",
      "F",
-     "titulo~closed",
+     "titulo~closed,titulo~closed",
      ""
     ],
     [
      "Carr 2009",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -374,20 +374,20 @@
     ],
     [
      "Daabis 2017",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold",
      ""
     ],
     [
      "Deepak 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~diamond",
      ""
     ],
     [
      "Eaton 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -411,13 +411,13 @@
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -434,8 +434,8 @@
     ],
     [
      "Liao 2015",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~gold+PMC",
      ""
     ],
     [
@@ -464,14 +464,14 @@
     ],
     [
      "Troosters 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Troosters 2010",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -482,7 +482,7 @@
     ]
    ],
    "n": 22,
-   "livres": 9
+   "livres": 13
   },
   {
    "legenda": "Figure 8. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.40 Hospital readmission (to end of follow-up) with separated new trial data Pulmonary rehabilitation Usual care Odds",
@@ -493,26 +493,26 @@
    "estudos": [
     [
      "Behnke 2000",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~closed",
      ""
     ],
     [
      "Eaton 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Greening 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed",
      ""
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -523,8 +523,8 @@
     ],
     [
      "Man 2004",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze+PMC",
      ""
     ],
     [
@@ -560,7 +560,7 @@
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
@@ -571,7 +571,7 @@
     ]
    ],
    "n": 13,
-   "livres": 7
+   "livres": 10
   },
   {
    "legenda": "Figure 9. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.41 Mortality with separated new trial data Pulmonary rehabilitation Usual care Odds Ratio Odds Ratio Risk of Bias",
@@ -582,20 +582,20 @@
    "estudos": [
     [
      "Behnke 2000",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~closed",
      ""
     ],
     [
      "Greening 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed",
      ""
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -606,8 +606,8 @@
     ],
     [
      "Man 2004",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze+PMC",
      ""
     ],
     [
@@ -618,8 +618,8 @@
     ],
     [
      "Troosters 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -643,7 +643,7 @@
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
@@ -672,8 +672,8 @@
     ],
     [
      "López-López 2021a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "green,gold+PMC",
      ""
     ],
     [
@@ -690,8 +690,8 @@
     ],
     [
      "Mirza 2020",
-     "?",
-     "sem referência localizada",
+     "L",
+     "hybrid,n/e",
      ""
     ],
     [
@@ -714,7 +714,7 @@
     ]
    ],
    "n": 22,
-   "livres": 8
+   "livres": 13
   },
   {
    "legenda": "Figure 10. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.42 Health-related quality of life: SGRQ total with separated new trial data ",
@@ -726,25 +726,25 @@
     [
      "Borges 2014",
      "F",
-     "titulo~closed",
+     "titulo~closed,titulo~closed",
      ""
     ],
     [
      "Deepak 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~diamond",
      ""
     ],
     [
      "Greening 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~hybrid+PMC,titulo~closed",
      ""
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -755,8 +755,8 @@
     ],
     [
      "Man 2004",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze+PMC",
      ""
     ],
     [
@@ -773,14 +773,14 @@
     ],
     [
      "Daabis 2017",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold",
      ""
     ],
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
@@ -797,7 +797,7 @@
     ]
    ],
    "n": 12,
-   "livres": 5
+   "livres": 9
   },
   {
    "legenda": "Figure 11. Forest plot of comparison: 1 Rehabilitation versus usual care, outcome: 1.43 six-minute walk test with separated new trial data ",
@@ -808,32 +808,32 @@
    "estudos": [
     [
      "Behnke 2000",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze,titulo~closed",
      ""
     ],
     [
      "Borges 2014",
      "F",
-     "titulo~closed",
+     "titulo~closed,titulo~closed",
      ""
     ],
     [
      "Carr 2009",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Deepak 2014",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~diamond",
      ""
     ],
     [
      "Eaton 2009",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -850,8 +850,8 @@
     ],
     [
      "Ko 2011",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -862,8 +862,8 @@
     ],
     [
      "Liao 2015",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~gold+PMC",
      ""
     ],
     [
@@ -874,14 +874,14 @@
     ],
     [
      "Troosters 2002",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Troosters 2010",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
@@ -892,8 +892,8 @@
     ],
     [
      "Daabis 2017",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold",
      ""
     ],
     [
@@ -905,7 +905,7 @@
     [
      "Knaut 2020",
      "L",
-     "gold+PMC,closed",
+     "gold+PMC,titulo~closed,closed",
      ""
     ],
     [
@@ -940,7 +940,7 @@
     ]
    ],
    "n": 22,
-   "livres": 9
+   "livres": 13
   }
  ],
  "refs": {
@@ -948,49 +948,63 @@
    [
     [],
     [],
-    "Behnke M, Taube C, Kirsten D, Lehnigk B, Jorres RA, Magnussen H. Home-based exercise is capable of preserving hospital-based improvements in severe ch"
+    "Behnke M, Taube C, Kirsten D, Lehnigk B, Jorres RA, Magnussen H. Home-based exercise is capable of preserving hospital-based improvements in severe chronic obstructive pulmonary disease. Respiratory Medicine ####;##(##):####-##.  Pulmonary rehabilitation following exacerbations of chronic obstructive pulmonary disease (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & "
    ],
    [
     [],
     [],
-    "Behnke M, Jorres RA, Kirsten D, Magnussen H. Clinical benefits of a combined hospital and home-based exercise programme over ## months in patients wit"
+    "Behnke M, Jorres RA, Kirsten D, Magnussen H. Clinical benefits of a combined hospital and home-based exercise programme over ## months in patients with severe COPD. Monaldi Archives for Chest Disease ####;##(#):##-##."
    ]
   ],
   "Borges 2014": [
    [
     [],
     [],
-    "Borges RC, Carvalho CR. Impact of resistance training in chronic obstructive pulmonary disease patients during periods of acute exacerbation. Archives"
+    "Borges RC, Carvalho CR. Impact of resistance training in chronic obstructive pulmonary disease patients during periods of acute exacerbation. Archives of Physical Medicine and Rehabilitation ####;##(#):####-##."
    ],
    [
     [],
     [],
-    "Borges R, Carvalho CR. Effect of resistance training during hospitalization in the systemic inflammation, functional capacity and muscle strength in C"
+    "Borges R, Carvalho CR. Effect of resistance training during hospitalization in the systemic inflammation, functional capacity and muscle strength in COPD patients. In: European Respiratory Journal. Vol. ##. ####:####."
    ]
   ],
-  "Carr 2009": [],
+  "Carr 2009": [
+   [
+    [],
+    [],
+    "Carr SJ, Hill K, Brooks D, Goldstein RS. Pulmonary rehabilitation after acute exacerbation of chronic obstructive pulmonary disease in patients who previously completed a pulmonary rehabilitation program. Journal of Cardiopulmonary Rehabilitation and Prevention ####;##(#):###-##."
+   ]
+  ],
   "Cox 2018": [
    [
     [
      "10.3310/hta22110"
     ],
     [],
-    "Cox M, O'Connor C, Biggs K, Hind D, Bortolami O, Franklin M, et al. The feasibility of early pulmonary rehabilitation and activity after COPD exacerba"
+    "Cox M, O'Connor C, Biggs K, Hind D, Bortolami O, Franklin M, et al. The feasibility of early pulmonary rehabilitation and activity after COPD exacerbations: external pilot randomised controlled trial, qualitative case study and exploratory economic evaluation. Health Technology Assessment ####;##(##):#-###. [DOI: ##.####/hta#####]"
    ]
   ],
-  "Daabis 2017": [],
+  "Daabis 2017": [
+   [
+    [
+     "10.1016/j.ejcdt.2016.07.003"
+    ],
+    [],
+    "Daabis R, Hassan M, Zidan M. Endurance and strength training in pulmonary rehabilitation for COPD patients. Egyptian  Pulmonary rehabilitation following exacerbations of chronic obstructive pulmonary disease (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  Journal of Chest Disea"
+   ]
+  ],
   "Deepak 2014": [
    [
     [],
     [],
-    "Deepak TH, Mohapatra PR, Janmeja AK, Sood P, Gupta M. Outcome of pulmonary rehabilitation in patients after acute exacerbation of chronic obstructive "
+    "Deepak TH, Mohapatra PR, Janmeja AK, Sood P, Gupta M. Outcome of pulmonary rehabilitation in patients after acute exacerbation of chronic obstructive pulmonary disease. Indian Journal of Chest Diseases & Allied Sciences ####;##(#):#-##.  Cochrane Database of Systematic Reviews "
    ]
   ],
   "Eaton 2009": [
    [
     [],
     [],
-    "Eaton T, Young P, Fergusson W, Moodie L, Zeng I, O'Kane F, et al. Does early pulmonary rehabilitation reduce acute health-care utilization in COPD pat"
+    "Eaton T, Young P, Fergusson W, Moodie L, Zeng I, O'Kane F, et al. Does early pulmonary rehabilitation reduce acute health-care utilization in COPD patients admitted with an exacerbation? A randomized controlled study. Respirology ####;##(#):###-#."
    ]
   ],
   "Ghanem 2010": [
@@ -999,26 +1013,26 @@
      "10.4103/1817-1737.58955"
     ],
     [],
-    "Ghanem M, Elaal EA, Mehany M, Tolba K. Home-based pulmonary rehabilitation program: effect on exercise tolerance and quality of life in chronic obstru"
+    "Ghanem M, Elaal EA, Mehany M, Tolba K. Home-based pulmonary rehabilitation program: effect on exercise tolerance and quality of life in chronic obstructive pulmonary disease patients. Annals of Thoracic Medicine ####;#(#):##-##. [DOI: ##.####/####-####.#####]"
    ]
   ],
   "Greening 2014": [
    [
     [],
     [],
-    "Greening NJ, Williams JE, Hussain SF, Harvey-Dunstan TC, Bankart MJ, Chaplin EJ, et al. An early rehabilitation intervention to enhance recovery durin"
+    "Greening NJ, Williams JE, Hussain SF, Harvey-Dunstan TC, Bankart MJ, Chaplin EJ, et al. An early rehabilitation intervention to enhance recovery during hospital admission for an exacerbation of chronic respiratory disease: randomised controlled trial. BMJ ####;###:g####."
    ],
    [
     [],
     [],
-    "Harvey-Dunstan T, Greening N, Williams J, Bankart J, Hussain S, Chaplin E, et al. Early pulmonary rehabilitation for exacerbations of chronic respirat"
+    "Harvey-Dunstan T, Greening N, Williams J, Bankart J, Hussain S, Chaplin E, et al. Early pulmonary rehabilitation for exacerbations of chronic respiratory disease (CRD): functional results. European Respiratory Journal ####;##(Suppl ##):####."
    ]
   ],
   "He 2015": [
    [
     [],
     [],
-    "He M, Yu S, Wang L, Lv H, Qiu Z. Efficiency and safety of pulmonary rehabilitation in acute exacerbation of chronic obstructive pulmonary disease. Med"
+    "He M, Yu S, Wang L, Lv H, Qiu Z. Efficiency and safety of pulmonary rehabilitation in acute exacerbation of chronic obstructive pulmonary disease. Medical Science Monitor ####;##:###-##."
    ]
   ],
   "Health-related quality of life": [],
@@ -1028,19 +1042,19 @@
      "10.2147/COPD.S91253"
     ],
     [],
-    "Johnson-Warrington V, Rees K, Gelder C, Morgan MD, Singh SJ. Can a supported self-management program for COPD upon hospital discharge reduce readmissi"
+    "Johnson-Warrington V, Rees K, Gelder C, Morgan MD, Singh SJ. Can a supported self-management program for COPD upon hospital discharge reduce readmissions? A randomized controlled trial. International Journal of Chronic Obstructive Pulmonary Disease ####;##(#):####-#. [DOI: ##.####/COPD.S#####]"
    ],
    [
     [],
     [],
-    "Johnson-Warrington V, Rees K, Gelder C, Singh SJ. A supported self-management programme for chronic obstructive pulmonary disease (COPD) upon hospital"
+    "Johnson-Warrington V, Rees K, Gelder C, Singh SJ. A supported self-management programme for chronic obstructive pulmonary disease (COPD) upon hospital discharge: a randomised controlled trial. American Journal of Respiratory and Critical Care Medicine ####;###(Meeting Abstracts):A####."
    ]
   ],
   "Kirsten 1998": [
    [
     [],
     [],
-    "Kirsten DK, Taube C, Lehnigk B, Jorres RA, Magnussen H. Exercise training improves recovery in patients with COPD after an acute exacerbation. Respira"
+    "Kirsten DK, Taube C, Lehnigk B, Jorres RA, Magnussen H. Exercise training improves recovery in patients with COPD after an acute exacerbation. Respiratory Medicine ####;##(##):####-#."
    ]
   ],
   "Kjærgaard 2020": [
@@ -1049,14 +1063,14 @@
      "10.1183/23120541.00173-2019"
     ],
     [],
-    "Kjærgaard JL, Juhl CB, Lange P, Wilcke JT. Early pulmonary rehabilitation after acute exacerbation of COPD: a randomised controlled trial. ERJ Open Re"
+    "Kjærgaard JL, Juhl CB, Lange P, Wilcke JT. Early pulmonary rehabilitation after acute exacerbation of COPD: a randomised controlled trial. ERJ Open Research ####;#(#):#. [DOI: ##.####/########.#####-####]"
    ],
    [
     [
      "10.1136/bmjresp-2020-000582"
     ],
     [],
-    "Kjærgaard J, Juhl CB, Lange P, Wilcke T. Adherence to early pulmonary rehabilitation after COPD exacerbation and risk of hospital readmission: a secon"
+    "Kjærgaard J, Juhl CB, Lange P, Wilcke T. Adherence to early pulmonary rehabilitation after COPD exacerbation and risk of hospital readmission: a secondary analysis of the COPD-EXAREHAB study. BMJ Open Respiratory Research ####;#(#):#. [DOI: ##.####/bmjresp-####-######]"
    ]
   ],
   "Knaut 2020": [
@@ -1065,26 +1079,26 @@
      "10.1155/2020/6492720"
     ],
     [],
-    "Knaut C, Bonfanti Mesquita C, Dourado VZ, de Godoy I, Tanni SE. Evaluation of inflammatory markers in patients undergoing a short-term aerobic exercis"
+    "Knaut C, Bonfanti Mesquita C, Dourado VZ, de Godoy I, Tanni SE. Evaluation of inflammatory markers in patients undergoing a short-term aerobic exercise program while hospitalized due to acute exacerbation of COPD. International Journal of Inflammation ####;####(#):#######. [DOI: ##.####/####/#######]"
    ],
    [
     [],
     [],
-    "Knaut C, Mesquita CB, Margotto SS, Cezare TJ, Vale SS, Coelho LS, et al. Evaluation of aerobic exercise program during hospitalization in quality of l"
+    "Knaut C, Mesquita CB, Margotto SS, Cezare TJ, Vale SS, Coelho LS, et al. Evaluation of aerobic exercise program during hospitalization in quality of life and in exercise capacity after one month of discharge in exacerbated COPD patients. European Respiratory Journal ####;##(#):P###."
    ],
    [
     [
      "10.1183/1393003.congress-2017.PA4897"
     ],
     [],
-    "Knaut C, Bonfanti C, Margotto S, Cezare T, Prudente R, Dourado V, et al. Evaluation of aerobic exercise program during hospitalization in quality of l"
+    "Knaut C, Bonfanti C, Margotto S, Cezare T, Prudente R, Dourado V, et al. Evaluation of aerobic exercise program during hospitalization in quality of life and inflammatory markers after one month of discharge in exacerbated COPD patients. European Respiratory Journal ####;##(Suppl ##):PA####. [DOI: ##.####/#######.congress-####.PA####]"
    ]
   ],
   "Ko 2011": [
    [
     [],
     [],
-    "Ko FW, Dai DL, Ngai J, Tung A, Ng S, Lai K, et al. Effect of early pulmonary rehabilitation on health care utilization and health status in patients h"
+    "Ko FW, Dai DL, Ngai J, Tung A, Ng S, Lai K, et al. Effect of early pulmonary rehabilitation on health care utilization and health status in patients hospitalized with acute exacerbations of COPD. Respirology ####;##(#):###-##."
    ]
   ],
   "Ko 2016": [
@@ -1093,7 +1107,7 @@
      "10.1136/thoraxjnl-2016-208396"
     ],
     [],
-    "Ko F, Cheung NK, Rainer TH, Lum C, Wong I, Hui D. Comprehensive care programme for patients with chronic obstructive pulmonary disease: a randomized c"
+    "Ko F, Cheung NK, Rainer TH, Lum C, Wong I, Hui D. Comprehensive care programme for patients with chronic obstructive pulmonary disease: a randomized controlled trial. Thorax ####;##(#):###-#. [DOI: ##.####/thoraxjnl-####-######]"
    ]
   ],
   "Ko 2021": [
@@ -1102,14 +1116,14 @@
      "10.1111/resp.13872"
     ],
     [],
-    "Ko FW, Tam W, Siu EH, Chan KP, Ngai JC, Ng SS, et al. Effect of short-course exercise training on the frequency of exacerbations and physical activity"
+    "Ko FW, Tam W, Siu EH, Chan KP, Ngai JC, Ng SS, et al. Effect of short-course exercise training on the frequency of exacerbations and physical activity in patients with COPD: a randomized controlled trial. Respirology ####;##(#):##-#. [DOI: ##.####/resp.#####]"
    ]
   ],
   "Liao 2015": [
    [
     [],
     [],
-    "Liao LY, Chen KM, Chung WS, Chien JY. Efficacy of a respiratory rehabilitation exercise training package in hospitalized elderly patients with acute e"
+    "Liao LY, Chen KM, Chung WS, Chien JY. Efficacy of a respiratory rehabilitation exercise training package in hospitalized elderly patients with acute exacerbation of COPD: a randomized control trial. International Journal of Chronic Obstructive Pulmonary Disease ####;##(#):####-#."
    ]
   ],
   "Liao 2021": [
@@ -1118,12 +1132,12 @@
      "10.21037/apm-21-2157"
     ],
     [],
-    "Liao S, Wang F, Lin Q, Jian F, Li Y, Zhong Q, et al. Effect of sitting and lying Liuzijue exercise for pulmonary rehabilitation in acute exacerbation "
+    "Liao S, Wang F, Lin Q, Jian F, Li Y, Zhong Q, et al. Effect of sitting and lying Liuzijue exercise for pulmonary rehabilitation in acute exacerbation of chronic obstructive pulmonary disease patients with non-invasive ventilation: a randomized controlled trial. Annals of Palliative Medicine ####;##(#):####-##. [DOI: ##.#####/apm-##-####]"
    ],
    [
     [],
     [],
-    "Yi J, Wang F, Yue R, Lin Q, Ding R, Xie X, et al. Effect of sitting and lying Liuzijue for lung rehabilitation in acute exacerbation of chronic obstru"
+    "Yi J, Wang F, Yue R, Lin Q, Ding R, Xie X, et al. Effect of sitting and lying Liuzijue for lung rehabilitation in acute exacerbation of chronic obstructive pulmonary disease patients with non-invasive ventilation: study protocol for a randomized controlled trial. Medicine ####;##(##):e#####. [DOI: ##.####/ MD.################]"
    ]
   ],
   "Lu 2020": [
@@ -1132,7 +1146,7 @@
      "10.1111/crj.13164"
     ],
     [],
-    "Lu H, Liu N, Hu JY, Wang X, Li Y, Song M, et al. The effectiveness, safety and compliance of Zheng's supine rehabilitation exercise as a rehabilitatio"
+    "Lu H, Liu N, Hu JY, Wang X, Li Y, Song M, et al. The effectiveness, safety and compliance of Zheng's supine rehabilitation exercise as a rehabilitation programme among elderly patients with AECOPD. Clinical Respiratory Journal ####;##(#):###-##. [DOI: ##.####/crj.#####]"
    ]
   ],
   "López-López 2018": [
@@ -1141,7 +1155,7 @@
      "10.1016/j.medcli.2018.03.012"
     ],
     [],
-    "Lopez Lopez L, Granados Santiago M, Donaire Galindo M, Torres Sanchez I, Ortiz Rubio A, Valenza MC. Efficacy of combined electrostimulation in patient"
+    "Lopez Lopez L, Granados Santiago M, Donaire Galindo M, Torres Sanchez I, Ortiz Rubio A, Valenza MC. Efficacy of combined electrostimulation in patients with acute exacerbation of COPD: randomised clinical trial. Medicina Clinica ####;###(#):###-#. [DOI: ##.####/j.medcli.####.##.###]"
    ]
   ],
   "López-López 2020": [
@@ -1150,14 +1164,14 @@
      "10.1080/09638288.2019.1609099"
     ],
     [],
-    "Lopez-Lopez L, Valenza MC, Rodriguez-Torres J, TorresSanchez I, Granados-Santiago M, Valenza-Demet G. Results on health-related quality of life and fu"
+    "Lopez-Lopez L, Valenza MC, Rodriguez-Torres J, TorresSanchez I, Granados-Santiago M, Valenza-Demet G. Results on health-related quality of life and functionality of a patientcentered self-management program in hospitalized COPD: a randomized control trial. Disability and Rehabilitation ####;##(##):####-##. [DOI: ##.####/########.####.#######]"
    ],
    [
     [
      "10.1183/13993003.congress-2019.PA2893"
     ],
     [],
-    "López López L, Conde Valero A, Jiménez Lozano G, Granados Santiago M, Romero Fernández R, Valenza MC. Effects of a self-management program in exacerba"
+    "López López L, Conde Valero A, Jiménez Lozano G, Granados Santiago M, Romero Fernández R, Valenza MC. Effects of a self-management program in exacerbated chronic obstructive pulmonary disease. European Respiratory Journal ####;##(Suppl ##):PA####. [DOI: ##.####/########.congress-####.PA####]"
    ]
   ],
   "López-López 2021": [
@@ -1166,46 +1180,76 @@
      "10.1080/09593985.2019.1694611"
     ],
     [],
-    "Lopez-Lopez L, Torres-Sanchez I, RodriguezTorres J, Cabrera-Martos I, Cahalin LP, Valenza MC. Randomized feasibility study of twice a day functional e"
+    "Lopez-Lopez L, Torres-Sanchez I, RodriguezTorres J, Cabrera-Martos I, Cahalin LP, Valenza MC. Randomized feasibility study of twice a day functional electrostimulation in patients with severe chronic obstructive pulmonary disease hospitalized for acute exacerbation. Physiotherapy Theory and Practice ####;##(##):####-#. [DOI: ##.####/########.####.#######]"
    ]
   ],
-  "López-López 2021a": [],
+  "López-López 2021a": [
+   [
+    [
+     "10.1080/09593985.2019.1694611"
+    ],
+    [],
+    "Lopez-Lopez L, Torres-Sanchez I, RodriguezTorres J, Cabrera-Martos I, Cahalin LP, Valenza MC. Randomized feasibility study of twice a day functional electrostimulation in patients with severe chronic obstructive pulmonary disease hospitalized for acute exacerbation. Physiotherapy Theory and Practice ####;##(##):####-#. [DOI: ##.####/########.####.#######]"
+   ],
+   [
+    [
+     "10.3390/healthcare9091102"
+    ],
+    [],
+    "Lopez-Lopez L, Calvache-Mateo A, Rodriguez-Torres J, Granados-Santiago M, Ortiz-Rubio A, Valenza MC. A feasibility and efficacy randomized controlled trial of two exercise programs in severe AECOPD patients with resting hypoxemia. Healthcare ####;#(#):####. [DOI: ##.####/healthcare#######]"
+   ]
+  ],
   "Machado 2025": [
    [
     [
      "10.1136/thorax-2024-221760"
     ],
     [],
-    "Machado A, Dias C, Paixão C, Gonçalves AP, Burtin C, Marques A. Short-term effects of home-based pulmonary rehabilitation during outpatient-managed ex"
+    "Machado A, Dias C, Paixão C, Gonçalves AP, Burtin C, Marques A. Short-term effects of home-based pulmonary rehabilitation during outpatient-managed exacerbations of COPD: a randomised controlled trial. Thorax ####;##(#):###-##. [DOI: ##.####/thorax-####-######]"
    ],
    [
     [
      "10.1183/09031936.00140507"
     ],
     [],
-    "Machado AF, Dias C, Paixao C, Goncalves AP, Burtin C, Marques A. Effects of home-based pulmonary rehabilitation on the symptoms of people with exacerb"
+    "Machado AF, Dias C, Paixao C, Goncalves AP, Burtin C, Marques A. Effects of home-based pulmonary rehabilitation on the symptoms of people with exacerbations of COPD: a mixed-  Pulmonary rehabilitation following exacerbations of chronic obstructive pulmonary disease (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. "
    ],
    [
     [],
     [],
-    "Machado A, Dias C, Goncalves AP, Burtin C, Marques A. Effects at #-months follow-up of pulmonary rehabilitation in outpatients with an exacerbation of"
+    "Machado A, Dias C, Goncalves AP, Burtin C, Marques A. Effects at #-months follow-up of pulmonary rehabilitation in outpatients with an exacerbation of COPD - a randomized controlled trial. Pulmonology ####;##:S###. "
    ]
   ],
   "Man 2004": [
    [
     [],
     [],
-    "Man WD, Polkey MI, Donaldson N, Gray BJ, Moxham J. Community pulmonary rehabilitation after hospitalisation for acute exacerbations of chronic obstruc"
+    "Man WD, Polkey MI, Donaldson N, Gray BJ, Moxham J. Community pulmonary rehabilitation after hospitalisation for acute exacerbations of chronic obstructive pulmonary disease: randomised controlled study. BMJ ####;###:####."
    ]
   ],
-  "Mirza 2020": [],
+  "Mirza 2020": [
+   [
+    [
+     "10.1016/j.yrmex.2020.100024"
+    ],
+    [],
+    "Mirza FT, Jenkins S, Harrold M, Othman SK, Ismail R, Tengku Ismail TS, et al. Initiating exercise training early during the hospitalisation for an exacerbation of chronic obstructive pulmonary disease improves exercise capacity and quadriceps strength: a randomised controlled trial: early exercise during COPD exacerbation. Respiratory Medicine ####;#:######. [DOI: ##.####/j.yrmex.####.######] "
+   ],
+   [
+    [
+     "10.1183/13993003.congress2015.PA743"
+    ],
+    [],
+    "Tahirah F, Jenkins S, Othman SK, Ismail R, Ismail T, Hill K. A randomised controlled trial of individualised, progressed early exercise in patients hospitalised with an acute exacerbation of chronic obstructive pulmonary disease (AECOPD). European Respiratory Journal ####;##(Suppl ##):PA###. [DOI: ##.####/########.congress####.PA###] "
+   ]
+  ],
   "Mohammed 2026": [
    [
     [
      "10.1007/s11845-026-04343-w"
     ],
     [],
-    "Mohammed M, Musa TH, Komolafe TE, Ibrahim FG, Gahamy HS, Kotb SF, et al. Efficacy of inpatient pulmonary rehabilitation in elderly patients with acute"
+    "Mohammed M, Musa TH, Komolafe TE, Ibrahim FG, Gahamy HS, Kotb SF, et al. Efficacy of inpatient pulmonary rehabilitation in elderly patients with acute exacerbation of COPD: randomised controlled trial study. Irish Journal of Medical Science ####;###:####–##. [DOI: ##.####/s#####-###-#####-w] "
    ]
   ],
   "Mortality": [],
@@ -1213,7 +1257,7 @@
    [
     [],
     [],
-    "Murphy N, Bell C, Costello RW. Extending a home from hospital care programme for COPD exacerbations to include pulmonary rehabilitation. Respiratory M"
+    "Murphy N, Bell C, Costello RW. Extending a home from hospital care programme for COPD exacerbations to include pulmonary rehabilitation. Respiratory Medicine ####;##(##):####-###."
    ]
   ],
   "Nava 1998": [
@@ -1227,7 +1271,7 @@
    [
     [],
     [],
-    "Seymour JM, Moore L, Jolley CJ, Ward K, Creasey J, Steier JS, et al. Outpatient pulmonary rehabilitation following acute exacerbations of COPD. Thorax"
+    "Seymour JM, Moore L, Jolley CJ, Ward K, Creasey J, Steier JS, et al. Outpatient pulmonary rehabilitation following acute exacerbations of COPD. Thorax ####;##(#):###-#."
    ]
   ],
   "Torres-Sánchez 2017": [
@@ -1236,14 +1280,14 @@
      "10.1080/15412555.2016.1209476"
     ],
     [],
-    "Torres-Sánchez I, Valenza MC, Cabrera-Martos I, López-Torres I, Benítez-Feliponi Á, Conde-Valero A. Effects of an exercise intervention in frail older"
+    "Torres-Sánchez I, Valenza MC, Cabrera-Martos I, López-Torres I, Benítez-Feliponi Á, Conde-Valero A. Effects of an exercise intervention in frail older patients with chronic obstructive pulmonary disease hospitalized due to an exacerbation: a randomized controlled trial. COPD ####;##(#):##-##. [DOI: ##.####/########.####.#######]"
    ],
    [
     [
      "10.1183/13993003.congress-2016.PA4425"
     ],
     [],
-    "Valenza MC, Torres-Sanchez I, Nunez-Flores TD, DiazPelegrina A, Rodriguez-Torres J, Moreno-Ramirez MP. Results of an exercise intervention in frail ol"
+    "Valenza MC, Torres-Sanchez I, Nunez-Flores TD, DiazPelegrina A, Rodriguez-Torres J, Moreno-Ramirez MP. Results of an exercise intervention in frail older patients with acute exacerbation of COPD. European Respiratory Journal ####;##(Suppl ##):PA####. [DOI: ##.####/########.congress-####.PA####]"
    ]
   ],
   "Torres-Sánchez 2018": [
@@ -1252,26 +1296,26 @@
      "10.1080/09638288.2017.1323236"
     ],
     [],
-    "Torres-Sánchez I, Valenza MC, Cebrià i Iranzo MDÀ, López-López L, Moreno-Ramírez MP, Ortíz-Rubio A. Effects of different physical therapy programs on "
+    "Torres-Sánchez I, Valenza MC, Cebrià i Iranzo MDÀ, López-López L, Moreno-Ramírez MP, Ortíz-Rubio A. Effects of different physical therapy programs on perceived health status in acute exacerbation of chronic obstructive pulmonary disease patients: a randomized clinical trial. Disability and Rehabilitation ####;##(##):####-##. [DOI: ##.####/########.####.#######]"
    ]
   ],
   "Troosters 2002": [
    [
     [],
     [],
-    "Troosters T, Gosselink R, Decramer M. Short- and long-term effects of outpatient rehabilitation in patients with chronic obstructive pulmonary disease"
+    "Troosters T, Gosselink R, Decramer M. Short- and long-term effects of outpatient rehabilitation in patients with chronic obstructive pulmonary disease: a randomized trial. American Journal of Medicine ####;###(#):###-##."
    ],
    [
     [],
     [],
-    "Troosters T, Gosselink R, De Paepe K, Decramer M. Pulmonary rehabilitation improves survival in COPD patients with a recent severe acute exacerbation."
+    "Troosters T, Gosselink R, De Paepe K, Decramer M. Pulmonary rehabilitation improves survival in COPD patients with a recent severe acute exacerbation. American Journal of Respiratory and Critical Care Medicine ####;###(#):A##."
    ]
   ],
   "Troosters 2010": [
    [
     [],
     [],
-    "Troosters T, Probst VS, Crul T, Pitta F, Gayan-Ramirez G, Decramer M, et al. Resistance training prevents deterioration in quadriceps muscle function "
+    "Troosters T, Probst VS, Crul T, Pitta F, Gayan-Ramirez G, Decramer M, et al. Resistance training prevents deterioration in quadriceps muscle function during acute exacerbations of chronic obstructive pulmonary disease. American Journal of Respiratory and Critical Care Medicine ####;###(##):####-#."
    ]
   ],
   "Zeng 2024": [
@@ -1280,7 +1324,7 @@
      "10.2340/jrm.v56.39953"
     ],
     [],
-    "Zeng Y, Wu Q, Chen Y, Cai S. Early comprehensive pulmonary rehabilitation for hospitalized patients with acute ex-acerbation of chronic obstructive pu"
+    "Zeng Y, Wu Q, Chen Y, Cai S. Early comprehensive pulmonary rehabilitation for hospitalized patients with acute ex-acerbation of chronic obstructive pulmonary disease: a randomized controlled trial. Journal of Rehabilitation Medicine ####;##:jrm#####. [DOI: ##.####/jrm.v##.#####]"
    ]
   ]
  },

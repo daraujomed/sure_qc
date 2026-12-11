@@ -31,62 +31,62 @@
    "estudos": [
     [
      "Ahn 2012a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "green,green",
      "cluster?"
     ],
     [
      "Ahn 2012b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "green,green",
      "cluster?"
     ],
     [
      "Choi 2013c",
-     "?",
-     "sem referência localizada",
+     "L",
+     "titulo~gold",
      ""
     ],
     [
      "Drescher 2014d",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Moore 1987e",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      "cluster?"
     ],
     [
      "Moore 1987f",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      "cluster?"
     ],
     [
      "Olumide 2015g",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      "cluster?"
     ],
     [
      "Ponirou 2014g",
-     "?",
-     "sem referência localizada",
+     "L",
+     "bronze+PMC,bronze+PMC,closed,closed",
      "cluster?"
     ],
     [
      "Sangowawa 2011g",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      "cluster?"
     ],
     [
      "Williams 2018h",
-     "?",
-     "sem referência localizada",
+     "L",
+     "bronze+PMC,hybrid+PMC,hybrid+PMC",
      "cluster?"
     ],
     [
@@ -97,7 +97,7 @@
     ]
    ],
    "n": 11,
-   "livres": 0
+   "livres": 3
   },
   {
    "legenda": "Figure 3. First aid-related skills within one month after first aid training First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias Study or Subgroup log[RR] SE Total Total Weight",
@@ -108,134 +108,134 @@
    "estudos": [
     [
      "Beskind 2016a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed,titulo~closed",
      "cluster?"
     ],
     [
      "Beskind 2016b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed,titulo~closed",
      "cluster?"
     ],
     [
      "Bobrow 2011c",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Bobrow 2011d",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Bobrow 2011e",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Bollig 2009f",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      "cluster?"
     ],
     [
      "Callejas 2004g",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Callejas 2004h",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Capone 2000i",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Godfred 2013j",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC,gold+PMC",
      ""
     ],
     [
      "Godfred 2013k",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC,gold+PMC",
      ""
     ],
     [
      "Goralnick 2018l",
-     "?",
-     "sem referência localizada",
+     "L",
+     "bronze+PMC,bronze+PMC",
      "cluster?"
     ],
     [
      "Jorge-Soto 2016m",
-     "?",
-     "sem referência localizada",
+     "L",
+     "diamond",
      "cluster?"
     ],
     [
      "Lynch 2005n",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed,closed,closed",
      ""
     ],
     [
      "Lynch 2005o",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed,closed,closed",
      ""
     ],
     [
      "Lynch 2005p",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed,closed,closed",
      ""
     ],
     [
      "Lynch 2005q",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed,closed,closed",
      ""
     ],
     [
      "Monsieurs 2004r",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      ""
     ],
     [
      "Panchal 2014s",
-     "?",
-     "sem referência localizada",
+     "L",
+     "closed,bronze+PMC,bronze+PMC",
      "cluster?"
     ],
     [
      "Reder 2006t",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      "cluster?"
     ],
     [
      "Reder 2006u",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      "cluster?"
     ],
     [
      "Reder 2006v",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,closed",
      "cluster?"
     ],
     [
@@ -246,7 +246,7 @@
     ]
    ],
    "n": 23,
-   "livres": 0
+   "livres": 5
   },
   {
    "legenda": "Figure 4. First aid-related self-efficacy within one month after first aid training First aid training No first aid training Risk Ratio Risk Ratio Risk of Bias Study or Subgroup Events Total Events To",
@@ -258,13 +258,13 @@
     [
      "Drescher 2014a",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "McIntyre 2021b",
-     "?",
-     "sem referência localizada",
+     "L",
+     "bronze,bronze,gold+PMC,closed,closed",
      "cluster?"
     ],
     [
@@ -281,7 +281,7 @@
     ]
    ],
    "n": 4,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Figure 5. First aid-related willingness to help within one month after first aid training First aid training No first aid training RoM RoM Risk of Bias Study or Subgroup log[RoM] SE Total Total Weight",
@@ -292,20 +292,20 @@
    "estudos": [
     [
      "Choi 2013a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "titulo~gold",
      ""
     ],
     [
      "Lynch 2010b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Lynch 2010c",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -328,50 +328,543 @@
     ]
    ],
    "n": 6,
-   "livres": 0
+   "livres": 1
   }
  ],
  "refs": {
-  "Ahn 2012a": [],
-  "Ahn 2012b": [],
-  "Beskind 2016a": [],
-  "Beskind 2016b": [],
-  "Bobrow 2011c": [],
-  "Bobrow 2011d": [],
-  "Bobrow 2011e": [],
-  "Bollig 2009f": [],
-  "Callejas 2004g": [],
-  "Callejas 2004h": [],
-  "Capone 2000i": [],
-  "Choi 2013a": [],
-  "Choi 2013c": [],
+  "Ahn 2012a": [
+   [
+    [
+     "10.1016/j.resuscitation.2012.05.004"
+    ],
+    [
+     "22613273"
+    ],
+    "Ahn J, Min Y, Lee S, Park E, Lee C, Lee J, et al. Teaching basic life support to children using a humorous video. Resuscitation  First aid training for laypeople (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  ####;##(#):e###-#. [DOI: ##.####/j.resuscitation.####.##.###] [PMID:"
+   ],
+   [
+    [],
+    [],
+    "KCT#######. Could comic brief CPR video improves the knowledge of basic life support (BLS) in middle school students? [코믹 요약 심폐소생술 교육 비디오의 시청이 청 소년들의 기본 심폐소생술 지식을 향상 시키는가?]. https:// cris.nih.go.kr/cris/search/detailSearch.do?seq=####&search_ page=L (first posted ## January ####)."
+   ]
+  ],
+  "Ahn 2012b": [
+   [
+    [
+     "10.1016/j.resuscitation.2012.05.004"
+    ],
+    [
+     "22613273"
+    ],
+    "Ahn J, Min Y, Lee S, Park E, Lee C, Lee J, et al. Teaching basic life support to children using a humorous video. Resuscitation  First aid training for laypeople (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  ####;##(#):e###-#. [DOI: ##.####/j.resuscitation.####.##.###] [PMID:"
+   ],
+   [
+    [],
+    [],
+    "KCT#######. Could comic brief CPR video improves the knowledge of basic life support (BLS) in middle school students? [코믹 요약 심폐소생술 교육 비디오의 시청이 청 소년들의 기본 심폐소생술 지식을 향상 시키는가?]. https:// cris.nih.go.kr/cris/search/detailSearch.do?seq=####&search_ page=L (first posted ## January ####)."
+   ]
+  ],
+  "Beskind 2016a": [
+   [
+    [
+     "10.1016/j.resuscitation.2016.03.022"
+    ],
+    [
+     "27112909"
+    ],
+    "Beskind DL, Stolz U, Thiede R, Hoyer R, Burns W, Brown J, et al. Viewing a brief chest-compression-only CPR video improves bystander CPR performance and responsiveness in high school students: a cluster randomized trial. Resuscitation  First aid training for laypeople (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidenc"
+   ],
+   [
+    [],
+    [],
+    "Beskind D, Thiede R, Hoyer R, Ludgate M, McMorrow D, Tiutan T, et al. Impact of viewing an ultrabrief chest compression-only video or teaching a chest compression-only class on lay bystander CPR performance in a high school. In: Circulation. Resuscitation Science Symposium edition. Vol. ###. ####:A###."
+   ]
+  ],
+  "Beskind 2016b": [
+   [
+    [
+     "10.1016/j.resuscitation.2016.03.022"
+    ],
+    [
+     "27112909"
+    ],
+    "Beskind DL, Stolz U, Thiede R, Hoyer R, Burns W, Brown J, et al. Viewing a brief chest-compression-only CPR video improves bystander CPR performance and responsiveness in high school students: a cluster randomized trial. Resuscitation  First aid training for laypeople (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidenc"
+   ],
+   [
+    [],
+    [],
+    "Beskind D, Thiede R, Hoyer R, Ludgate M, McMorrow D, Tiutan T, et al. Impact of viewing an ultrabrief chest compression-only video or teaching a chest compression-only class on lay bystander CPR performance in a high school. In: Circulation. Resuscitation Science Symposium edition. Vol. ###. ####:A###."
+   ]
+  ],
+  "Bobrow 2011c": [
+   [
+    [
+     "10.1161/CIRCOUTCOMES.110.959353"
+    ],
+    [
+     "21386066"
+    ],
+    "Bobrow BJ, Vadeboncoeur TF, Spaite DW, Potts J, Denninghoff K, Chikani V, et al. The effectiveness of ultrabrief and brief educational videos for training lay responders in hands-only cardiopulmonary resuscitation. Implications for the future of citizen cardiopulmonary resuscitation training. Circulation: Cardiovascular Quality and Outcomes ####;#(#):###-#. [DOI: ##.####/CIRCOUTCOMES.###.######] ["
+   ],
+   [
+    [],
+    [],
+    "NCT########. Ultra-brief versus brief hands only CPR video training with and without psychomotor skill practice. clinicaltrials.gov/ct#/show/NCT######## (first posted ## August ####). "
+   ]
+  ],
+  "Bobrow 2011d": [
+   [
+    [
+     "10.1161/CIRCOUTCOMES.110.959353"
+    ],
+    [
+     "21386066"
+    ],
+    "Bobrow BJ, Vadeboncoeur TF, Spaite DW, Potts J, Denninghoff K, Chikani V, et al. The effectiveness of ultrabrief and brief educational videos for training lay responders in hands-only cardiopulmonary resuscitation. Implications for the future of citizen cardiopulmonary resuscitation training. Circulation: Cardiovascular Quality and Outcomes ####;#(#):###-#. [DOI: ##.####/CIRCOUTCOMES.###.######] ["
+   ],
+   [
+    [],
+    [],
+    "NCT########. Ultra-brief versus brief hands only CPR video training with and without psychomotor skill practice. clinicaltrials.gov/ct#/show/NCT######## (first posted ## August ####). "
+   ]
+  ],
+  "Bobrow 2011e": [
+   [
+    [
+     "10.1161/CIRCOUTCOMES.110.959353"
+    ],
+    [
+     "21386066"
+    ],
+    "Bobrow BJ, Vadeboncoeur TF, Spaite DW, Potts J, Denninghoff K, Chikani V, et al. The effectiveness of ultrabrief and brief educational videos for training lay responders in hands-only cardiopulmonary resuscitation. Implications for the future of citizen cardiopulmonary resuscitation training. Circulation: Cardiovascular Quality and Outcomes ####;#(#):###-#. [DOI: ##.####/CIRCOUTCOMES.###.######] ["
+   ],
+   [
+    [],
+    [],
+    "NCT########. Ultra-brief versus brief hands only CPR video training with and without psychomotor skill practice. clinicaltrials.gov/ct#/show/NCT######## (first posted ## August ####). "
+   ]
+  ],
+  "Bollig 2009f": [
+   [
+    [],
+    [
+     "19386407"
+    ],
+    "Bollig G, Wahl HA, Svendsen MV. Primary school children are able to perform basic life-saving first aid measures. Resuscitation ####;##(#):###-##. [DOI: ##.####/ j.resuscitation.####.##.###] [PMID: ########]"
+   ]
+  ],
+  "Callejas 2004g": [
+   [
+    [
+     "10.1097/01.ccm.0000139948.46663.3a"
+    ],
+    [
+     "15508669"
+    ],
+    "Callejas S, Barry A, Demertsidis E, Jorgenson D, Becker LB. Human factors impact successful lay person automated external defibrillator use during simulated cardiac arrest. Critical Care Medicine ####;##(# Suppl):S###-##. [DOI: ##.####/##.ccm.##########.#####.#a] [PMID: ########]"
+   ]
+  ],
+  "Callejas 2004h": [
+   [
+    [
+     "10.1097/01.ccm.0000139948.46663.3a"
+    ],
+    [
+     "15508669"
+    ],
+    "Callejas S, Barry A, Demertsidis E, Jorgenson D, Becker LB. Human factors impact successful lay person automated external defibrillator use during simulated cardiac arrest. Critical Care Medicine ####;##(# Suppl):S###-##. [DOI: ##.####/##.ccm.##########.#####.#a] [PMID: ########]"
+   ]
+  ],
+  "Capone 2000i": [
+   [
+    [],
+    [
+     "11114455"
+    ],
+    "Capone PL, Lane JC, Kerr CS, Safar P. Life supporting first aid (LSFA) teaching to Brazilians by television spots. Resuscitation ####;##(#):###-##. [DOI: ##.####/ s####-####(##)#####-#] [PMID: ########]"
+   ]
+  ],
+  "Choi 2013a": [
+   [
+    [],
+    [],
+    "Choi EJ. Effects of case-based small group learning on daycare center teachers’ coping ability in emergency situations: focus on daily life and cardiopulmonary resuscitation. Child  First aid training for laypeople (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health. "
+   ]
+  ],
+  "Choi 2013c": [
+   [
+    [],
+    [],
+    "Choi EJ. Effects of case-based small group learning on daycare center teachers’ coping ability in emergency situations: focus on daily life and cardiopulmonary resuscitation. Child  First aid training for laypeople (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health. "
+   ]
+  ],
   "Cost or cost-effectiveness": [],
-  "Drescher 2014a": [],
-  "Drescher 2014d": [],
+  "Drescher 2014a": [
+   [
+    [],
+    [],
+    "Drescher FT. Does an educational pediatric CPR video given to parents and caregivers to view on an electronic device during their visit to the pediatric emergency department improve CPR knowledge? Academic Emergency Medicine ####;##(# Suppl #):S##."
+   ]
+  ],
+  "Drescher 2014d": [
+   [
+    [],
+    [],
+    "Drescher FT. Does an educational pediatric CPR video given to parents and caregivers to view on an electronic device during their visit to the pediatric emergency department improve CPR knowledge? Academic Emergency Medicine ####;##(# Suppl #):S##."
+   ]
+  ],
   "First aid training for laypeople (Review)": [],
-  "Godfred 2013j": [],
-  "Godfred 2013k": [],
-  "Goralnick 2018l": [],
-  "Jorge-Soto 2016m": [],
-  "Lynch 2005n": [],
-  "Lynch 2005o": [],
-  "Lynch 2005p": [],
-  "Lynch 2005q": [],
-  "Lynch 2010b": [],
-  "Lynch 2010c": [],
-  "McIntyre 2021b": [],
-  "Monsieurs 2004r": [],
-  "Moore 1987e": [],
-  "Moore 1987f": [],
-  "Olumide 2015g": [],
-  "Panchal 2014s": [],
-  "Ponirou 2014g": [],
-  "Reder 2006t": [],
-  "Reder 2006u": [],
-  "Reder 2006v": [],
+  "Godfred 2013j": [
+   [
+    [
+     "10.1186/1757-7241-21-36"
+    ],
+    [
+     "23663288"
+    ],
+    "Godfred R, Huszti E, Fly D, Nichol G. A randomized trial of video self-instruction in cardiopulmonary resuscitation for lay persons. Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine ####;##:##. [DOI: ##.####/####-####-##-##] [PMID: ########]"
+   ]
+  ],
+  "Godfred 2013k": [
+   [
+    [
+     "10.1186/1757-7241-21-36"
+    ],
+    [
+     "23663288"
+    ],
+    "Godfred R, Huszti E, Fly D, Nichol G. A randomized trial of video self-instruction in cardiopulmonary resuscitation for lay persons. Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine ####;##:##. [DOI: ##.####/####-####-##-##] [PMID: ########]"
+   ]
+  ],
+  "Goralnick 2018l": [
+   [
+    [
+     "10.1001/jamasurg.2018.1099"
+    ],
+    [
+     "29801156"
+    ],
+    "Goralnick E, Chaudhary MA, McCarty J, Caterson EJ, Goldberg SA, Herrera-Escobar JP, et al. Effectiveness of instructional interventions for hemorrhage control readiness for laypersons in the public access and tourniquet training study (PATTS): a randomized clinical trial. JAMA Surgery ####;###(#):###-#. [DOI: ##.####/jamasurg.####.####] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Determine the most effective intervention for hemorrhage control readiness for laypersons: the PATTS trial (PATTS). https://www.clinicaltrials.gov/study/NCT######## (first posted ## March ####)."
+   ]
+  ],
+  "Jorge-Soto 2016m": [
+   [
+    [],
+    [
+     "29105431"
+    ],
+    "Jorge-Soto C, Abelairas-Gómez C, Barcala-Furelos R, Gregorio-García C, Prieto-Saborit JA, Rodríguez-Núñez A. Learning to use semiautomatic external defibrillators through audiovisual materials for schoolchildren [Aprendizaje del uso del desfibrilador semiautomático mediante métodos audiovisuales en escolares]. Emergencias: Revista de la Sociedad Espanola de Medicina de Emergencias ####;##(#):###-#"
+   ]
+  ],
+  "Lynch 2005n": [
+   [
+    [
+     "10.1016/j.resuscitation.2005.04.017"
+    ],
+    [
+     "16154678"
+    ],
+    "Lynch B, Einspruch EL, Nichol G, Becker LB, Aufderheide TP, Idris A. Effectiveness of a ##-min CPR self-instruction program for lay responders: a controlled randomized study. Resuscitation ####;##(#):##-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ],
+   [
+    [
+     "10.1016/j.resuscitation.2007.01.030"
+    ],
+    [
+     "17442479"
+    ],
+    "Einspruch EL, Lynch B, Aufderheide TP, Nichol G, Becker L. Retention of CPR skills learned in a traditional AHA Heartsaver course versus ##-min video self-training: a controlled randomized study. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ]
+  ],
+  "Lynch 2005o": [
+   [
+    [
+     "10.1016/j.resuscitation.2005.04.017"
+    ],
+    [
+     "16154678"
+    ],
+    "Lynch B, Einspruch EL, Nichol G, Becker LB, Aufderheide TP, Idris A. Effectiveness of a ##-min CPR self-instruction program for lay responders: a controlled randomized study. Resuscitation ####;##(#):##-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ],
+   [
+    [
+     "10.1016/j.resuscitation.2007.01.030"
+    ],
+    [
+     "17442479"
+    ],
+    "Einspruch EL, Lynch B, Aufderheide TP, Nichol G, Becker L. Retention of CPR skills learned in a traditional AHA Heartsaver course versus ##-min video self-training: a controlled randomized study. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ]
+  ],
+  "Lynch 2005p": [
+   [
+    [
+     "10.1016/j.resuscitation.2005.04.017"
+    ],
+    [
+     "16154678"
+    ],
+    "Lynch B, Einspruch EL, Nichol G, Becker LB, Aufderheide TP, Idris A. Effectiveness of a ##-min CPR self-instruction program for lay responders: a controlled randomized study. Resuscitation ####;##(#):##-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ],
+   [
+    [
+     "10.1016/j.resuscitation.2007.01.030"
+    ],
+    [
+     "17442479"
+    ],
+    "Einspruch EL, Lynch B, Aufderheide TP, Nichol G, Becker L. Retention of CPR skills learned in a traditional AHA Heartsaver course versus ##-min video self-training: a controlled randomized study. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ]
+  ],
+  "Lynch 2005q": [
+   [
+    [
+     "10.1016/j.resuscitation.2005.04.017"
+    ],
+    [
+     "16154678"
+    ],
+    "Lynch B, Einspruch EL, Nichol G, Becker LB, Aufderheide TP, Idris A. Effectiveness of a ##-min CPR self-instruction program for lay responders: a controlled randomized study. Resuscitation ####;##(#):##-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ],
+   [
+    [
+     "10.1016/j.resuscitation.2007.01.030"
+    ],
+    [
+     "17442479"
+    ],
+    "Einspruch EL, Lynch B, Aufderheide TP, Nichol G, Becker L. Retention of CPR skills learned in a traditional AHA Heartsaver course versus ##-min video self-training: a controlled randomized study. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ]
+  ],
+  "Lynch 2010b": [
+   [
+    [],
+    [
+     "20185224"
+    ],
+    "Lynch B, Einspruch EL. With or without an instructor, brief exposure to CPR training produces significant attitude change. Resuscitation ####;##(#):###-##. [DOI: ##.####/ j.resuscitation.####.##.###] [PMID: ########] "
+   ]
+  ],
+  "Lynch 2010c": [
+   [
+    [],
+    [
+     "20185224"
+    ],
+    "Lynch B, Einspruch EL. With or without an instructor, brief exposure to CPR training produces significant attitude change. Resuscitation ####;##(#):###-##. [DOI: ##.####/ j.resuscitation.####.##.###] [PMID: ########] "
+   ]
+  ],
+  "McIntyre 2021b": [
+   [
+    [
+     "10.1136/heartjnl-2021-319290"
+    ],
+    [
+     "34290036"
+    ],
+    "McIntyre D, Thiagalingam A, Klimis H, Von Huben A, Marschner S, Chow CK. Education on cardiac risk and CPR in cardiology clinic waiting rooms: a randomised clinical trial. Heart (British Cardiac Society) ####;###(##):####-##. [DOI: ##.####/heartjnl-####-######] [PMID: ########]"
+   ],
+   [
+    [],
+    [
+     "33082181"
+    ],
+    "Mcintyre D, Thiagalingam A, Chow C. While you're waiting, a waiting room-based, cardiovascular diseasefocused educational program: protocol for a randomised controlled trial. BMJ Open ####;##(##):e######. [DOI: ##.####/ bmjopen-####-######] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "McIntyre D. Re: Cochrane systematic review on first aid training: questions on one of your papers [personal communication]. Email To: I Kendall ## November ####."
+   ],
+   [
+    [
+     "10.1136/bmjqs-2021-014664"
+    ],
+    [
+     "35803709"
+    ],
+    "Mcintyre D, Chiang J, Thiagalingam A, Tong A, Chow CK. Engagement and fidelity of a cardiovascular disease preventionfocused digital health intervention in cardiology outpatient waiting rooms: a mixed-methods study. BMJ Quality & Safety ####;##(##):###-##. [DOI: ##.####/bmjqs-####-######] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "ACTRN##############. While you're waiting - a randomised controlled trial designed to evaluate the impact of personalised cardiovascular disease-focused educational  Cochrane Database of Systematic Reviews  videos delivered in an outpatient clinic waiting room on patient satisfaction, motivation and lifestyle behaviour. https:// www.anzctr.org.au/Trial/Registration/TrialReview.aspx? id=######&isRe"
+   ]
+  ],
+  "Monsieurs 2004r": [
+   [
+    [
+     "10.1016/j.resuscitation.2004.02.014"
+    ],
+    [
+     "15294401"
+    ],
+    "Monsieurs KG, Vogels C, Bossaert LL, Meert P, Manganas A, Tsiknakis M, et al. Learning effect of a novel interactive basic life support CD: the JUST system. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########] "
+   ]
+  ],
+  "Moore 1987e": [
+   [
+    [],
+    [
+     "3646716"
+    ],
+    "Moore JB. Effects of assertion training and first aid instruction on children's autonomy and self-care agency. Research in Nursing & Health ####;##(#):###-#. [DOI: ##.####/ nur.##########] [PMID: #######]"
+   ],
+   [
+    [],
+    [],
+    "Moore JB. Strategies for Increasing Two Components of Children's Perception of Their Autonomy in the Health Care System: Self-Competence and Self-Assertion (Self-Care, Locus of Control, Health Education) [PhD Dissertation]. Washington DC (USA): The Catholic University of America, ####. [PROQUEST DISSERTATIONS PUBLISHING: #######]"
+   ]
+  ],
+  "Moore 1987f": [
+   [
+    [],
+    [
+     "3646716"
+    ],
+    "Moore JB. Effects of assertion training and first aid instruction on children's autonomy and self-care agency. Research in Nursing & Health ####;##(#):###-#. [DOI: ##.####/ nur.##########] [PMID: #######]"
+   ],
+   [
+    [],
+    [],
+    "Moore JB. Strategies for Increasing Two Components of Children's Perception of Their Autonomy in the Health Care System: Self-Competence and Self-Assertion (Self-Care, Locus of Control, Health Education) [PhD Dissertation]. Washington DC (USA): The Catholic University of America, ####. [PROQUEST DISSERTATIONS PUBLISHING: #######]"
+   ]
+  ],
+  "Olumide 2015g": [
+   [
+    [
+     "10.1017/S1049023X15005282"
+    ],
+    [
+     "26507384"
+    ],
+    "Olumide AO, Asuzu MC, Kale OO. Effect of first aid education on first aid knowledge and skills of commercial drivers in South West Nigeria. Prehospital and Disaster Medicine ####;##(#):###-##. [DOI: ##.####/S#######X########] [PMID: ########] "
+   ]
+  ],
+  "Panchal 2014s": [
+   [
+    [],
+    [
+     "24983200"
+    ],
+    "Panchal AR, Meziab O, Stolz U, Anderson W, Bartlett M, Spaite DW, et al. The impact of ultra-brief chest compressiononly CPR video training on responsiveness, compression rate, and hands-off time interval among bystanders in a shopping mall. Resuscitation ####;##(#):####-##. [DOI: ##.####/ j.resuscitation.####.##.###] [PMID: ########] "
+   ],
+   [
+    [
+     "10.1111/acem.12115"
+    ],
+    [
+     "23895627"
+    ],
+    "Meziab O, Anderson W, Bartlett M, Nematollahi S, Belliveau L, Taylor C, et al. Impact of viewing an ultra-brief chest compression only CPR video on lay bystander CPR performance in a shopping mall. In: Academic Emergency Medicine. Abstracts of the ##th SAEM (Society for Academic Emergency Medicine) Annual Meeting. May ##-##, ####. Atlanta, Georgia, USA edition. Vol. ##. ####:S###. [DOI: ##.####/ac"
+   ],
+   [
+    [],
+    [],
+    "Panchal A. Re: Cochrane systematic review on first aid training: questions on one of your papers [personal communication]. Email To: T d'Aes ## October ####."
+   ],
+   [
+    [],
+    [],
+    "Panchal AR, Meziab O, Stolz U, Anderson W, Bartlett M, Spaite DW, et al. Abstract ###: Randomized controlled trial of the impact of ultra-brief chest compression-only CPR video training on responsiveness, compression rate, and handsoff time interval among bystanders in a shopping mall. In: Circulation. Resuscitation Science Symposium edition. Vol. ###. ####:A###."
+   ]
+  ],
+  "Ponirou 2014g": [
+   [
+    [
+     "10.1111/acem.12115"
+    ],
+    [
+     "23895627"
+    ],
+    "Meziab O, Anderson W, Bartlett M, Nematollahi S, Belliveau L, Taylor C, et al. Impact of viewing an ultra-brief chest compression only CPR video on lay bystander CPR performance in a shopping mall. In: Academic Emergency Medicine. Abstracts of the ##th SAEM (Society for Academic Emergency Medicine) Annual Meeting. May ##-##, ####. Atlanta, Georgia, USA edition. Vol. ##. ####:S###. [DOI: ##.####/ac"
+   ],
+   [
+    [
+     "10.3233/978-1-61499-423-7-56"
+    ],
+    [
+     "25000014"
+    ],
+    "Ponirou P, Diomidous M, Mantas J, Kalokairinou A, Kalouri O, Kapadochos T, et al. Evaluating a health educational first aid program with the implementation of synchronous distance learning. Studies in Health Technology and Informatics ####;###:##-#. [DOI: ##.####/###-#-#####-###-#-##] [PMID: ########]"
+   ]
+  ],
+  "Reder 2006t": [
+   [
+    [
+     "10.1016/j.resuscitation.2005.08.020"
+    ],
+    [
+     "16678958"
+    ],
+    "Reder S, Cummings P, Quan L. Comparison of three instructional methods for teaching cardiopulmonary resuscitation and use of an automatic external defibrillator to high school students. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########]"
+   ]
+  ],
+  "Reder 2006u": [
+   [
+    [
+     "10.1016/j.resuscitation.2005.08.020"
+    ],
+    [
+     "16678958"
+    ],
+    "Reder S, Cummings P, Quan L. Comparison of three instructional methods for teaching cardiopulmonary resuscitation and use of an automatic external defibrillator to high school students. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########]"
+   ]
+  ],
+  "Reder 2006v": [
+   [
+    [
+     "10.1016/j.resuscitation.2005.08.020"
+    ],
+    [
+     "16678958"
+    ],
+    "Reder S, Cummings P, Quan L. Comparison of three instructional methods for teaching cardiopulmonary resuscitation and use of an automatic external defibrillator to high school students. Resuscitation ####;##(#):###-##. [DOI: ##.####/j.resuscitation.####.##.###] [PMID: ########]"
+   ]
+  ],
   "Reporting biases": [],
-  "Sangowawa 2011g": [],
-  "Williams 2018h": [],
+  "Sangowawa 2011g": [
+   [
+    [],
+    [
+     "22157207"
+    ],
+    "Sangowawa A, Owaeje ET. Building capacity of drivers in Nigeria to provide first aid for road crash victims. Injury Prevention ####;##(#):##-#. [DOI: ##.####/ injuryprev-####-######] [PMID: ########] "
+   ],
+   [
+    [],
+    [],
+    "Sangowawa A. Re: Cochrane systematic review on first aid training: questions on one of your papers [personal communication]. Email To: T d'Aes ## October ####. "
+   ]
+  ],
+  "Williams 2018h": [
+   [
+    [],
+    [
+     "29567762"
+    ],
+    "Williams O, Leighton-Herrmann Quinn E, Teresi J, Eimicke JP, Kong J, Ogedegbe G, et al. Improving community stroke preparedness in the HHS (Hip-Hop Stroke) randomized clinical trial. Stroke ####;##(#):###-#. [DOI: ##.####/ STROKEAHA.###.######] [PMID: ########]"
+   ],
+   [
+    [
+     "10.4172/2167-0870.1000242"
+    ],
+    [
+     "26779395"
+    ],
+    "Williams O, Leighton-Herrmann E, DeSorbo A, Hecht M, Hedmann M, Huq S, et al. Hip Hop Stroke: study protocol for a randomized controlled trial to address stroke literacy. Journal of Clinical Trials ####;#(#):###. [DOI: ##.####/####-####.#######] [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "NCT########. Effect of intervention to improve stroke recognition [Randomized controlled trial effect of novel intervention to improve stroke symptom recognition]. https:// ichgcp.net/clinical-trials-registry/NCT######## (first posted ## December ####)."
+   ]
+  ],
   "month after training": []
  },
  "tema_excluido": false

@@ -79,14 +79,14 @@
    "estudos": [
     [
      "Agrawal 2019a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed,titulo~closed",
      ""
     ],
     [
      "Soufizadeh 2021b",
-     "?",
-     "sem referência localizada",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
@@ -103,7 +103,7 @@
     ]
    ],
    "n": 4,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Figure 5. Myo-inositol versus placebo or no treatment as pre-treatment to IVF in women with PCOS, outcome: 2.2 Adverse event. Myo-inositol Placebo or no treatment Odds Ratio Odds Ratio Risk of Bias",
@@ -114,20 +114,20 @@
    "estudos": [
     [
      "Artini 2013a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "green",
      ""
     ],
     [
      "Ciotta 2011b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Ciotta 2011c",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ]
    ],
@@ -143,20 +143,20 @@
    "estudos": [
     [
      "Artini 2013a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "green",
      ""
     ],
     [
      "Ciotta 2011b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Yazdanpanah 2025c",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~green,titulo~closed",
      ""
     ],
     [
@@ -227,18 +227,78 @@
  "refs": {
   "18 November 2026": [],
   "Adverse events": [],
-  "Agrawal 2019a": [],
-  "Artini 2013a": [],
-  "Ciotta 2011b": [],
-  "Ciotta 2011c": [],
+  "Agrawal 2019a": [
+   [
+    [
+     "10.1080/09513590.2018.1549656"
+    ],
+    [],
+    "Agrawal A, Mahey R, Kachhawa G, Khadgawat R, Vanamail P, Kriplani A. Comparison of metformin plus  Inositol for infertile women with polycystic ovary syndrome (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  myoinositol vs metformin alone in PCOS women undergoing ovulation induc"
+   ],
+   [
+    [],
+    [],
+    "CTRI/####/##/######. To compare the efficacy of metformin versus metformin plus myoinositol in infertile PCOS women undergoing ovulation induction plus intrauterine insemination [To study the metabolic and hormonal effects of metformin versus metformin plus myoinositol in PCOS women undergoing ovulation induction plus IUI and infertility outcomes]. https://trialsearch.who.int/Trial#.aspx? TrialID="
+   ],
+   [
+    [],
+    [],
+    "Mahey R, Agarwal A, Kachhawa G, Kriplani I, Kulshrestha V, Kumari R, et al. To compare the effect of metformin plus myoinositol vs metformin alone in terms of clinical pregnancy rate in infertile PCOS women. Human Reproduction ####;##(Suppl #):i###-#."
+   ]
+  ],
+  "Artini 2013a": [
+   [
+    [
+     "10.3109/09513590.2012.743020"
+    ],
+    [],
+    "Artini PG, Di Berardino OM, Papini F, Genazzani AD, Simi G, Ruggiero M, et al. Endocrine and clinical effects of myo-inositol administration in polycystic ovary syndrome. A randomized study. Gynecological Endocrinology ####;##(#):###-#. [DOI: ##.####/########.####.######]"
+   ]
+  ],
+  "Ciotta 2011b": [
+   [
+    [],
+    [],
+    "Ciotta L, Stracquadanio M, Pagano I, Carbonaro A, Palumbo M, Gulino F. Effects of myo-inositol supplementation on oocytes' quality in PCOS patients: a double blind trial. European Review for Medical and Pharmacological Sciences ####;##(#):###-##."
+   ]
+  ],
+  "Ciotta 2011c": [
+   [
+    [],
+    [],
+    "Ciotta L, Stracquadanio M, Pagano I, Carbonaro A, Palumbo M, Gulino F. Effects of myo-inositol supplementation on oocytes' quality in PCOS patients: a double blind trial. European Review for Medical and Pharmacological Sciences ####;##(#):###-##."
+   ]
+  ],
   "Ectopic pregnancy": [],
   "Miscarriage": [],
   "Primary outcomes": [],
   "She has no conflicts of interest to declare.": [],
-  "Soufizadeh 2021b": [],
+  "Soufizadeh 2021b": [
+   [
+    [],
+    [],
+    "Soufizadeh N, Farhadifar F, Seyedoshohadaei F, Rezaei M, Rasouli MA, Ebrahimpour K. The effect of inofolic supplementation on women with polycystic ovarian syndrome (PCOS): a randomized clinical trial study. Italian Journal of Gynaecology and Obstetrics ####;##(#):###-##."
+   ],
+   [
+    [],
+    [],
+    "IRCT##############N#. The effect of inofolic supplement on infertility treatment in women with polycystic ovarian syndrome [Evaluating the effect of combination of inofolic supplement and klomifen and klomifen alone on infertility treatment in women with polycystic ovarian syndrome]. https:// trialsearch.who.int/Trial#.aspx?TrialID=IRCT##############N# (first posted ## September ####)."
+   ]
+  ],
   "Supplementary material 1 Search strategies": [],
   "Supplementary material 7 Data package": [],
-  "Yazdanpanah 2025c": [],
+  "Yazdanpanah 2025c": [
+   [
+    [],
+    [],
+    "Yazdanpanah Z, Cheraghi E, Nasrabadi MH, Salehipour M. Improvement in biochemical manifestations of the serum and follicular fluid and ICSI outcomes in PCOS patients with myo-inositol administration: prospective randomized research. Naunyn-Schmiedeberg's Archives of Pharmacology ####;###(#):####-##."
+   ],
+   [
+    [],
+    [],
+    "Yazdanpanah Z, Nasrabadi MH, Cheraghi E, Salehipour M. The ameliorative effect of myo-inositol on apoptosis-related genes expression in cumulus cells of women with polycystic ovary syndrome undergoing ICSI and its relationship with the quality of oocyte and embryo. Naunyn-Schmiedeberg's Archives of Pharmacology ####;###(#):#####-##."
+   ]
+  ],
   "findings 3).": [],
   "laboratory.": [],
   "outcomes such as live birth and pregnancy.": [],

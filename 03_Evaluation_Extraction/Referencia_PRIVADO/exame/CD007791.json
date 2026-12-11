@@ -31,44 +31,44 @@
    "estudos": [
     [
      "Cooper 2008",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Lynch 2021",
      "L",
-     "n/e,closed,n/e,green+PMC,green",
+     "n/e,closed,titulo~gold+PMC,n/e,green+PMC,green",
      ""
     ],
     [
      "Lynch 2022",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Mariotti 2003a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "MICONOS 2016b",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "MICONOS 2016c",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "MICONOS 2016d",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
@@ -108,8 +108,8 @@
     ],
     [
      "Cooper 2008",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -131,25 +131,25 @@
    "estudos": [
     [
      "Lynch 2021a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "n/e,closed,titulo~gold+PMC,n/e,green+PMC,green",
      ""
     ],
     [
      "Pandolfo 2022a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC,bronze",
      ""
     ],
     [
      "Saccà 2016a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ]
    ],
    "n": 3,
-   "livres": 0
+   "livres": 2
   },
   {
    "legenda": "Figure 5. Forest plot: change in upper limb dexterity after 12 months of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of Bias Study or Subgroup Mean SD Total Mean SD Tota",
@@ -161,13 +161,13 @@
     [
      "Lynch 2021",
      "L",
-     "n/e,closed,n/e,green+PMC,green",
+     "n/e,closed,titulo~gold+PMC,n/e,green+PMC,green",
      ""
     ],
     [
      "Pandolfo 2022a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "gold+PMC,bronze",
      ""
     ],
     [
@@ -178,7 +178,7 @@
     ]
    ],
    "n": 3,
-   "livres": 1
+   "livres": 2
   },
   {
    "legenda": "Figure 6. Forest plot:change in cardiopulmonary exercise testing after 12 months of treatment Treatment Placebo Std. Mean Difference Std. Mean Difference Risk of Bias Study or Subgroup Mean SD Total M",
@@ -189,25 +189,25 @@
    "estudos": [
     [
      "Lynch 2021a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "n/e,closed,titulo~gold+PMC,n/e,green+PMC,green",
      ""
     ],
     [
      "Lynch 2022a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Saccà 2016a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ]
    ],
    "n": 3,
-   "livres": 0
+   "livres": 1
   },
   {
    "legenda": "Figure 7. Forest plot: treatment-emergent adverse events with medication continued for the study period Treatment Placebo Risk Ratio Risk Ratio Risk of Bias",
@@ -218,8 +218,8 @@
    "estudos": [
     [
      "Lynch 2022",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -241,26 +241,26 @@
    "estudos": [
     [
      "Cooper 2008",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Lynch 2021a",
-     "?",
-     "sem referência localizada",
+     "L",
+     "n/e,closed,titulo~gold+PMC,n/e,green+PMC,green",
      ""
     ],
     [
      "Lynch 2022",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
      "Mariotti 2003b",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -271,8 +271,8 @@
     ],
     [
      "Saccà 2016a",
-     "?",
-     "sem referência localizada",
+     "F",
+     "closed",
      ""
     ],
     [
@@ -283,71 +283,209 @@
     ]
    ],
    "n": 7,
-   "livres": 1
+   "livres": 2
   }
  ],
  "refs": {
-  "Cooper 2008": [],
+  "Cooper 2008": [
+   [
+    [],
+    [
+     "19049556"
+    ],
+    "Cooper JM, Korlipara LV, Hart PE, Bradley JL, Schapira AH. Coenzyme Q## and vitamin E deficiency in Friedreich's ataxia: predictor of efficacy of vitamin E and coenzyme Q## therapy. European Journal of Neurology ####;##(##):####-#. [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Cooper MJ. Friedreich's ataxia study Cooper #### [personal communication]. Email to: M Kearney # January ####.  Cochrane Database of Systematic Reviews "
+   ]
+  ],
   "Lynch 2021": [
    [
     [
      "10.1002/ana/25934"
     ],
     [],
-    "Lynch DR, Chin MP, Delatycki MB, Subramony SH, Corti M, Hoyle JC, et al. Safety and efficacy of omaveloxalone in Friedreich ataxia (MOXIe study). Anna"
+    "Lynch DR, Chin MP, Delatycki MB, Subramony SH, Corti M, Hoyle JC, et al. Safety and efficacy of omaveloxalone in Friedreich ataxia (MOXIe study). Annals of Neurology ####;##:###-##. [DOI: ##.####/ana/#####]"
    ],
    [
     [
      "10.1080/14737175.2024.2310617"
     ],
     [],
-    "Lynch D, Perlman S, Schadt K. Omaveloxolone for the treatment of Friedreich ataxia: clinical trial results and practical considerations. Expert Review"
+    "Lynch D, Perlman S, Schadt K. Omaveloxolone for the treatment of Friedreich ataxia: clinical trial results and practical considerations. Expert Review of Neurotherapeutics ####;##(#):#-##. [DOI: ##.####/########.####.#######]  Pharmacological treatments for Friedreich ataxia (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted "
    ],
    [
     [],
     [],
-    "Lynch DR, Farmer J, Hauser L, Blair I, Wang QQ, Mesaros C, et al. Safety, pharmacodynamics, and potential benefit of omaveloxolone in Friedreich ataxi"
+    "Lynch DR, Farmer J, Hauser L, Blair I, Wang QQ, Mesaros C, et al. Safety, pharmacodynamics, and potential benefit of omaveloxolone in Friedreich ataxia. Annals of Clinical and Translational Neurology ####;#(#):##-##. [DOI: ##.####/ acn#.###]"
    ],
    [
     [
      "10.1093/ndt/gfaa142.P022"
     ],
     [],
-    "Zaoui P, Chin M, Delatychi M, Guinti P, Goldsberry A, Merer C et al. Kidney effects in the MOXIE trial: a study of omavoloxolone in patients with Frie"
+    "Zaoui P, Chin M, Delatychi M, Guinti P, Goldsberry A, Merer C et al. Kidney effects in the MOXIE trial: a study of omavoloxolone in patients with Friedreich's ataxia. Nephrology Dialysis Transplantation ####;##(#):#. [DOI: ##.####/ndt/gfaa###.P###]"
    ],
    [
     [],
     [],
-    "Subramony S, Lynch D, Delatycki M, Ferguson D, Goldsberry A, Khan S, et al. Assessment of cardiac safety in patients with Friedreich's ataxia in the M"
+    "Subramony S, Lynch D, Delatycki M, Ferguson D, Goldsberry A, Khan S, et al. Assessment of cardiac safety in patients with Friedreich's ataxia in the MOXIe trial of omaveloxolone. In: Muscular Dystrophy Association Clinical and Science Conference. March ####."
    ],
    [
     [
      "10.1002/ana.26808"
     ],
     [],
-    "Lynch D. Correction to safety and efficacy of omaveloxolone in Friedreich ataxia (MOXIe Study). Annals of Neurology ####;##(#):####. [DOI: ##.####/ana"
+    "Lynch D. Correction to safety and efficacy of omaveloxolone in Friedreich ataxia (MOXIe Study). Annals of Neurology ####;##(#):####. [DOI: ##.####/ana.#####]"
    ],
    [
     [
      "10.1002/mds.30070"
     ],
     [],
-    "Naghipour S, Corben L, Hulme A, Dottori M, Delatycki M, Lees JG, et al. Omaveloxolone for the treatment of Friedreich ataxia: efficacy, safety , and f"
+    "Naghipour S, Corben L, Hulme A, Dottori M, Delatycki M, Lees JG, et al. Omaveloxolone for the treatment of Friedreich ataxia: efficacy, safety , and future perspectives. Movement Disorders ####;##:###-##. [DOI: ##.####/mds.#####]"
    ]
   ],
-  "Lynch 2021a": [],
-  "Lynch 2022": [],
-  "Lynch 2022a": [],
-  "MICONOS 2016b": [],
-  "MICONOS 2016c": [],
-  "MICONOS 2016d": [],
+  "Lynch 2021a": [
+   [
+    [
+     "10.1002/ana/25934"
+    ],
+    [],
+    "Lynch DR, Chin MP, Delatycki MB, Subramony SH, Corti M, Hoyle JC, et al. Safety and efficacy of omaveloxalone in Friedreich ataxia (MOXIe study). Annals of Neurology ####;##:###-##. [DOI: ##.####/ana/#####]"
+   ],
+   [
+    [
+     "10.1080/14737175.2024.2310617"
+    ],
+    [],
+    "Lynch D, Perlman S, Schadt K. Omaveloxolone for the treatment of Friedreich ataxia: clinical trial results and practical considerations. Expert Review of Neurotherapeutics ####;##(#):#-##. [DOI: ##.####/########.####.#######]  Pharmacological treatments for Friedreich ataxia (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted "
+   ],
+   [
+    [],
+    [],
+    "Lynch DR, Farmer J, Hauser L, Blair I, Wang QQ, Mesaros C, et al. Safety, pharmacodynamics, and potential benefit of omaveloxolone in Friedreich ataxia. Annals of Clinical and Translational Neurology ####;#(#):##-##. [DOI: ##.####/ acn#.###]"
+   ],
+   [
+    [
+     "10.1093/ndt/gfaa142.P022"
+    ],
+    [],
+    "Zaoui P, Chin M, Delatychi M, Guinti P, Goldsberry A, Merer C et al. Kidney effects in the MOXIE trial: a study of omavoloxolone in patients with Friedreich's ataxia. Nephrology Dialysis Transplantation ####;##(#):#. [DOI: ##.####/ndt/gfaa###.P###]"
+   ],
+   [
+    [],
+    [],
+    "Subramony S, Lynch D, Delatycki M, Ferguson D, Goldsberry A, Khan S, et al. Assessment of cardiac safety in patients with Friedreich's ataxia in the MOXIe trial of omaveloxolone. In: Muscular Dystrophy Association Clinical and Science Conference. March ####."
+   ],
+   [
+    [
+     "10.1002/ana.26808"
+    ],
+    [],
+    "Lynch D. Correction to safety and efficacy of omaveloxolone in Friedreich ataxia (MOXIe Study). Annals of Neurology ####;##(#):####. [DOI: ##.####/ana.#####]"
+   ],
+   [
+    [
+     "10.1002/mds.30070"
+    ],
+    [],
+    "Naghipour S, Corben L, Hulme A, Dottori M, Delatycki M, Lees JG, et al. Omaveloxolone for the treatment of Friedreich ataxia: efficacy, safety , and future perspectives. Movement Disorders ####;##:###-##. [DOI: ##.####/mds.#####]"
+   ]
+  ],
+  "Lynch 2022": [
+   [
+    [
+     "10.1007/s00415-022-11501-4"
+    ],
+    [],
+    "Lynch DR, Mathews KD, Perlman S, Zesiewc T, Subramony S, Omidvar O, et al. Double blind trial of a deuterated form of linoleic acid (RT###) in Friedreich ataxia. Journal of Neurology ####;###(#):####-##. [DOI: ##.####/s#####-###-#####-#]"
+   ]
+  ],
+  "Lynch 2022a": [
+   [
+    [
+     "10.1007/s00415-022-11501-4"
+    ],
+    [],
+    "Lynch DR, Mathews KD, Perlman S, Zesiewc T, Subramony S, Omidvar O, et al. Double blind trial of a deuterated form of linoleic acid (RT###) in Friedreich ataxia. Journal of Neurology ####;###(#):####-##. [DOI: ##.####/s#####-###-#####-#]"
+   ]
+  ],
+  "MICONOS 2016b": [
+   [
+    [],
+    [],
+    "NCT########. A study of efficacy, safety and tolerability of idebenone in the treatment of Friedreich's ataxia (FRDA) patients [Mitochondral Protection with Idebenone in Cardiac and Neurological Outcome Study (MICONOS)]. http:// clinicaltrials.gov/study/NCT######## (first posted ## May ####)."
+   ],
+   [
+    [],
+    [],
+    "Weidemann F, Rummey C, Bijnens B, Stőrk S, Jasaityte R, Dhooge J, et al. The heart in Friedreich ataxia: definiton of cardiomyopathy, disease severity, and correlation with neuological symptoms. Journal of the American Heart Association ####;#(##):#-##. [DOI: ##.####/ CIRCULATIONAHA.###.######]"
+   ],
+   [
+    [],
+    [],
+    "EuraCT ####-######-##. A Phase III double blind, randomised, placebo-controlled study of the efficacy, safety and tolerability of idebenone in the treatment of Friedreich's Ataxia patients [MICONOS]. https:// www.clinicaltrialsregister.eu/ctr-search/trial/####-######-##/ GB (results first received # October ####)."
+   ],
+   [
+    [],
+    [],
+    "Santhera Pharmaceuticals Holding AG. Santhera Mitochondrial Protection with Idebenne in Cardiac or Neurological Outcome Study (MICONOS) trial with Catena©/ Sovtima© in Friedreich's ataxia misses primary endpoint. https://lacaf.org/en/santhera-trial-with-catena-in-friedreichataxia-misses-primary-endpoint/ June #### (accessed April ####)."
+   ]
+  ],
+  "MICONOS 2016c": [
+   [
+    [],
+    [],
+    "NCT########. A study of efficacy, safety and tolerability of idebenone in the treatment of Friedreich's ataxia (FRDA) patients [Mitochondral Protection with Idebenone in Cardiac and Neurological Outcome Study (MICONOS)]. http:// clinicaltrials.gov/study/NCT######## (first posted ## May ####)."
+   ],
+   [
+    [],
+    [],
+    "Weidemann F, Rummey C, Bijnens B, Stőrk S, Jasaityte R, Dhooge J, et al. The heart in Friedreich ataxia: definiton of cardiomyopathy, disease severity, and correlation with neuological symptoms. Journal of the American Heart Association ####;#(##):#-##. [DOI: ##.####/ CIRCULATIONAHA.###.######]"
+   ],
+   [
+    [],
+    [],
+    "EuraCT ####-######-##. A Phase III double blind, randomised, placebo-controlled study of the efficacy, safety and tolerability of idebenone in the treatment of Friedreich's Ataxia patients [MICONOS]. https:// www.clinicaltrialsregister.eu/ctr-search/trial/####-######-##/ GB (results first received # October ####)."
+   ],
+   [
+    [],
+    [],
+    "Santhera Pharmaceuticals Holding AG. Santhera Mitochondrial Protection with Idebenne in Cardiac or Neurological Outcome Study (MICONOS) trial with Catena©/ Sovtima© in Friedreich's ataxia misses primary endpoint. https://lacaf.org/en/santhera-trial-with-catena-in-friedreichataxia-misses-primary-endpoint/ June #### (accessed April ####)."
+   ]
+  ],
+  "MICONOS 2016d": [
+   [
+    [],
+    [],
+    "NCT########. A study of efficacy, safety and tolerability of idebenone in the treatment of Friedreich's ataxia (FRDA) patients [Mitochondral Protection with Idebenone in Cardiac and Neurological Outcome Study (MICONOS)]. http:// clinicaltrials.gov/study/NCT######## (first posted ## May ####)."
+   ],
+   [
+    [],
+    [],
+    "Weidemann F, Rummey C, Bijnens B, Stőrk S, Jasaityte R, Dhooge J, et al. The heart in Friedreich ataxia: definiton of cardiomyopathy, disease severity, and correlation with neuological symptoms. Journal of the American Heart Association ####;#(##):#-##. [DOI: ##.####/ CIRCULATIONAHA.###.######]"
+   ],
+   [
+    [],
+    [],
+    "EuraCT ####-######-##. A Phase III double blind, randomised, placebo-controlled study of the efficacy, safety and tolerability of idebenone in the treatment of Friedreich's Ataxia patients [MICONOS]. https:// www.clinicaltrialsregister.eu/ctr-search/trial/####-######-##/ GB (results first received # October ####)."
+   ],
+   [
+    [],
+    [],
+    "Santhera Pharmaceuticals Holding AG. Santhera Mitochondrial Protection with Idebenne in Cardiac or Neurological Outcome Study (MICONOS) trial with Catena©/ Sovtima© in Friedreich's ataxia misses primary endpoint. https://lacaf.org/en/santhera-trial-with-catena-in-friedreichataxia-misses-primary-endpoint/ June #### (accessed April ####)."
+   ]
+  ],
   "Mariotti 2003": [
    [
     [],
     [
      "12771264"
     ],
-    "Mariotti C, Solari A, Torta D, Marano L, Fiorentini C, Di Donato S. Idebenone treatment in Friedreich patients: oneyear-long randomized placebo-contro"
+    "Mariotti C, Solari A, Torta D, Marano L, Fiorentini C, Di Donato S. Idebenone treatment in Friedreich patients: oneyear-long randomized placebo-controlled trial. Neurology ####;##(##):####-#. [PMID: ########]"
    ],
    [
     [],
@@ -355,35 +493,86 @@
     "Mariotti C. Idebenone trial [personal communication]. Email to: M Kearney # March ####."
    ]
   ],
-  "Mariotti 2003a": [],
-  "Mariotti 2003b": [],
+  "Mariotti 2003a": [
+   [
+    [],
+    [
+     "12771264"
+    ],
+    "Mariotti C, Solari A, Torta D, Marano L, Fiorentini C, Di Donato S. Idebenone treatment in Friedreich patients: oneyear-long randomized placebo-controlled trial. Neurology ####;##(##):####-#. [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Mariotti C. Idebenone trial [personal communication]. Email to: M Kearney # March ####."
+   ]
+  ],
+  "Mariotti 2003b": [
+   [
+    [],
+    [
+     "12771264"
+    ],
+    "Mariotti C, Solari A, Torta D, Marano L, Fiorentini C, Di Donato S. Idebenone treatment in Friedreich patients: oneyear-long randomized placebo-controlled trial. Neurology ####;##(##):####-#. [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "Mariotti C. Idebenone trial [personal communication]. Email to: M Kearney # March ####."
+   ]
+  ],
   "Pandolfo 2022": [
    [
     [
      "10.1212/NXG.0000000000200034"
     ],
     [],
-    "Pandolfo M, Reetz K, Darling A, Rodriguez de Rivera FJ, Henry PG, Joers J, et al. Efficacy and safety of leriglitazone in patients with Friedreich ata"
+    "Pandolfo M, Reetz K, Darling A, Rodriguez de Rivera FJ, Henry PG, Joers J, et al. Efficacy and safety of leriglitazone in patients with Friedreich ataxia. Neurology Genetic ####;#(#):#-##. [DOI: ##.####/NXG.################]"
    ],
    [
     [
      "10.1002/ana.26180"
     ],
     [],
-    "Pandolfo M, Darling A, Reetz K, Rivera F, Henry P, Lenhlet C, et al. Leriglitazone reduces iron accumulation in the dentate nucleus and improves furth"
+    "Pandolfo M, Darling A, Reetz K, Rivera F, Henry P, Lenhlet C, et al. Leriglitazone reduces iron accumulation in the dentate nucleus and improves further relevant disease biomarkers and clinical parameters in a phase # clinical study in Friedreich's ataxia (FRDA). Annals of Neurology ####;##(S##):S###. [DOI: ##.####/ana.#####]"
    ],
    [
     [],
     [],
-    "Minoryx Therapeutics BE SA. Clinical study protocol, a double-blind, placebo-controlled study on the effects of MIN-### on biochemical, imaging, neuro"
+    "Minoryx Therapeutics BE SA. Clinical study protocol, a double-blind, placebo-controlled study on the effects of MIN-### on biochemical, imaging, neurophysiological and clinical markers in patients with Friedreich's Ataxia. https://cdn-links.lww.com/permalink/nxg/a/ nxg_####_##_##_martinell_#_sdc#.pdf (accessed February ####)."
    ],
    [
     [],
     [],
-    "Reis JD, Minoryx Therapeutics. LS mean change, standard deviation and mean of SARA, ADL, CCF [personal communication]. Email to: M Kearney # December "
+    "Reis JD, Minoryx Therapeutics. LS mean change, standard deviation and mean of SARA, ADL, CCF [personal communication]. Email to: M Kearney # December ####."
    ]
   ],
-  "Pandolfo 2022a": [],
+  "Pandolfo 2022a": [
+   [
+    [
+     "10.1212/NXG.0000000000200034"
+    ],
+    [],
+    "Pandolfo M, Reetz K, Darling A, Rodriguez de Rivera FJ, Henry PG, Joers J, et al. Efficacy and safety of leriglitazone in patients with Friedreich ataxia. Neurology Genetic ####;#(#):#-##. [DOI: ##.####/NXG.################]"
+   ],
+   [
+    [
+     "10.1002/ana.26180"
+    ],
+    [],
+    "Pandolfo M, Darling A, Reetz K, Rivera F, Henry P, Lenhlet C, et al. Leriglitazone reduces iron accumulation in the dentate nucleus and improves further relevant disease biomarkers and clinical parameters in a phase # clinical study in Friedreich's ataxia (FRDA). Annals of Neurology ####;##(S##):S###. [DOI: ##.####/ana.#####]"
+   ],
+   [
+    [],
+    [],
+    "Minoryx Therapeutics BE SA. Clinical study protocol, a double-blind, placebo-controlled study on the effects of MIN-### on biochemical, imaging, neurophysiological and clinical markers in patients with Friedreich's Ataxia. https://cdn-links.lww.com/permalink/nxg/a/ nxg_####_##_##_martinell_#_sdc#.pdf (accessed February ####)."
+   ],
+   [
+    [],
+    [],
+    "Reis JD, Minoryx Therapeutics. LS mean change, standard deviation and mean of SARA, ADL, CCF [personal communication]. Email to: M Kearney # December ####."
+   ]
+  ],
   "Reporting biases": [],
   "Saccà 2016": [
    [
@@ -391,10 +580,18 @@
      "10.1002/mds.26552"
     ],
     [],
-    "Saccà F, Puorro G, Marsili A, Antenora A, Pane C, Casali C, et al. Long-term effect of epoetin alpfa on clinical and biochemical markers in Freidreich"
+    "Saccà F, Puorro G, Marsili A, Antenora A, Pane C, Casali C, et al. Long-term effect of epoetin alpfa on clinical and biochemical markers in Freidreich ataxia. Movement Disorders ####;##(#):###-##. [DOI: ##.####/mds.#####]"
    ]
   ],
-  "Saccà 2016a": [],
+  "Saccà 2016a": [
+   [
+    [
+     "10.1002/mds.26552"
+    ],
+    [],
+    "Saccà F, Puorro G, Marsili A, Antenora A, Pane C, Casali C, et al. Long-term effect of epoetin alpfa on clinical and biochemical markers in Freidreich ataxia. Movement Disorders ####;##(#):###-##. [DOI: ##.####/mds.#####]"
+   ]
+  ],
   "diastole after 12 months of treatment": [],
   "of treatment": [
    [
@@ -402,7 +599,7 @@
      "10.3390/jcm9061630"
     ],
     [],
-    "Legrand L, Maupain C, Monin ML, Ewenczyk C, Isnard R, Alkouri R, et al. Significance of NT-proBNP and high-sensitivity troponin in Freidreich ataxia. "
+    "Legrand L, Maupain C, Monin ML, Ewenczyk C, Isnard R, Alkouri R, et al. Significance of NT-proBNP and high-sensitivity troponin in Freidreich ataxia. Journal of Clinical Medicine ####;#(####):#-##. [DOI: ##.####/jcm#######]"
    ]
   ]
  },

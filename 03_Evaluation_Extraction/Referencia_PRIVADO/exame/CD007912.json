@@ -113,26 +113,26 @@
     ],
     [
      "Sandal 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
      "Thompson 2020",
-     "F",
-     "closed",
+     "L",
+     "closed,titulo~bronze",
      ""
     ],
     [
      "Weber 2024",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Bendrik 2021",
      "L",
-     "hybrid+PMC",
+     "titulo~hybrid+PMC,hybrid+PMC",
      ""
     ],
     [
@@ -143,20 +143,20 @@
     ],
     [
      "Fernandes 2010",
-     "?",
-     "sem referência localizada",
+     "L",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~closed,hybrid+PMC,titulo~bronze",
      ""
     ],
     [
      "Juhakoski 2011",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Teirlinck 2016",
      "L",
-     "bronze",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~bronze,bronze",
      ""
     ],
     [
@@ -173,7 +173,7 @@
     ]
    ],
    "n": 17,
-   "livres": 5
+   "livres": 8
   },
   {
    "legenda": "Figure 4. Effect on physical function immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
@@ -226,26 +226,26 @@
     ],
     [
      "Sandal 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
      "Thompson 2020",
-     "F",
-     "closed",
+     "L",
+     "closed,titulo~bronze",
      ""
     ],
     [
      "Weber 2024",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Bendrik 2021",
      "L",
-     "hybrid+PMC",
+     "titulo~hybrid+PMC,hybrid+PMC",
      ""
     ],
     [
@@ -256,20 +256,20 @@
     ],
     [
      "Fernandes 2010",
-     "?",
-     "sem referência localizada",
+     "L",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~closed,hybrid+PMC,titulo~bronze",
      ""
     ],
     [
      "Juhakoski 2011",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Teirlinck 2016",
      "L",
-     "bronze",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~bronze,bronze",
      ""
     ],
     [
@@ -286,7 +286,7 @@
     ]
    ],
    "n": 17,
-   "livres": 5
+   "livres": 8
   },
   {
    "legenda": "Figure 5. Effect on study withdrawals at final follow-up. Exercise Comparator Risk Ratio Risk Ratio",
@@ -321,44 +321,44 @@
     ],
     [
      "Sandal 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
      "Thompson 2020",
-     "F",
-     "closed",
+     "L",
+     "closed,titulo~bronze",
      ""
     ],
     [
      "Weber 2024",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Bendrik 2021",
      "L",
-     "hybrid+PMC",
+     "titulo~hybrid+PMC,hybrid+PMC",
      ""
     ],
     [
      "Fernandes 2010",
-     "?",
-     "sem referência localizada",
+     "L",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~closed,hybrid+PMC,titulo~bronze",
      ""
     ],
     [
      "Juhakoski 2011",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Teirlinck 2016",
      "L",
-     "bronze",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~bronze,bronze",
      ""
     ],
     [
@@ -381,7 +381,7 @@
     ]
    ],
    "n": 14,
-   "livres": 5
+   "livres": 8
   },
   {
    "legenda": "Figure 6. Effect on adverse events at final follow-up. Exercise Comparator Risk Ratio Risk Ratio",
@@ -399,7 +399,7 @@
     [
      "Abbott 2013",
      "L",
-     "closed,bronze",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~closed,closed,bronze",
      ""
     ],
     [
@@ -410,8 +410,8 @@
     ],
     [
      "Sandal 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
@@ -422,26 +422,26 @@
     ],
     [
      "Thompson 2020",
-     "F",
-     "closed",
+     "L",
+     "closed,titulo~bronze",
      ""
     ],
     [
      "Weber 2024",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Bendrik 2021",
      "L",
-     "hybrid+PMC",
+     "titulo~hybrid+PMC,hybrid+PMC",
      ""
     ],
     [
      "Fernandes 2010",
-     "?",
-     "sem referência localizada",
+     "L",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~closed,hybrid+PMC,titulo~bronze",
      ""
     ],
     [
@@ -452,14 +452,14 @@
     ],
     [
      "Juhakoski 2011",
-     "?",
-     "sem referência localizada",
+     "F",
+     "titulo~closed",
      ""
     ],
     [
      "Teirlinck 2016",
      "L",
-     "bronze",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~bronze,bronze",
      ""
     ],
     [
@@ -488,7 +488,7 @@
     ]
    ],
    "n": 16,
-   "livres": 4
+   "livres": 7
   },
   {
    "legenda": "Figure 7. Effect on quality of life immediately after treatment. Exercise Comparator Std. Mean Difference Std. Mean Difference",
@@ -523,26 +523,26 @@
     ],
     [
      "Sandal 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
      "Weber 2024",
-     "?",
-     "sem DOI/PMID",
+     "L",
+     "titulo~bronze",
      ""
     ],
     [
      "Bendrik 2021",
      "L",
-     "hybrid+PMC",
+     "titulo~hybrid+PMC,hybrid+PMC",
      ""
     ],
     [
      "Teirlinck 2016",
      "L",
-     "bronze",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~bronze,bronze",
      ""
     ],
     [
@@ -559,7 +559,7 @@
     ]
    ],
    "n": 10,
-   "livres": 4
+   "livres": 5
   },
   {
    "legenda": "Figure 8. Effect on participant-reported treatment success immediately after treatment. Exercise Comparator Risk Ratio Risk Ratio",
@@ -570,14 +570,14 @@
    "estudos": [
     [
      "Sandal 2019",
-     "?",
-     "sem DOI/PMID",
+     "F",
+     "titulo~green",
      ""
     ],
     [
      "Thompson 2020",
-     "F",
-     "closed",
+     "L",
+     "closed,titulo~bronze",
      ""
     ],
     [
@@ -589,7 +589,7 @@
     [
      "Teirlinck 2016",
      "L",
-     "bronze",
+     "titulo~bronze,titulo~bronze,titulo~bronze,titulo~bronze,bronze",
      ""
     ],
     [
@@ -648,7 +648,7 @@
     ]
    ],
    "n": 13,
-   "livres": 2
+   "livres": 3
   }
  ],
  "refs": {
@@ -657,46 +657,46 @@
    [
     [],
     [],
-    "Abbott JH, Robertson MC, Chapple C, Pinto D, Wright AA, Leon de la Barra S, et al. Manual therapy, exercise therapy, or both, in addition to usual car"
+    "Abbott JH, Robertson MC, Chapple C, Pinto D, Wright AA, Leon de la Barra S, et al. Manual therapy, exercise therapy, or both, in addition to usual care, for osteoarthritis of the hip or knee: a randomized controlled trial. A: clinical effectiveness. Osteoarthritis and Cartilage ####;##:###-##."
    ],
    [
     [],
     [],
-    "Abbott JH, Pinto D, Robertson MC. Exercise therapy, manual therapy, or both, for management of osteoarthritis of the hip or knee: economic evaluation "
+    "Abbott JH, Pinto D, Robertson MC. Exercise therapy, manual therapy, or both, for management of osteoarthritis of the hip or knee: economic evaluation alongside a randomized clinical trial. Value in Health ####;##:A###."
    ],
    [
     [],
     [],
-    "Pinto D, Robertson MC, Abbott JH, Hansen P, Campbell AJ. Manual therapy, exercise therapy, or both, in addition to usual care, for osteoarthritis of t"
+    "Pinto D, Robertson MC, Abbott JH, Hansen P, Campbell AJ. Manual therapy, exercise therapy, or both, in addition to usual care, for osteoarthritis of the hip or knee. #: Economic evaluation alongside a randomized controlled trial. Osteoarthritis and Cartilage ####;##(##):####-##. [DOI: ##.####/ j.joca.####.##.###]"
    ],
    [
     [],
     [],
-    "Abbott JH, Chapple CM, Fitzgerald GK, Fritz JM, Childs JD, Harcombe H, et al. The incremental effects of manual therapy or booster sessions in additio"
+    "Abbott JH, Chapple CM, Fitzgerald GK, Fritz JM, Childs JD, Harcombe H, et al. The incremental effects of manual therapy or booster sessions in addition to exercise therapy for knee osteoarthritis: a randomized clinical trial. Journal of Orthopaedic and Sports Physical Therapy ####;##(##):###-##."
    ],
    [
     [],
     [],
-    "Abbott JH, Wilson R, Pinto D, Chapple CM, Wright AA. Incremental clinical effectiveness and cost effectiveness of providing supervised physiotherapy i"
+    "Abbott JH, Wilson R, Pinto D, Chapple CM, Wright AA. Incremental clinical effectiveness and cost effectiveness of providing supervised physiotherapy in addition to usual medical care in patients with osteoarthritis of the hip or knee: #-year results of the MOA randomised controlled trial. Osteoarthritis and Cartilage ####;##(#):###-##."
    ],
    [
     [
      "10.1002/art.38914"
     ],
     [],
-    "Abbott JH, Chapple C, Pinto D, Wright A, Theis JC. Exercise therapy and/or manual therapy for hip or knee osteoarthritis: #year follow-up of a randomi"
+    "Abbott JH, Chapple C, Pinto D, Wright A, Theis JC. Exercise therapy and/or manual therapy for hip or knee osteoarthritis: #year follow-up of a randomized controlled trial. Osteoarthritis and Cartilage ####;##:no pagination. [DOI: ##.####/art.#####]"
    ],
    [
     [],
     [],
-    "Abbott JH, Chapple C, Pinto D, Wright AA, De La Barra SL, Baxter GD, et al. Exercise therapy, manual therapy, or both, for management of osteoarthriti"
+    "Abbott JH, Chapple C, Pinto D, Wright AA, De La Barra SL, Baxter GD, et al. Exercise therapy, manual therapy, or both, for management of osteoarthritis of the hip or knee: #-year follow-  Exercise for osteoarthritis of the hip (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  up "
    ],
    [
     [
      "10.1016/j.joca.2019.02.052"
     ],
     [],
-    "Abbott JH, Wilson R, Pinto D, The Team MOA Trial. Longterm cost-effectiveness of exercise therapy and/or manual therapy for hip or knee osteoarthritis"
+    "Abbott JH, Wilson R, Pinto D, The Team MOA Trial. Longterm cost-effectiveness of exercise therapy and/or manual therapy for hip or knee osteoarthritis: randomized controlled trial and computer simulation modelling. Osteoarthritis and Cartilage ####;##:#. [DOI: ##.####/j.joca.####.##.###]"
    ]
   ],
   "Adverse events": [],
@@ -704,36 +704,74 @@
    [
     [],
     [],
-    "Bendrik R, Kallings LV, Bröms K, Kunanusornchai W, Emtner M. Physical activity on prescription in patients with hip or knee osteoarthritis: A randomiz"
+    "Bendrik R, Kallings LV, Bröms K, Kunanusornchai W, Emtner M. Physical activity on prescription in patients with hip or knee osteoarthritis: A randomized controlled trial. Clinical Rehabilitation ####;##(##):####-##. "
    ],
    [
     [
      "10.1177/02692155241234666"
     ],
     [],
-    "Bendrik R, Kallings LV, Bröms K, Emtner M. Followup of individualised physical activity on prescription and individualised advice in patients with hip"
+    "Bendrik R, Kallings LV, Bröms K, Emtner M. Followup of individualised physical activity on prescription and individualised advice in patients with hip or knee osteoarthritis: A randomised controlled trial. Clinical Rehabilitation ####;##:###-##. [DOI: ##.####/#################.] "
    ],
    [
     [],
     [],
-    "NCT########. Swedish PAP in Osteoarthritis - a RCT Study [The effect on Swedish physical activity on prescription (PAP) in patients in primary care wi"
+    "NCT########. Swedish PAP in Osteoarthritis - a RCT Study [The effect on Swedish physical activity on prescription (PAP) in patients in primary care with osteoarthritis in knee or hip - a RCT-study]. https://clinicaltrials.gov/study/NCT########."
    ]
   ],
   "Chopp-Hurley 2017": [],
   "DISCUSSION": [],
-  "Fernandes 2010": [],
+  "Fernandes 2010": [
+   [
+    [],
+    [],
+    "Fernandes L, Storheim K, Sandvik L, Nordsletter L, Risberg MA. Efficacy of patient education and supervised exercise vs patient education alone in patients with hip osteoarthritis: a single blind randomized clinical trial. Osteoarthritis and Cartilage ####;##:####-##."
+   ],
+   [
+    [],
+    [],
+    "Svege IC, Fernandes L, Nordsletten L, Risberg M. Time to total hip replacement surgery after supervised exercise and patient education in patients with hip osteoarthritis. A randomized intervention study with between #.# and # years follow up. Osteoarthritis and Cartilage ####;##:S##-#."
+   ],
+   [
+    [],
+    [],
+    "Svege IC, Fernandes L, Nordsletten L, Risberg M. Long term effect of a supervised exercise program and patient education for patients with hip osteoarthritis. A randomized controlled trial. Osteoarthritis and Cartilage ####;##:S###."
+   ],
+   [
+    [],
+    [],
+    "Eitzen I, Fernandes L, Rydevik K, Nordsletten L, Risberg M. Gait characteristics and potential effect of supervised exercise therapy in hip osteoarthritis patients with mild to moderate pain. A randomized controlled trial. Osteoarthritis and Cartilage ####;##:S##-#."
+   ],
+   [
+    [],
+    [],
+    "Svege I, Fernandes L, Nordsletten L, Holm I, Risberg MA. Long-term effect of exercise therapy and patient education on impairments and activity limitations in people with hip osteoarthritis: secondary outcome analysis of a randomized clinical trial. Physical Therapy ####;##(#):###-##."
+   ],
+   [
+    [
+     "10.1186/s12952-015-0023-y"
+    ],
+    [],
+    "Eitzen I, Fernandes L, Nordsletten L, Risberg MA. No effects of a ##-week supervised exercise therapy program on gait in patients with mild to moderate osteoarthritis: a secondary analysis of a randomized trial. Journal of Negative Results in BioMedicine ####;##:#. [DOI: ##.####/s#####-###-####-y]"
+   ],
+   [
+    [],
+    [],
+    "Svege IC, Fernandes L, Nordsletten L, Risberg M. Physical performance and clinical outcomes after exercise therapy and patient education in patients with hip osteoarthritis. long term follow-up of a randomized controlled trial. Osteoarthritis and Cartilage ####;##:S###-#."
+   ]
+  ],
   "Foley 2003": [
    [
     [],
     [],
-    "Foley A, Halbert J, Hewitt T, Crotty M. Does hydrotherapy improve strength and physical function in patients with osteoarthritis - a randomised contro"
+    "Foley A, Halbert J, Hewitt T, Crotty M. Does hydrotherapy improve strength and physical function in patients with osteoarthritis - a randomised controlled trial comparing a gym based and a hydrotherapy based strengthening program. Annals of the Rheumatic Diseases ####;##:####-#.  Cochrane Database of Systematic Reviews  research trial (EMPART) for osteoarthritis of the hip: a multicentre randomise"
    ]
   ],
   "Fransen 2007": [
    [
     [],
     [],
-    "Fransen M, Nairn L, Winstanley J, Lam P, Edmonds J. The Physical Activity for Osteoarthritis Management (PAFORM) study. A randomised controlled clinic"
+    "Fransen M, Nairn L, Winstanley J, Lam P, Edmonds J. The Physical Activity for Osteoarthritis Management (PAFORM) study. A randomised controlled clinical trial evaluating hydrotherapy and Tai Chi classes. Arthritis Care & Research ####;##:###-##.  ##. van Baar ME, Dekker J, Oostendorp RA, Bijl D, Voorn TB, Bijlsma JW. Effectiveness of exercise in patients with osteoarthritis of hip or knee: nine mo"
    ]
   ],
   "French 2013": [
@@ -752,76 +790,82 @@
      "10.1186/1471-2474-10-9"
     ],
     [],
-    "French HP, Cusack T, Brennan A, White B, Gilsenan C, Fitzpatrick M, et al. Exercise and manual physiotherapy arthritis research trial (EMPART): a mult"
+    "French HP, Cusack T, Brennan A, White B, Gilsenan C, Fitzpatrick M, et al. Exercise and manual physiotherapy arthritis research trial (EMPART): a multicentre randomised controlled trial. BMC Musculoskeletal Disorders ####;##:#. [DOI: ##.####/####-####-##-#]"
    ],
    [
     [
      "10.2522/ptj.20130173"
     ],
     [],
-    "French HP, Galvin R, Cusack T, McCarthy GM. Predictors of short-term outcome to exercise and manual therapy for people with hip osteoarthritis. Physic"
+    "French HP, Galvin R, Cusack T, McCarthy GM. Predictors of short-term outcome to exercise and manual therapy for people with hip osteoarthritis. Physical Therapy ####;#:##-#####. [DOI: ##.####/ptj.########]"
    ],
    [
     [],
     [],
-    "French H, Cusack T, Brennan A, Caffrey A, Cuddy V, Fitzpatrick M, et al. The effectiveness of exercise with and without manual therapy for hip osteoar"
+    "French H, Cusack T, Brennan A, Caffrey A, Cuddy V, Fitzpatrick M, et al. The effectiveness of exercise with and without manual therapy for hip osteoarthritis: Preliminary results of a multi-centre randomised controlled trial. Physiotherapy (UK) ####;#:eS###-#. [DOI: ##.####/ j.physio.####.##.###]"
    ]
   ],
   "Hall 2025": [
    [
     [],
     [],
-    "Hall M, Allison K, Knox G, McManus F, Hinman RS, Bennell KL, et al. Addition of aerobic physical activity  Exercise for osteoarthritis of the hip (Rev"
+    "Hall M, Allison K, Knox G, McManus F, Hinman RS, Bennell KL, et al. Addition of aerobic physical activity  Exercise for osteoarthritis of the hip (Review) Copyright © #### The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.  ##  \fCochrane  Library  Trusted evidence. Informed decisions. Better health.  to resistance exercise for hip osteoarthritis (PHOENIX): a randomised comparative ef"
    ],
    [
     [
      "10.1186/s12891-022-05282-0"
     ],
     [],
-    "Hall M, Allison K, Hinman RS, Bennell KL, Spiers L, Knox G, et al. Effects of adding aerobic physical activity to strengthening exercise on hip osteoa"
+    "Hall M, Allison K, Hinman RS, Bennell KL, Spiers L, Knox G, et al. Effects of adding aerobic physical activity to strengthening exercise on hip osteoarthritis symptoms: protocol for the PHOENIX randomised controlled trial. BMC Musculoskeletal Disorders ####;##:###. [DOI: ##.####/s#####-###-#####-#]"
    ],
    [
     [
      "10.1016/j.joca.2024.03.098"
     ],
     [],
-    "Hall M, Allison K, Knox G, McManus F, Hinman RS, Bennell KL, et al. The additive effects of aerobic activity to strengthening exercise for hip osteoar"
+    "Hall M, Allison K, Knox G, McManus F, Hinman RS, Bennell KL, et al. The additive effects of aerobic activity to strengthening exercise for hip osteoarthritis: a randomized controlled trial. In: Osteoarthritis and Cartilage. Vol. ##. ####:###. [DOI: ##.####/j.joca.####.##.###]"
    ]
   ],
   "Hopman-Rock 2000": [
    [
     [],
     [],
-    "Hopman-Rock M, Westhoff M. The effects of a health educational and exercise program for older adults with osteoarthritis of the hip or knee. Journal o"
+    "Hopman-Rock M, Westhoff M. The effects of a health educational and exercise program for older adults with osteoarthritis of the hip or knee. Journal of Rheumatology ####;##:####-##."
    ]
   ],
-  "Juhakoski 2011": [],
+  "Juhakoski 2011": [
+   [
+    [],
+    [],
+    "Juhakoski R, Tenhonen S, Malmivaara A, Kiviniemi V, Anttonen T, Arokoski J. A pragmatic randomized controlled study of the effectiveness and cost consequences of exercise therapy in hip osteoarthritis. Clinical Rehabilitation ####;##:###-##."
+   ]
+  ],
   "Krauß 2014": [
    [
     [
      "10.3238/arztebl.2014.0592"
     ],
     [],
-    "Krauß I, Steinhilber B, Haupt G, Miller R, Martus P, Janßen P. Exercise therapy in hip osteoarthritis – a randomized controlled trial. Deutsches Arzte"
+    "Krauß I, Steinhilber B, Haupt G, Miller R, Martus P, Janßen P. Exercise therapy in hip osteoarthritis – a randomized controlled trial. Deutsches Arzteblatt International ####;###(##-##):###-###p. [DOI: ##.####/arztebl.####.####]"
    ],
    [
     [],
     [],
-    "Roesel I, Martus P, Haigis D, Krauss I. #-and ##-months follow-up of a randomized controlled trial on land-based exercise therapy in hip OA. A seconda"
+    "Roesel I, Martus P, Haigis D, Krauss I. #-and ##-months follow-up of a randomized controlled trial on land-based exercise therapy in hip OA. A secondary per protocol analysis for pain and physical functioning. Osteoarthritis and Cartilage ####;##:#."
    ],
    [
     [
      "10.3390/ijerph18168366"
     ],
     [],
-    "Roesel I, Steinhilber B, Martus P, Janssen P, Krauss I. Secondary analysis of a study on exercise therapy in hip osteoarthritis: follow-up data on pai"
+    "Roesel I, Steinhilber B, Martus P, Janssen P, Krauss I. Secondary analysis of a study on exercise therapy in hip osteoarthritis: follow-up data on pain and physical functioning. International Journal of Environmental Research & Public Health ####;##(##):#. [DOI: ##.####/ijerph########]"
    ],
    [
     [
      "10.1080/14397595.2016.1213940"
     ],
     [],
-    "Steinhilber B, Haupt G, Miller R, Janssen P, Krauss I. Exercise therapy in patients with hip osteoarthritis: effect on hip muscle strength and safety "
+    "Steinhilber B, Haupt G, Miller R, Janssen P, Krauss I. Exercise therapy in patients with hip osteoarthritis: effect on hip muscle strength and safety aspects of exercise – results of a randomized controlled trial. Modern Rheumatology ####;##(#):###-###. [DOI: ##.####/########.####.#######]"
    ]
   ],
   "Pain": [],
@@ -830,7 +874,7 @@
    [
     [],
     [],
-    "Sandal LF, Thorlund JB, Moore AJ, Ulrich RS, Dieppe PA, Roos EM. Room for improvement: a randomised controlled trial with nested qualitative interview"
+    "Sandal LF, Thorlund JB, Moore AJ, Ulrich RS, Dieppe PA, Roos EM. Room for improvement: a randomised controlled trial with nested qualitative interviews on space, place and treatment delivery. British Journal of Sports Medicine ####;##:###-##."
    ]
   ],
   "Study withdrawals": [],
@@ -839,36 +883,36 @@
    [
     [],
     [],
-    "Tak E, Staats P, Van Hespen A, Hopman-Rock A. The effects of an exercise program for older adults with osteoarthritis of the hip. Journal of Rheumatol"
+    "Tak E, Staats P, Van Hespen A, Hopman-Rock A. The effects of an exercise program for older adults with osteoarthritis of the hip. Journal of Rheumatology ####;#:####-##."
    ]
   ],
   "Teirlinck 2016": [
    [
     [],
     [],
-    "Teirlinck CH, Luijsterburg PA, Dekker J, Bohnen AM, Verhaar JA, Koopmanschap MA, et al. Effectiveness of exercise therapy added to general practitione"
+    "Teirlinck CH, Luijsterburg PA, Dekker J, Bohnen AM, Verhaar JA, Koopmanschap MA, et al. Effectiveness of exercise therapy added to general practitioner care in patients with hip osteoarthritis: a pragmatic randomized controlled trial. Osteoarthritis and Cartilage ####;##(#):##-##. [DOI: ##.####/ j.joca.####.##.###]"
    ],
    [
     [],
     [],
-    "Tan S, Teirlinck C, Dekker J, Bohnen A, Van Es P, Verhaar J, et al. Cost-utility of exercise therapy added to general practitioners' care versus gener"
+    "Tan S, Teirlinck C, Dekker J, Bohnen A, Van Es P, Verhaar J, et al. Cost-utility of exercise therapy added to general practitioners' care versus general practitioners' care alone in patients with hip osteoarthritis. Osteoarthritis and Cartilage ####;##(#):###-#."
    ],
    [
     [],
     [],
-    "Van Es P, Luijsterburg P, Koopmanschap M, Dekker J, Verhaar J, Koes B, et al. Cost-effectiveness of exercise therapy added to general practitioners' c"
+    "Van Es P, Luijsterburg P, Koopmanschap M, Dekker J, Verhaar J, Koes B, et al. Cost-effectiveness of exercise therapy added to general practitioners' care for hip osteoarthritis compared to general practitioners' care alone-design. Physiotherapy ####;#:eS####.  Cochrane Database of Systematic Reviews "
    ],
    [
     [],
     [],
-    "Teirlinck C, Luijsterburg P, Dekker J, Bohnen A, Van Es P, Verhaar J, et al. Effectiveness of exercise therapy added to general practitioners' care ve"
+    "Teirlinck C, Luijsterburg P, Dekker J, Bohnen A, Van Es P, Verhaar J, et al. Effectiveness of exercise therapy added to general practitioners' care versus general practitioners' care alone in patients with hip osteoarthritis. In: Osteoarthritis and Cartilage . Vol. ##. ####:S#-##."
    ],
    [
     [
      "10.1016/j.joca.2015.11.010"
     ],
     [],
-    "Tan SS, Teirlinck CH, Dekker J, Goossens LM, Bohnen AM, Verhaar JA, et al. Cost-utility of exercise therapy in patients with hip osteoarthritis in pri"
+    "Tan SS, Teirlinck CH, Dekker J, Goossens LM, Bohnen AM, Verhaar JA, et al. Cost-utility of exercise therapy in patients with hip osteoarthritis in primary care. Osteoarthritis and Cartilage ####;#:###-#. [DOI: ##.####/j.joca.####.##.###]"
    ]
   ],
   "Thompson 2020": [
@@ -877,24 +921,24 @@
      "10.1002/pmrj.12262"
     ],
     [],
-    "Thompson AR, Christopherson Z, Marshall LM, Carlson HL, Carlson NL. A pilot randomized controlled trial for aerobic and strengthening exercises on phy"
+    "Thompson AR, Christopherson Z, Marshall LM, Carlson HL, Carlson NL. A pilot randomized controlled trial for aerobic and strengthening exercises on physical function and pain for hip osteoarthritis. Journal of Injury, Function, and Rehabilitation ####;##(#):###-##. [DOI: ##.####/pmrj.#####]"
    ],
    [
     [],
     [],
-    "Carlson NL, Christopherson Z, Arnall E, Mohn S, Holton K, Marshall L, et al. A pilot study of the effects of strength and aerobic conditioning in pati"
+    "Carlson NL, Christopherson Z, Arnall E, Mohn S, Holton K, Marshall L, et al. A pilot study of the effects of strength and aerobic conditioning in patients with hip osteoarthritis. In: Osteoarthritis and Cartilage. Vol. ##. ####:S###. ##. van Baar ME, Dekker J, Oostendorp RA, Bijl D, Voorn TB, Lemmens JA, et al. The effectiveness of exercise therapy in patients with osteoarthritis of the hip or kne"
    ]
   ],
   "Weber 2024": [
    [
     [],
     [],
-    "Weber F, Kloek C, Stuhrmann S, Blum Y, Grüneberg C, Veenhof C. Usability and preliminary effectiveness of an appbased physical activity and education "
+    "Weber F, Kloek C, Stuhrmann S, Blum Y, Grüneberg C, Veenhof C. Usability and preliminary effectiveness of an appbased physical activity and education program for people with hip or knee osteoarthritis – a pilot randomized controlled trial. Arthritis Research Therapy ####;##:##. [DOI: ##.####/ s#####-###-#####-z]"
    ],
    [
     [],
     [],
-    "Weber F, Stuhrmann S, Blum Y, Kloek C, Veenhof C, Gruneberg C. The usability and preliminary effectiveness of an app-based training and education prog"
+    "Weber F, Stuhrmann S, Blum Y, Kloek C, Veenhof C, Gruneberg C. The usability and preliminary effectiveness of an app-based training and education program (Join#move) for people with hip or knee osteoarthritis: a pilot randomized controlled trial. In: Osteoarthritis and Cartilage. Vol. Supplement #. ####:S##."
    ]
   ],
   "and osteoarthritis": [],

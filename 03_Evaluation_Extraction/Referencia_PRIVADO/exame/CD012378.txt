@@ -1,13 +1,4 @@
-## CD012378 (novo) tema_excluido=False
- SoF 1: Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary sy
-    2:Inositol for infertile women with polycystic ovary syndrome  | 2:Adverse events: miscarriage | 1:Adverse events: multiple | 3:No multiple pregnancies were recorded
- SoF 2: Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary sy
-    2:Trusted evidence. | 2:Adverse events: miscarriage | 1:Adverse events: multiple | 3:No multiple pregnancies were recorded
- SoF 3: Summary of findings table - Myo-inositol compared to another insulin-sensitising agent (metformin) in women wi
-    1:Live birth | 1:Setting: Healthcare setting | 1:Adverse event: multiple pregnancy not reported | 1:Clinical pregnancy
- F1 Figure #. Myo-inositol versus placebo or no treatment as pre-treatment … DESFECHO: #.# Live birth. Inositol Placebo or no treatment Odds Ratio Odds Ratio Risk of B | ['Odds Ratio'] | n=4 livres=0
-     Agrawal 2019a[?]; Soufizadeh 2021b[?]; Adverse events[?]; Miscarriage[?]
- F2 Figure #. Myo-inositol versus placebo or no treatment as pre-treatment … DESFECHO: #.# Adverse event. Myo-inositol Placebo or no treatment Odds Ratio Odds Ratio Ri | ['Odds Ratio'] | n=3 livres=0
-     Artini 2013a[?]; Ciotta 2011b[?]; Ciotta 2011c[?]
- F3 Figure #. Myo-inositol versus placebo or no treatment as pre-treatment … DESFECHO: #.# Clinical pregnancy. Myo-inositol Placebo or no treatment Odds Ratio Odds Rat | ['Odds Ratio'] | n=13 livres=0
-     Artini 2013a[?]; Ciotta 2011b[?]; Yazdanpanah 2025c[?]; syndrome undergoing ovulation induction[?/cluster?,crossover?]; Primary outcomes[?]; findings 3).[?]; Ectopic pregnancy[?]; outcomes such as live birth and pregnancy.[?/cluster?,crossover?]; Supplementary material 1 Search strategies[?]; Supplementary material 7 Data package[?]; laboratory.[?]; She has no conflicts of interest to declare.[?]; 18 November 2026[?]
+  File "/home/user/sure_qc/03_Evaluation_Extraction/Referencia_PRIVADO/scripts/exame_ma.py", line 77
+    mm=re.match(r'^(\d{1,3})\. ([A-Za-z*'].*)',l)
+                                         ^
+SyntaxError: closing parenthesis ']' does not match opening parenthesis '('

@@ -28,13 +28,13 @@
     [
      "Anifantaki 2009",
      "F",
-     "closed",
+     "closed,titulo~closed",
      "cluster?"
     ],
     [
      "Azis 2016",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
@@ -94,7 +94,7 @@
     [
      "Mehta 2012",
      "L",
-     "closed,closed,closed,gold+PMC",
+     "closed,titulo~closed,closed,closed,gold+PMC",
      ""
     ],
     [
@@ -111,8 +111,8 @@
     ],
     [
      "Vet 2016",
-     "?",
-     "sem referência localizada",
+     "L",
+     "hybrid+PMC,gold+PMC,green",
      ""
     ],
     [
@@ -135,7 +135,7 @@
     ]
    ],
    "n": 18,
-   "livres": 7
+   "livres": 8
   },
   {
    "legenda": "Figure 5. Forest plot of the main comparison for the outcome of mortality DSI No DSI Risk Ratio Risk Ratio Risk of Bias",
@@ -147,7 +147,7 @@
     [
      "Anifantaki 2009",
      "F",
-     "closed",
+     "closed,titulo~closed",
      "cluster?"
     ],
     [
@@ -189,7 +189,7 @@
     [
      "Mehta 2012",
      "L",
-     "closed,closed,closed,gold+PMC",
+     "closed,titulo~closed,closed,closed,gold+PMC",
      ""
     ],
     [
@@ -242,8 +242,8 @@
     ],
     [
      "Vet 2016",
-     "?",
-     "sem referência localizada",
+     "L",
+     "hybrid+PMC,gold+PMC,green",
      ""
     ],
     [
@@ -254,7 +254,7 @@
     ]
    ],
    "n": 18,
-   "livres": 8
+   "livres": 9
   },
   {
    "legenda": "Figure 6. Forest plot of the main comparison for the outcome of ICU length of stay DSI No DSI Mean Difference Mean Difference Risk of Bias Study or Subgroup Mean [log days] SD [log days] Total Mean [l",
@@ -266,7 +266,7 @@
     [
      "Anifantaki 2009",
      "F",
-     "closed",
+     "closed,titulo~closed",
      "cluster?"
     ],
     [
@@ -326,7 +326,7 @@
     [
      "Mehta 2012",
      "L",
-     "closed,closed,closed,gold+PMC",
+     "closed,titulo~closed,closed,closed,gold+PMC",
      ""
     ],
     [
@@ -355,8 +355,8 @@
     ],
     [
      "Vet 2016",
-     "?",
-     "sem referência localizada",
+     "L",
+     "hybrid+PMC,gold+PMC,green",
      ""
     ],
     [
@@ -397,7 +397,7 @@
     ]
    ],
    "n": 22,
-   "livres": 8
+   "livres": 9
   }
  ],
  "refs": {
@@ -408,27 +408,33 @@
     [
      "19399980"
     ],
-    "Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S, Symianakis A, et al. Daily interruption of sedative infusions in an adult medical-surg"
+    "Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S, Symianakis A, et al. Daily interruption of sedative infusions in an adult medical-surgical intensive care unit: randomized controlled trial. Journal of Advanced Nursing ####;##:####-##. [PMID: ########]"
    ],
    [
     [],
     [],
-    "ISRCTN########. Randomised trial of daily interruption of sedative infusions in adult medical-surgical intensive care unit. https://trialsearch.who.in"
+    "ISRCTN########. Randomised trial of daily interruption of sedative infusions in adult medical-surgical intensive care unit. https://trialsearch.who.int/Trial#.aspx?TrialID=ISRCTN######## (first posted ## March ####)."
    ],
    [
     [],
     [],
-    "Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S, Symianakis A, et al. Daily interruption of sedative infusions in an adult medical-surg"
+    "Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S, Symianakis A, et al. Daily interruption of sedative infusions in an adult medical-surgical intensive care unit: randomized controlled trial. In: ###rd Annual Conference of the American Thoracic Society, #### May ##-##, San Francisco, California. ####."
    ]
   ],
-  "Azis 2016": [],
+  "Azis 2016": [
+   [
+    [],
+    [],
+    "Azis H, Triratna S, Bahar E. Continuous sedation vs. daily sedation interruption in mechanically-ventilated children. Paediatrica Indonesiana ####;##:##-##. [DOI: ##.#####/ pi##.#.####.##-##]"
+   ]
+  ],
   "Bassuoni 2012": [
    [
     [],
     [
      "25885608"
     ],
-    "Bassuoni AS, Elgebaly AS, Eldabaa AA, Elhafz AA. Patientventilator asynchrony during daily interruption of sedation versus no sedation protocol. Anest"
+    "Bassuoni AS, Elgebaly AS, Eldabaa AA, Elhafz AA. Patientventilator asynchrony during daily interruption of sedation versus no sedation protocol. Anesthesia: Essays and Researches ####;#:###-#. [PMID: ########]"
    ]
   ],
   "Binnekade 2009": [
@@ -437,7 +443,7 @@
      "10.1186/cc7560"
     ],
     [],
-    "Binnekade J, Wilde R, Slooter AJ, Sluijs J, Beenen O, Schultz MJ, et al. Multicenter randomized trial of sedation using daily wake-up calls, bispectra"
+    "Binnekade J, Wilde R, Slooter AJ, Sluijs J, Beenen O, Schultz MJ, et al. Multicenter randomized trial of sedation using daily wake-up calls, bispectral index or clinical sedation scores in a mixed medical-surgical ICU population. Critical Care (London, England) ####;##:P###. [DOI: ##.####/cc####]"
    ],
    [
     [],
@@ -447,7 +453,7 @@
    [
     [],
     [],
-    "ISRCTN########. Costs and effects of strategies to prevent oversedation in Intensive Care patients. https:// www.isrctn.com/ISRCTN######## (first post"
+    "ISRCTN########. Costs and effects of strategies to prevent oversedation in Intensive Care patients. https:// www.isrctn.com/ISRCTN######## (first posted ## December ####)."
    ]
   ],
   "Curley 2015": [
@@ -458,19 +464,19 @@
     [
      "25602358"
     ],
-    "Curley MA, Wypij D, Watson RS, Grant MJ, Asaro LA, Cheifetz IM, et al. Protocolized sedation vs usual care in pediatric patients mechanically ventilat"
+    "Curley MA, Wypij D, Watson RS, Grant MJ, Asaro LA, Cheifetz IM, et al. Protocolized sedation vs usual care in pediatric patients mechanically ventilated for acute respiratory failure: a randomized clinical trial. JAMA ####;###:###-##. [DOI: ##.####/jama.####.#####] [PMID: ########]"
    ],
    [
     [],
     [
      "30558653"
     ],
-    "Curley MA, Gedeit RG, Dodson BL, Amling JK, Soetenga DJ, Corriveau CO, et al. Methods in the design and implementation of the Randomized Evaluation of"
+    "Curley MA, Gedeit RG, Dodson BL, Amling JK, Soetenga DJ, Corriveau CO, et al. Methods in the design and implementation of the Randomized Evaluation of Sedation Titration for Respiratory Failure (RESTORE) clinical trial. Trials ####;##:###. [PMID: ########]"
    ],
    [
     [],
     [],
-    "NCT########. Sedation management in pediatric patients with acute respiratory failure (The RESTORE Study). https://clinicaltrials.gov/study/NCT#######"
+    "NCT########. Sedation management in pediatric patients with acute respiratory failure (The RESTORE Study). https://clinicaltrials.gov/study/NCT########? term=NCT########&rank=# (first posted ## December ####)."
    ]
   ],
   "De Wit 2008": [
@@ -479,12 +485,12 @@
     [
      "18492267"
     ],
-    "De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in me"
+    "De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in medical intensive care unit patients. Critical Care (London, England) ####;##:R##. [PMID: ########]"
    ],
    [
     [],
     [],
-    "De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in me"
+    "De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in medical intensive care unit patients. In: ###nd Annual Conference of the American Thoracic Society, #### May ##-##, San Diego, California. ####:###."
    ],
    [
     [],
@@ -498,7 +504,7 @@
     [
      "18191684"
     ],
-    "Girard TD, Kress JP, Fuchs BD, Thomason JW, Schweickert WD, Pun BT, et al. Efficacy and safety of a paired sedation and ventilator weaning protocol fo"
+    "Girard TD, Kress JP, Fuchs BD, Thomason JW, Schweickert WD, Pun BT, et al. Efficacy and safety of a paired sedation and ventilator weaning protocol for mechanically ventilated patients in intensive care (Awakening and Breathing Controlled trials): a randomised controlled trial. Lancet ####;###:###-##. [PMID: ########]  Daily sedation interruption versus no daily sedation interruption for criticall"
    ],
    [
     [],
@@ -510,7 +516,7 @@
     [
      "20299535"
     ],
-    "Jackson JC, Girard TD, Gordon SM, Thompson JL, Shintani AK, Thomason JW, et al. Long-term cognitive and psychological outcomes in the Awakening and Br"
+    "Jackson JC, Girard TD, Gordon SM, Thompson JL, Shintani AK, Thomason JW, et al. Long-term cognitive and psychological outcomes in the Awakening and Breathing Controlled trial. American Journal of Respiratory and Critical Care Medicine ####;###:###-##. [PMID: ########]"
    ]
   ],
   "Guo 2012": [
@@ -519,7 +525,7 @@
     [
      "22748455"
     ],
-    "Guo JY, Deng Q, Guo XS, Liu SQ, Zhang YH, He ZJ, et al. Sedation with simulative circadian rhythm in mechanically ventilation patients in intensive ca"
+    "Guo JY, Deng Q, Guo XS, Liu SQ, Zhang YH, He ZJ, et al. Sedation with simulative circadian rhythm in mechanically ventilation patients in intensive care unit. Chinese Critical Care Medicine ####;##:###-#. [PMID: ########]"
    ]
   ],
   "Gupta 2012": [
@@ -528,7 +534,7 @@
     [
      "21283046"
     ],
-    "Gupta K, Gupta VK, Jayashree M, Singhi S. Randomized controlled trial of interrupted versus continuous sedative infusions in ventilated children. Pedi"
+    "Gupta K, Gupta VK, Jayashree M, Singhi S. Randomized controlled trial of interrupted versus continuous sedative infusions in ventilated children. Pediatric Critical Care Medicine ####;##:###-#. [PMID: ########]"
    ]
   ],
   "Huang 2017": [
@@ -537,7 +543,7 @@
     [
      "28297813"
     ],
-    "Huang JB, Lan CQ, Li HY, Chen L, Pan JG, Chen LL, et al. Clinical application and evaluation of an early non-sedation protocol for critically ill resp"
+    "Huang JB, Lan CQ, Li HY, Chen L, Pan JG, Chen LL, et al. Clinical application and evaluation of an early non-sedation protocol for critically ill respiratory patients. Zhonghua Jie He He Hu Xi za Zhi (Chinese Journal of Tuberculosis and Respiratory Diseases) ####;##:###-##. [PMID: ########]"
    ]
   ],
   "Kress 2000": [
@@ -546,19 +552,19 @@
     [
      "10816184"
     ],
-    "Kress JP, Pohlman AS, O'Connor MF, Hall JB. Daily interruption of sedative infusions in critically ill patients undergoing mechanical ventilation. New"
+    "Kress JP, Pohlman AS, O'Connor MF, Hall JB. Daily interruption of sedative infusions in critically ill patients undergoing mechanical ventilation. New England Journal of Medicine ####;###:####-#. [PMID: ########]"
    ],
    [
     [],
     [],
-    "Kress J, Pohlman A, O'Connor M, Hall J. The impact of daily discontinuation of continuous sedative infusions on duration of mechanical ventilation and"
+    "Kress J, Pohlman A, O'Connor M, Hall J. The impact of daily discontinuation of continuous sedative infusions on duration of mechanical ventilation and ICU length of stay in critically ill patients. American Journal of Respiratory and Critical Care Medicine ####;###:A###."
    ],
    [
     [],
     [
      "14525802"
     ],
-    "Kress JP, Gehlbach B, Lacy M, Pliskin N, Pohlman AS, et al. The long-term psychological effects of daily sedative interruption on critically ill patie"
+    "Kress JP, Gehlbach B, Lacy M, Pliskin N, Pohlman AS, et al. The long-term psychological effects of daily sedative interruption on critically ill patients. American Journal of Respiratory and Critical Care Medicine ####;###:####-##. [PMID: ########]"
    ]
   ],
   "Mehta 2008": [
@@ -567,14 +573,14 @@
     [
      "18552687"
     ],
-    "Mehta S, Burry L, Martinez-Motta C, Stewart T, Hallett D, McDonald E, et al. A randomized trial of daily awakening in critically ill patients managed "
+    "Mehta S, Burry L, Martinez-Motta C, Stewart T, Hallett D, McDonald E, et al. A randomized trial of daily awakening in critically ill patients managed with a sedation protocol: a pilot trial. Critical Care Medicine ####;##:####-#. [PMID: ########]"
    ],
    [
     [],
     [
      "20889289"
     ],
-    "Ethier C, Burry L, Martinez-Motta C, Tirgari S, Jiang D, McDonald E, et al. Recall of intensive care unit stay in patients managed with a sedation pro"
+    "Ethier C, Burry L, Martinez-Motta C, Tirgari S, Jiang D, McDonald E, et al. Recall of intensive care unit stay in patients managed with a sedation protocol or a sedation protocol with daily sedative interruption: a pilot study. Journal of Critical Care ####;##:###-##. [PMID: ########]"
    ]
   ],
   "Mehta 2012": [
@@ -583,48 +589,48 @@
     [
      "23180503"
     ],
-    "Mehta S, Burry L, Cook D, Fergusson D, Steinberg M, Granton J, et al. Daily sedation interruption in mechanically ventilated critically ill patients c"
+    "Mehta S, Burry L, Cook D, Fergusson D, Steinberg M, Granton J, et al. Daily sedation interruption in mechanically ventilated critically ill patients cared for with a sedation protocol: a randomized controlled trial. Journal of the American Medical Association ####;###:####-##. [PMID: ########]"
    ],
    [
     [],
     [],
-    "Mehta S, Burry L, Cook DJ, Steinberg M, Fergusson D, Hebert P, et al. SLEAP: a multicenter randomized trial of daily awakening in critically ill patie"
+    "Mehta S, Burry L, Cook DJ, Steinberg M, Fergusson D, Hebert P, et al. SLEAP: a multicenter randomized trial of daily awakening in critically ill patients being managed with a sedation protocol. American Journal of Respiratory and Critical Care Medicine ####;###:Meeting Abstracts."
    ],
    [
     [],
     [],
-    "Mehta S, Devlin J, Skrobik Y, Meade M, Cook D, Fergusson D, et al. Delirium, sub-syndromal delirium, antipsychotic use, and associated clinical outcom"
+    "Mehta S, Devlin J, Skrobik Y, Meade M, Cook D, Fergusson D, et al. Delirium, sub-syndromal delirium, antipsychotic use, and associated clinical outcomes in critically ill mechanically ventilated patients enrolled in the SLEAP multicenter randomized trial. Intensive Care Medicine ####;##:S###-S###."
    ],
    [
     [],
     [],
-    "NCT########. Daily sedative interruption in critically ill patients being managed with a sedation protocol (SLEAP).  Cochrane Database of Systematic R"
+    "NCT########. Daily sedative interruption in critically ill patients being managed with a sedation protocol (SLEAP).  Cochrane Database of Systematic Reviews  https://clinicaltrials.gov/study/NCT######## (first posted # May ####)."
    ],
    [
     [],
     [
      "25466317"
     ],
-    "Rose L, Fitzgerald E, Cook D, Kim S, Steinberg M, Devlin JW, et al. Clinician perspectives on protocols designed to minimize sedation. Journal of Crit"
+    "Rose L, Fitzgerald E, Cook D, Kim S, Steinberg M, Devlin JW, et al. Clinician perspectives on protocols designed to minimize sedation. Journal of Critical Care ####;##:###-##. [PMID: ########]"
    ],
    [
     [],
     [
      "26181221"
     ],
-    "Burry L, Cook D, Herridge M, Devlin JW, Fergusson D, Meade M, et al. Recall of ICU stay in patients managed with a sedation protocol or a sedation pro"
+    "Burry L, Cook D, Herridge M, Devlin JW, Fergusson D, Meade M, et al. Recall of ICU stay in patients managed with a sedation protocol or a sedation protocol with daily interruption. Critical Care Medicine ####;##:####-##. [PMID: ########]"
    ],
    [
     [],
     [
      "27480314"
     ],
-    "Mehta S, Meade M, Burry L, Mallick R, Katsios C, Fergusson D, et al. Variation in diurnal sedation in mechanically ventilated patients who are managed"
+    "Mehta S, Meade M, Burry L, Mallick R, Katsios C, Fergusson D, et al. Variation in diurnal sedation in mechanically ventilated patients who are managed with a sedation protocol alone or a sedation protocol and daily interruption. Critical Care (London, England) ####;##:###. [PMID: ########]"
    ],
    [
     [],
     [],
-    "Mehta S, Cook D, Meade M, Mallick R, Fergusson D, Herridge M, et al. Recall of ICU stay in mechanically ventilated patients managed with a sedation pr"
+    "Mehta S, Cook D, Meade M, Mallick R, Fergusson D, Herridge M, et al. Recall of ICU stay in mechanically ventilated patients managed with a sedation protocol or a sedation protocol with daily interruption: results of the SLEAP multicenter randomized trial. Intensive Care Medicine ####;##:S###-S###."
    ]
   ],
   "Nassar 2014": [
@@ -633,7 +639,7 @@
     [
      "24900938"
     ],
-    "Nassar AP Jr, Park M. Daily sedative interruption versus intermittent sedation in mechanically ventilated critically ill patients: a randomized trial."
+    "Nassar AP Jr, Park M. Daily sedative interruption versus intermittent sedation in mechanically ventilated critically ill patients: a randomized trial. Annals of Intensive Care ####;#:##. [PMID: ########]"
    ]
   ],
   "Olsen 2020": [
@@ -642,21 +648,21 @@
     [
      "32068366"
     ],
-    "Olsen HT, Nedergaard HK, Strøm T, Oxlund J, Wian KA, Ytrebø LM, et al. Nonsedation or light sedation in critically ill, mechanically ventilated patien"
+    "Olsen HT, Nedergaard HK, Strøm T, Oxlund J, Wian KA, Ytrebø LM, et al. Nonsedation or light sedation in critically ill, mechanically ventilated patients. New England Journal of Medicine ####;###:####-##. [PMID: ########]"
    ],
    [
     [],
     [
      "25528350"
     ],
-    "Toft P, Olsen HT, Jørgensen HK, Strøm T, Nibro HL, Oxlund J, et al. Non-sedation versus sedation with a daily wake-up trial in critically ill patients"
+    "Toft P, Olsen HT, Jørgensen HK, Strøm T, Nibro HL, Oxlund J, et al. Non-sedation versus sedation with a daily wake-up trial in critically ill patients receiving mechanical ventilation (NONSEDA Trial): study protocol for a randomised controlled trial. Trials ####;##:###. [PMID: ########]"
    ],
    [
     [],
     [
      "26201718"
     ],
-    "Nedergaard HK, Jensen HI, Lauridsen JT, Sjøgaard G, Toft P. Non-sedation versus sedation with a daily wake-up trial in critically ill patients receivi"
+    "Nedergaard HK, Jensen HI, Lauridsen JT, Sjøgaard G, Toft P. Non-sedation versus sedation with a daily wake-up trial in critically ill patients receiving mechanical ventilation--effects on physical function: study protocol for a randomized controlled trial: a substudy of the NONSEDA trial. Trials ####;##:###. [PMID: ########]"
    ]
   ],
   "Tanios 2019": [
@@ -665,17 +671,17 @@
     [
      "31228760"
     ],
-    "Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK, Youssef F, et al. Analgesia-first sedation in critically ill adults: a U.S. pilot, randomized contro"
+    "Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK, Youssef F, et al. Analgesia-first sedation in critically ill adults: a U.S. pilot, randomized controlled trial. Journal of Critical Care ####;##:###-##. [PMID: ########]"
    ],
    [
     [],
     [],
-    "Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK, Youssef F, et al. Analgesia-first sedation, protocol-directed sedation (PS), or PS with daily sedati"
+    "Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK, Youssef F, et al. Analgesia-first sedation, protocol-directed sedation (PS), or PS with daily sedative interruption in mechanically ventilated adults: a #-arm pilot RCT. In: Annual  Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical ventilation (Review) Copyright © "
    ],
    [
     [],
     [],
-    "NCT########. Pilot study on pairing sedation strategies and weaning. https://clinicaltrials.gov/expert-search? term=NCT######## (first posted ## Augus"
+    "NCT########. Pilot study on pairing sedation strategies and weaning. https://clinicaltrials.gov/expert-search? term=NCT######## (first posted ## August ####)."
    ]
   ],
   "Verlaat 2014": [
@@ -684,34 +690,61 @@
     [
      "23980693"
     ],
-    "Verlaat CW, Heesen GP, Vet NJ, De Hoog M, Van der Hoeven JG, Kox M, et al. Randomized controlled trial of daily interruption of sedatives in criticall"
+    "Verlaat CW, Heesen GP, Vet NJ, De Hoog M, Van der Hoeven JG, Kox M, et al. Randomized controlled trial of daily interruption of sedatives in critically ill children. Paediatric Anaesthesia ####;##:###-#. [PMID: ########]"
    ],
    [
     [],
     [],
-    "NCT########. Effects of daily interruption of sedatives in critically ill children. https://clinicaltrials.gov/study/ NCT######## (first posted # Marc"
+    "NCT########. Effects of daily interruption of sedatives in critically ill children. https://clinicaltrials.gov/study/ NCT######## (first posted # March ####)."
    ]
   ],
-  "Vet 2016": [],
+  "Vet 2016": [
+   [
+    [],
+    [
+     "26602782"
+    ],
+    "Vet NJ, De Wildt SN, Verlaat CW, Knibbe CA, Mooij MG, Van Woensel JB, et al. A randomized controlled trial of daily sedation interruption in critically ill children. Intensive Care Medicine ####;##:###-##. [PMID: ########]"
+   ],
+   [
+    [],
+    [
+     "24524204"
+    ],
+    "Vet NJ, De Wildt SN, Verlaat CW, Knibbe CA, Mooij MG, Hop WC, et al. Daily interruption of sedation in critically ill children: study protocol for a randomized controlled trial. Trials ####;##:##. [PMID: ########]"
+   ],
+   [
+    [],
+    [
+     "27662565"
+    ],
+    "Vet NJ, De Wildt SN, Verlaat CW, Mooij MG, Tibboel D, De Hoog M, et al. Short-term health-related quality of life of  Cochrane Database of Systematic Reviews  critically ill children following daily sedation interruption. Pediatric Critical Care Medicine ####;##:e###-e###. [PMID: ########]"
+   ],
+   [
+    [],
+    [],
+    "NL-OMON#####. Daily interruption of sedation in critically ill children. https://trialsearch.who.int/Trial#.aspx?TrialID=NLOMON##### (first posted ## September ####)."
+   ]
+  ],
   "Weisbrodt 2011": [
    [
     [],
     [
      "21724628"
     ],
-    "Weisbrodt L, McKinley S, Marshall A, Cole L, Seppelt I, Delaney A. Daily interruption of sedation in patients receiving mechanical ventilation. Americ"
+    "Weisbrodt L, McKinley S, Marshall A, Cole L, Seppelt I, Delaney A. Daily interruption of sedation in patients receiving mechanical ventilation. American Journal of Critical Care ####;##:e##-#. [PMID: ########]"
    ],
    [
     [],
     [],
-    "ACTRN##############. A randomised, placebo controlled, trial evaluating the impact of a routine daily interruption, versus adhoc interruption, to cont"
+    "ACTRN##############. A randomised, placebo controlled, trial evaluating the impact of a routine daily interruption, versus adhoc interruption, to continuous infusion of sedatives in mechanically ventilated patients on length of mechanical ventilation and # month psychological outcome. https:// preprod.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=# (first posted ## July ####)."
    ]
   ],
   "Xu 2016": [
    [
     [],
     [],
-    "Xu J, Zhang X, Haian TC. Influence of daily wake-up intervention model on clinical effect and adverse events in patients with mechanical ventilation a"
+    "Xu J, Zhang X, Haian TC. Influence of daily wake-up intervention model on clinical effect and adverse events in patients with mechanical ventilation and sedation therapy. Chinese Nursing Research ####;##:####-#. [DOI: ##.####/ j.issn.####-####.####.##.### ]"
    ]
   ],
   "Yilmaz 2010": [
@@ -720,7 +753,7 @@
     [
      "21153945"
     ],
-    "Yilmaz C, Kelebek Girgin N, Ozdemir N, Kutlay O. The effect of nursing-implemented sedation on the duration of mechanical ventilation in the ICU [Yogu"
+    "Yilmaz C, Kelebek Girgin N, Ozdemir N, Kutlay O. The effect of nursing-implemented sedation on the duration of mechanical ventilation in the ICU [Yogun bakim unitesinde mekanik ventilasyon suresi uzerine hemsire kontrollu sedsyonun etkisi]. Turkish Journal of Trauma & Emergency Surgery ####;##:###-#. [PMID: ########]"
    ]
   ],
   "analysis.": [],

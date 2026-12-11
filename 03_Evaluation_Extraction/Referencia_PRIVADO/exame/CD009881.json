@@ -34,19 +34,19 @@
     [
      "Carbonell 2016a",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Carbonell 2016b",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Carbonell 2016c",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ]
    ],
@@ -80,7 +80,7 @@
     [
      "Carbonell 2016a",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ]
    ],
@@ -97,7 +97,7 @@
     [
      "Carbonell 2016a",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ]
    ],
@@ -114,19 +114,19 @@
     [
      "Carbonell 2016a",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Carbonell 2016b",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ],
     [
      "Carbonell 2016c",
      "?",
-     "sem referência localizada",
+     "sem DOI/PMID",
      ""
     ]
    ],
@@ -305,36 +305,54 @@
    [
     [],
     [],
-    "Bromham DR, Booker MW, Rose GL, Wardle PG, Newton JR. Updating the clinical experience in endometriosis - the European perspective. British Journal of"
+    "Bromham DR, Booker MW, Rose GL, Wardle PG, Newton JR. Updating the clinical experience in endometriosis - the European perspective. British Journal of Obstetrics and Gynaecology ####;### Suppl ##:##-#."
    ],
    [
     [],
     [],
-    "Bromham DR, Booker MW, Rose GL, Wardle PG, Newton JR. A multicentre comparative study of gestrinone and danazol in the treatment of endometriosis. Jou"
+    "Bromham DR, Booker MW, Rose GL, Wardle PG, Newton JR. A multicentre comparative study of gestrinone and danazol in the treatment of endometriosis. Journal of Obstetrics and Gynaecology ####;##:###-##."
    ]
   ],
   "Carbonell 2016": [
    [
     [],
     [],
-    "Carbonell JL, Riveron AM, Leonard Y, González J, Heredia B, Sánchez C. Mifepristone #.#, #, ## mg versus placebo in the treatment of endometriosis. Jo"
+    "Carbonell JL, Riveron AM, Leonard Y, González J, Heredia B, Sánchez C. Mifepristone #.#, #, ## mg versus placebo in the treatment of endometriosis. Journal of Reproductive Health and Medicine ####;#:##-##.  Cochrane Database of Systematic Reviews "
    ]
   ],
-  "Carbonell 2016a": [],
-  "Carbonell 2016b": [],
-  "Carbonell 2016c": [],
+  "Carbonell 2016a": [
+   [
+    [],
+    [],
+    "Carbonell JL, Riveron AM, Leonard Y, González J, Heredia B, Sánchez C. Mifepristone #.#, #, ## mg versus placebo in the treatment of endometriosis. Journal of Reproductive Health and Medicine ####;#:##-##.  Cochrane Database of Systematic Reviews "
+   ]
+  ],
+  "Carbonell 2016b": [
+   [
+    [],
+    [],
+    "Carbonell JL, Riveron AM, Leonard Y, González J, Heredia B, Sánchez C. Mifepristone #.#, #, ## mg versus placebo in the treatment of endometriosis. Journal of Reproductive Health and Medicine ####;#:##-##.  Cochrane Database of Systematic Reviews "
+   ]
+  ],
+  "Carbonell 2016c": [
+   [
+    [],
+    [],
+    "Carbonell JL, Riveron AM, Leonard Y, González J, Heredia B, Sánchez C. Mifepristone #.#, #, ## mg versus placebo in the treatment of endometriosis. Journal of Reproductive Health and Medicine ####;#:##-##.  Cochrane Database of Systematic Reviews "
+   ]
+  ],
   "Fedele 1989": [
    [
     [],
     [],
-    "Fedele L, Arcaini L, Bianchi S, Viezzoli T, Arcaini L, Candiani GB. Gestrinone versus danazol in the treatment of endometriosis. Fertility and Sterili"
+    "Fedele L, Arcaini L, Bianchi S, Viezzoli T, Arcaini L, Candiani GB. Gestrinone versus danazol in the treatment of endometriosis. Fertility and Sterility ####;##:###-#."
    ]
   ],
   "GISG 1996": [
    [
     [],
     [],
-    "Gestrinone Italian Study Group. Gestrinone versus a gonadotropin releasing hormone agonist for the treatment of pelvic pain associated with endometrio"
+    "Gestrinone Italian Study Group. Gestrinone versus a gonadotropin releasing hormone agonist for the treatment of pelvic pain associated with endometriosis: a multicenter, randomised, double-blind study. Fertility and Sterility ####;##:###-#."
    ]
   ],
   "included for this outcome.": [],
