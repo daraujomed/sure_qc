@@ -715,3 +715,21 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - a expressão "desfechos críticos" convive com a regra de ordem do SoF.
 - **Fora do escopo:** outros módulos, outros tipos de dado, ensaios cluster e crossover, múltiplos extratores e outros modelos.
 - **Conclusão:** o documento **não basta** para retomar a seleção nem para montar R enquanto faltarem as regras dos itens 1 e 2. As correções mínimas exigem a v1.2, aprovada pelo pesquisador antes de examinar qualquer PDF novo. O download dos PDFs não está impedido.
+
+### D-053 — 2026-12-11 — Continuidade, adjudicador externo e rascunho dos critérios v1.2
+- **Status:** ✅ decisões do pesquisador (12:30, horário de Brasília). ⏳ A v1.2 aguarda aprovação.
+- **Continuidade:** o pesquisador decidiu seguir com a pesquisa como está: caminho 1 (D-049), critérios v1.1, com as correções da v1.2.
+  - A dúvida sobre o tamanho do projeto e sobre avaliar o próprio protocolo foi discutida. Foram apresentados o risco de viés de lealdade e as salvaguardas que o desenho já tem.
+- **Adjudicador externo (resposta ao item 1.3 do D-052):** o pesquisador pretende convidar seu professor de metodologia para fazer a adjudicação das divergências **sem saber de qual camada veio cada número**.
+  - O pesquisador só consegue apresentar o projeto ao professor **a partir de 01/02/2027**. A aceitação não está garantida.
+  - A data **não é prazo** do projeto (D-045), apenas disponibilidade.
+  - A adjudicação só é necessária depois da extração das revisões de avaliação, então a espera não atrasa as etapas atuais.
+  - **Plano alternativo, se o professor não aceitar:** a definir antes da extração de avaliação. Esta é a pendência do item 1.3.
+- **Rascunho v1.2** (`03_Evaluation_Extraction/Criterios_Selecao_Referencia_v1.2_RASCUNHO.md`, SHA-256 `cb668ecf6d6aea3133c4086e2f84a0a3bd35908f42a964fcf8249c07d267eabf`). Contém só os dois impedimentos reais do D-052:
+  1. **Unicidade:**
+     - cada revisão (número CD) entra uma vez, valendo a primeira versão na ordem; versões da revisão de desenvolvimento ficam de fora;
+     - ensaios já extraídos pelo pesquisador saem das meta-análises-alvo seguintes antes do E4;
+     - checagem de familiaridade antes de cada revisão.
+  2. **E4:** o texto gratuito precisa conter o dado do desfecho-alvo usado em R. O assistente confere isso ao montar R, sem exibir números. Ensaios cujo dado veio de fonte indisponível saem da meta-análise-alvo, e o E4 é recontado.
+  - As duas regras valem também para as revisões já selecionadas, antes de qualquer extração.
+- **PDFs:** o pesquisador já baixou os 80 PDFs. O envio será pelo repositório (D-051). Nenhum PDF novo será examinado antes da aprovação da v1.2.
