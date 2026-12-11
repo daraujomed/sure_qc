@@ -1,0 +1,4906 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis
+(Review)
+Shirinsky I, Shirinsky V, Filatova K, Yu ZY, Netterström Wedin F, Chi Y, Bleakley C
+
+Shirinsky I, Shirinsky V, Filatova K, Yu ZY, Netterström Wedin F, Chi Y, Bleakley C.
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis.
+Cochrane Database of Systematic Reviews 2026, Issue 11. Art. No.: CD014683.
+DOI: 10.1002/14651858.CD014683.pub2.
+
+www.cochranelibrary.com
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+DECLARATIONS AND CONTRIBUTIONS.......................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+2
+5
+11
+11
+11
+16
+17
+23
+24
+25
+25
+27
+35
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis
+Ivan Shirinsky1a, Valery Shirinsky1b, Katerina Filatova2, Ze Yu Yu3, Fredh Netterström Wedin4, Yuan Chi5,6, Chris Bleakley7
+1Laboratory of Multimorbidity in Rheumatic Diseases, Research Institute of Internal and Preventive Medicine– Branch of the Institute of
+
+Cytology and Genetics, Siberian Branch of Russian Academy of Sciences, Novosibirsk, Russian Federation. 2City Clinical Polyclinic No. 29,
+Novosibirsk, Russian Federation. 3Centre for Evidence-Based Chinese Medicine, Beijing University of Chinese Medicine, Beijing, China.
+4Centre for Pharmacoepidemiology, Division of Clinical Epidemiology, Department of Medicine Solna, Karolinska Institutet, Stockholm,
+Sweden. 5Department of Cardiology, The First Affiliated Hospital, Jinan University, Guangzhou, China. 6Department of Health Research
+Methods, Evidence, & Impact, McMaster University, Hamilton, Canada. 7School of Health Sciences, Ulster University, Newtownabbey, UK
+aORCID iD: https://orcid.org/0000-0002-8603-3406. bORCID iD: https://orcid.org/0000-0002-4922-9303
+
+Contact: Ivan Shirinsky, ivan.shirinsky@gmail.com.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New, published in Issue 11, 2026.
+Citation: Shirinsky I, Shirinsky V, Filatova K, Yu ZY, Netterström Wedin F, Chi Y, Bleakley C. Curcuma longa (turmeric) or
+its active ingredients for osteoarthritis. Cochrane Database of Systematic Reviews 2026, Issue 11. Art. No.: CD014683. DOI:
+10.1002/14651858.CD014683.pub2.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Osteoarthritis is a major cause of disability worldwide. Current treatments have limited efficacy. Curcuma longa (turmeric) contains
+curcuminoids with anti-inflammatory properties that may modulate osteoarthritis pathophysiology. However, the clinical benefits and
+safety of Curcuma longa in osteoarthritis remain uncertain.
+Objectives
+To assess the benefits and harms of Curcuma longa extracts or сurcuminoids for osteoarthritis.
+Search methods
+We used CENTRAL, MEDLINE, five other databases, and two trials registers, together with reference checking, to identify the studies
+included in the review. The latest search date was 7 November 2025. We applied no restrictions on language, publication date, or
+publication status.
+Eligibility criteria
+We included randomised controlled trials (RCTs) comparing Curcuma longa extracts or curcuminoids to placebo, in people with
+osteoarthritis in any joint. Other comparators included no treatment, non-steroidal anti-inflammatory drugs (NSAIDs), non-NSAID
+analgesics, or other active comparators. We focused on oral formulations of Curcuma longa, with or without bioavailability enhancers, and
+excluded combination products containing other active herbal compounds.
+Outcomes
+Critical outcomes included pain, function, quality of life, participant-reported global assessment of success, adverse events, withdrawals
+due to adverse events, and serious adverse events. The primary time point was up to three months.
+Risk of bias
+We used Cochrane's RoB 2 tool to assess bias in the RCTs.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Synthesis methods
+We used a random-effects model for meta-analysis. We assessed the trustworthiness of all trials eligible for inclusion using the Cochrane
+Pregnancy and Childbirth Trustworthiness Screening Tool.
+Included studies
+We included nine RCTs involving 1245 participants with knee osteoarthritis. The mean age of participants ranged from 52 years to 62 years;
+67% of participants were female. All trials were short (up to 90 days) and investigated different Curcuma longa formulations. One trial
+evaluated a bioavailability-enhanced Curcuma longa formulation, while others did not report the use of bio-enhancers. Two trials used
+Curcuma longa extract with essential oils. Four trials used standardised or rhizome extracts of Curcuma longa, with curcuminoid content
+varying from 23% to 88%.
+Four trials compared Curcuma longa with placebo (379 participants), four with NSAIDs (673 participants), and one with paracetamol
+(193 participants). Here, we limit reporting to the primary comparison, Curcuma longa versus placebo. We judged three (75%) placebocontrolled trials to be at low risk of bias for pain, function, and quality of life outcomes. Two trials (50%) were at low risk of bias for safety
+outcomes.
+Synthesis of results
+Low-certainty evidence downgraded for indirectness and publication bias showed that, compared with placebo, Curcuma longa may result
+in little to no difference in pain, function, or quality of life, and may improve participant-reported global assessment of success. We are
+very uncertain about the effect of Curcuma longa on adverse events, withdrawals due to adverse events, and serious adverse events due
+to very low-certainty evidence, downgraded for publication bias, imprecision, and indirectness.
+By three months, the mean change in pain (0 to 10 scale, 0 = no pain) was −1.57 points with placebo and 0.72 points lower (95% confidence
+interval (CI) 1.39 points lower to 0.06 points lower) with Curcuma longa (I2 = 0%; 4 studies, 349 participants). The effect did not reach clinical
+significance of 1.5 points.
+By three months, the mean change in function (0 to 100, 0 = best function) was −5.42 points with placebo and 3.5 points lower with Curcuma
+longa (95% CI 7.29 points lower to 0.29 points higher; I2 = 0%; 4 studies, 348 participants).
+By three months, the mean change in quality of life (0 to 100 scale, 100 = best quality of life) was 9.83 points with placebo and 2.19 points
+higher (95% CI 1.56 points lower to 5.94 points higher) with Curcuma longa (I2 = 0%; 3 studies, 291 participants).
+By three months, 107 of 1000 participants receiving placebo reported treatment success, compared with 191 of 1000 receiving Curcuma
+longa (risk ratio (RR) 1.78, 95% CI 1.19 to 2.67; 2 studies, 170 participants).
+At the end of follow-up, 224 of 1000 participants in the placebo group reported adverse events compared with 226 of 1000 in the Curcuma
+longa group (RR 1.01, 95% CI 0.68 to 1.51; I2 = 0%; 4 studies, 379 participants). At the end of follow-up, 46 of 1000 participants in the placebo
+group withdrew due to adverse events compared with 66 of 1000 in the Curcuma longa group (RR 1.45, 95% CI 0.61 to 3.43; I2 = 0%; 3
+studies, 321 participants).
+Three trials reported no serious adverse events, while one trial reported two serious adverse events in the placebo group that were
+unrelated to the study.
+Authors' conclusions
+Compared with placebo, Curcuma longa may result in little to no improvement in pain, function, or quality of life, and may improve
+participant-reported global assessment of success in people with knee osteoarthritis. We are very uncertain about the effect of Curcuma
+longa on adverse events, withdrawals due to adverse events, and serious adverse events. Future studies should last longer than three
+months; the maximum duration of the included studies was three months. The current evidence is limited to knee osteoarthritis, and future
+studies should include people with hand and hip osteoarthritis.
+Funding
+No external funding was received for this work.
+Registration
+Protocol (2021): 10.1002/14651858.CD014683
+
+PLAIN LANGUAGE SUMMARY
+What are the benefits and risks of turmeric (Curcuma longa) supplements for people with osteoarthritis?
+Key messages
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+• Compared to a 'dummy' treatment without any active medicine (placebo), turmeric supplements may result in little to no improvement
+in pain, function, or quality of life, and may improve treatment success.
+• We are very uncertain about the effect of turmeric supplements on unwanted events (any type and serious events), and whether
+unwanted events led to people leaving the studies.
+• The people in the studies we analysed all had knee arthritis. Therefore, future studies should include people with hand and hip
+osteoarthritis.
+What is osteoarthritis?
+Osteoarthritis is a common, long-term joint disease that causes pain, stiffness, and difficulty moving. It most commonly affects the knees,
+hips, and hands, and it becomes more common with age. People with osteoarthritis may find it harder to walk, climb stairs, or perform daily
+tasks. Treatment focusses mainly on learning how to manage the condition, staying physically active, and maintaining a healthy weight.
+Pain-relieving medicines may sometimes be used for short periods to help with symptoms.
+What is turmeric?
+Turmeric is a plant used in cooking and traditional medicine. It contains natural substances called curcuminoids, including curcumin,
+which may help reduce inflammation and pain. People sometimes take turmeric supplements for osteoarthritis, but it is unclear whether
+they are helpful or safe.
+What did we want to find out?
+We wanted to find out whether people reported less pain, better function and quality of life, and treatment success with turmeric
+supplements. We also wanted to find out whether they cause any harm in people with osteoarthritis.
+What did we do?
+We searched for studies that tested turmeric supplements taken by mouth in adults with osteoarthritis. We included studies that compared
+turmeric to:
+•
+•
+•
+•
+•
+
+a 'dummy' treatment that does not contain any active medicine (placebo);
+common anti-inflammatory pain medicines (such as ibuprofen or diclofenac);
+paracetamol;
+dietary supplements; or
+no treatment.
+
+We used a screening tool to check whether the studies were trustworthy. If we had concerns, we did not include the study in our analyses.
+We compared and summarised the results of the studies and rated our confidence in the evidence, based on study design and quality.
+What did we find?
+We included nine studies with 1245 people with knee osteoarthritis. Four studies (379 participants) compared turmeric with a placebo,
+four studies (673 participants) with anti-inflammatory pain medicines, and one study (193 participants) with paracetamol.
+The participants' average age ranged from 52 to 62 years. Two-thirds were female. The studies lasted from four weeks to three months,
+and were conducted in Australia, Belgium, India, and Thailand.
+Main results
+We report results only for turmeric supplements versus placebo here.
+Turmeric supplements may result in little to no improvement in:
+• pain: people reported that pain improved by 0.72 points more with turmeric than placebo on a 0-to-10-point scale (2.29-point reduction
+in pain with turmeric versus 1.57-point reduction with placebo; 4 studies, 349 participants);
+• function: people reported that function improved by 3.5 points more with turmeric than placebo on a 0-to-100-point scale (8.92-point
+improvement with turmeric versus 5.42-point improvement with placebo; 4 studies, 348 participants);
+• quality of life: people reported that quality of life improved by 2.19 points more with turmeric than placebo on a 0-to-100-point scale
+(12.02-point improvement with turmeric versus 9.83-point improvement with placebo; 3 studies, 291 participants).
+Turmeric supplements may result in a small improvement in treatment success: 84 more people per 1000 rated their treatment as
+successful with turmeric than placebo (2 studies, 170 participants).
+We do not know if turmeric leads to
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+• more unwanted events (any type and serious events) (4 studies, 379 people); and
+• more people leaving the studies due to unwanted events (3 studies, 321 people).
+What are the limitations of the evidence?
+Our confidence in the evidence for pain, function, quality of life, and treatment success is low. For unwanted events (any type and serious
+events) and whether people left the studies due to unwanted events, our confidence is very low. The studies were small, tested different
+turmeric supplements, and may not represent all the available evidence on this treatment.
+How up to date is this evidence?
+The evidence is current to 7 November 2025.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Сurcuma longa compared to placebo in adults with osteoarthritis of the knee
+
+Outcomes
+
+Anticipated absolute effects* (95% CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with Сurcuma
+longa
+
+Pain
+Scale from: 0 to 10, 0 = no
+pain
+follow-up: 3 monthsa
+
+The mean
+Pain was -1.57
+change scoreb
+
+MD 0.72 change
+score lower
+(1.39 lower to 0.06
+lower)
+
+-
+
+349
+(4 RCTs)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may result in little to no
+difference in pain. The effect estimate
+and 95% confidence interval preclude a
+clinically important effect.
+
+Function
+Scale from: 0 to 100, 0 =
+best function
+follow-up: 3 monthse
+
+The mean Function was -5.42
+change scoreb
+
+MD 3.5 change score
+lower
+(7.29 lower to 0.29
+higher)
+
+-
+
+348
+(4 RCTs)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may result in little to no
+difference in function.
+
+Quality of life
+Scale from: 0 to 100, 100 =
+best quality of life
+follow-up: 3 monthsf
+
+The mean quality of life was
+9.83 change
+scoreb
+
+MD 2.19 change
+score higher
+(1.56 lower to 5.94
+higher)
+
+-
+
+291
+(3 RCTs)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may result in little to no
+difference in quality of life.
+
+Participant-reported global assessment of success
+follow-up: 3 monthsg
+
+107 per 1000
+
+191 per 1000
+(127 to 286)
+
+RR 1.78
+(1.19 to 2.67)
+
+170
+(2 RCTs)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may improve participant-reported global assessment of success.
+
+Adverse events
+follow-up: 3 months
+
+224 per 1000
+
+226 per 1000
+(152 to 338)
+
+RR 1.01
+(0.68 to 1.51)
+
+379
+(4 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d,h
+
+We are very uncertain about the effect of
+Curcuma longa on adverse events.
+
+Withdrawals due to adverse events
+follow-up: 3 months
+
+46 per 1000
+
+66 per 1000
+(28 to 157)
+
+RR 1.45
+(0.61 to 3.43)
+
+321
+(3 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d,h
+
+We are very uncertain about the effect
+of Curcuma longa on withdrawals due to
+adverse events.
+
+5
+
+Cochrane Database of Systematic Reviews
+
+Risk with placebo
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: adults with osteoarthritis of the knee
+Setting: outpatient clinics in Australia, India, and Belgium
+Intervention: Сurcuma longa
+Comparison: placebo
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Сurcuma longa compared to placebo in adults with osteoarthritis of the knee
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+Zero serious adverse events were reported
+
+377
+(4 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d,j
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+
+Cochrane
+
+We are very uncertain about the effect
+of Curcuma longa on serious adverse
+events.
+
+Library
+
+CI: confidence interval; MD: mean difference; RR: risk ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Serious adverse events
+follow-up: 3 monthsi
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_456320310258740238.
+a Pain: mean change on a 0 to 10 scale (0 = no pain) (Lopresti 2021); mean change transformed from a 0 to 100 scale (0 = no pain) to a 0 to 10 scale (Henrotin 2019; Wang 2020);
+
+Summary of findings 2. Summary of findings table - Curcuma longa compared to non-steroidal anti-inflammatory drugs (NSAIDs: ibuprofen,
+diclofenac) in adults with osteoarthritis of the knee
+Curcuma longa compared to non-steroidal anti-inflammatory drugs (NSAIDs: ibuprofen, diclofenac) in adults with osteoarthritis of the knee
+
+6
+
+Patient or population: adults with osteoarthritis of the knee
+Setting: outpatient clinics in India and Thailand
+
+Cochrane Database of Systematic Reviews
+
+change score calculated from post-intervention mean pain 0 to 100 scale (0 = no pain) and transformed to 0 to 10 scale (Pande 2023).
+b Control group risk was estimated from mean change in placebo at follow-up for pain, function, and quality of life from Lopresti 2021.
+c Downgraded by one level for indirectness as the included studies investigated different Curcuma longa formulations; the optimal formulation is unknown.
+d Downgraded by one level due to suspected publication bias: six registered, completed, placebo-controlled trials remain unpublished.
+e Function: mean changes in Knee injury and Osteoarthritis Outcome Score (KOOS) activities of daily living (ADL) scores (0 to 100; direction reversed so 0 = best function) (Henrotin
+2019; Lopresti 2021); change score calculated from post-intervention mean Western Ontario and McMaster Universities Osteoarthritis Index (WOMAC) function 0 to 68 scale (0 = best
+function) and transformed to a 0 to 100 scale (Pande 2023); mean change in WOMAC function transformed from 0 to 1700 scale (0 = best function) to a 0 to 100 scale (Wang 2020).
+f Quality of life: mean changes in KOOS QoL (quality of life) scores (0 to 100, 100 = best score) (Henrotin 2019; Lopresti 2021); mean change in Assessment of Quality of Life (AQoL)
+utility score (0 to 1, 1 = best score) transformed to a 0 to 100 scale, 100 = best score (Wang 2020).
+g Definitions of success varied across trials: proportion of participants achieving a minimal clinically important difference in KOOS pain score (cut-off not reported in the paper)
+(Lopresti 2021); proportion of OARSI-OMERACT (Osteoarthritis Research Society International - Outcome Measures in Rheumatology) responders (Wang 2020).
+h Downgraded by one level for imprecision because the confidence interval includes both an important harm and no difference.
+i Two studies explicitly reported that there were no serious adverse events (Lopresti 2021; Pande 2023). Another study did not report serious adverse events; however, the
+corresponding author stated via personal communication that no serious adverse events occurred (Henrotin 2019). One study reported two serious adverse events only in the
+placebo group but they were unrelated to the study (Wang 2020)
+j Downgraded by two levels for imprecision because no serious adverse events were reported and the effect could not be estimated.
+
+Anticipated absolute effects* (95% CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Pain
+Scale from: 0 to 10, 0 = no
+pain
+follow-up: 3 monthsa
+
+The mean Pain
+was 3.17b
+
+MD 0
+(0.2 lower to 0.2
+higher)
+
+-
+
+603
+(4 RCTs)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may result in little to no
+difference in pain.
+
+Function
+Scale from: 0 to 100, 0 = best
+function
+follow-up: 3 monthsa
+
+The mean Function was 32.6b
+
+MD 1.61 higher
+(0.06 higher to
+3.16 higher)
+
+-
+
+512
+(3 RCTs)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may result in little to no
+difference in function.
+
+Quality of life
+Scale from: 0 to 100, 100 =
+best quality of life
+follow-up: 3 monthse
+
+The mean quality
+of life was 72.26b
+
+MD 1.31 higher
+(1.37 lower to
+3.99 higher)
+
+-
+
+139
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may result in little to no
+difference in quality of life.
+
+Participant-reported global
+assessment of success
+follow-up: 3 monthsf
+
+651 per 1000
+
+690 per 1000
+(631 to 755)
+
+RR 1.06
+(0.97 to 1.16)
+
+623
+(3 RCTs)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Curcuma longa may result in little to no
+difference in participant-reported global
+assessment of success.
+
+Adverse events
+follow-up: 3 months
+
+342 per 1000
+
+229 per 1000
+(79 to 688)
+
+RR 0.67
+(0.23 to 2.01)
+
+673
+(4 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d,g
+
+We are very uncertain about the effect of
+Curcuma longa on adverse events.
+
+Withdrawals due to adverse
+events
+follow-up: 3 months
+
+32 per 1000
+
+16 per 1000
+(1 to 240)
+
+RR 0.48
+(0.03 to 7.39)
+
+673
+(4 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d,h
+
+We are very uncertain about the effect
+of Curcuma longa on withdrawals due to
+adverse events.
+
+Serious adverse events
+follow-up: 3 monthsi
+
+12 per 1000
+
+4 per 1000
+(0 to 103)
+
+RR 0.35
+(0.01 to 8.46)
+
+157
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d,h
+
+We are very uncertain about the effect
+of Curcuma longa on serious adverse
+events.
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+7
+
+Cochrane Database of Systematic Reviews
+
+Risk with Curcuma longa
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Risk with nonsteroidal anti-inflammatory
+drugs (NSAIDs:
+ibuprofen, diclofenac)
+
+Cochrane
+
+Outcomes
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Intervention: Curcuma longa
+Comparison: non-steroidal anti-inflammatory drugs (NSAIDs: ibuprofen, diclofenac)
+
+a Pain: mean pain on level walking assessed on VAS transformed from 0 to 100 scale (0 = no pain) to 0 to 10 scale, SD imputed from Kuptniratsaikul 2014 (Gupte 2019); mean pain
+
+on numerical rating 0 to 10 scale (0 = no pain) (Kuptniratsaikul 2009); mean pain on WOMAC pain subscale (0 to 10, 0 = no pain) (Kuptniratsaikul 2014); mean pain on 0 to 10 VAS
+(0 = no pain) (Shep 2019). Function: mean function on WOMAC total score, (0 to 96, 0 = best function) transformed to 0 to 100 scale, SD imputed from Kuptniratsaikul 2014 (Gupte
+2019); mean function on WOMAC function subscale (0 to 10, 0 = best function) transformed to 0 to 100 scale (Kuptniratsaikul 2014); mean function on KOOS ADL subscale (0 to
+100, 100 = best function) score reversed so 0 = best function (Shep 2019).
+b Control group risk was estimated from the NSAID arm mean at follow-up for pain, knee function and knee-related quality of life in Kuptniratsaikul 2014. NSAIDs: Gupte 2019
+used ibuprofen 400 mg/day; Kuptniratsaikul 2009 used ibuprofen 800 mg/day; Kuptniratsaikul 2014 used ibuprofen 1200 mg/day; Shep 2019 used diclofenac 100 mg/day.
+c Downgraded one level due to high overall risk of bias.
+d Downgraded by one level for indirectness as the included studies investigated different Curcuma longa formulations; the optimal formulation is unknown.
+e Quality of life: post-intervention mean assessed using KOOS (Knee injury and Osteoarthritis Outcome Score) quality of life subscale (Shep 2019).
+f Proportion of participants reporting 'high' and 'moderate' on a 5-point satisfaction scale (Kuptniratsaikul 2009); proportion of participants reporting 'improved' on a 3-point
+global assessment scale (Kuptniratsaikul 2014); proportion of participants reporting 'excellent' and 'good' on a 4-point patient global assessment scale (Shep 2019).
+g Downgraded by two levels for imprecision because the confidence interval includes both an important harm and important benefit.
+h Downgraded two levels for imprecision due to very low event rates.
+i Serious adverse events were explicitly reported in only one study (Gupte 2019). Kuptniratsaikul 2009 did not explicitly report serious adverse events; however, we classified
+gastrointestinal bleeding reported in this study as a serious adverse event.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_456710288293934412.
+
+Cochrane
+
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+CI: confidence interval; MD: mean difference; RR: risk ratio
+
+Summary of findings 3. Summary of findings table - Сurcuma longa compared to paracetamol in adults with osteoarthritis of the knee
+Сurcuma longa compared to paracetamol in adults with osteoarthritis of the knee
+
+Outcomes
+
+Anticipated absolute effects* (95% CI)
+Risk with paracetamol
+
+Risk with Сurcuma
+longa
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+8
+
+Cochrane Database of Systematic Reviews
+
+Patient or population: adults with osteoarthritis of the knee
+Setting: outpatient clinic in India
+Intervention: Сurcuma longa
+Comparison: paracetamol
+
+-
+
+144
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowb,c,d
+
+We are very uncertain about the effect
+of Curcuma longa on pain.
+
+Function
+Scale from: 0 to 100, 0 = best
+function
+follow-up: 3 monthsa
+
+38.89
+
+MD 7.07 higher
+(0.16 lower to 14.31
+higher)
+
+-
+
+144
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowb,c,d
+
+We are very uncertain about the effect
+of Curcuma longa on function.
+
+Quality of life - not reported
+
+The study did not report this outcome
+
+-
+
+-
+
+Participant-reported global
+assessment of success
+follow-up: 3 monthse
+
+146 per 1000
+
+216 per 1000
+(117 to 400)
+
+RR 1.48
+(0.80 to 2.74)
+
+193
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowb,c,d
+
+We are very uncertain about the effect
+of Curcuma longa on participant-reported global assessment of success.
+
+Adverse events
+follow-up: 3 months
+
+94 per 1000
+
+41 per 1000
+(13 to 129)
+
+RR 0.44
+(0.14 to 1.38)
+
+193
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowb,c,f
+
+We are very uncertain about the effect
+of Curcuma longa on adverse events.
+
+-
+
+-
+
+No withdrawals due to adverse events
+were reported
+
+193
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowb,c,h
+
+We are very uncertain about the effect
+of Curcuma longa on serious adverse
+events.
+
+Withdrawals due to adverse
+events - not reportedg
+Serious adverse events
+follow-up: 3 monthsi
+
+Zero serious adverse events were reported
+
+Cochrane
+
+MD 0.43 higher
+(0.3 lower to 1.16
+higher)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+The mean Pain
+was 3.96
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Pain
+Scale from: 0 to 10, 0 = no
+pain
+follow-up: 3 monthsa
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; MD: mean difference; RR: risk ratio
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_456929652420207260.
+a Pain: mean pain on Western Ontario and McMaster Universities Arthritis Index (WOMAC) pain subscale (0 to 20, 0 = no pain) transformed to a 0 to 10 scale (Singhal 2021). Function:
+
+mean function on WOMAC function subscale (0 to 68, 0 = best function) transformed to a 0 to 100 scale (Singhal 2021).
+b Downgraded by one level for high overall risk of bias.
+9
+
+Cochrane Database of Systematic Reviews
+
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+d Downgraded by one level for imprecision because the confidence interval is wide and includes both no effect and a benefit.
+f Downgraded by two levels for imprecision because the confidence interval is very wide and includes both a reduction and an increase in adverse events.
+g Losses to follow-up were reported (24/97 and 25/96), but were not attributed to adverse events (Singhal 2021); data not included in this analysis.
+h Downgraded by two levels for imprecision because no events were reported in the included trial, and the effect could not be estimated.
+i The study explicitly reported that there were zero serious adverse events (Singhal 2021).
+
+Cochrane
+
+e Proportion of participants with greater than 50% reduction in WOMAC pain score at six weeks (Singhal 2021).
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+c Downgraded one level for indirectness as the Curcuma longa dose is unknown and the paracetamol dose of 1950 mg/day is lower than commonly used in clinical practice.
+
+Cochrane Database of Systematic Reviews
+
+10
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Osteoarthritis is a common joint disorder [1]. It represents a major
+public health challenge, as its prevalence has increased over time,
+and it is among the leading causes of disability worldwide [2].
+Recent estimates suggest that approximately 595 million people
+were living with osteoarthritis globally in 2020, and the burden is
+expected to continue to rise [2].
+The aetiology of osteoarthritis is multifactorial, involving both
+genetic and environmental factors [3]. Osteoarthritis is now
+recognised as a disease of the whole joint, with involvement of
+multiple joint tissues, although structural changes in articular
+cartilage remain a central feature [4]. Synovial inflammation is also
+considered an important contributor to disease development and
+progression [4]. Clinically, osteoarthritis is characterised by joint
+pain and functional limitations [3]. The knee, hip, and hand joints
+are among the most commonly affected sites in osteoarthritis [1].
+Clinical guidelines recommend non-pharmacological modalities
+– particularly exercise, weight loss, and self-management
+programmes – as core treatments for osteoarthritis [5, 6]. When
+these interventions are insufficient, pharmacological treatments,
+such as systemic non-steroidal anti-inflammatory drugs (NSAIDs)
+and intra-articular glucocorticoids, may be used for symptom
+relief. Their effects are generally modest, and their use should be
+balanced against potential adverse effects [5, 6].
+
+Description of the intervention and how it might work
+Curcuma longa contains curcuminoids – including curcumin,
+demethoxycurcumin, and bisdemethoxycurcumin – which are
+considered its principal active constituents [7]. In clinical
+studies, Curcuma longa has been administered orally in
+different formulations, including turmeric extracts and purified
+curcuminoids. These formulations vary in curcuminoid content,
+dose, and bioavailability, and some include bioavailability
+enhancers, such as piperine or specialised formulations, which may
+increase curcuminoid absorption or reduce its metabolism [8, 9].
+Curcuminoids may affect inflammatory pathways relevant to
+osteoarthritis symptoms, including cytokine signalling and
+cyclooxygenase-2 activity [10, 11, 12]. However, curcuminoids
+are poorly absorbed after oral administration [13], and it
+remains uncertain whether differences in formulation, dose, and
+bioavailability translate into differences in clinical outcomes or
+treatment effects across trials.
+
+Cochrane Database of Systematic Reviews
+
+data, selective reporting, and uncertainty regarding the diagnosis
+of osteoarthritis [14].
+Despite the growing number of studies and reviews, uncertainty
+remains regarding the magnitude of the effects and confidence in
+the estimates of effect. An updated systematic review is therefore
+needed to provide a comprehensive and critical appraisal of the
+available evidence and to inform clinical practice and guideline
+development.
+
+OBJECTIVES
+To assess the benefits and harms of Curcuma longa extracts or
+сurcuminoids for osteoarthritis.
+
+METHODS
+We followed guidance in the Methodological Expectations of
+Cochrane Intervention Reviews (MECIR) manual when conducting
+this review and PRISMA 2020 when reporting it [22, 23].
+
+Differences between protocol and review
+For continuous outcomes measured using different instruments,
+the protocol specified the use of standardised mean differences
+(SMDs), with back-translation to a typical scale [24]. In the review,
+we instead linearly rescaled measures to an index scale and used
+mean differences (MDs) [25]. This approach allowed endpoint
+and change-from-baseline values to be combined in the same
+meta-analysis. For dichotomous harm outcomes, the protocol
+specified using the number randomised as the denominator for
+withdrawals due to adverse events. In the review, we used the
+number of participants who received treatment as the denominator
+for harm outcomes, while retaining the number randomised as the
+denominator for beneficial outcomes. For multi-arm trials, rather
+than splitting a shared control group as specified in the protocol, we
+combined relevant intervention groups into a single intervention
+group using the formulae recommended in the Cochrane Handbook
+for Systematic Reviews of Interventions (hereafter referred to as
+the Cochrane Handbook) [26]. We applied the Trustworthiness
+Screening Tool (TST) [27], which was not prespecified in the
+protocol, in response to concerns about the plausibility and
+reporting of some studies. We had planned to calculate the number
+needed to treat for an additional beneficial or harmful outcome
+(NNTB and NNTH, respectively) and additional percentage change
+metrics. We did not calculate these values, as current GRADE
+guidance recommends presenting absolute effects instead [28].
+
+Criteria for considering studies for this review
+
+Why it is important to do this review
+
+Types of studies
+
+Several systematic reviews and meta-analyses have evaluated
+Curcuma longa for osteoarthritis and have generally reported
+improvements in pain and physical function compared with
+placebo, as well as similar efficacy to NSAIDs [14, 15, 16, 17, 18,
+19, 20, 21]. However, these findings are based on differing sets
+of trials, with variation in study selection, inclusion criteria, and
+methodological approaches across reviews. The magnitude of the
+reported effects varies, and there is considerable diversity in the
+underlying studies. Earlier Cochrane evidence on herbal therapies
+for osteoarthritis was limited, including only one trial of Curcuma
+longa, which was at high risk of bias due to incomplete outcome
+
+We included studies described as randomised controlled trials
+(RCTs), irrespective of whether they reported their exact method
+of randomisation, trials using quasi-randomised methods of
+participant allocation, and cross-over trials. We included full-text
+reports, abstracts, and unpublished data of eligible studies. There
+were no language restrictions.
+Types of participants
+We included participants with osteoarthritis in any joint. Studies
+were eligible if they classified osteoarthritis according to the
+American College of Rheumatology (ACR) criteria [29, 30, 31], the
+European League Against Rheumatism (EULAR) criteria [32, 33],
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+or similar criteria. We included studies with mixed populations if
+outcomes for eligible participants were reported separately or if at
+least 75% of participants were eligible.
+Types of interventions
+We included studies evaluating Curcuma longa extracts or
+curcuminoids compared with placebo, no treatment, or another
+control. Only oral formulations were considered. Studies of
+curcuminoids with or without bioavailability adjuvants, but not
+limited to piperine, were eligible for inclusion. We did not
+include studies of formulations containing curcumin/curcuminoid
+combined with other active compounds. By active compounds,
+we mean herbal ingredients with potential therapeutic effects
+independent of curcumin/curcuminoids, such as Boswellia serrata
+(a medicinal plant containing bioactive boswellic acids) [34].
+We considered comparisons of Curcuma longa with:
+•
+•
+•
+•
+•
+•
+
+placebo;
+no intervention, standard care, or waiting-list control;
+NSAID analgesics;
+non-NSAID analgesics;
+supplements (nutraceuticals);
+other active comparators.
+
+• rescue analgesia (e.g. paracetamol).
+• stable use of NSAIDs, COX-2 inhibitors, or paracetamol (≥ 14 days
+before enrolment and during the study) [35].
+
+Outcome measures
+on
+
+recommendations
+
+pain on activities other than walking;
+WOMAC global scale;
+Lequesne osteoarthritis index global score;
+another algo-functional scale;
+participant’s global assessment;
+physician’s global assessment.
+
+In studies that reported more than one function scale, we extracted
+data using the following hierarchy:
+•
+•
+•
+•
+•
+•
+•
+•
+
+global disability score;
+walking disability;
+WOMAC disability subscore;
+composite disability scores other than WOMAC;
+disability other than walking;
+WOMAC global scale;
+Lequesne osteoarthritis index global score;
+other algo-functional scale.
+
+In studies that reported more than one quality of life scale, we
+extracted data using the following hierarchy:
+
+We included studies using the following co-interventions, provided
+they were not part of the randomised treatment and were included
+equally in both arms:
+
+We selected outcomes based
+osteoarthritis trials [36, 37].
+
+•
+•
+•
+•
+•
+•
+
+for
+
+Critical outcomes
+The critical outcomes were:
+pain;
+physical function;
+health-related quality of life;
+participant-reported global assessment of success, as measured
+by a participant-reported global impression of clinical change
+(much or very much improved), or similar measure (e.g.
+proportion achieving 30% reduction in pain);
+• adverse events;
+• withdrawals due to adverse events;
+• serious adverse events.
+•
+•
+•
+•
+
+In studies that reported several measures for pain, we used the
+hierarchy suggested by Juni and colleagues [38], and extracted the
+highest ranked measure from the following list:
+• pain overall;
+• pain on walking;
+• WOMAC (Western Ontario and McMaster Universities Arthritis
+Index) pain subscale;
+
+•
+•
+•
+•
+•
+•
+•
+
+Short-Form Health Survey (SF-36) (mental health component);
+EQ-5D (EuroQol 5-dimensions questionnaire);
+EuroQoL 15D;
+Sickness Impact Profile (SIP);
+Nottingham Health Profile (NHP);
+Assessment of Quality of Life instrument (AQoL);
+other validated quality of life scores.
+
+Timing of outcome assessment
+We categorised the duration of follow-up as short term (three
+months or less), medium term (four to six months), and long term
+(over six months). The primary time point for this review was shortterm follow-up. We prespecified that outcomes would be assessed
+from two weeks to four years after commencing treatment. The
+lower limit of two weeks was chosen based on evidence that the
+effect of NSAIDs, the main active comparator, occurs within a few
+weeks of starting treatment [35]. If there were multiple time points,
+we planned to extract endpoint data at the short-term follow-up
+(nearest to but not exceeding three months following treatment),
+intermediate-term follow-up (nearest to but not exceeding six
+months following treatment), and long-term follow-up (the latest
+time point after six months of treatment). We did not use outcomes
+as a criterion for including or excluding studies.
+
+Search methods for identification of studies
+Electronic searches
+We searched the following databases and registers on 7 November
+2025:
+• Cochrane Central Register of Controlled Trials (CENTRAL), 2025,
+Issue 10, in the Cochrane Library (Wiley);
+• MEDLINE (PubMed; 1946 to 7 November 2025);
+• MEDLINE (Ovid; 1946 to 7 November 2025);
+• Embase (Ovid; 1974 to 7 November 2025);
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Network
+Knowledge
+Infrastructure
+(CNKI)
+• China
+(www.cnki.net/; 1915 to 14 October 2025);
+• Chinese Scientific Journals Database (VIP) (www.cqvip.com/;
+1989 to 14 October 2025);
+• Wan Fang data (www.wanfangdata.com.cn/index.html; 1985 to
+14 October 2025);
+• SinoMed (www.sinomed.ac.cn/; 1978 to 14 October 2025).
+We also searched ClinicalTrials.gov (www.clinicaltrials.gov/) and
+the World Health Organization (WHO) International Clinical Trials
+Registry Platform (ICTRP) (www.who.int/ictrp/en/). We applied no
+restrictions on language, publication date, or publication status.
+Detailed search strategies are provided in Supplementary material
+1.
+Searching other resources
+We checked the reference lists of all primary studies and
+review articles for additional references. We searched relevant
+manufacturers' websites for trial information. To seek information
+about unpublished or incomplete studies, we planned to contact
+relevant individuals and organisations. We searched for errata or
+retractions of included studies published in full text on PubMed
+(www.ncbi.nlm.nih.gov/pubmed) on 7 November 2025.
+
+Data collection and analysis
+Selection of studies
+Pairs of English-language (KF, IS) and Chinese-language (ZY, YC)
+review authors independently screened de-duplicated records of
+titles and abstracts from English-language and Chinese-language
+databases, respectively. We coded studies retrieved from the search
+as 'include' (eligible or potentially eligible/unclear) or 'exclude'.
+Two pairs of English-language (KF and IS or VS and IS) and one
+pair of Chinese-language (ZY, YC) review authors retrieved and
+independently screened full-text reports according to the study
+eligibility criteria for inclusion. We recorded reasons for excluding
+ineligible studies and resolved disagreements through discussion
+or, when required, through an arbitrator (CB). We identified and
+excluded duplicates and collated multiple reports of the same
+study because each study, rather than each report, was the unit
+of interest in the review. We recorded the selection process in
+sufficient detail to allow for adequate completion of a PRISMA flow
+diagram and the 'Characteristics of excluded studies' table [39].
+Screening eligible studies for scientific integrity and
+trustworthiness
+To minimise the chances of including problematic studies in
+the review, we assessed the trustworthiness of all trials eligible
+for inclusion using the Cochrane Pregnancy and Childbirth
+Trustworthiness Screening Tool (TST) [27], following the steps
+published in a previous Cochrane review [40]. The TST assesses
+criteria around research governance and trial registration, the
+plausibility of baseline participant characteristics, study feasibility,
+and the plausibility of results. All studies meeting our inclusion
+criteria were evaluated by two authors (CB, IS). We resolved
+any discrepancies through discussion with a third review author
+(VS), and reached final decisions by consensus among all three
+authors. We included trials satisfying all TST criteria in the review.
+We considered trials with concerns limited to governance as
+trustworthy if no other domains raised concerns, and included
+these in the review. However, if the outcome data seemed
+
+Cochrane Database of Systematic Reviews
+
+implausible, we flagged studies as problematic, irrespective of
+judgements in the other domains.
+We contacted authors of trials flagged with potential concerns in
+at least one domain using an email template provided by one
+of the developers of the TST (Jo Weeks) to request clarification
+of trial registration, ethics approval, and study results, including
+requesting individual participant data, where applicable. We
+allowed three months for a response, sending a follow-up email
+if no response was received. If trial authors responded and
+satisfactorily addressed our concerns, we included the trial in the
+review. If the response did not ameliorate the concerns or if trial
+authors did not respond, we categorised these studies as 'awaiting
+classification'.
+Data extraction and management
+We used a data collection form for study characteristics and
+outcome data, piloted on at least one study. We translated studies
+reported in non-English language journals before assessment. Two
+review authors independently extracted study characteristics, and
+a third author checked them for accuracy against the trial report.
+We extracted the following characteristics.
+• Methods: study design, study duration (including run-in period),
+number and location of centres, setting, withdrawals, and study
+date.
+• Participants: N, mean age, age range, sex, disease duration,
+severity, classification criteria, key baseline characteristics (e.g.
+joints affected, synovitis), inclusion and exclusion criteria.
+• Interventions: intervention and comparator (dosage, frequency,
+route, duration), concomitant and excluded medications.
+• Outcomes: outcomes collected and time points reported.
+• Characteristics of the design of the trial as outlined below in Risk
+of bias assessment in included studies.
+• Notes: funding and author declarations of interest.
+Two pairs of review authors (FNW and IS; KF and IS) independently
+extracted outcome data from the included studies. We extracted
+event counts and total participants for dichotomous outcomes,
+and means, standard deviations, and participant numbers for
+continuous outcomes. We recorded in the 'Characteristics of
+included studies' table if data were not reported in a usable way,
+if we transformed them, or if we estimated them from graphs.
+We resolved disagreements by consensus or by consulting a third
+author (CB). One review author (IS) transferred data into the Review
+Manager file [41]. We double-checked data entry against the study
+reports. We used Plot Digitizer software to extract data from graphs
+or figures, in duplicate [42].
+For outcomes measured using more than one tool, we selected
+measures based on the prespecified hierarchies described above
+(see Outcome measures). If studies reported both final values and
+change-from-baseline values for the same outcome, we extracted
+the final values. If studies reported both unadjusted and adjusted
+values for the same outcome, we extracted the adjusted values.
+Where studies analysed data on both the intention-to-treat (ITT)
+population and another sample (e.g. per-protocol, as-treated), we
+extracted the ITT values for both efficacy and safety outcomes.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Main planned comparisons
+Our primary comparison was Curcuma longa versus placebo. Our
+other main comparisons were:
+• Curcuma longa versus standard care, no intervention, or
+waiting-list control;
+• Curcuma longa versus NSAID analgesics;
+• Curcuma longa versus non-NSAID analgesics.
+Risk of bias assessment in included studies
+Two review authors (FNW and IS) independently assessed the
+risk of bias for each outcome using the revised Cochrane risk
+of bias tool for randomised trials (RoB 2) [43]. We resolved any
+disagreements through discussion or by involving another author
+(CB). We assessed the risk of bias according to the following
+domains:
+•
+•
+•
+•
+•
+
+bias arising from the randomisation process;
+bias due to deviations from intended interventions;
+bias due to missing outcome data;
+bias in measurement of the outcome;
+bias in selection of the reported result.
+
+We classified each domain as low risk, some concerns, or
+high risk of bias, and assigned an overall judgement for each
+outcome. We utilised the detailed RoB 2 guidance document
+(available at www.riskofbias.info). Our review-specific guidance
+document (developed following a calibration exercise) is available
+in Supplementary material 9.
+We extracted supporting information from study reports and
+provided quotes with a justification for each judgement in the risk
+of bias table. Where we obtained information from unpublished
+data or correspondence with trialists, we noted this. We were
+interested in the effect of assignment to the intervention (the
+intention-to-treat effect). When assessing treatment effects, we
+considered the risk of bias for the studies contributing to each
+outcome. We presented summary figures generated by the RoB 2
+tool to provide an overview of the risk of bias across studies.
+Assessment of bias in conducting the systematic review
+We conducted the review according to the published protocol and
+reported any deviations from it in the Differences between protocol
+and review section.
+Measures of treatment effect
+We analysed continuous outcomes as mean differences (MDs)
+with 95% confidence intervals (CIs). We calculated the MD using
+the number of participants analysed at a specific time point; if
+not reported, we used the number randomised at baseline. For
+dichotomous data, we calculated risk ratios (RRs) with 95% CIs:
+specifically, we calculated group-specific risks using the number
+of participants randomised as the denominator for benefits
+(e.g. participant-reported global assessment of success) and the
+number of participants who received treatment as the denominator
+for harms (e.g. adverse events).
+Where trials reported different continuous measures for the same
+outcome or concept, we selected the outcome measure that was
+highest in our hierarchy as an index measure [44]. We transformed
+
+Cochrane Database of Systematic Reviews
+
+means and standard deviations (SDs) of other outcome measures
+to the scale of the index instrument and pooled the data using the
+MD as the summary estimate. Where necessary, scale direction was
+reversed so that all instruments had the same direction. For pain,
+we used a 0 to 10 scale (0 = no pain) as the index instrument. For
+function, we used the WOMAC disability subscale normalised to 0
+to 100 (0 = best function) as the index instrument. For quality of
+life, we used a 0 to 100 scale (100 = best quality of life) as the index
+instrument.
+We used Review Manager (RevMan) to generate forest plots
+displaying summary data and effect estimates for each included
+study result [41]. Furthermore, for each outcome, we reported the
+risks of events (for dichotomous data) or means (for continuous
+data) for all the intervention and comparison groups and the
+difference between groups in the summary of findings tables. For
+dichotomous outcomes, we calculated the risk of events for the
+intervention and control group and the difference in the risks
+between the intervention and control group using GRADEpro GDT
+(GRADEpro GDT 2015). For continuous outcomes, we estimated the
+control group risk using the mean value from a representative study
+(selected based on a combination of the most representative study
+population and a large weighting in the overall result in RevMan).
+We calculated the corresponding intervention group risk by adding
+or subtracting the mean difference from the control group risk.
+Following guidance in Chapter 15 of the Cochrane Handbook [25],
+we used the following minimal clinically important differences
+(MCIDs) for interpreting our results: an MCID of 1.5 points on a 10point scale for pain and 10 points on a 100-point scale for function
+[45].
+Unit of analysis issues
+When studies included more than one relevant intervention group
+(e.g. two different doses of Curcuma longa), we combined groups
+into a single pairwise comparison and compared the combined
+treatment group to placebo in the usual way. For dichotomous
+outcomes, we summed both the sample sizes and the numbers
+of people with events across groups. For continuous outcomes,
+we combined means and standard deviations using the methods
+described in Chapter 6 of the Cochrane Handbook [26]. For crossover trials, we planned to analyse only the first trial period to
+avoid any carry-over effect of the intervention. However, we did not
+identify any eligible cross-over trials.
+Dealing with missing data
+We contacted investigators to verify key study characteristics or
+to obtain missing outcome data. Where possible, we computed
+missing standard deviations from other statistics (e.g. standard
+errors, confidence intervals, or P values), according to methods
+described in the Cochrane Handbook (section 6.5.2.3) [26]. Where
+this was not possible, we imputed standard deviations from other
+studies, where appropriate.
+Reporting bias assessment
+We planned to explore potential publication bias using funnel plots
+for outcomes with at least 10 contributing studies, in accordance
+with section 13.3 of the Cochrane Handbook [46]. However, as
+no meta-analysis included 10 or more studies, we did not assess
+funnel plot asymmetry or perform formal statistical tests. To
+assess outcome reporting bias, we compared trial protocols with
+published reports. For studies published after 1 July 2005, we
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+searched the WHO ICTRP for protocols (www.who.int/ictrp/en/). We
+evaluated whether selective reporting of outcomes was present.
+Synthesis methods
+We conducted meta-analyses only where this would be meaningful;
+that is, if the treatments, participants, underlying clinical question,
+and timing of assessments were similar enough for pooling to
+make sense. We used random-effects models for the meta-analysis
+and performed a sensitivity analysis with fixed-effect models. We
+performed the primary analysis of self-reported outcomes for this
+review on all trials, independent of the apparent risk of bias.
+For continuous outcomes, we used the generic inverse-variance
+approach, and for dichotomous outcomes, we used the MantelHaenszel method, as we expected a low event rate.
+For both types of outcome data, we used the restricted maximumlikelihood (REML) method for estimating heterogeneity. We used
+the Hartung-Knapp-Sidik-Jonkman (HKSJ) method for calculating
+95% confidence intervals for the summary effect when at least
+three studies were included, and the estimate of heterogeneity was
+greater than zero. In other scenarios (i.e. in pooled analyses of two
+studies, or where the estimate of heterogeneity was equal to zero),
+we used the Wald-type method [47]. If a meta-analysis was not
+possible, we planned to provide a structured report of intervention
+effects without synthesis.
+Investigation of heterogeneity and subgroup analysis
+We assessed clinical and methodological diversity across
+the included studies by reviewing differences in participants,
+interventions, outcomes, and study characteristics. We used the
+data extraction tables to support this evaluation. We assessed
+statistical heterogeneity by visually inspecting the forest plots for
+obvious differences in results between the studies, and by using the
+I2 and Chi2 statistics.
+As recommended in the Cochrane Handbook [47], we interpreted an
+I2 value of: 0% to 40% as indicating heterogeneity that might 'not be
+important'; 30% to 60% as representing 'moderate' heterogeneity;
+50% to 90% as representing 'substantial' heterogeneity; and 75% to
+100% as representing 'considerable' heterogeneity. As noted in the
+Cochrane Handbook [47], the importance of I2 depends on (i) the
+magnitude and direction of effects, and (ii) the strength of evidence
+for heterogeneity.
+When interpreting the Chi2 test, we considered a P value of less than
+or equal to 0.10 to indicate evidence of statistical heterogeneity.
+If we identified substantial heterogeneity, we reported it and
+investigated possible causes by following the recommendations
+in section 10.11 of the Cochrane Handbook [47]. We did not
+conduct the planned subgroup analyses of anatomical location
+of osteoarthritis and duration of follow-up, due to the insufficient
+number of studies.
+Sensitivity analysis
+We planned to investigate the robustness of the treatment effect
+on pain and function restricted to studies with an overall low risk
+of bias, at the primary time point (up to three months) for the
+following comparisons:
+• Curcuma longa extracts or curcuminoids versus placebo;
+
+Cochrane Database of Systematic Reviews
+
+• Curcuma longa extracts or curcuminoids versus NSAID
+analgesics;
+• Curcuma longa extracts or curcuminoids versus non-NSAID
+analgesics.
+Certainty of the evidence assessment
+We created summary of findings tables to present results for the
+following critical outcomes:
+•
+•
+•
+•
+•
+•
+•
+
+pain;
+function;
+quality of life;
+participant-reported global assessment of success;
+adverse events;
+withdrawals due to adverse events;
+serious adverse events.
+
+For the first four outcomes, we reported outcomes assessed at
+the short-term follow-up time point (i.e. three months or less). For
+the adverse events outcomes (outcomes five through seven), we
+reported the longest follow-up time points available (ranging from
+four weeks to three months).
+We present summary of findings (SoF) tables for three comparisons:
+• Curcuma longa extracts or curcuminoids versus placebo
+(Summary of findings 1);
+• Curcuma longa extracts or curcuminoids versus NSAID
+analgesics (Summary of findings 2);
+• Curcuma longa extracts or curcuminoids versus non-NSAID
+analgesics (Summary of findings 3).
+We also planned a SoF table for the comparison of Curcuma longa
+extracts or curcuminoids versus standard care, no intervention, or
+waiting-list control, but none of the included studies investigated
+this comparison.
+Two authors (IS, VS) independently assessed the certainty of the
+evidence. We resolved any disagreements through discussion or
+by involving another review author (CB). We assessed the certainty
+of the evidence using the GRADE criteria (study limitations,
+consistency of effect, imprecision, indirectness, and publication
+bias). We reported the certainty of evidence as high, moderate,
+low, or very low [48]. The overall RoB 2 judgements for the
+specified outcomes informed GRADE assessments. We downgraded
+the evidence according to guidelines proposed in the Cochrane
+Handbook [49]. We used GRADEpro software to prepare the
+summary of findings tables [50]. We justified all decisions to
+downgrade the certainty of the evidence for each outcome
+using footnotes, and we made comments to aid the reader's
+understanding of the review where necessary.
+
+Equity considerations
+We did not investigate health inequities in this review as this was
+not planned as part of our original protocol.
+
+Consumer involvement
+We did not directly involve patients or health consumers
+in this review. However, we selected outcomes based on
+recommendations for osteoarthritis trials.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+RESULTS
+Description of studies
+For study details, see Supplementary material 2, Supplementary
+material 3, Supplementary material 4, and Supplementary material
+5, also available in the data package (Supplementary material 8),
+which includes RoB 2 assessments, analysis datasets, and other
+supporting files.
+Results of the search
+
+Cochrane Database of Systematic Reviews
+
+We identified no additional records through other sources. After
+removing duplicates, 3737 unique records remained. We excluded
+3660 records based on title and abstract screening. We sought to
+retrieve the remaining 77 records as full-text reports for detailed
+eligibility screening. We subsequently excluded 49 studies, and
+placed 17 studies in the ‘awaiting classification’ category: 10 due to
+concerns regarding trustworthiness, six completed studies with no
+available results, and one study available as an abstract only. We
+identified two ongoing studies, and included nine studies in both
+qualitative and quantitative synthesis.
+
+The search results are presented in Figure 1. Our search identified
+a total of 8462 records, all retrieved through database searches.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. Study flow diagram showing the process of study selection for the review
+
+8462 records
+identified through
+database searching
+
+0 records
+identified through
+other sources
+
+3737 records after
+duplicates removed
+
+3737 records
+screened
+
+3660 records
+excluded
+
+49 full-text articles
+excluded
+
+77 reports sought
+for retrieval
+
+• 20 ineligible
+study design
+• 19 ineligible
+patient
+population
+• 10 ineligible
+intervention
+17 studies are
+awaiting
+classification
+2 studies are
+ongoing
+
+9 studies included
+in qualitative
+synthesis
+
+9 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. (Continued)
+
+Studies awaiting classification
+Details of studies placed in the ‘awaiting classification’ category
+due to concerns regarding trustworthiness, as well as unpublished
+trials (completed, suspended, or ongoing), are provided in Table 1,
+Supplementary material 4, and Supplementary material 5.
+Studies requiring clarification following Trustworthiness Screening
+Tool assessment
+
+Following assessment of the studies that met the inclusion criteria,
+we identified 10 trials that required clarification before inclusion
+in the synthesis. Details of the trustworthiness concerns, assessed
+using the Cochrane Pregnancy and Childbirth Trustworthiness
+Screening Tool (TST), are presented in Supplementary material 10.
+We contacted the authors of all 10 studies to request clarification
+and additional information.
+Domain 1: research governance
+
+We identified concerns related to research governance in several
+studies. In six studies, the authors did not respond to requests
+for clarification from the review team (Girish 2025 [51, 52];
+Hashemzadeh 2020 [53, 54]; Panahi 2014 [55, 56, 57, 58]; Panda
+2018 [59]; Srivastava 2016 [60, 61]; Tuntiyatorn 2025 [62, 63]). In four
+studies, the authors responded to our enquiries but were unable
+to provide individual participant data (IPD) or evidence of ethics
+approval (or both), or to fully resolve other issues identified during
+the TST assessment (Atabaki 2020 [64, 65]; Jagtap 2023 [66, 67];
+Madhu 2013 [68, 69, 70]; Thanawala 2025 [71, 72]). Overall, none
+of the responding authors were able to fully resolve the issues
+identified during the TST assessment. Two studies were registered
+retrospectively (Madhu 2013; Srivastava 2016); another study did
+not report trial registration (Panahi 2014).
+Domain 2: baseline characteristics
+
+Most studies did not raise concerns regarding baseline
+comparability. However, unusually narrow standard deviations
+(SDs) at baseline were observed for clinical outcomes in the placebo
+groups in two studies (Panda 2018; Thanawala 2025).
+Domain 3: feasibility
+
+Several studies demonstrated unusually low attrition rates
+or reporting limitations, which raise concerns regarding the
+plausibility and transparency of trial conduct and reporting.
+Atabaki 2020 reported that no participants were lost to followup. Near-zero attrition was reported in three studies (Girish 2025;
+Jagtap 2023; Thanawala 2025). The recruitment rate was unusually
+rapid in one study (Thanawala 2025). Girish 2025 reported no screen
+failures despite relatively restrictive eligibility criteria.
+Domain 4: results
+
+We had concerns about implausible or unusual results in several
+studies. Unusually large or potentially exaggerated treatment
+effects were observed in nine trials (Atabaki 2020; Girish 2025;
+Hashemzadeh 2020; Madhu 2013; Panahi 2014; Panda 2018;
+Srivastava 2016; Thanawala 2025; Tuntiyatorn 2025). Unusually
+narrow SDs or error bars were reported in four studies (Jagtap
+
+2023; Panda 2018; Srivastava 2016; Thanawala 2025). Jagtap
+2023 reported outcomes separately for right and left knees, with
+identical mean change trajectories across all time points and
+treatment groups. Two studies reported no adverse events (Atabaki
+2020; Hashemzadeh 2020), and one study reported only one
+adverse event (Tuntiyatorn 2025). Additionally, one study reported
+an unusually high mean value in the placebo group compared with
+other included trials (Atabaki 2020).
+Unpublished studies
+
+When we submitted this review for publication, there were six
+completed placebo-controlled studies with no results available
+(CTRI/2013/12/004266 [73]; DRKS00022789 [74]; NCT00992004 [75];
+NCT04207021 [76]; TCTR20191106006 [77]; TCTR20230615003 [78]),
+and two studies that were ongoing and recruiting participants
+(IRCT20110603006698N4 [79]; JPRN-jRCTs051230130 [80]). One
+further study was available as a conference abstract reporting
+clinical outcomes; a subsequent full-text publication only reported
+laboratory findings without relevant clinical data (Kertia 2013 [81,
+82, 83]).
+Included studies
+We included nine trials (1245 participants). The characteristics of
+the included studies are presented in Table 2 and Supplementary
+material 2. We contacted the authors of eight studies to request
+additional information, including trial protocols, statistical analysis
+plans, and clarification of outcome and safety data (Gupte 2019
+[84, 85]; Henrotin 2019 [86, 87, 88, 89]; Kuptniratsaikul 2009 [90];
+Kuptniratsaikul 2014 [91, 92]; Lopresti 2021 [93, 94]; Pande 2023
+[95, 96]; Shep 2019 [97, 98]; Singhal 2021 [99, 100]), and to obtain
+additional information on safety outcomes (Henrotin 2019) and
+outcome measures (Pande 2023). Two authors responded but
+did not provide the requested documentation (Kuptniratsaikul
+2014; Singhal 2021), while one author provided the requested
+information (Henrotin 2019). The remaining authors did not
+respond. We found no errata or retractions for any of the included
+trials on 7 November 2025.
+Trial design and setting
+All studies were parallel RCTs. They were conducted in four
+countries: India (Gupte 2019; Pande 2023; Shep 2019; Singhal 2021);
+Thailand (Kuptniratsaikul 2009; Kuptniratsaikul 2014); Australia
+(Lopresti 2021; Wang 2020 [101, 102, 103, 104, 105, 106, 107,
+108]); and Belgium (Henrotin 2019). Five trials reported funding
+by companies specialising in herbal and natural products: Tilman
+S.A. (Henrotin 2019), Dolcas Biotech LLC (Lopresti 2021), LODAAT
+Pharma (Pande 2023), Pharmanza Herbals Pvt. Ltd. (Gupte 2019),
+and Natural Remedies Private Limited (Wang 2020). All studies were
+of short duration (i.e. none exceeded three months). Study duration
+ranged from four weeks (Kuptniratsaikul 2014) to three months
+(Gupte 2019; Henrotin 2019; Pande 2023; Wang 2020).
+Participants
+The included studies enroled a total of 1245 participants: the
+smallest enroled 50 participants (Gupte 2019), the largest, 367
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+participants (Kuptniratsaikul 2014). All but three studies included
+more than 100 participants (Gupte 2019; Pande 2023; Wang 2020).
+All included studies recruited participants with knee osteoarthritis.
+Eight studies applied the American College of Rheumatology (ACR)
+criteria for osteoarthritis classification (Gupte 2019; Henrotin 2019;
+Kuptniratsaikul 2009; Kuptniratsaikul 2014; Pande 2023; Singhal
+2021; Shep 2019; Wang 2020), while the remaining study used
+National Institute for Health and Care Excellence (NICE) clinical
+criteria for diagnosing knee osteoarthritis (Lopresti 2021). The
+mean age of participants ranged from 52 years to 62 years and 67%
+of participants were female. Three studies reported mean symptom
+duration (Kuptniratsaikul 2009; Kuptniratsaikul 2014; Shep 2019),
+which ranged from 7.4 months (Shep 2019) to 51.6 months
+(Kuptniratsaikul 2014). Osteoarthritis radiographic grade ranged
+from Kellgren–Lawrence grade I to IV in one study (Kuptniratsaikul
+2014). One study included participants with grades II–IV (Henrotin
+2019), and another included grades II–III (Singhal 2021). One study
+included participants with less than grade 3 joint space narrowing,
+according to the Osteoarthritis Research Society International
+(OARSI) atlas (Wang 2020). The remaining five studies did not report
+radiographic severity.
+Interventions
+The interventions are summarised in Table 2 and grouped
+according to comparator. The included studies investigated
+different Curcuma longa formulations. Henrotin 2019 utilised a
+micellar extract of Curcuma longa rhizome (bio-enhanced) to
+enhance absorption. Wang 2020 used a formulation consisting
+of an 80% (weight per weight (wt/wt)) aqueous turmeric
+extract standardised to turmerosaccharides and 20% (wt/wt)
+curcuminoids. One study used a lipophilic matrix formulation as
+a curcumin carrier (Gupte 2019). Two studies used Curcuma longa
+extract with essential oils (Shep 2019; Singhal 2021). Other studies
+used standardised or rhizome extracts of Curcuma longa, but did
+not report specific formulation characteristics related to enhanced
+bioavailability (Kuptniratsaikul 2009; Kuptniratsaikul 2014; Lopresti
+2021; Pande 2023). Where specified, the standardised curcuminoid
+content varied across formulations, ranging from 23% (Pande 2023)
+to 88% (Shep 2019; Singhal 2021).
+Comparisons
+Four studies evaluated Curcuma longa compared with placebo
+(Henrotin 2019; Lopresti 2021; Pande 2023; Wang 2020), three
+with ibuprofen (Gupte 2019; Kuptniratsaikul 2009; Kuptniratsaikul
+2014), one with diclofenac (Shep 2019), and one with paracetamol
+(Singhal 2021). The dose of ibuprofen was 1200 mg/day in
+Kuptniratsaikul 2014, 800 mg/day in Kuptniratsaikul 2009, and
+400 mg/day in Gupte 2019. The dose of diclofenac was 100 mg/
+day (Shep 2019), while the paracetamol dose was 650 mg three
+times daily (1950 mg/day) (Singhal 2021). Eight studies were twoarm trials (Gupte 2019; Kuptniratsaikul 2009; Kuptniratsaikul 2014;
+Lopresti 2021; Pande 2023; Shep 2019; Singhal 2021; Wang 2020),
+and the remaining study was a three-arm trial (Henrotin 2019). The
+three-arm study compared low and high doses of Curcuma Longa
+with placebo.
+Outcomes
+For all continuous outcomes (pain, function, and quality of life),
+all studies reported post-intervention values, except for Henrotin
+2019, Lopresti 2021, and Wang 2020, which reported change-frombaseline values.
+
+Cochrane Database of Systematic Reviews
+
+Pain
+
+All included studies assessed pain using various scales. Four studies
+used a visual analogue scale (VAS) from 0 to 100 (Gupte 2019;
+Henrotin 2019; Pande 2023; Wang 2020), while Shep 2019 used
+a VAS from 0 to 10 (in both scales, 0 = no pain). Two studies
+used a numeric rating scale (NRS) from 0 to 10 (where 0 = no
+pain) (Lopresti 2021; Kuptniratsaikul 2009 (only reported pain
+during level walking)). Two studies used the WOMAC pain subscale:
+Kuptniratsaikul 2014 (0 to 10; 0 = no pain); Singhal 2021 (0 to 20; 0
+= no pain).
+Function
+
+All included studies assessed physical function. Four studies used
+the WOMAC function subscale: Singhal 2021; Pande 2023 (0 to 68
+scale; 0 = best function), Kuptniratsaikul 2014 (0 to 10 scale; 0
+= best function), Wang 2020 (0 to 1700 scale; 0 = best function).
+Four studies used the KOOS ADL (Knee injury and Osteoarthritis
+Outcome Score – Activities of Daily Living) subscale (0 to 100 scale;
+100 = best function) (Gupte 2019; Henrotin 2019; Lopresti 2021;
+Shep 2019). One study used the WOMAC total score (0 to 96 scale; 0
+= best function) (Gupte 2019).
+Quality of life
+
+Three studies evaluated quality of life using the KOOS QoL (Knee
+injury and Osteoarthritis Outcome Score – Quality of Life subscale)
+(0 to 100; 100 = best quality of life) (Henrotin 2019; Lopresti 2021;
+Shep 2019). One study used the Assessment of Quality of Life (AQoL)
+scale (0 to 1; 1 = best score) (Wang 2020).
+Participant-reported global assessment of success
+
+Six studies used different approaches to assess participantreported global assessment of success. Kuptniratsaikul 2009
+evaluated treatment satisfaction using a 5-category scale (high,
+moderate, little, same, or dissatisfaction). Kuptniratsaikul 2014
+assessed treatment satisfaction on a 3-point global assessment
+scale: "satisfied", "indifferent", or "unsatisfied". Lopresti 2021
+defined participant-reported global assessment of success as
+achievement of the minimal clinically important difference (MCID)
+on the KOOS pain subscale; however, trialists did not specify
+the threshold for MCID. Shep 2019 used a 4-point patient global
+assessment of satisfaction (the categories were "excellent", "good",
+"fair", "poor"). Singhal 2021 reported responder analyses as equal
+to or greater than 20%, 50%, and 70% reductions in WOMAC
+pain score. We used the equal to or greater than 50% reduction
+threshold, as it reflects substantial clinical improvement and
+is more consistent with the protocol definition of participantreported global assessment of success (e.g. 'much' or 'very much'
+improved). Singhal 2021 also reported responder analyses based
+on a composite WOMAC pain and function/stiffness score. We
+did not use this composite outcome, as our protocol specified
+treatment success based on global assessment or pain reduction
+alone. Wang 2020 reported the number of OARSI-OMERACT
+responders.
+Adverse events
+
+All included studies reported the incidence of adverse events. Six
+studies assessed adverse events using both clinical and laboratory
+parameters (Gupte 2019; Henrotin 2019; Kuptniratsaikul 2009;
+Pande 2023; Shep 2019; Wang 2020). Three other studies assessed
+adverse events based on clinical reports only (i.e. patient-reported
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+events) (Kuptniratsaikul 2014; Lopresti 2021; Singhal 2021). In
+Lopresti 2021, only adverse events considered by participants to be
+related to capsule intake were reported.
+Withdrawals due to adverse events
+
+Seven studies reported withdrawals due to adverse events (Gupte
+2019; Henrotin 2019; Kuptniratsaikul 2009; Kuptniratsaikul 2014;
+Lopresti 2021; Shep 2019; Wang 2020). Pande 2023 reported zero
+withdrawals due to adverse events. Singhal 2021 reported the
+reasons for loss to follow-up as "stopped visiting hospital" and
+"non-responders". However, trialists did not specify whether any of
+these were due to adverse events.
+
+Cochrane Database of Systematic Reviews
+
+Risk of bias in included studies
+We provide risk of bias evaluations, encompassing judgements
+across all domains, together with their justifications for each
+relevant outcome reported in numerical form, as risk of bias
+tables displayed alongside the forest plots in the analyses. Details
+of the results of the risk of bias assessment are presented in
+Supplementary material 6.
+The Excel files with the RoB 2 consensus assessments are provided
+as supplementary material alongside the submission. We assessed
+risk of bias using the RoB 2 tool for all relevant outcomes across the
+included studies.
+
+Serious adverse events
+
+Placebo-controlled trials
+
+Three studies reported zero serious adverse events (Gupte 2019;
+Lopresti 2021; Singhal 2021). Five studies did not explicitly report
+serious adverse events (Henrotin 2019; Kuptniratsaikul 2009;
+Kuptniratsaikul 2014; Pande 2023; Shep 2019). One study reported
+two serious adverse events in the placebo group and none in
+the intervention group; neither event was considered treatmentrelated (Wang 2020). The corresponding author for Henrotin 2019
+indicated via personal communication that no serious adverse
+events occurred. Finally, although Kuptniratsaikul 2009 did not
+explicitly report serious adverse events, the authors did describe
+gastrointestinal bleeding, and we classified it as a serious adverse
+event for the analysis.
+
+Overall, we judged most placebo-controlled trials to have a low
+risk of bias across most domains. For pain, function, and quality of
+life outcomes, we assessed the risk of bias as low for three studies
+(Lopresti 2021; Pande 2023; Wang 2020). We judged Henrotin 2019
+to have 'some concerns' for bias due to missing outcome data.
+
+Excluded studies
+We excluded 49 full-text articles for the following primary
+reasons: 20 studies had an ineligible study design (e.g. nonrandomised controlled trials, animal experiments, summaries of
+other studies, drug-use surveys, or commentaries: Bachmann
+2016 [109]; Belcaro 2010 [110]; CTRI/2020/03/024221 [111];
+Dou 2016 [112]; Gokhale 2022 [113, 114]; Gomes 2021 [115];
+Guowaiyiyao 2003 [116]; Guowaiyiyao 2005 [117]; Hong 2016
+[118]; JPRN-UMIN000011074 [119]; Kuptniratsaikul 2010 [120]; Liu
+2016 [121]; Miraj 2020 [122]; Pergolizzi 2016 [123]; Ross 2016
+[124]; Schulz 2010 [125]; Togni 2011 [126]; Vahdatpour 2022
+[127, 128]; Yuan 2022 [129]; Zhang 2015 [130]). Another 20
+studies involved ineligible populations (e.g. used inappropriate
+criteria for osteoarthritis; participants with knee pain rather than
+confirmed osteoarthritis, or participants with diagnoses other
+than osteoarthritis: ACTRN12609000088246 [131]; Calderón-Pérez
+2021 [132]; Cheragh-Birjandi 2020 [133, 134]; CTRI/2015/12/006438
+[135]; CTRI/2020/02/023475 [136]; CTRI/2024/12/077766 [137];
+CTRI/2024/12/078207 [138]; CTRI/2025/04/084596 [139]; Haroyan
+2018 [140]; IRCT2017070511763N32 [141]; IRCT20200107046033N1
+[142]; IRCT20220513054837N1 [143]; ISRCTN17494237 [144]; JPRNjRCTs051200058 [145]; JPRN-UMIN000011075 [146]; Nakagawa
+2014 [147]; Nasir 2021 [148]; NCT03017118 [149]; NCT04506411
+[150]; Thomas 2021 [151]). We excluded nine studies with ineligible
+interventions: they either used active compounds in combination
+with curcumin or examined Curcuma zedoaria (white turmeric)
+instead of Curcuma longa (CTRI/2022/07/043621 [152]; Heidari-Beni
+2020 [153]; IRCT20140804018677N8 [154]; IRCT20210413050959N2
+[155]; Liu 2020 [156]; NCT02409381 [157]; Pinsornsak 2012 [158];
+Shep 2020 [159]; Winther 2024 [160, 161]). Excluded studies are
+listed with detailed reasons for exclusions in Supplementary
+material 3.
+
+Two studies were at low risk of bias for all safety outcomes
+(Pande 2023; Wang 2020). We judged Lopresti 2021 to have an
+overall high risk of bias for adverse events and serious adverse
+events because trialists collected adverse event data using an
+open-ended, participant-initiated questionnaire that captured only
+events considered by participants to be related to the study drug.
+We judged Henrotin 2019 to have 'some concerns' for bias due to
+missing data for safety outcomes.
+Trials comparing Curcuma longa with NSAIDs
+Among trials comparing Curcuma longa with ibuprofen, the risk
+of bias was more variable. For Kuptniratsaikul 2009, we had some
+concerns for bias in multiple domains, including the randomisation
+process (limited details on sequence generation and unclear
+allocation concealment), deviations from intended interventions
+(likely lack of blinding and use of per-protocol analysis), missing
+outcome data (approximately 15% attrition), and selection of
+the reported results (absence of a protocol or statistical analysis
+plan and use of a non-preferred pain outcome). In addition,
+participants in Kuptniratsaikul 2009 were likely aware of their
+treatment allocation. In general, we judged Kuptniratsaikul 2014
+to have a low risk of bias for most domains, with some concerns
+related to missing outcome data (approximately 10%). We judged
+Gupte 2019 to have a high risk of bias for subjective outcomes
+(pain and function), primarily due to concerns related to missing
+outcome data. For safety outcomes (adverse events, withdrawals
+due to adverse events, and serious adverse events), we judged
+Gupte 2019 to have a low risk of bias in most domains, although
+some concerns remained, related to missing outcome data and
+measurement of the outcome, as trialists provided no information
+on how and when adverse events were collected. Overall, we
+considered the risk of bias to be high for pain and function, and
+to raise some concerns for safety outcomes (Gupte 2019). Finally,
+in the single study comparing Curcuma longa with diclofenac, we
+judged there to be a low risk of bias for the randomisation process,
+and we identified some concerns in all other domains (Shep 2019).
+Trial comparing Curcuma longa with paracetamol
+We judged Singhal 2021, an open-label study, to have a high risk
+of bias for efficacy outcomes due to substantial loss to follow-up
+(approximately 25%) and lack of blinding, with additional concerns
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+related to per-protocol analysis. For safety outcomes, we judged
+this study as having some concerns, primarily due to missing data
+and the lack of blinding (Singhal 2021).
+Across studies, the most frequent source of potential bias was
+missing outcome data. Selective reporting was generally judged
+at low risk when outcomes and time points were prospectively
+specified in trial registries, although statistical analysis plans were
+often unavailable.
+
+Synthesis of results
+All analyses are available in Supplementary material 7.
+Curcuma longa compared with placebo
+See: Summary of findings 1, Supplementary material 7.
+Pain
+Four trials reported pain (Henrotin 2019; Lopresti 2021; Pande 2023;
+Wang 2020). Low-certainty evidence showed that Curcuma longa
+may result in little to no difference in pain, as the MD and 95%
+confidence interval preclude a clinically important effect (MCID
+1.5 points). We downgraded the evidence once for indirectness,
+as the included studies investigated different Curcuma longa
+formulations and the optimal formulation is unknown, and once for
+suspected publication bias, as six registered, completed, placebocontrolled trials remain unpublished. At up to three months, the
+mean change in pain (0 to 10 scale, 0 = no pain) was −1.57 points
+with placebo and 0.72 points lower (95% CI 1.39 points lower to
+0.06 points lower) with Curcuma longa (I2 = 0%; 4 studies, 349
+participants).
+Sensitivity analysis
+
+Limiting the analysis to studies at low risk of bias substantially
+changed the result to no difference in pain between groups (mean
+pain 0.59 points lower, 95% CI 1.25 points lower to 0.07 points
+higher; Analysis 4.1) (Lopresti 2021; Pande 2023; Wang 2020).
+Switching to a fixed-effect analysis did not change the effect
+estimate but narrowed the CI so that it no longer overlapped the
+clinically important effect (mean pain 0.72 points lower, 95% CI 1.13
+points lower to 0.32 points lower; Analysis 5.1).
+Function
+Four trials reported function (Henrotin 2019; Lopresti 2021; Pande
+2023; Wang 2020). Low-certainty evidence showed that Curcuma
+longa may result in little to no difference in function (Analysis
+1.2). We downgraded the evidence due to suspected publication
+bias and indirectness. At up to three months, the mean change in
+function (0 to 100, 0 = best function) was −5.42 points with placebo.
+The mean change was 3.5 points lower with Curcuma longa (95%
+CI 7.29 points lower to 0.29 points higher; I2 = 0%; 4 studies, 348
+participants).
+Sensitivity analysis
+
+After excluding one trial judged to have some concerns for risk
+of bias (Henrotin 2019), the mean change in function was 3.93
+points lower (95% CI 7.85 points lower to 0.02 points lower; Analysis
+4.2). Switching to a fixed-effect analysis did not change the effect
+estimate but narrowed the 95% CI (mean function 3.5 points lower,
+95% CI 6.81 points lower to 0.19 points lower; Analysis 5.2).
+
+Cochrane Database of Systematic Reviews
+
+Quality of life
+Three trials reported quality of life (Henrotin 2019; Lopresti 2021;
+Wang 2020). Low-certainty evidence (downgraded for indirectness
+and publication bias) showed that Curcuma longa may result in
+little to no difference in quality of life (Analysis 1.3). At up to three
+months, the mean change in quality of life (0 to 100 scale, 100 = best
+quality of life) was 9.83 points with placebo and 2.19 points higher
+(95% CI 1.56 points lower to 5.94 points higher) with Curcuma longa
+(I2 = 0%; 3 studies, 291 participants).
+Participant-reported global assessment of success
+Two trials reported this outcome (Lopresti 2021; Wang 2020). Lowcertainty evidence (downgraded for indirectness and publication
+bias) showed that Curcuma longa may improve participantreported global assessment of success (Analysis 1.4). At up to three
+months, 107 per 1000 participants in the placebo group reported
+treatment success compared with 191 per 1000 in the Curcuma
+longa group (risk ratio (RR) 1.78, 95% CI 1.19 to 2.67; I2 = 0%; 2
+studies, 170 participants).
+Adverse events
+Four trials reported total adverse events (Henrotin 2019; Lopresti
+2021; Pande 2023; Wang 2020). Very low-certainty evidence means
+we are very uncertain about the effect of Curcuma longa on adverse
+events (Analysis 1.5). We downgraded the evidence for imprecision,
+indirectness, and suspected publication bias. At the end of followup, 224 per 1000 participants in the placebo group reported adverse
+events compared with 226 per 1000 in the Curcuma longa group (RR
+1.01, 95% CI 0.68 to 1.51; I2 = 0%; 4 studies, 379 participants).
+Withdrawals due to adverse events
+Three studies reported withdrawals due to adverse events
+(Henrotin 2019; Lopresti 2021; Wang 2020). Very low-certainty
+evidence means we are very uncertain about the effect of Curcuma
+longa on withdrawals due to adverse events. We downgraded the
+evidence for imprecision, indirectness, and suspected publication
+bias. Pande 2023 reported zero withdrawals due to adverse events
+in both groups and was not included in the meta-analysis. At the
+end of follow-up, 46 per 1000 participants in the placebo group
+reported withdrawals due to adverse events compared with 66 per
+1000 in the Curcuma longa group (RR 1.45, 95% CI 0.61 to 3.43; I2 =
+0%; 3 studies, 321 participants; Analysis 1.6).
+Serious adverse events
+Two trials explicitly reported zero serious adverse events (Lopresti
+2021; Pande 2023). One trial reported two serious adverse events
+in the placebo group (spike in insulin level and bowel obstruction);
+both were unrelated to the study and, thus, not included in the
+analysis (Wang 2020). The corresponding author for Henrotin 2019
+indicated via personal communication that no serious adverse
+events occurred. Very low-certainty evidence means we are very
+uncertain about the effect of Curcuma longa on serious adverse
+events (4 studies, 377 participants; Analysis 1.7). We downgraded
+the evidence by two levels for imprecision, and by one level each
+for indirectness and suspected publication bias.
+Curcuma longa compared with NSAIDs
+See: Summary of findings 2, Supplementary material 7.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Pain
+Four trials reported pain (Gupte 2019; Kuptniratsaikul 2009;
+Kuptniratsaikul 2014; Shep 2019). Low-certainty evidence showed
+that Curcuma longa may result in little to no difference in pain. We
+downgraded the evidence for risk of bias and indirectness. At the
+end of follow-up, mean pain (0 to 10 scale, 0 = no pain) was 3.17
+points with NSAIDs and 0.00 points higher (95% CI 0.20 points lower
+to 0.20 points higher) with Curcuma longa (I2 = 0%; 4 studies, 603
+participants; Analysis 2.1).
+Sensitivity analysis
+
+We were unable to conduct the planned sensitivity analysis
+restricted to studies at a low overall risk of bias because none met
+this criterion. Switching to a fixed-effect analysis changed neither
+the effect estimate nor the 95% CI (mean pain 0.00 points higher,
+95% CI 0.20 points lower to 0.20 points higher; Analysis 6.1).
+Function
+Three trials reported function (Gupte 2019; Kuptniratsaikul 2014;
+Shep 2019). Low-certainty evidence showed that Curcuma longa
+may result in little to no difference in function. We downgraded the
+evidence for risk of bias and indirectness. At up to three months,
+the mean function score (0 to 100, 0 = best function) was 32.6 points
+with NSAIDs. The mean function score was 1.61 points higher (95%
+CI 0.06 higher to 3.16 higher) with Curcuma longa (I2 = 0%; 3 studies,
+512 participants; Analysis 2.2).
+
+Cochrane Database of Systematic Reviews
+
+up, 342 per 1000 participants in the NSAID group reported adverse
+events compared with 229 per 1000 participants in the Curcuma
+longa group (RR 0.67, 95% CI 0.23 to 2.01; I2 = 66%; 4 studies, 673
+participants; Analysis 2.5). The substantial heterogeneity (I2 = 66%)
+was largely driven by data from Shep 2019. Excluding this trial in a
+sensitivity analysis reduced the heterogeneity (RR 0.83, 95% CI 0.35
+to 1.96; I2 = 24%).
+Withdrawals due to adverse events
+Four studies reported withdrawals due to adverse events (Gupte
+2019; Kuptniratsaikul 2009; Kuptniratsaikul 2014; Shep 2019). Very
+low-certainty evidence means we are very uncertain about the
+effect of Curcuma longa on withdrawals due to adverse events.
+We downgraded the evidence for risk of bias, indirectness, and
+imprecision (two levels). At the end of follow-up, 32 per 1000
+participants in the NSAID group reported withdrawals due to
+adverse events compared with 16 per 1000 in the Curcuma longa
+group (RR 0.48, 95% CI 0.03 to 7.39; I2 = 41%; 4 studies, 673
+participants; Analysis 2.6).
+Serious adverse events
+
+We were unable to conduct the planned sensitivity analysis
+restricted to studies at a low overall risk of bias because none met
+this criterion. Switching to a fixed-effect analysis changed neither
+the effect estimate nor the 95% CI (mean function 1.61 points
+higher, 95% CI 0.06 points higher to 3.16 points higher; Analysis 6.2).
+
+Three studies did not explicitly report serious adverse events
+(Kuptniratsaikul 2009; Kuptniratsaikul 2014; Shep 2019). However,
+for the purpose of this analysis, we classified gastrointestinal
+bleeding reported in Kuptniratsaikul 2009 as a serious adverse
+event. One study explicitly reported no events in either group
+(Gupte 2019). Very low-certainty evidence means we are very
+uncertain about the effect of Curcuma longa on serious adverse
+events (Analysis 2.7). We downgraded the evidence for imprecision
+(two levels), indirectness, and high risk of bias. At the end of followup, 12 per 1000 participants in the NSAID group experienced a
+serious adverse event compared to 4 per 1000 participants in the
+Curcuma longa group (RR 0.35, 95% CI 0.01 to 8.46; 2 studies, 157
+participants).
+
+Quality of life
+
+Curcuma longa compared with paracetamol
+
+One study reported quality of life (Shep 2019). Low-certainty
+evidence showed that Curcuma longa may result in little to no
+difference in quality of life. We downgraded the evidence for risk of
+bias and indirectness. At the end of follow-up, the mean quality of
+life score (0 to 100, 100 = best quality of life) was 72.26 with NSAIDs
+and 1.31 points higher with Curcuma longa (95% CI 1.37 points
+lower to 3.99 points higher; 1 study, 139 participants; Analysis 2.3).
+
+See: Summary of findings 3, Supplementary material 7. One study
+contributed data to this comparison (Singhal 2021).
+
+Sensitivity analysis
+
+Participant-reported global assessment of success
+Three studies reported this outcome (Kuptniratsaikul 2009;
+Kuptniratsaikul 2014; Shep 2019). Low-certainty evidence showed
+that Curcuma longa may result in little to no difference
+in participant-reported global assessment of success. We
+downgraded the evidence for risk of bias and indirectness. At
+the end of follow-up, 651 per 1000 participants who received
+NSAIDs reported treatment success compared with 690 per 1000
+participants who received Curcuma longa (RR 1.06, 95% CI 0.97 to
+1.16; I2 = 0%; 3 studies, 623 participants; Analysis 2.4).
+Adverse events
+Four studies reported total adverse events (Gupte 2019;
+Kuptniratsaikul 2009; Kuptniratsaikul 2014; Shep 2019). Very lowcertainty evidence means we are very uncertain about the effect of
+Curcuma longa on adverse events. We downgraded the evidence
+for indirectness, risk of bias, and imprecision. At the end of follow-
+
+Pain
+Very low-certainty evidence means that we are very uncertain
+about the effect of Curcuma longa compared to paracetamol
+on pain. We downgraded the evidence for high risk of bias,
+indirectness, and imprecision. At the end of follow-up, mean pain (0
+to 10 scale, 0 = no pain) was 3.96 points with paracetamol and 0.43
+points higher (95% CI 0.30 points lower to 1.16 points higher) with
+Curcuma longa (1 study, 144 participants; Analysis 3.1).
+Function
+Very low-certainty evidence means that we are very uncertain
+about the effect of Curcuma longa on function compared to
+paracetamol. We downgraded the evidence for high risk of bias,
+indirectness, and imprecision. At the end of follow-up, mean
+function (0 to 100, 0 = best function) was 38.89 points with
+paracetamol and 7.07 points higher with Curcuma longa (95% CI
+0.16 points lower to 14.31 points higher; 1 study, 144 participants;
+Analysis 3.2).
+Quality of life
+Singhal 2021 did not report quality of life.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Participant-reported global assessment of success
+Very low-certainty evidence means that we are very uncertain
+about the effect of Curcuma longa compared to paracetamol on
+participant-reported global assessment of success (Analysis 3.3).
+We downgraded the evidence for high risk of bias, indirectness, and
+imprecision. At the end of follow-up, 146 per 1000 participants in
+the paracetamol group reported treatment success compared with
+216 per 1000 in the Curcuma longa group (RR 1.48, 95% CI 0.80 to
+2.74; 1 study, 193 participants).
+Adverse events
+Very low-certainty evidence means we are very uncertain about
+the effect of Curcuma longa on adverse events (Analysis 3.4).
+We downgraded the evidence for imprecision (two levels),
+indirectness, and high risk of bias. At the end of follow-up, 94
+per 1000 participants in the paracetamol group reported adverse
+events compared with 41 per 1000 in the Curcuma longa group (RR
+0.44, 95% CI 0.14 to 1.38; 1 study, 193 participants).
+Withdrawals due to adverse events
+Singhal 2021 reported losses to follow-up in both groups (24/97
+in the Curcuma longa group and 25/96 in the paracetamol group),
+but it was unclear whether these discontinuations were related to
+adverse events. Therefore, we did not include these data in the
+analysis.
+Serious adverse events
+Singhal 2021 explicitly reported zero serious adverse events in both
+the Curcuma longa and paracetamol groups. Very low-certainty
+evidence means we are very uncertain about the effect of Curcuma
+longa on serious adverse events (Analysis 3.5). We downgraded the
+evidence for imprecision (two levels), indirectness, and high risk of
+bias.
+Reporting biases
+Curcuma longa versus placebo
+As there were fewer than 10 studies for each outcome, we did not
+construct funnel plots. All included trials were small and industrysponsored. In addition, six registered trials that met our eligibility
+criteria have not yet been published. These factors raise concerns
+about the possibility of publication bias.
+Curcuma longa versus NSAIDs
+As there were fewer than 10 studies for each outcome, we did not
+construct funnel plots. The included studies were not industrysponsored. No unpublished trials were identified. These factors do
+not suggest an important risk of publication bias.
+Curcuma longa versus paracetamol
+Evidence was limited to a single published study, with no indication
+of unpublished trials. The study was not industry-sponsored. These
+findings do not raise concerns about publication bias.
+
+DISCUSSION
+Summary of main results
+We included nine randomised studies (1245 participants), which
+compared Curcuma longa with placebo (four studies, 379
+
+Cochrane Database of Systematic Reviews
+
+participants), non-steroidal anti-inflammatory drugs (NSAIDs) (four
+studies, 673 participants), and paracetamol (one study, 193
+participants). We placed 10 other eligible studies in ‘awaiting
+classification’ following assessment of trustworthiness. Our
+findings suggest that, compared with placebo, Curcuma longa may
+result in little to no improvement in pain. The effect estimate and
+its 95% confidence interval preclude a clinically important effect
+and the effect was not robust when restricted to studies at low risk
+of bias. Curcuma longa may result in little to no improvement in
+function and quality of life, and may improve participant-reported
+global assessment of success. We are very uncertain about the
+effect of Curcuma longa on adverse events, withdrawals due to
+adverse events, and serious adverse events.
+Compared with NSAIDs, Curcuma longa may result in little to no
+difference in pain, function, quality of life, and participant-reported
+global assessment of success. We are very uncertain about the
+effect of Curcuma longa on adverse events, withdrawals due to
+adverse events, and serious adverse events.
+We are very uncertain about the effect of Curcuma longa compared
+with paracetamol on pain, function, participant-reported global
+assessment of success, adverse events, and serious adverse events.
+Quality of life and withdrawals due to adverse events were not
+reported for this comparison.
+
+Limitations of the evidence included in the review
+Overall, the certainty of the evidence ranged from very low to low
+across all comparisons. In the comparison of Curcuma longa with
+placebo, we downgraded the evidence for pain, function, quality
+of life, and participant-reported global assessment of success to
+low certainty for indirectness, as the included studies investigated
+different Curcuma longa formulations and the optimal formulation
+is unknown, and for suspected publication bias. For adverse events,
+withdrawals due to adverse events, and serious adverse events,
+we downgraded the evidence further to very low certainty for
+imprecision, in addition to indirectness and publication bias.
+In the comparison of Curcuma longa with NSAIDs, we downgraded
+the evidence for pain, function, quality of life, and participantreported global assessment of success to low certainty due to high
+overall risk of bias and indirectness. We downgraded the evidence
+for safety outcomes to very low certainty due to risk of bias,
+indirectness, and imprecision. The paracetamol comparison was
+limited to a single small trial with very low-certainty evidence for
+pain, function, participant-reported global assessment of success,
+adverse events, and serious adverse events, downgraded for
+indirectness, imprecision, and risk of bias. The other outcomes
+were not clearly reported.
+The available evidence only partially addresses the review
+question across populations and settings. All included studies
+were conducted in people with knee osteoarthritis; none evaluated
+the effects of Curcuma longa on hand or hip osteoarthritis. Trials
+were conducted in four countries (India, Thailand, Australia, and
+Belgium), with a large proportion of participants recruited in India,
+which may limit generalisability to other settings and populations.
+There was considerable diversity in the investigated interventions.
+Trials used different formulations of Curcuma longa, with varying
+curcuminoid content and inconsistent use of bioavailability
+enhancers. The optimal curcuminoid content and formulation
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+remain uncertain. Human pharmacokinetic studies have
+demonstrated substantial variability in bioavailability across
+formulations (162). However, it remains unclear whether this
+translates into differences in clinical outcomes. Six placebocontrolled studies are completed and remain unpublished,
+indicating there is a potential publication bias.
+Finally, in Shep 2019, the reported standard deviations appeared
+unusually small relative to the sample size, leading to a large
+contribution to the pooled estimates for pain and function. The
+accuracy of these values could not be verified. Although it is
+possible that standard errors were reported instead, recalculated
+standard deviation estimates were not plausible.
+
+Limitations of the review processes
+Despite extensive searches of major databases, trial registries, and
+other sources (including several Chinese databases), we cannot
+exclude the possibility that relevant studies were missed. We did
+not search some regional and specialised databases (e.g. Indian or
+Iranian databases, Allied and Complementary Medicine Database
+(AMED), or Cumulative Index to Nursing and Allied Health Literature
+(CINAHL)). Despite the absence of language restrictions, this
+approach may have led to incomplete retrieval of relevant studies.
+In addition, a substantial number of potentially eligible studies
+were unpublished, incompletely reported, or could not be fully
+assessed. We listed 17 studies as 'awaiting classification', including
+10 with concerns regarding trustworthiness and six completed
+studies without available results, which may have affected the
+completeness of the evidence base.
+Our use of a trustworthiness assessment introduced an additional
+level of judgement beyond standard eligibility criteria and
+influenced which studies contributed to the synthesis. Incomplete
+and inconsistent reporting in some studies required assumptions
+for certain outcomes, including imputation of missing standard
+deviations from other studies and transformation of outcome data
+to a common metric. Finally, most analyses included only a few
+studies, limiting the ability to formally assess reporting bias or to
+explore heterogeneity in detail.
+
+Agreements and disagreements with other studies or
+reviews
+Previous systematic reviews have generally concluded that
+Curcuma longa improved pain and function compared with placebo
+and had similar efficacy to NSAIDs [14, 15, 16, 17, 18, 19, 20, 21,
+163]. Some reviews also suggested that Curcuma longa led to
+fewer adverse events than NSAIDs. We found that, compared with
+placebo, Curcuma longa may result in little to no improvement
+in pain, function, and quality of life, but may improve treatment
+success in people with knee osteoarthritis. Similarly, compared
+with NSAIDs, Curcuma longa may result in little to no difference in
+benefit outcomes, whereas its effects compared with paracetamol
+are very uncertain. The effects on safety outcomes are also very
+uncertain across all comparisons.
+These differences are likely explained by methodological
+differences between reviews and may indicate that earlier reviews
+overestimated treatment effects. In particular, we applied the
+Trustworthiness Screening Tool and excluded a substantial number
+of studies from the synthesis because of unresolved concerns
+regarding trial credibility. Earlier reviews generally included more
+
+Cochrane Database of Systematic Reviews
+
+studies and did not apply such screening. In addition, previous
+reviews often used broader eligibility criteria, including studies
+based solely on radiographic osteoarthritis criteria, non-oral
+formulations, or curcumin combined with other active compounds.
+Finally, our use of outcome hierarchies, outcome-specific RoB
+2 assessments, and the GRADE framework resulted in a more
+cautious interpretation of the evidence. Taken together, these
+differences likely explain why earlier reviews reported more
+favourable effects of Curcuma longa, whereas our review more
+consistently found little to no difference and greater uncertainty.
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+The findings of this review suggest that, compared with placebo,
+Curcuma longa may result in little to no improvement in pain in
+people with knee osteoarthritis. The estimated effect and its 95%
+confidence interval exclude a clinically important benefit, and the
+findings were not robust in analyses restricted to studies at low
+risk of bias. Curcuma longa may not improve function or quality
+of life, but may improve participant-reported global assessment
+of success compared with placebo. We are very uncertain about
+the effect of Curcuma longa on adverse events, withdrawals due to
+adverse events, and serious adverse events.
+Compared with non-steroidal anti-inflammatory drugs (NSAIDs),
+Curcuma longa may result in little to no difference in pain, function,
+quality of life, and participant-reported global assessment of
+success. We are very uncertain about the effect of Curcuma longa
+on adverse events, withdrawals due to adverse events, and serious
+adverse events.
+We are very uncertain about the effect of Curcuma longa on
+pain, function, participant-reported global assessment of success,
+adverse events, and serious adverse events, compared with
+paracetamol.
+Overall, the current evidence does not demonstrate a clear
+clinical benefit of Curcuma longa over placebo or standard
+analgesics for the management of osteoarthritis symptoms. The
+balance between potential benefits and harms remains uncertain.
+People considering Curcuma longa should be informed about the
+uncertainty of the evidence and the likelihood that any effects on
+symptoms may be small or absent. Decisions regarding its use may
+depend on individual preferences, availability, and cost.
+
+Implications for research
+Evidence is currently limited to knee osteoarthritis. We identified
+no eligible studies in people with hand or hip osteoarthritis;
+future studies should include these populations. As there are six
+completed placebo-controlled studies which remain unpublished,
+the evidence for placebo comparisons should be interpreted with
+caution. Studies should be of longer duration (more than three
+months), as most included trials were short term. Additionally,
+given most of the included studies were industry-sponsored,
+independent trials are required to strengthen confidence in the
+evidence.
+Future trials should be prospectively registered and include a
+prespecified statistical analysis plan, with complete reporting
+of all prespecified outcomes to reduce the risk of selective
+reporting and publication bias. Intervention reporting should be
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+improved, as indirectness was a major reason for downgrading the
+certainty of the evidence. Trials should provide a clear description
+of the Curcuma longa formulations, curcuminoid content, and
+any bioavailability enhancers, and should follow the established
+guidance for herbal interventions (e.g. CONSORT extension [164]).
+Future trials should also be adequately powered, with sample
+size calculations informed by clinically important differences,
+as imprecision was another major reason for downgrading the
+certainty of the evidence. Safety outcomes, particularly serious
+adverse events, should be systematically defined, collected, and
+reported using standardised methods, with sufficient follow-up to
+detect less frequent or delayed harms.
+
+• Editorial Assistant (conducted editorial policy checks, collated
+peer-reviewer comments and supported the editorial team):
+Joshua Guinoo, Cochrane Central Editorial Service;
+• Copy Editor (copy editing and production): Faith Armitage,
+Cochrane Central Production Service;
+• Peer-reviewers (provided comments and recommended an
+editorial decision): Eliane Antonioli, Hospital Israelita Albert
+Einstein (clinical/content review); Lindsay Robertson, Cochrane
+(methods review); Douglas M Salzwedel, Information Specialist,
+Cochrane Hypertension (search review).
+
+SUPPLEMENTARY MATERIALS
+
+IS: led and had primary responsibility for the conception and design
+of the review; co-ordination of the review; development of the
+protocol; design of the database search strategies and conducting
+the search; screening of records; application of the Trustworthiness
+Screening Tool (TST); selection of studies for inclusion in the review;
+data extraction; development of a standardised framework for
+RoB 2 assessment across studies; assessment of the risk of bias;
+data analysis; data transformation; assessment of the certainty
+of the body of evidence; interpretation of the results; writing of
+the review; revision of the manuscript in response to peer-review
+comments; correspondence with study authors; response to peerreview comments; and communication with the editorial team;
+approval of the final manuscript.
+
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD014683.pub2.
+Supplementary material 1 Search strategies
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+Supplementary material 4 Characteristics of studies awaiting
+classification
+Supplementary material 5 Characteristics of ongoing studies
+Supplementary material 6 Risk of bias
+Supplementary material 7 Analyses
+Supplementary material 8 Data package
+Supplementary material 9 RoB 2 standardisation document
+Supplementary material 10 Trustworthiness concerns identified
+using the Cochrane Pregnancy and Childbirth Trustworthiness
+Screening Tool
+
+DECLARATIONS AND CONTRIBUTIONS
+Acknowledgements
+We thank Mr. Amirabbas Mollaei, BSN, MSN, Medical-Surgical
+Department, Faculty of Nursing and Midwifery, Golestan University
+of Medical Sciences, Gorgan, Iran, and Sudha Ramakrishnan, MSIS,
+Associate Librarian for Clinical Information Support, Baylor Health
+Sciences Library, Dallas, USA, for their assistance.
+Editorial and peer-reviewer contributions
+Cochrane Musculoskeletal supported the authors in the
+development of this review.
+The following people conducted the editorial process for this
+article:
+• Sign-off Editor (final editorial decision): Toby Lasserson, Deputy
+Editor in Chief, Cochrane;
+• Managing Editor (performed quality assessment of submission,
+ensured submission underwent a rigorous peer-review, checked
+peer review comments, made an editorial recommendation,
+provided editorial guidance to authors): Leanne Jones,
+Cochrane Central Editorial Service;
+
+Contributions of authors
+
+VS: selection of studies for inclusion in the review; assessment
+of the certainty of the body of evidence; approval of the final
+manuscript.
+KF: selection of studies for inclusion in the review; data extraction;
+approval of the final manuscript.
+YC: design of the database search strategies for Chinese-language
+databases and conducting the search; reporting of the search
+results; selection of studies for inclusion in the review; approval of
+the final manuscript.
+FNW: data extraction; development of a standardised framework
+for RoB 2 assessment across studies; assessment of the risk of bias;
+data analysis; data transformation; editing of the review; approval
+of the final manuscript.
+ZY: design of the database search strategies for Chinese-language
+databases and conducting the search; reporting of the search
+results; selection of studies for inclusion in the review; approval of
+the final manuscript.
+CB: arbitration during selection of studies, design of the database
+search strategies and conducting the search; application of the TST;
+data extraction; assessment of the risk of bias; assessment of the
+certainty of the body of evidence; editing of the review; approval of
+the final manuscript.
+
+Declarations of interest
+IS: no conflict of interest declared
+VS: no conflict of interest declared
+KF: no conflict of interest declared
+ZY: no conflict of interest declared
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+FNW: was previously employed by Quantify Research, a
+consultancy company providing services to pharmaceutical
+companies, including those with an interest in osteoarthritis. This
+role involved work on consultancy projects. FNW reports no other
+current conflicts of interest.
+YC: no conflict of interest declared
+CB: no conflict of interest declared
+
+Sources of support
+Internal sources
+• Russian Academy of Science, Russian Federation
+The work of IS, KF, and VS was partially supported by the
+Russian Academy of Sciences under the State Assignment
+#FWNR-2024-0002
+External sources
+• None, Other
+No other source of support
+
+Registration and protocol
+
+Cochrane Database of Systematic Reviews
+
+Data, code and other materials
+As part of the published Cochrane Review, the following are made
+available for download for users of the Cochrane Library: full search
+strategies for each database; full citations of each unique report for
+all studies included, ongoing or awaiting classification, or excluded
+at the full-text screen, in the final review; study data, including
+study information, study arms, and study results or test data;
+consensus risk of bias assessments; and analysis data, including
+overall estimates and settings, subgroup estimates, and individual
+data rows (Supplementary material 8). Appropriate permissions
+have been obtained for such use. Analyses and data management
+were conducted within Cochrane’s authoring tool, Review Manager,
+using the inbuilt computation methods. Template data extraction
+forms are available from the authors on reasonable request.
+
+Disclosure of artificial intelligence use
+We used ChatGPT (OpenAI; GPT-5 series; October 2025 to August
+2026) to assist with language editing, improve the clarity and
+wording of the manuscript, and draft responses to peer reviewers.
+AI-generated suggestions were critically reviewed, verified, and
+revised as necessary by the authors, who take full responsibility for
+the final content. We did not use AI platforms, systems, or tools for
+any review processes.
+
+The protocol for this review was registered in the Cochrane
+Database of Systematic Reviews (ID: CD014683) and published in
+2021 [24] (DOI: https://doi.org/10.1002/14651858.CD014683).
+
+History
+Protocol first published: Issue 7, 2021
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Allen K, Thoma L, Golightly Y. Epidemiology of osteoarthritis.
+Osteoarthritis and Cartilage 2022;30(2):184-95. [DOI: 10.1016/
+j.joca.2021.04.020]
+2. Steinmetz JD, Culbreth GT, Haile LM, Rafferty Q, Lo J,
+Fukutaki KG, et al. Global, regional, and national burden
+of osteoarthritis, 1990-2020 and projections to 2050: a
+systematic analysis for the Global Burden of Disease Study
+2021. Lancet Rheumatology 2023;5(9):e508-e522. [DOI: 10.1016/
+s2665-9913(23)00163-7]
+3. Kloppenburg M, Namane M, Cicuttini F. Osteoarthritis. Lancet
+2025;405(10472):71-85. [DOI: 10.1016/s0140-6736(24)02322-5]
+4. Tang S, Zhang C, Oo WM, Fu K, Risberg MA, BiermaZeinstra SM, et al. Osteoarthritis. Nature Reviews Disease
+Primers 2025;11(1):10. [DOI: 10.1038/s41572-025-00594-6]
+5. Bannuru RR, Osani MC, Vaysbrot EE, Arden NK, Bennell K,
+Bierma-Zeinstra SM, et al. OARSI guidelines for the non-surgical
+management of knee, hip, and polyarticular osteoarthritis.
+Osteoarthritis and Cartilage 2019;27(11):1578-89. [DOI: 10.1016/
+j.joca.2019.06.011]
+6. Kolasinski SL, Neogi T, Hochberg MC, Oatis C, Guyatt G,
+Block J, et al. 2019 American College of Rheumatology/Arthritis
+Foundation guideline for the management of osteoarthritis
+of the hand, hip, and knee. Arthritis & Rheumatology
+2020;72(2):220-33. [DOI: 10.1002/acr.24131]
+7. Lestari ML, Indrayanto G. Chapter three: curcumin. In:
+Brittain H, editor(s). Profiles of Drug Substances, Excipients, and
+Related Methodology. Vol. 39. Academic Press, 2014:113-204.
+[DOI: 10.1016/B978-0-12-800173-8.00003-9]
+8. Stohs SJ, Chen O, Ray SD, Ji J, Bucci LR, Preuss HG. Highly
+bioavailable forms of curcumin and promising avenues
+for curcumin-based research and application: a review.
+Molecules (Basel, Switzerland) 2020;25(6):1-12. [DOI: 10.3390/
+molecules25061397]
+9. Hegde M, Girisa S, BharathwajChetty B, Vishwa R,
+Kunnumakkara AB. Curcumin formulations for better
+bioavailability: what we learned from clinical trials thus far?
+ACS Omega 2023;8:10713–46. [DOI: 10.1021/acsomega.2c07326]
+[PMID: 37008131]
+10. Zhou H, Beevers CS, Huang S. The targets of
+curcumin. Current Drug Targets 2011;12(3):332-47. [DOI:
+10.2174/138945011794815356]
+11. Choi MC, Jo J, Park J, Kang HK, Park Y. NF-kappaB
+signaling pathways in osteoarthritic cartilage destruction. Cells
+2019;8(7):1-21. [DOI: 10.3390/cells8070734]
+12. Miller RE, Miller RJ, Malfait AM. Osteoarthritis joint pain: the
+cytokine connection. Cytokine 2014;70(2):185-93. [DOI: 10.1016/
+j.cyto.2014.06.019]
+13. Anand P, Kunnumakkara AB, Newman RA, Aggarwal BB.
+Bioavailability of curcumin: problems and promises. Molecular
+Pharmaceutics 2007;4(6):807-18. [DOI: 10.1021/mp700113r]
+
+14. Cameron M, Chrubasik S. Oral herbal therapies
+for treating osteoarthritis. Cochrane Database of
+Systematic Reviews 2014, Issue 5. Art. No: CD002947. [DOI:
+10.1002/14651858.CD002947.pub2]
+15. Dai W, Yan W, Leng X, Chen J, Hu X, Ao Y. Effectiveness of
+Curcuma longa extract versus placebo for the treatment of
+knee osteoarthritis: a systematic review and meta-analysis
+of randomized controlled trials. Phytotherapy Research: PTR
+2021;35(11):5921-35. [DOI: 10.1002/ptr.7204]
+16. Daily JW, Yang M, Park S. Efficacy of turmeric extracts and
+curcumin for alleviating the symptoms of joint arthritis: a
+systematic review and meta-analysis of randomized clinical
+trials. Journal of Medicinal Food 2016;19(8):717-29. [DOI:
+10.1089/jmf.2016.3705]
+17. Del Grossi Moura M, Lopes LC, Biavatti MW, Kennedy SA,
+de Oliveira E Silva MC, Silva MT, et al. Oral herbal medicines
+marketed in Brazil for the treatment of osteoarthritis: a
+systematic review and meta-analysis. Phytotherapy Research:
+PTR 2017;31(11):1676-85. [DOI: 10.1002/ptr.5910]
+18. Feng J, Li Z, Tian L, Mu P, Hu Y, Xiong F, et al. Efficacy
+and safety of curcuminoids alone in alleviating pain and
+dysfunction for knee osteoarthritis: a systematic review
+and meta-analysis of randomized controlled trials. BMC
+Complementary Medicine and Therapies 2022;22(1):276. [DOI:
+10.1186/s12906-022-03740-9]
+19. Hidayat R, Parlindungan F, Nisa JI, Mahendra AI, Indika MI,
+Efendi C. Efficacy of Curcuma longa in relieving pain symptoms
+of knee osteoarthritis patients: a systematic review and
+meta-analysis of clinical trials. Journal of Rheumatic Diseases
+2025;32(1):17-29. [DOI: 10.4078/jrd.2024.0062]
+20. Zeng L, Yu G, Hao W, Yang K, Chen H. The efficacy and
+safety of Curcuma longa extract and curcumin supplements
+on osteoarthritis: a systematic review and meta-analysis.
+Bioscience Reports 2021;41(6):BSR20210817. [DOI: 10.1042/
+BSR20210817]
+21. Zeng L, Yang T, Yang K, Yu G, Li J, Xiang W, et al. Efficacy
+and safety of curcumin and Curcuma longa extract in the
+treatment of arthritis: a systematic review and meta-analysis
+of randomized controlled trials. Frontiers in Immunology
+2022;13:891822. [DOI: 10.3389/fimmu.2022.891822]
+22. Higgins JP, Lasserson T, Thomas J, Flemyng E, Churchill R.
+Methodological Expectations of Cochrane Intervention Reviews.
+Cochrane: London, Version August 2023.
+23. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. BMJ 2021;71:372.
+[DOI: 10.1136/bmj.n71]
+24. Shirinsky I, Shirinsky V, Filatova K, Yu Z, Chi Y, Thompson JY,
+et al. Curcuma longa (turmeric) or its active ingredients for
+osteoarthritis. Cochrane Database of Systematic Reviews 2021,
+Issue 7. Art. No: CD014683. [DOI: 10.1002/14651858.CD014683]
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+25. Schünemann HJ, Vist GE, Higgins JP, Santesso N, Deeks JJ,
+Glasziou P, et al. Chapter 15: Interpreting results and drawing
+conclusions [last updated August 2023]. In: Higgins JP,
+Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al,
+editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5. Cochrane, 2024. Available from
+https://cochrane.org/handbook .
+26. Higgins JP, Li T, Deeks JJ, editor(s). Chapter 6: Choosing
+effect measures and computing estimates of effect [last
+updated August 2023]. In: Higgins JP, Thomas J, Chandler J,
+Cumpston M, Li T, Page MJ, et al (editors). Cochrane Handbook
+for Systematic Reviews of Interventions version 6.5. Cochrane,
+2024. Available from www.training.cochrane.org/handbook.
+27. Weeks J, Cuthbert A, Alfirevic Z. Trustworthiness
+assessment as an inclusion criterion for systematic reviews –
+what is the impact on results? Cochrane Evidence Synthesis and
+Methods 2023;1(10):e12037. [DOI: 10.1002/cesm.12037]
+28. Guyatt G, Yao L, Murad MH, Hultcrantz M, Agoritsas T,
+De Beer H, et al. Core GRADE 6: presenting the evidence in
+summary of findings tables. BMJ 2025;389:e083866. [DOI:
+10.1136/bmj-2024-083866]
+
+Cochrane Database of Systematic Reviews
+
+a network meta-analysis. Lancet 2017;390(10090):e21-33. [DOI:
+10.1016/S0140-6736(17)31744-0]
+36. Altman R, Brandt K, Hochberg M, Moskowitz R, Bellamy N,
+Bloch DA, et al. Design and conduct of clinical trials in patients
+with osteoarthritis: recommendations from a task force of the
+Osteoarthritis Research Society. Results from a workshop.
+Osteoarthritis and Cartilage 1996;4(4):217-43. [DOI: 10.1016/
+s1063-4584(05)80101-3]
+37. Bellamy N, Kirwan J, Boers M, Brooks P, Strand V, Tugwell P,
+et al. Recommendations for a core set of outcome measures
+for future phase III clinical trials in knee, hip, and hand
+osteoarthritis. Consensus development at OMERACT III. Journal
+of Rheumatology 1997;24(4):799-802. [PMID: 9101522]
+38. Juni P, Reichenbach S, Dieppe P. Osteoarthritis: rational
+approach to treating the individual. Best Practice & Research:
+Clinical Rheumatology 2006;20(4):721-40. [DOI: 10.1016/
+j.berh.2006.05.002]
+39. Moher D, Liberati A, TetzlaI J, Altman DG. Preferred
+reporting items for systematic reviews and meta-analyses:
+the PRISMA statement. Journal of Clinical Epidemiology
+2009;62(10):1006-12. [DOI: 10.1371/journal.pmed.1000097]
+
+29. Altman R, Asch E, Bloch D, Bole G, Borenstein D, Brandt K,
+et al. Development of criteria for the classification and
+reporting of osteoarthritis. Classification of osteoarthritis of
+the knee. Diagnostic and Therapeutic Criteria Committee of the
+American Rheumatism Association. Arthritis and Rheumatism
+1986;29(8):1039-49. [DOI: 10.1002/art.1780290816]
+
+40. Palacios C, Kostiuk LL, Cuthbert A, Weeks J. Vitamin D
+supplementation for women during pregnancy. Cochrane
+Database of Systematic Reviews 2024, Issue 7. Art. No:
+CD008873. [DOI: 10.1002/14651858.CD008873.pub5]
+
+30. Altman R, Alarcon G, Appelrouth D, Bloch D, Borenstein D,
+Brandt K, et al. The American College of Rheumatology criteria
+for the classification and reporting of osteoarthritis of the hand.
+Arthritis and Rheumatism 1990;33(11):1601-10. [DOI: 10.1002/
+art.1780331101]
+
+42. Plot Digitizer. Version 2.6.8. Huwaldt JA, Steinhorst S, 2015.
+Available at&nbsp;plotdigitizer.sourceforge.net/.
+
+31. Altman R, Alarcon G, Appelrouth D, Bloch D, Borenstein D,
+Brandt K, et al. The American College of Rheumatology criteria
+for the classification and reporting of osteoarthritis of the hip.
+Arthritis and Rheumatism 1991;34(5):505-14. [DOI: 10.1002/
+art.1780340502]
+32. Zhang W, Doherty M, Leeb BF, Alekseeva L, Arden NK,
+Bijlsma JW, et al. EULAR evidence-based recommendations for
+the diagnosis of hand osteoarthritis: report of a task force of
+ESCISIT. Annals of the Rheumatic Diseases 2009;68(1):8-17. [DOI:
+10.1136/ard.2007.084772]
+33. Zhang W, Doherty M, Peat G, Bierma-Zeinstra MA, Arden NK,
+Bresnihan B, et al. EULAR evidence-based recommendations
+for the diagnosis of knee osteoarthritis. Annals of the Rheumatic
+Diseases 2010;69(3):483-9. [DOI: 10.1136/ard.2009.113100]
+34. Siddiqui MZ. Boswellia serrata, a potential antiinflammatory agent: an overview. Indian Journal of
+Pharmaceutical Sciences 2011;73(3):255–61. [DOI:
+10.4103/0250-474X.93507] [PMID: 22457547]
+35. Da Costa BR, Reichenbach S, Keller N, Nartey L, Wandel S,
+Juni P, et al. Effectiveness of non-steroidal anti-inflammatory
+drugs for the treatment of pain in knee and hip osteoarthritis:
+
+41. Review Manager (RevMan). Version 7.2.0. The Cochrane
+Collaboration, 2024. Available at revman.cochrane.org.
+
+43. Sterne JA, Savović J, Page MJ, Elbers RG, Blencowe NS,
+Boutron I, et al. RoB 2: a revised tool for assessing risk of bias
+in randomised trials. BMJ 2019;366:l4898. [DOI: 10.1136/
+bmj.l4898]
+44. Guyatt GH, Thorlund K, Oxman AD, Walter SD, Patrick D,
+Furukawa TA, et al. GRADE guidelines: 13. Preparing summary
+of findings tables and evidence profiles – continuous outcomes.
+Journal of Clinical Epidemiology 2013;66:173-83.
+45. Tubach F, Ravaud P, Martin-Mola E, Awada H, Bellamy N,
+Bombardier C, et al. Minimum clinically important improvement
+and patient acceptable symptom state in pain and function in
+rheumatoid arthritis, ankylosing spondylitis, chronic back pain,
+hand osteoarthritis, and hip and knee osteoarthritis: results
+from a prospective multinational study. Arthritis Care Research
+(Hoboken) 2012;64(11):1699-707.
+46. Page MJ, Higgins JP, Sterne JA. Chapter 13: Assessing risk of
+bias due to missing results in a synthesis. In: Higgins JP, Thomas
+J, Chandler J, Cumpston M, Li T, Page MJ, et al, editor(s).
+Cochrane Handbook for Systematic Reviews of Interventions
+version 6.0 (updated July 2019). Cochrane, 2019. Available from
+www.training.cochrane.org/handbook.
+47. Deeks JJ, Higgins JP, Altman DG, McKenzie JE, Veroniki
+AA (editors). Chapter 10: Chapter 10: Analysing data and
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+undertaking meta-analyses [last updated November 2024].
+In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page
+MJ, et al (editors). Cochrane Handbook for Systematic Reviews
+of Interventions version 6.5. Cochrane, 2024. Available from
+cochrane.org/handbook.
+
+57. Panahi Y, Alishiri GH, Parvin S, Sahebkar A. Mitigation
+of systemic oxidative stress by curcuminoids in
+osteoarthritis: results of a randomized controlled trial.
+Journal of Dietary Supplements 2016;2(13):209-20. [DOI:
+10.3109/19390211.2015.1008611]
+
+48. Atkins D, Best D, Briss PA, Eccles M, Falck-Ytter Y, Flottorp S,
+et al. GRADE Working Group. Grading quality of evidence and
+strength of recommendations. BMJ 2004;328:1490-4. [DOI:
+10.1136/bmj.328.7454.1490]
+
+58. Sahebkar AH, Panahi Y, Sabouri A, Rahimnia A, Sharafi M,
+Alishiri GH. Efficacy and safety of supplementation with
+curcuminoids in the treatment of patients with osteoarthritis: a
+randomized controlled trial. Avicenna Journal of Phytomedicine
+2015;5(Suppl. 1):15-16.
+
+49. Schünemann HJ, Higgins JP, Vist GE, Glasziou P, Akl EA,
+Skoetz N, et al. Chapter 14: Completing ‘Summary of findings’
+tables and grading the certainty of the evidence. In: Higgins
+JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et
+al, editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.0 (updated July 2019). Cochrane, 2019.
+Available from https://www.cochrane.org/authors/handbooksand-manuals/handbook/archive/v6.0.
+50. GRADEpro GDT. Version accessed 1 May 2025. Hamilton
+(ON): McMaster University (developed by Evidence Prime), 2025.
+Available from gradepro.org.
+51. Girish HR, Harshith N, Chalichem NS, Phanindra A,
+Khan MS, Deshpande J. Efficacy and safety investigation of
+LIMAN technology-based curcumin formulation on knee
+osteoarthritis: a randomized double-blind placebo-controlled
+trial. European Journal of Integrative Medicine 2025;79:102531.
+[DOI: 10.1016/j.eujim.2025.102531]
+52. CTRI/2023/04/052147. To understand the safety and
+efficacy of Maxicuma 100 Capsules and Maxicuma 250 Capsules
+in patients suffering from knee pain [A Randomized, Double
+Blind, Placebo Controlled, Three Treatment, Parallel Group
+Study to Evaluate the Safety and Efficacy of Maxicuma
+100 Capsules and Maxicuma 250 Capsules in patients with
+Osteoarthritis of Knee]. https://www.ctri.nic.in/Clinicaltrials/
+pmaindet2.php?EncHid=ODQzMTM=&Enc=&userName=.
+53. Hashemzadeh K, Davoudian N, Jaafari MR, Mirfeizi Z. The
+effect of nanocurcumin in improvement of knee osteoarthritis:
+a randomized clinical trial. Current Rheumatology Reviews
+2020;2(16):158-64. [DOI: 10.2174/1874471013666191223152658]
+54. IRCT2016100629884N1. To evaluate the effect of
+nanomicelle curcumin on the rate of improvement in symptoms
+of knee osteoarthritis patients. https://en.irct.ir/trial/23909
+Registration date: 2017-04-11.
+55. Panahi Y, Rahimnia AR, Sharafi M, Alishiri G, Saburi A,
+Sahebkar A. Curcuminoid treatment for knee osteoarthritis:
+a randomized double-blind placebo-controlled trial.
+Phytotherapy Research: PTR 2014;11(28):1625-31. [DOI: 10.1002/
+ptr.5174]
+56. Rahimnia AR, Panahi Y, Alishiri G, Sharafi M, Sahebkar A.
+Impact of supplementation with curcuminoids on systemic
+inflammation in patients with knee osteoarthritis: findings
+from a randomized double-blind placebo-controlled trial.
+Drug Research (Stuttgart) 2015;10(65):521-5. [DOI: 10.1055/
+s-0034-1384536]
+
+59. Panda SK, Nirvanashetty S, Parachur VA, Mohanty N,
+Swain TA. A randomized, double blind, placebo controlled,
+parallel-group study to evaluate the safety and efficacy of
+curene® versus placebo in reducing symptoms of knee OA.
+BioMed Research International 2018;2018:5291945. [DOI:
+10.1155/2018/5291945]
+60. Srivastava S, Saksena AK, Khattri S, Kumar S, Dagur RS.
+Curcuma longa extract reduces inflammatory and oxidative
+stress biomarkers in osteoarthritis of knee: a four-month,
+double-blind, randomized, placebo-controlled trial.
+Inflammopharmacology 2016;6(24):377-88. [DOI: 10.1007/
+s10787-016-0289-9]
+61. Saksena AK, Srivastava S, Khattri S, Kumar S. Efficacy
+of Curcuma longa in osteoarthritis: association of IL-1beta,
+IL-10 and MMP-9 with severity of disease. In: Journal of
+Immunology7. Vol. 196 (1 Supplement). 2016.
+62. Tuntiyatorn P, Lerspongpaibool C, Kanchanathepsak T,
+Watcharananan I, Tawonsawatruk T. Efficacy and safety of
+curcumin in patients with hand osteoarthritis: a pilot doubleblinded randomised controlled trial. BMC Complementary
+Medicine and Therapies 2025;25:356. [DOI: 10.1186/
+s12906-025-05096-2]
+63. TCTR20210929003. Efficacy and adverse effects of curcumin
+in patient with hand osteoarthritis [Efficacy and Adverse Effects
+of Curcumin in Patient with Hand Osteoarthritis]. https://
+www.thaiclinicaltrials.org/show/TCTR20210929003.
+64. Atabaki M, Shariati-Sarabi Z, Tavakkol-Afshari J,
+Mohammadi M. Significant immunomodulatory properties
+of curcumin in patients with osteoarthritis; a successful
+clinical trial in Iran. International Immunopharmacology
+2020;85:106607. [DOI: 10.1016/j.intimp.2020.106607]
+65. IRCT20151028024760N4. Evaluation of the crucumin effects
+on the cellular and humoral immune systems in osteoarthritis
+patients; a randomised double blind placebo control clinical
+trial. https://irct.behdasht.gov.ir/trial/34509.
+66. Jagtap N, Shah A, Bedmutha S, Durairaj SK. Efficacy
+and safety of a highly bioavailable curcumin formulation
+in modulating outcomes of mild knee osteoarthritis: multicentric, randomized, double-blind, placebo-controlled study.
+Journal of Orthopedic Research and Therapy 2023;8:1303. [DOI:
+10.29011/2575-8241.001303]
+67. CTRI/2021/10/037187. To assess the effect of dietary
+supplement capsules compared to Placebo capsules on joint
+health [A prospective, interventional, randomized, double-
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+blind, parallel, placebo-controlled study to assess the efficacy
+of two doses of Curcuwin Ultra plus on joint health and
+muscle strength in subjects with mild knee osteoarthritis].
+https://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?
+EncHid=NjExODI=&Enc=&userName= 08-10-2021.
+68. Madhu K, Chanda K, Saji MJ. Safety and efficacy of Curcuma
+longa extract in the treatment of painful knee osteoarthritis: a
+randomized placebo-controlled trial. Inflammopharmacology
+2013;2(21):129-36. [DOI: 10.1007/s10787-012-0163-3]
+69. Kulkarni C, Madhu K, Saji M. PMS5 a randomized, placebo
+controlled trial to compare safety and efficacy between
+curcuma longa linn extract [NR-INF-02], glucosamine sulphate
+and combination of two in the treatment of painful knee
+osteoarthritis. In: Value in Health. Vol. 15. 2012:A671-A672. [DOI:
+10.1016/j.jval.2012.08.407]
+70. CTRI/2010/091/001251. A clinical trial to evaluate the safety
+and efficacy of NRINF02 (Turmeric/haldi) Glucosamine sulphate
+and combination of these two in the treatment of painful
+knee osteoarthritis. https://www.ctri.nic.in/Clinicaltrials/
+pdf_generate.php?trialid=2048&EncHid=&modid=&compid=
+%27,%272048det%27 19/08/2010.
+71. Thanawala S, Shah R, Alluri KV, Bhupathiraju K, Prasad N,
+Agarwal Y. Efficacy and safety of a novel low-dose waterdispersible turmeric extract in the management of knee
+osteoarthritis: a randomized, double-blind, placebo-controlled
+clinical trial. Journal of Pain Research 2025;18:411-27. [DOI:
+10.2147/JPR.S501505]
+72. CTRI/2023/07/055411. Effect of turmeric extract Capsules
+in subjects with mild to moderate Osteoarthritis of Knee
+[A Randomized, Double Blind, Placebo Controlled, Parallel
+Group Study to Evaluate the Safety & Efficacy of TurmXTRA
+60N Capsules in subjects with Osteoarthritis of Knee].
+https://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?
+EncHid=ODcwMzc=&Enc=&userName=.
+73. CTRI/2013/12/004266. A Clinical Study to Evaluate the
+Safety and Efficacy of CurQlife 500 mg and CurQlife P 500
+mg (Curcumin based formulation) in Reducing Symptoms
+of Knee Osteoarthritis. https://ctri.nic.in/Clinicaltrials/
+pdf_generate.php?trialid=8032&EncHid=&modid=&compid=
+%27,%278032det%27 Registered on: 31/12/2013.
+74. DRKS00022789. Investigation of Curcumin on symptoms
+of knee osteoarthritis: a two months, double blind, Placebocontrolled, randomized pilot study. https://drks.de/search/en/
+trial/DRKS00022789 Date of registration in DRKS: 2020-08-06.
+75. NCT00992004. Evaluation of the Efficacy of a Turmeric
+Extract (Arantal®) in Patients With Osteoarthritis of the
+Knee (Gonarthrosis). https://clinicaltrials.gov/ct2/show/
+NCT00992004 First Posted : October 8, 2009.
+76. NCT04207021. Effectiveness of curcumin-based food
+supplement in reducing pain and inflammatory component
+in osteoarthritis (FENOXI-1900). https://clinicaltrials.gov/ct2/
+show/NCT04207021 First Posted : December 20, 2019.
+77. TCTR20191106006. The efficacy and safety of curcumin
+for pain relief in chronic kidney disease patients with knee
+
+Cochrane Database of Systematic Reviews
+
+osteoarthritis. https://trialsearch.who.int/Trial2.aspx?
+TrialID=TCTR20191106006 First Posted Date : 06 November
+2019.
+78. TCTR20230615003. Combined effects of turmeric
+supplementation and strengthening exercises on knee pain,
+physical function, and quality of life among knee osteoarthritis
+patients [Combined Effects of Turmeric Supplementation and
+Strengthening Exercises on Knee Pain, Physical Function, and
+Quality of Life among Knee Osteoarthritis Patients]. https://
+www.thaiclinicaltrials.org/show/TCTR20230615003 15/06/2023.
+79. IRCT20110603006698N4. The effect of oral prescription of
+echinops SPP and curcumin on the consequences of idiopathic
+knee osteoarthritis [The Effect of Oral Prescription of Echinops
+SPP and Curcumin on the Consequences of Idiopathic Knee
+Osteoarthritis: a Double-Blind Clinical Trial]. http://en.irct.ir/
+trial/48146 23/06/2021.
+80. JPRN-jRCTs051230130. Clinical effects of highly absorptive
+curcumin (curcurouge) on knee osteoarthritis [Clinical Effects of
+Highly Absorptive Curcumin (curcurouge) on knee osteoarthritis
+- compared with hyaluronic acid knee injections]. https://
+jrct.niph.go.jp/latest-detail/jRCTs051230130 First posted 17
+November 2023.
+81. Kertia N, Ahmad Husain Asdie A, Wasilah Rochmah W,
+Marsetyawan M. Anti-inflammatory activities and the safety of
+curcuminoid compared to diclofenac sodium for the treatment
+of osteoarthritis. In: Alternative and Integrative Medicine. Vol. 2.
+2013:252. [DOI: 10.4172/2327-5162.S1.004]
+82. Kertia N, Asdie AH, Rochmah W, Marsetyawan. Ability
+of curcuminoid compared to diclofenac sodium in reducing
+the secretion of cycloxygenase-2 enzyme by synovial fluid's
+monocytes of patients with osteoarthritis. Acta Medica
+Indonesiana 2012;2(44):105-13. [PMID: 22745140]
+83. Kertia N, Asdie AH, Rochmah W, Marsetyawan. Comparison
+of the effects of curcuminoid from Curcuma domestica Val.
+rhizome extract and diclofenac sodium on the liver function
+of patients with osteoarthritis. Journal of Pharmacognosy and
+Phytotherapy 2012;4(5):62-5. [DOI: 10.5897/JPP11.079]
+84. Gupte PA, Giramkar SA, Harke SM, Kulkarni SK,
+Deshmukh AP, Hingorani LL, et al. Evaluation of the efficacy
+and safety of Capsule Longvida® Optimized Curcumin (solid
+lipid curcumin particles) in knee osteoarthritis: a pilot clinical
+study. Journal of Inflammation Research 2019;12:145-52. [DOI:
+10.2147/JIR.S205390]
+85. CTRI/2015/07/006061. To evaluate the efficacy and
+safety of Longvida capsule in the patients suffering from
+knee osteoarthritis. https://www.ctri.nic.in/Clinicaltrials/
+pdf_generate.php?trialid=12107&EncHid=&modid=&compid=
+%27,%2712107det%27 31 July 2015.
+86. Henrotin Y, Malaise M, Wittoek R, de Vlam K, Brasseur JP,
+Luyten FP, et al. Bio-optimized Curcuma longa extract
+is efficient on knee osteoarthritis pain: a double-blind
+multicenter randomized placebo controlled three-arm study.
+Arthritis Research & Therapy 2019;1(21):179. [DOI: 10.1186/
+s13075-019-1960-5]
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+87. Henrotin Y, Malaise M, Wittoek R, de Vlam K, Brasseur JP,
+Luyten FP, et al. Bio-optimized Curcuma longa extract is
+efficient on knee osteoarthritis pain: a doule-blind multicenter
+randomized placebo controlled study. Osteoarthritis
+and Cartilage 2019;27(Suppl 1):S500. [DOI: 10.1016/
+j.joca.2019.02.562]
+88. NCT02909621. Evaluation of FLEXOFYTOL® versus PLACEBO
+(COPRA). https://clinicaltrials.gov/ct2/show/NCT02909621 21
+September 2016.
+89. Henrotin Y, Malaise M, Wittoek R, de Vlam K, Brasseur JP,
+Luyten FP, et al. FRI0527 Efficacy of bio-optimised curcuma
+extract (FLEXOFYTOL®) for painful knee osteoarthritis: data
+from COPRA, a multicenter randomised controlled study.
+Annals of the Rheumatic Diseases 2018;77:790. [DOI: 10.1136/
+annrheumdis-2018-eular.4820]
+90. Kuptniratsaikul V, Thanakhumtorn S,
+Chinswangwatanakul P, Wattanamongkonsil L, Thamlikitkul V.
+Efficacy and safety of Curcuma domestica extracts in
+patients with knee osteoarthritis. Journal of Alternative and
+Complementary Medicine (New York, NY) 2009;8(15):891-7. [DOI:
+10.1089/acm.2008.0186]
+
+Cochrane Database of Systematic Reviews
+
+Prospective Study]. https://ctri.nic.in/Clinicaltrials/
+pmaindet2.php?EncHid=NTg5MTE=&Enc=&userName=.
+97. Shep D, Khanwelkar C, Gade P, Karad S. Safety and
+efficacy of curcumin versus diclofenac in knee osteoarthritis:
+a randomized open-label parallel-arm study. Trials
+2019;1(20):2014. [DOI: 10.1186/s13063-019-3327-2]
+98. ISRCTN10074826. Clinical study to evaluate the efficacy and
+safety of curcumin, combination of curcumin and diclofenac in
+comparison with diclofenac alone in patients with osteoarthritis
+of the knee. https://www.isrctn.com/ISRCTN10074826
+(registration date: 29 November 2017).
+99. Singhal S, Hasan N, Nirmal K, Chawla R, Chawla S, Kalra BS,
+et al. Bioavailable turmeric extract for knee osteoarthritis: a
+randomized, non-inferiority trial versus paracetamol. Trials
+2021;22:105. [DOI: 10.1186/s13063-021-05053-7]
+100. CTRI/2017/02/007962. Comparison of paracetamol
+and haldi in arthritis of knee joints [Randomized controlled
+study to compare the efficacy and safety of Biocurcumin
+and Paracetamol in patients of osteoarthritis of Knee
+joints]. https://ctri.nic.in/Clinicaltrials/pmaindet2.php?
+EncHid=MTc3MTQ=&Enc=&userName=.
+
+91. Kuptniratsaikul V, Dajpratham P, Taechaarpornkul W,
+Buntragulpoontawee M, Lukkanapichonchut P, Chootip C,
+et al. Efficacy and safety of Curcuma domestica extracts
+compared with ibuprofen in patients with knee osteoarthritis: a
+multicenter study. Clinical Interventions in Aging 2014;9:451-8.
+[DOI: 10.2147/CIA.S58535]
+
+101. Wang Z, Jones G, Winzenberg T, Cai G, Laslett LL,
+Aitken D, et al. Effectiveness of Curcuma longa extract for
+the treatment of symptoms and effusion-synovitis of knee
+osteoarthritis: a randomized trial. Annals of Internal Medicine
+2020;11(173):861-9. [DOI: 10.7326/M20-0990]
+
+92. NCT00792818. The efficacy and safety of curcuma
+domestica extracts and ibuprofen for therapy of patients with
+knee osteoarthritis, the randomized double-blinded controlled
+trial, multicenter study. https://clinicaltrials.gov/ct2/show/
+NCT00792818 (first posted 18 November 2008).
+
+102. Wang Z, Jones G, Winzenberg T, Cai G, Laslett LL, Aitken D,
+et al. A randomised clinical trial of Curcuma longa extract for
+treating symptoms and effusion-synovitis of knee osteoarthritis.
+Arthritis & Rheumatology 2019;71:2236-38. [DOI: 10.1002/
+art.41108]
+
+93. Lopresti AL, Smith SJ, Jackson-Michel S, Fairchild T. An
+investigation into the effects of a curcumin extract (CurcuGen®)
+on osteoarthritis pain of the knee: a randomised, doubleblind, placebo-controlled study. Nutrients 2021;1(14):41. [DOI:
+10.3390/nu14010041]
+
+103. Antony B, Wang Z, Winzenberg T, Cai G, Laslet L, Aitken D,
+et al. A randomised clinical trial of Curcuma longa extract for
+treating symptoms and effusion-synovitis of knee osteoarthritis.
+Indian Journal of Rheumatology 2019;6:S173-S174.
+
+94. ACTRN12620000976987. An investigation into the
+effects of curcumin on osteoarthritis pain of the knee: a
+randomised, double-blind, placebo-controlled study. https://
+www.anzctr.org.au/Trial/Registration/TrialReview.aspx?
+id=380518&isReview=true 30 September 2020.
+95. Pande S, Agiwal S, Khatau K. Clinical evaluation of antiinflammatory and analgesic activities of AQUATURM® (branded
+extract of Curcuma longa) in individuals diagnosed with knee
+joint pain caused by osteoarthritis – a randomized, doubleblind, placebo-controlled clinical study. International Research
+Journal of Natural and Applied Sciences 2024;9(1):1-9. [DOI:
+10.21203/rs.3.rs-2552437/v1]
+96. CTRI/2021/08/035416. Clinical study on AQUATURM® in
+knee arthritis patients [Clinical evaluation of anti-inflammatory
+and analgesic activities of AQUATURM® in Subjects Suffering
+from Osteoarthritis of Knee(s). A Randomized, Double Blind,
+Placebo Controlled, Multi-centre, Comparative, interventional,
+
+104. Antony B, Wang Z, Winzenberg T, Cai G, Laslett L, Aitken D,
+et al. A randomised placebo-controlled clinical trial of Curcuma
+longa extract for treating symptoms and effusion-synovitis
+of knee osteoarthritis (CurKOA trial). Annals of the Rheumatic
+Diseases 2020;79:789. [DOI: 10.1136/annrheumdis-2020eular.5139]
+105. Antony BE, Wang Z, Winzenberg T, Cai G, Laslett L,
+Aitken D, et al. A randomised placebo-controlled clinical
+trial of Curcuma longa extract for treating symptoms and
+effusion-synovitis of knee osteoarthritis (CurKOA trial).
+Osteoporosis International 2020;31:133-621. [DOI: 10.1007/
+s00198-020-05696-3]
+106. ACTRN12618000080224 2018. A randomised trial of
+Curcuma longa for treating symptoms and effusion-synovitis
+of knee osteoarthritis. https://www.anzctr.org.au/Trial/
+Registration/TrialReview.aspx?id=373429&isReview=true 19
+January 2018.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+107. Antony BS, Wang Z, Jones G, Winzenberg T, Cai G,
+Laslett L, et al. A randomised placebo-controlled clinical trial
+of curcuma longa extract for treating symptoms and effusionsynovitis of knee osteoarthritis (CurKOA trial). International
+Journal of Rheumatic Diseases 2020;Suppl 1(23):19. [DOI:
+10.1111/1756-185X.13984]
+108. Wang Z, Jones G, Winzenberg T, Cai G, Laslett LL, Aitken D,
+et al. A randomised placebo-controlled clinical trial of Curcuma
+longa extract for treating symptoms and effusion-synovitis of
+knee osteoarthritis. Osteoarthritis and Cartilage 2020;28:S489.
+[DOI: 10.1016/j.joca.2020.02.764]
+109. Bachmann Christoph. Curcuma bei Arthrose und
+rheumatoider Arthritis: klinische Studien dokumentieren die
+Wirksamkeit von Gelbwurz-Extrakten. Schweiz Z Ganzheitsmed
+2016;28:321–323. [DOI: 10.1159/000452613]
+110. Belcaro G, Cesarone MR, Dugall M, Pellegrini L, Ledda A,
+Grossi MG, et al. Efficacy and safety of Meriva®, a curcuminphosphatidylcholine complex, during extended administration
+in osteoarthritis patients. Alternative Medicine Review
+2010;15(4):337-44. [PMID: 21194249]
+111. CTRI/2020/03/024221. An open labelled trial to study the
+safety and efficacy of Liposomal Curcumin in Human Arthritis.
+Clinical Trials Registry - India Registered on: 24/03/2020.
+112. Dou Y, Liu J. Clinical effect evaluation of curcumine
+for treating knee osteoarthritis [姜⻩素治疗膝关节⾻性关
+节炎临床疗效评价]. U.s Chinese International Journal of
+Traumatology 2016;15(4):4-5, 38.
+113. Gokhale M, Joshi P, Mahadik S, Dubey R, Pawar V,
+Khatau K, et al. Clinical evaluation of anti-inflammatory and
+analgesic activities of Curcuma longa extract in patients
+suffering from osteoarthritis of knee(s) - an open labeled, multicentric, interventional, prospective study [Clinical evaluation
+of anti-inflammatory and analgesic activities of Curcuma longa
+extract in patients suffering from osteoarthritis of knee(s) –
+an open labeled, multi-centric, interventional, prospective
+study]. International Journal For Research In Applied And Natural
+Science 2022;8:10-4. [DOI: 10.53555/ans.v8i2.2003]
+114. CTRI/2021/01/030482. Clinical study on AQUA-TURM®
+Powder in Knee arthritis patients [Clinical evaluation of antiinflammatory and analgesic activities of AQUA-TURM® in
+Subjects Suffering from Osteoarthritis of Knee(s) - An Open
+Labelled, Multi-centre, Non-comparative, interventional,
+Prospective Study]. https://ctri.nic.in/Clinicaltrials/
+pmaindet2.php?EncHid=NTEwODU=&Enc=&userName=AQUATURM Registered on: 15/01/2021.
+115. Gomes TP, Souza JI, Somerlate LC, Mendonça VA,
+Lima NM, Carli GP, et al. Miconia albicans and Curcuma longa
+herbal medicines positively modulate joint pain, function and
+inflammation in patients with osteoarthritis: a clinical study.
+Inflammopharmacology 2021;2(29):377-91. [DOI: 10.1007/
+s10787-020-00781-9]
+116. Treatment of arthritis with preparations containing chili
+pepper, ginger, and turmeric [⽤含辣椒、⽣姜和姜⻩等的制剂
+治疗关节炎]. Guowai Yiyao Zhiwuyao Fence 2003;18(5):217.
+
+Cochrane Database of Systematic Reviews
+
+117. (A translated summary report) Boswellia-curcumin
+preparation for treating knee osteoarthritis: a clinical evaluation
+[032 乳⾹-姜⻩素制剂治疗膝⾻关节炎的临床评价价 [英] /
+Badria F……//Alter and Comple Therap.——2002, 12. -341~ 348].
+Guowai Yiyao Zhiwuxue Fence 2005;20(1):34-5.
+118. Hong L, Yu J, Zhang SF. 姜⻩素抑制软⾻下⾻ET-1表达治
+疗⾻关节炎的研究. In: 4th National Forum for Undergraduates
+on Innovative Research & Experimental Design in Basic
+Medicine. 2016.
+119. JPRN-UMIN000011074. The mid-term clinical study about
+the effect of curcumin for knee osteoarthritis. International
+Clinical Trials Registry Platform Registered on 01/07/2013.
+120. Kuptniratsaikul V, Thanakhumtorn S,
+Chinswangwatanakul P, Wattanamongkonsil L, Thamlikitkul V.
+Are Curcuma domestica (turmeric) extracts equally effective
+as ibuprofen for knee osteoarthritis? Journal of Alternative and
+Complementary Medicine (New York, NY) 2010;15(2):117-118.
+[DOI: 10.1211/fact.15.2.0012]
+121. Liu J, He XL, Zhen P, Zhou SH, Li XS. Inflammatory
+cytokines and oxidative stress markers in the inhibition of
+osteoarthritis by curcumin [机体炎症因⼦和氧化应激标志物
+介导姜⻩素抑制⾻性关节炎的作⽤机制]. Journal of Zhejiang
+University (Medical Sciences) 2016;45(5):461-8. [DOI: 10.3785/
+j.issn.1008-9292.2016.09.03]
+122. Miraj SS, Parveen N, Chaudhari SA. In the Back
+Drop of Overuse of Synthetic Drugs, can Botanicals be
+One of the Answers: A Pilot Study on the Medicinal Use
+of Chlorophytum and Curcuma by Tribals of Central
+India. Current Traditional Medicine 2020;6(1):75-83. [DOI:
+10.2174/2215083805666190612143120]
+123. Pergolizzi JV, Eke-Okoro UJ, Breve F, Taylor R, Raffa RB.
+Turmeric: its potential role in analgesia. PAINWeek Abstract
+Book 2016, Postgraduate Medicine 2016;128(sup2):1-105. [DOI:
+10.1080/00325481.2016.1224633]
+124. Ross SM. Turmeric (curcuma longa): effects of curcuma
+longa extracts compared with ibuprofen for reduction of
+pain and functional improvement in patients with knee
+osteoarthritis. Holistic Nursing Practice 2016;30(3):183-6.
+125. Schulz V. Pilot study on the effectiveness of a turmeric
+root extract in comparison with ibuprofen in 107 patients
+with painful knee osteoarthritis. Zeitschrift fur Phytotherapie
+2010;31(5):260-1. [DOI: 10.1055/s-0030-1262403]
+126. Togni S, Giori A, Belcaro G, Appendino G. Development
+and clinical validation of meriva®, a lecithin-based formulation
+of curcumin. Planta Medica 2011;77:S3.
+127. Vahdatpour B, Baradaran Mahdavi S, Arzaghi S,
+Haghighat S, Sadegh MM. The effectiveness of elaeagnus
+angustifolia versus curcumin in osteoarthritis of the knee - a
+triple-blind randomized clinical trial. Journal of Isfahan Medical
+School 2022;40:563-70.
+128. IRCT20191216045760N1. The effectiveness of Turmeric
+extract (Curcuma) versus Russian olive extract on the
+pain, function and quality of life in the patients with knee
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+osteoarthritis. Iranian Registry of Clinical Trials Registration
+date: 15/02/2020.
+129. Yuan T, Cai D, Hu B, Zhu Y, Qin J. Therapeutic effects of
+curcumin on osteoarthritis and its protection of chondrocytes
+through the wnt/β-catenin signaling pathway. Alternative
+Therapies in Health and Medicine 2022;28(5):28-37.
+130. Zhang R, Liu SQ. Curcumin prevents against osteoarthritis
+[姜⻩素保护关节软⾻抑制⾻关节炎的作⽤和机制]. Chinese
+Journal of Tissue Engineering Research 2015;19(2):277-82.
+131. ACTRN12609000088246. The efficacy of nalgesic
+(curcumin) in the treatment of pain in patients with
+osteoarthritis of the thumb. https://www.anzctr.org.au/
+Trial/Registration/TrialReview.aspx?id=83450 Registered on
+10/02/2009.
+132. Calderón-Pérez L, Llauradó E, Companys J, Pla-Pagà L,
+Boqué N, Puiggrós F, et al. Acute effects of turmeric extracts on
+knee joint pain: a pilot, randomized controlled trial. Journal of
+Medicinal Food 2021;24(4):436-40. [DOI: 10.1089/jmf.2020.0074]
+133. Cheragh-Birjandi S, Moghbeli M, Haghighi F, Safdari MR,
+Baghernezhad M, Akhavan A, et al. Impact of resistance
+exercises and nano-curcumin on synovial levels of collagenase
+and nitric oxide in women with knee osteoarthritis.
+Translational Medicine Communications 2020;5:3.
+134. IRCT20161208031300N1. Study of the effect of resistance
+training and nano-curcumin use on synovial fluid biomarkers
+in patients with knee osteoarthritis. Iranian Registry of Clinical
+Trials Registration date: 2018-05-11.
+135. CTRI/2015/12/006438. To study the efficacy of Curcuma
+longa extract in Osteoarthritis of knee patients. Clinical Trials
+Registry - India Registered on 16/12/2015.
+136. CTRI/2020/02/023475. Herbal formulation clinical trial on
+Joint Health in audults. https://www.ctri.nic.in/Clinicaltrials/
+pdf_generate.php?trialid=41299&EncHid=&modid=&compid=
+%27,%2741299det%27 Registered on: 20/02/2020.
+137. CTRI/2024/12/077766. To find whether taking turmeric
+extract for 12 weeks is good for people with knee joint pain
+[A randomized double-blinded placebo-controlled study
+to determine the efficacy of Turmeric extract (BCM-95) with
+mild to moderate osteoarthritis]. https://trialsearch.who.int/
+Trial2.aspx?TrialID=CTRI/2024/12/077766 Registered on
+06/12/2024.
+138. CTRI/2024/12/078207. A Randomized double blinded
+comparative clinical study to evaluate the efficacy and
+safety of Curcumin (20 percentage SR and 95 percentage
+IR) in osteoarthritis and patients with low back ache. http://
+www.ctri.nic.in/Clinicaltrials/pmaindet2.php?trialid=121329.
+139. CTRI/2025/04/084596. A randomized double-blind placebo
+controlled clinical study for the comparative evaluation of
+efficacy and tolerability of Curcuma longa extract in improving
+knee joint health in adult subjects with mild osteoarthritis.
+http://www.ctri.nic.in/Clinicaltrials/pmaindet2.php?
+trialid=129436 registered on 11/04/2025.
+
+Cochrane Database of Systematic Reviews
+
+140. Haroyan A, Mukuchyan V, Mkrtchyan N, Minasyan N,
+Gasparyan S, Sargsyan A, et al. Efficacy and safety of curcumin
+and its combination with boswellic acid in osteoarthritis: a
+comparative, randomized, double-blind, placebo-controlled
+study. BMC Complementary and Alternative Medicine
+2018;18(1):7. [DOI: 10.1186/s12906-017-2062-z]
+141. IRCT2017070511763N32. The effect's of curcuma, black
+pepper, ginger on inflammatory marker and pain in the patient
+with knee osteoarthritis [International Clinical Trials Registry
+Platform]. https://irct.behdasht.gov.ir/trial/11941 Registered on
+22/10/2017.
+142. IRCT20200107046033N1. Effect of Harpagophytum
+and Curcuma and diclofenac sodium in elderly patients with
+osteoarthritis [The comparison of the effect of Harpagophytum
+and Curcuma and diclofenac sodium on pain, stiffness
+and physical function of knee in elderly patients with
+osteoarthritis]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20200107046033N1 Registered on 238/02/2020.
+143. Comparison of curcuma with meloxicam in knee
+osteoarthritis pain relief [Evaluation of the efficacy of
+curcuma drug in comparison with meloxicam on pain
+relief and functional improvement of patients with knee
+osteoarthritis]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20220513054837N1 Date of registration:
+03/09/2022.
+144. ISRCTN17494237. Comparing turmeric and Indian
+frankincense extract with pain-relieving drugs for the
+treatment of osteoarthritis pain. ISRCTN Registry Registered on
+24/07/2019.
+145. JRCTs051200058. Effects of Highly Absorptive Curcumin
+(curcured) on knee osteoarthritis for three months (curcured on
+knee osteoarthritis for three months). Japan Registry of Clinical
+Trials Registered on 24/09/2020.
+146. JPRN-UMIN000011075. The long term study about
+the curcumin for knee osteoarthritis [The long term clinical
+study about the effect of curcumin for knee osteoarthritis].
+https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?
+recptno=R000012964 Date of disclosure of the study
+information 7 Jul 2013.
+147. Nakagawa Y, Mukai S, Yamada S, Matsuoka M, Tarumi E,
+Hashimoto T, et al. Short-term effects of highly-bioavailable
+curcumin for treating knee osteoarthritis: a randomized,
+double-blind, placebo-controlled prospective study. J Orthop
+Sci. 2014;19(6):933-9. [DOI: 10.1007/s00776-014-0633-0]
+148. Nasir ZM, Jawad HM, Salman SS. The effect of
+combination of turmeric and black pepper extracts in
+osteoarthritis of the knee. Indian Journal of Forensic
+Medicine & Toxicology 2021;15(3):4507-4513. [DOI: 10.37506/
+ijfmt.v15i3.16001]
+149. NCT03017118. Turmeric for patients with basal joint
+arthritis. ClinicalTrials.gov Registered on 11/01/2017.
+150. NCT04506411. Turmeric efficacy for mobility and joint
+function (T-MOTION) [Placebo Controlled Randomized Clinical
+Trial to Evaluate Efficacy of Turmipure Gold® to Improve
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Joint Function in Subjects With Distinct Kellgren-Lawrence
+Knee Radiographic Scores]. https://clinicaltrials.gov/study/
+NCT04506411?term=NCT04506411&rank=1 Primary Completion
+(Actual) 03/03/2023.
+151. Thomas JV, Smina TP, Khanna A, Kunnumakkara AB,
+Maliakel B, Mohanan R, et al. Influence of a low-dose
+supplementation of curcumagalactomannoside complex
+(CurQfen) in knee osteoarthritis: A randomized, openlabeled, active-controlled clinical trial. Phytother Res Mar
+2021;35(3):1443-55. [DOI: 10.1002/ptr.6907]
+152. CTRI/2022/07/043621. Effect of curcumin-piperine
+and probiotic supplementation in patients with early
+knee osteoarthritis. http://www.ctri.nic.in/Clinicaltrials/
+pmaindet2.php?trialid=129436.
+153. Herbal formulation "turmeric E, Black P, Ginger" versus
+Naproxen for chronic knee osteoarthritis: AR, Double-blind;
+controlled clinical T. Heidari-beni M; moravejolahkami
+AR; gorgian P; askari G; tarrahi MJ; bahreini-esfahani n.
+Phytotherapy Research: PTR 2020;34((8)):2067-73. [DOI: 10.1002/
+ptr.6671]
+154. IRCT20140804018677N8. Effects of tumeric (Curcuma
+longa) and Serrapeptase supplementation on reducing pain
+and improve range of motion in patients with osteoarthritis of
+the knee ( a double blind randomized controlled trial). Iranian
+Registry of Clinical Trials Registered on 2021-03-02.
+155. IRCT20210413050959N2. http://en.irct.ir/trial/55622.
+156. Liu X. The efficacy and safety of a supplement
+combination for hand osteoarthritis pain: protocol for an
+internet-based randomised placebo-controlled trial (the
+RADIANT study). Internal Medicine Journal 2020;50(Suppl.
+2):5-6. [DOI: 10.1111/imj.14932]
+157. NCT02409381. Clinical trial, multicenter, phase IV, open,
+randomized, parallel, controlled, non-inferiority, to evaluate
+the efficacy and safety of motore® compared to alivium® in the
+
+Cochrane Database of Systematic Reviews
+
+treatment of adults with knee osteoarthritis. ClinicalTrials.gov
+Registration date: 06/04/2015.
+158. Pinsornsak P, Niempoog S. The efficacy of Curcuma Longa
+L. extract as an adjuvant therapy in primary knee osteoarthritis:
+a randomized control trial. J Med Assoc Thai Jan 2012;95(Suppl
+1):S51-8. [PMID: 23964444]
+159. Shep D, Khanwelkar C, Gade P, Karad S. Efficacy and
+safety of combination of curcuminoid complex and diclofenac
+versus diclofenac in knee osteoarthritis: A randomized trial.
+Medicine (Baltimore) 2020;99(16):e19723. [DOI: 10.1097/
+MD.0000000000019723]
+160. Winther K, Pedersen FH, Hansen PW, Campbell-Tofte J,
+Jalili M, Christensen SH. A double-blinded, randomized, parallel
+grouped, phase III comparative study of Japanese White
+Turmeric extract and placebo in patients with mild to moderate
+osteoarthritis of the knee and or hip. Int J Complement Alt Med
+2024;17(2):2. [DOI: 10.15406/ijcam.2024.17.00687]
+161. NCT04500210. Comparative study of turmeric extract in
+patients with arthrosis. https://clinicaltrials.gov/ct2/show/
+NCT04500210 First Posted : August 5, 2020.
+162. Jamwal R. Bioavailable curcumin formulations: a
+review of pharmacokinetic studies in healthy volunteers.
+Journal of Integrative Medicine 2018;17:367-74. [DOI: 10.1016/
+j.joim.2019.05.002]
+163. Liu X, Machado GC, Eyles JP, Ravi V, Hunter DJ. Dietary
+supplements for treating osteoarthritis: a systematic
+review and meta-analysis. British Journal of Sports Medicine
+2018;52(3):167-75. [DOI: 10.1136/bjsports-2016-097333]
+164. Gagnier JJ, Boon H, Rochon P, Moher D,
+Barnes J, Bombardier C; CONSORT Group.
+Reporting randomized, controlled trials of herbal
+interventions: an elaborated CONSORT statement.
+Annals of Internal Medicine 2006;144:364-7. [DOI:
+10.7326/0003-4819-144-5-200603070-00013]
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+Country,
+principal
+investigator
+
+Study arms
+
+Actual
+sample
+size
+
+Planned
+follow-up
+
+30
+
+30
+
+3 months
+
+Primary
+outcome;
+
+Funding
+
+osteoarthritis site
+
+Registration date
+
+Trial status to 14 April 2026
+
+Recruitment
+commenced
+
+Awaiting classification: trustworthiness (10 trials)
+Atabaki 2020
+Prospectively
+registered
+
+Girish 2025
+Prospectively
+registered
+
+Hashemzadeh
+2020
+
+Sinacurcumin versus
+placebo
+
+India, Harish G
+
+Maxicuma 100 versus
+Maxicuma 250 versus
+placebo
+
+180
+
+Nanomicelle curcumin 40 mg every
+12 hours versus
+placebo 40 mg every
+12 hours
+
+80
+
+India,
+Dr Ajay
+Alexander
+
+Curcuwin Ultra+ 500
+mg versus Curcuwin
+Ultra+ 250 mg versus
+Microcrystalline cellulose (placebo) once
+a day
+
+135
+
+India, Dr
+Madhu K
+
+NRINF02 (Curcuma
+longa linn.) 1000
+mg/day versus glucosamine sulphate
+(1500 mg/day) versus glucosamine
+
+120
+
+Iran, not
+reported
+
+Prospectively
+registered
+
+Jagtap 2023
+Prospectively
+registered
+
+Madhu 2013
+Retrospectively registered
+
+180
+
+80
+
+135
+
+120
+
+90 days
+
+6 weeks
+
+84 days
+
+42 days
+
+VAS pain;
+knee
+
+Mashhad
+University
+of Medical
+Sciences
+
+04 Dec
+2018
+
+VAS pain;
+WOMAC
+scores;
+knee
+
+India Glycols Ltd
+
+28 Apr
+2023
+
+WOMAC
+scores;
+knee
+
+Vice chancellor for
+research,
+Mashhad
+University
+of Medical
+Sciences
+
+11 Apr
+2017
+
+WOMAC
+scores;
+knee
+
+OmniActive Health
+Technologies
+
+8 Oct 2021
+
+VAS pain;
+WOMAC
+scores;
+knee
+
+Natural
+Remedies
+PVT Ltd
+
+19 Aug
+2010
+
+01 May
+2019
+
+08 May
+2023
+
+not reported
+
+15 Oct
+2021
+
+18 Sep
+2008
+
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+
+35
+
+Cochrane Database of Systematic Reviews
+
+Iran, Mojgan Mohammadi
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Planned
+sample
+size
+
+Cochrane
+
+Trial registration
+number and
+study reference
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ADDITIONAL TABLES
+Table 1. Characteristics of studies awaiting classification and ongoing studies
+
+Panahi 2014
+Not registered
+
+Prospectively
+registered
+
+Srivastava
+2016
+Retrospectively registered
+Thanawala
+2025
+Prospectively
+registered
+Tuntiyatorn
+2025
+
+Not reported
+
+OLNP-08 capsule 500
+mg/day versus placebo 500 mg/day
+
+50
+
+India, Anil
+Kumar
+Saksena
+
+Curcuma longa 500
+mg with diclofenac
+50 mg a day versus
+diclofenac 50 mg a
+day
+
+160
+
+India,
+Nandlal
+Prasad
+
+WDTE60N 500 mg/
+day versus placebo
+
+140
+
+Thailand,
+Chawanin
+Lerspongpaibool
+
+Turmeric powder
+500 mg, 2 capsules
+3 times a day versus
+placebo
+
+53
+
+50
+
+160
+
+140
+
+Not reported; actual follow-up is 6
+weeks
+
+WOMAC
+scores;
+knee
+
+Baqiyatallah
+University
+of Medical
+Sciences
+
+Not reported
+
+60 days
+
+WOMAC
+scores;
+knee
+
+Olene Life
+Sciences
+Private Limited
+
+14 Jul
+2017
+
+VAS pain;
+WOMAC
+score;
+knee
+
+Himalaya
+Drug Company
+
+16 Dec
+2015
+
+VAS pain;
+knee
+
+Nutriventia
+Limited
+
+20 Jul
+2023
+
+Four
+months
+
+90 days
+
+Not reported
+
+20 Jul
+2017
+
+08 Nov
+2012
+
+27 Jul
+2023
+74
+
+27
+
+24 weeks
+
+VAS pain;
+hand
+
+Ramathibodi Hospital, Mahidol
+University.
+
+25 Sep
+2021
+
+Laila Pharmaceuticals
+PVT Ltd
+
+31 Dec
+2013
+
+26 Sep
+2021
+
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+Trial completed but not included in the results of this
+review pending clarification
+of potential trustworthiness
+concerns
+
+Awaiting classification: no results identified (6 trials)
+CTRI/2013/12/004266
+India, Sanjib Kumar
+Prospectively
+Panda
+registered
+
+Turmeric extract
+(BCM-95) 200 mg two
+doses plus one capsule of placebo versus turmeric extract
+(BCM-95) 200 mg two
+
+60
+
+Not reported
+
+60 days
+
+WOMAC
+score;
+knee
+
+15 Jan
+2014
+
+The study status in the clinical trial registry has not been
+updated since 17 May 2016.
+No results for this study could
+be found.
+
+36
+
+Cochrane Database of Systematic Reviews
+
+Prospectively
+registered
+
+India, Sanjib Panda
+
+Curcuminoids 500
+mg versus placebo
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Panda 2018
+
+Iran, not
+reported
+
+Cochrane
+
+sulphate (1500 mg/
+day) and NR INF02
+(1000 mg/day) versus placebo
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Characteristics of studies awaiting classification and ongoing studies (Continued)
+
+doses versus placebo
+two doses
+
+France,
+Yves Henrotin
+
+Curcumin derivate 2
+capsules a day versus placebo two capsules a day
+
+280
+
+Italy, Massimo Frascarello
+
+Curcumin-based
+supplement (Bio Curcumin 400 mg/day)
+versus placebo
+
+134
+
+TCMalaysia,
+TR20230615003 not reported
+Retrospectively registered
+
+Cyclodextrin inclusion complex of curcumin with gamma-cyclodextrin
+(equivalent to 160
+mg curcuminoides)
+versus 1 g cellulose
+(placebo)
+
+36
+
+TCThailand,
+TR20191106006 not reported
+Retrospectively registered
+
+CurQlife 500 mg versus CurQlife P 500
+mg versus placebo;
+one capsule twice
+daily
+
+Not reported
+
+Prospectively
+registered
+
+NCT00992004
+Retrospectively registered
+NCT04207021
+Retrospectively registered
+
+Awaiting classification: abstract only (1 trial)
+
+48
+
+Not reported
+
+8 weeks
+
+Not reported
+
+15 days
+
+Not reported
+
+6 weeks
+
+Not reported
+
+Not reported
+
+12 weeks
+
+24 weeks
+
+WOMAC
+score;
+knee
+
+Wacker
+Chemie AG
+
+06 Aug
+2020
+
+VAS pain;
+knee
+
+Bioxtract SA
+
+WOMAC
+function;
+knee
+
+KOS Care
+SRL - Istituto di Riabilitazione Santo Stefano
+
+20 Dec
+2019
+
+VAS pain;
+Self-funding
+Quality of
+life (WHOQOL-BREF);
+knee
+
+15 Jun
+2023
+
+WOMAC pain;
+Quality of life
+(EQ-5D-5L);
+anxiety
+(Hospital
+Anxiety
+and Depression
+Scale);
+knee
+
+6 Nov 2019
+
+17 Aug
+2020
+7 Oct 2009
+Jun 2009
+
+Faculty of
+Medicine,
+Prince of
+Songkla
+University
+
+18 Dec
+2019
+
+20 Mar
+2023
+
+01 Oct
+2019
+
+Completed, no results available. Last updated 07 April
+2025
+
+Completed, no results available. Last updated 19 February 2015
+
+Completed, no results available. Last updated 12 December 2020
+
+Completed, no results available. Last updated on 30
+March 2026.
+
+Completed, no results available. Last updated on 30
+March 2026.
+
+37
+
+Cochrane Database of Systematic Reviews
+
+Curcuma longa versus placebo
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Germany,
+not reported
+
+Cochrane
+
+DRKS00022789
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Characteristics of studies awaiting classification and ongoing studies (Continued)
+
+Kertia 2013
+
+Curcuminoid 30 mg
+3 times daily versus
+diclofenac sodium 25
+mg 3 times daily
+
+Not reported
+
+Echinops versus curcumin versus placebo
+
+96
+
+Highly bioavailable
+turmeric extract 4
+capsules a day versus hyaluronic acid
+
+100
+
+80
+
+Not reported
+
+Pain on a
+100-mm
+VAS; knee
+
+Not reported
+
+Not reported
+
+WOMAC
+scores,
+knee
+range of
+motion;
+knee
+
+Tabriz University of
+Medical
+Sciences
+
+23 June
+2021
+
+VAS, KOOS
+Japanese
+version,
+dependence on
+NSAIDs;
+knee
+
+Nakagawa
+Yasuaki
+(primary
+sponsor);
+Therabiopharma Inc.
+(secondary
+sponsor).
+
+17 Nov
+2023
+
+Not reported
+
+Clinical outcome data were
+reported in a conference abstract, but the related full-text
+publication presents laboratory findings only and does
+not report clinical outcomes.
+
+Cochrane
+
+Not registered
+
+Indonesia,
+not reported
+
+Library
+
+Ongoing (2 trials)
+IRCIran, not
+T20110603006698N4
+reported
+Prospectively
+registered
+
+JPRNJapan, not
+jRCTs051230130 reported
+Prospectively
+registered
+
+Not reported
+
+Not reported
+
+90 days
+
+Three
+months
+
+Recruiting. Last updated 12
+July 2021
+
+23 July
+2021
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Characteristics of studies awaiting classification and ongoing studies (Continued)
+
+Recruiting. Last updated
+13 October 2025
+
+30 Nov
+2023
+
+Abbreviations: EQ-5D-5L: EuroQol 5-Dimension 5-Level questionnaire; KOOS: Knee injury and Osteoarthritis Outcome Score; NSAIDs: non-steroidal anti-inflammatory drugs; VAS:
+visual analogue scale; WHOQOL-BREF: World Health Organization Quality of Life questionnaire, brief version; WOMAC: Western Ontario and McMaster Universities Osteoarthritis
+Index
+
+Table 2. Overview of included studies and synthesis; study order based on comparators
+Comparator
+
+Type of Curcuma longa
+formulation
+
+Product
+
+Arms
+
+Daily
+Dose (mg)
+
+Curcuminoid content
+
+Dosing
+Frequency
+
+Population randomised
+(sample
+size: intervention/control)
+
+Treatment duration
+
+Outcomes
+
+Henrotin
+2019
+
+Placebo
+
+Curcuma longa L. rhizome
+
+Flexofytol
+(BCL)
+
+3
+
+186.68
+
+Not reported
+
+Twice daily
+
+49/47
+
+3 months
+
+Pain (100-mm VAS); KOOS
+ADL; KOOS QoL; AEs; withdrawals due to AEs; SAEs
+
+Cochrane Database of Systematic Reviews
+
+38
+
+Study
+
+micellar extract
+
+280.02
+
+54/47
+
+3 months
+
+Standardised
+curcuminoids
+extract
+
+CurcuGen
+
+2
+
+1000
+
+50% curcuminoids
+
+Twice daily
+
+51/50
+
+8 weeks
+
+Pain (NRS 0–10); KOOS
+ADL; KOOS QoL; minimal
+clinically important difference in KOOS Pain; AEs;
+withdrawals due to AEs;
+SAEs
+
+Pande
+2023
+
+Placebo
+
+Standardised
+water-soluble
+Curcuma longa L. extract
+
+AQUATURM
+
+2
+
+500
+
+≥ 23% total curcuminoids
+
+Twice daily
+
+28/30
+
+3 months
+
+Pain (100-mm VAS); WOMAC pain; WOMAC stiffness;
+WOMAC function; CRP;
+time to walk 50 feet; knee
+joint swelling (0–3 scale);
+AEs; withdrawals due to
+AEs; SAEs
+
+Wang 2020
+
+Placebo
+
+Curcuma longa extract
+
+Turmacin
+Plus
+
+2
+
+1000
+
+80% wt/
+wt aqueous-based
+extract standardised to
+turmerosaccharides
+
+Twice daily
+
+36/34
+
+3 months
+
+Knee pain (VAS); WOMAC function; AQoL utility
+score; OARSI-OMERACT response; AEs; withdrawals
+due to AEs; SAEs
+
+Gupte
+2019
+
+NSAID
+(ibuprofen 400 mg
+per day)
+
+400 mg
+patented
+lipophilic matrix delivering 80 mg curcumin
+
+Longvida
+
+2
+
+160
+
+Not reported
+
+Twice daily
+
+23/27
+
+3 months
+
+Pain (100-mm VAS); WOMAC scale; AEs; withdrawals
+due to AEs; SAEs
+
+Kuptniratsaikul
+2009
+
+NSAID
+(ibuprofen 800 mg
+per day)
+
+Extract of rhizomes of Curcuma longa L.
+
+Not specified
+
+2
+
+2000
+
+Not reported as percentage; 250
+mg curcuminoids per
+capsule
+
+Four times
+daily
+
+52/55
+
+6 weeks
+
+Pain on level walking;
+treatment success (fivecategory satisfaction
+scale); time spent on a
+100-m walk; AEs; withdrawals due to AEs; SAEs
+
+Kuptniratsaikul
+2014
+
+NSAID
+(ibuprofen
+1200 mg
+per day)
+
+Extract of rhizomes of Curcuma longa L.
+
+Not specified
+
+2
+
+1500
+
+75–85% total curcuminoids
+
+Three
+times daily
+
+185/182
+
+4 weeks
+
+WOMAC pain; WOMAC
+function; patient global
+assessment of success
+(3-category satisfaction
+
+39
+
+Cochrane Database of Systematic Reviews
+
+Placebo
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Lopresti
+2021
+
+Cochrane
+
+Three
+times daily
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 2. Overview of included studies and synthesis; study order based on comparators (Continued)
+
+scale); AEs; withdrawals
+due to AEs; SAEs
+Curcuma longa L. rhizome
+extract with
+essential oils
+
+CurcuGreen
+
+2
+
+1500
+
+Curcuminoids not
+less
+than 88%,
+and curcumin not
+less than
+68%.
+
+Three
+times daily
+
+74/75
+
+28 days
+
+Pain (VAS); KOOS ADL;
+KOOS QoL; patient global assessment (4-category satisfaction scale); AEs;
+withdrawals due to AEs;
+SAEs
+
+Singhal
+2021
+
+Paracetamol 1950
+mg per
+day
+
+Curcuma longa L. rhizome
+extract with
+essential oils
+
+CurcuGreen
+
+2
+
+1000
+
+≥ 88% total curcuminoids (≥
+68% curcumin)
+
+Twice daily
+
+97/96
+
+6 weeks
+
+WOMAC pain; WOMAC disability; WOMAC pain response (≥ 20%, ≥ 50%, ≥
+70% reduction); AEs; withdrawals due to AEs; SAEs
+
+Cochrane
+
+NSAID (diclofenac
+100 mg
+per day)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Shep 2019
+
+Library
+
+Curcuma longa (turmeric) or its active ingredients for osteoarthritis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 2. Overview of included studies and synthesis; study order based on comparators (Continued)
+
+ADL: activities of daily living; AEs: adverse events; AQoL: Assessment of Quality of Life; BCL: bio-optimised Curcuma longa extract; CRP: C-reactive protein; KOOS: Knee injury
+and Osteoarthritis Outcome Score; NRS: numerical rating scale; NSAID: non-steroidal anti-inflammatory drug; OARSI: Osteoarthritis Research Society International; OMERACT:
+Outcome Measures in Rheumatology; QoL: quality of life; SAEs: serious adverse events; VAS: visual analogue scale; WOMAC: Western Ontario and McMaster Universities
+Osteoarthritis Index; wt/wt: weight per weight
+
+Cochrane Database of Systematic Reviews
+
+40
+
+

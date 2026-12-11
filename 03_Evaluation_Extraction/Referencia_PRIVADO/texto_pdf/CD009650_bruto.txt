@@ -1,0 +1,4511 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Interventions for the eradication of meticillin-resistant
+Staphylococcus aureus (MRSA) in people with cystic fibrosis
+(Review)
+Lo DKH, Jahnke N, Smith S, Muhlebach MS, Smyth AR, Supported by the Cochrane Cystic
+Fibrosis Review Group
+
+Lo DKH, Jahnke N, Smith S, Muhlebach MS, Smyth AR, Supported by the Cochrane Cystic Fibrosis Review Group.
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis.
+Cochrane Database of Systematic Reviews 2026, Issue 8. Art. No.: CD009650.
+DOI: 10.1002/14651858.CD009650.pub6.
+
+www.cochranelibrary.com
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic
+fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+ADDITIONAL INFORMATION.........................................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+13
+14
+15
+17
+18
+21
+27
+28
+29
+29
+33
+37
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Interventions for the eradication of meticillin-resistant Staphylococcus
+aureus (MRSA) in people with cystic fibrosis
+David KH Lo1a, Nikki Jahnke2b, Sherie Smith2c, Marianne S Muhlebach3,4d, Alan R Smyth5e, Supported by the Cochrane Cystic Fibrosis
+Review Group
+1Department of Respiratory Sciences, University of Leicester, Leicester, UK. 2Academic Unit of Lifespan and Population Health, Medicine
+
+& Health Sciences, University of Nottingham, Nottingham, UK. 3Department of Pediatrics, Division of Pulmonary Medicine, University of
+North Carolina, Chapel Hill, North Carolina, USA. 4Marsico Lung Institute, University of North Carolina, Chapel Hill, North Carolina, USA.
+5School of Medicine, Dentistry and Biomedical Sciences, Queen's University Belfast, Belfast, UK
+aORCID iD: https://orcid.org/0000-0002-3220-7159. bORCID iD: https://orcid.org/0000-0001-7836-0151. cORCID iD: https://
+
+orcid.org/0000-0002-4143-5364. dORCID iD: https://orcid.org/0000-0001-6391-1598. eORCID iD: https://orcid.org/0000-0001-5494-5438
+Contact: David KH Lo, davidlo@doctors.org.uk.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New search for studies and content updated (no change to conclusions), published in Issue 8, 2026.
+Citation: Lo DKH, Jahnke N, Smith S, Muhlebach MS, Smyth AR, Supported by the Cochrane Cystic Fibrosis Review Group. Interventions
+for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis. Cochrane Database of Systematic
+Reviews 2026, Issue 8. Art. No.: CD009650. DOI: 10.1002/14651858.CD009650.pub6.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Cystic fibrosis (CF) is a genetic disorder characterised by recurrent and persistent pulmonary infections from resistant organisms, resulting
+in deterioration of lung function and early mortality.
+Meticillin-resistant Staphylococcus aureus (MRSA) is an important infection in hospital patients and harmful to people with CF (pwCF).
+Chronic pulmonary MRSA infection may confer a worse clinical outcome on pwCF and result in a faster decline in lung function. Robust
+evidence clearly guiding MRSA eradication in CF is urgently needed. This is an updated review.
+Objectives
+To evaluate the effectiveness of antibiotic treatment designed to eradicate MRSA, to determine whether eradication confers better clinical
+and microbiological outcomes for pwCF, and to ascertain whether attempts at eradicating MRSA lead to increased acquisition of other
+resistant organisms (including Pseudomonas aeruginosa), increased adverse effects from drugs, or both.
+Search methods
+We searched the Cochrane CF's Trials Register, PubMed, MEDLINE and three trials registries; handsearched article reference lists; and
+contacted experts in the field. We last searched Cochrane CF's Trials Register and the trials registries on 28 April 2026.
+Eligibility criteria
+Randomised controlled trials (RCTs) or quasi-RCTs of any combination of topical, inhaled, oral or intravenous antibiotics for treating MRSA
+compared with placebo, standard treatment or no treatment in pwCF, regardless of age or disease severity.
+Outcomes
+We planned to assess these outcomes at up to 12 months following therapy: eradication of MRSA from respiratory cultures, time until next
+positive MRSA isolate, quality of life (QoL), change from baseline in forced expiratory volume in one second (FEV1) % predicted, change in
+weight (kg), frequency of pulmonary exacerbations and adverse effects of treatment.
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Risk of bias
+Using the original Cochrane risk of bias tool, we assessed individual domains and produced an overall risk of bias for each trial.
+Synthesis methods
+We followed Cochrane's standard methodology, conducting fixed-effect meta-analyses or reporting narratively. We assessed evidence
+certainty using GRADE.
+Included studies
+We included five RCTs (410 participants).
+Synthesis of results
+Oral antibiotics versus no treatment
+Two trials (106 participants) compared observation to oral trimethoprim plus sulfamethoxazole combined with rifampicin; in one trial for
+two weeks alongside topical decontamination and a three-week environmental decontamination, and in a second for 21 days alongside
+intranasal mupirocin (five days); 29 participants withdrew from the second trial by the end of follow-up. Oral antibiotics have little or no
+effect on any outcome reported below, in contrast to one study (45 participants) which was terminated early due to results clearly favouring
+treatment.
+In one trial defining eradication as negative MRSA respiratory cultures at day 28 and remaining so at day 168 (45 participants), treatment
+may result in more negative cultures than observation (odds ratio (OR) 12.6 (95% confidence interval (CI) 2.84 to 55.84; low-certainty). There
+may be little to no difference between groups by day 168 of follow-up (OR 1.17, 95% CI 0.31 to 4.42), and also in one trial defining successful
+eradication as no MRSA in at least three cultures over six months follow-up (OR 2.74, 95% CI 0.64 to 11.75; low-certainty). Treatment may
+result in an increase in FEV1 % predicted from baseline (MD 5.67%, 95% CI 1.43 to 9.90; 2 trials, 58 participants; low-certainty evidence).
+There may be little to no differences between groups in QoL, frequency of pulmonary exacerbations (although one study reported a lower
+hospitalisation rate through day 168 with treatment (P = 0.01)), adverse effects, or weight (all low-certainty evidence).
+Nebulised antibiotics versus placebo
+Two trials (275 participants randomised, 251 analysed) compared a standard dose of vancomycin (one trial additionally compared a high
+dose) to placebo. The multi-arm trial reported a decrease in MRSA colony forming units (CFUs) at each time point, up to one month. There
+were no differences in most lung function results in either trial, but treatment probably increased FEV1% predicted at 20 weeks (MD 3.55%,
+95% CI 0.33 to 6.77; P = 0.03; 1 trial, 133 participants; moderate-certainty evidence). This trial also reported no difference in pulmonary
+exacerbation frequency, while the multi-arm trial reported a longer time to the next exacerbation with the lower vancomycin dose (no
+placebo data available). Evidence from both trials suggests that nebulised antibiotics may make little or no difference in QoL (high to lowcertainty), or frequency of adverse outcomes or of exacerbations (low-to-moderate-certainty evidence).
+Oral antibiotics plus nebulised antibiotics (vancomycin) versus oral antibiotics plus placebo
+One trial (29 participants randomised, 25 participants analysed) compared combination antibiotic treatment (inhaled plus oral) to
+oral antibiotics plus inhaled placebo, defining eradication as a negative MRSA respiratory sample at one month following treatment.
+Combination antibiotic treatment may result in little or no difference in MRSA eradication at three months (OR 1.63, 95% CI 0.19 to 13.93;
+low-certainty evidence), lung function (no data available for analysis) or adverse effects (low-certainty evidence), in QoL (very low-certainty
+evidence) or nasal colonisation with MRSA.
+Authors' conclusions
+Early eradication of MRSA is possible in pwCF; evidence from one trial suggested active MRSA treatment may result in a higher proportion
+of MRSA-negative respiratory cultures after one month compared with observation. However, longer follow-up showed treatment may
+make little or no difference in the proportion of participants remaining MRSA-negative. One trial of nebulised antibiotics alone compared
+to placebo reported a decrease in MRSA CFUs with a higher antibiotic dose. The longer-term clinical consequences of any treatment option
+– in terms of lung function, mortality and cost of care – remain unclear.
+We judged the evidence to range from high to very low-certainty, due to potential biases from trial design, high attrition rates and small
+sample sizes. While early eradication of respiratory MRSA in pwCF may be possible, the currently available evidence does not demonstrate
+that routine treatment of respiratory MRSA in pwCF is effective. Research is needed to assess MRSA infection and treatment in the age of
+modulator therapies.
+Funding
+The 2025 update was undertaken as part of Cochrane CF funding from the UK CF Trust and the CF Foundation.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Registration
+Protocol (2012) DOI: 10.1002/14651858.CD009650.
+Original review (2013) DOI: 10.1002/14651858.CD009650.pub2.
+Review updates: (2015) DOI: 10.1002/14651858.CD009650.pub3; (2018) DOI: 10.1002/14651858.CD123456.pub4; (2022) DOI:
+10.1002/14651858.CD009650.pub5.
+
+PLAIN LANGUAGE SUMMARY
+Can treatment with antibiotics clear the 'superbug' MRSA from the lungs of people with cystic fibrosis?
+Key messages
+• Early treatment of meticillin-resistant Staphylococcus aureus (MRSA) (a type of bacteria which are resistant to some antibiotics) infection
+in people with cystic fibrosis (CF) seems possible, but we are unsure about the effectiveness of current routine treatment.
+• Longer-term implications of treatment are not clear.
+• Research is needed to assess MRSA infection and treatment in the age of cystic fibrosis transmembrane conductance regulator (CFTR)
+modulators (drugs that fix the broken protein made by the CF gene so salt and water can move correctly across cells and help move
+mucus from the lungs).
+What is cystic fibrosis (CF)?
+CF is an inherited condition which causes thick mucus to build up in the lungs and other organs. It is very difficult for people with CF to cough
+up this thick mucus, making it an ideal breeding ground for germs (including MRSA), and making them more prone to chest infections. CF
+worsens over time. Although there is currently no cure, many people with CF can lead active and full lives.
+What is MRSA and how is it treated?
+MRSA (meticillin-resistant Staphyloccocus aureus) are bacteria which cause infection that is treated with antibiotics. However, MRSA are
+resistant to some types of antibiotics, making the infection hard to treat. They are sometimes called 'superbugs' and infection with MRSA
+is particularly worrying for people with CF, as it is thought that MRSA can cause more damage than other bacteria which are not resistant
+to antibiotics.
+MRSA is usually treated with a combination of antibiotics, taken orally (by mouth) or inhaled, alongside decontamination treatment
+(antibiotic creams applied to the skin and nasal cavities).
+What did we want to find out?
+We wanted to know whether treatment with antibiotics:
+• can get rid of MRSA infection in the lungs of children or adults with CF;
+• does not cause infection with other resistant bacteria;
+• does not cause unwanted effects.
+What did we do?
+We looked for studies that investigated antibiotics (oral or inhaled) to treat MRSA infections in people with CF.
+• Studies had to compare antibiotic treatment with either no treatment, placebo (sham treatment) or other type of antibiotics.
+• People had to have CF and current infection with MRSA.
+What did we find?
+We found five studies which recruited 410 people with CF and a diagnosed MRSA infection. Studies took place in Italy or North America
+and lasted from eight weeks to six months. People in the studies (equal numbers of males and females) were young (average age ranged
+from 11 to 25 years).
+Oral antibiotics compared to no treatment (2 studies, 106 people)
+One group of people with CF were treated with oral antibiotics (trimethoprim, sulfamethoxazole and rifampicin or co-trimoxazole and
+rifampicin), plus decontamination treatment; the other group received no treatment.
+• Oral antibiotics may clear MRSA. One trial stopped early due to clear benefits of antibiotics, but some people cleared the infection with
+no treatment. In six months, there was no difference between groups in the number of people who still had MRSA.
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+• Antibiotics may increase lung function.
+• There may be little to no difference between groups in quality of life, frequency of flare-ups of the disease (although one study reported
+fewer people taking antibiotics were admitted to hospital in the first six months), unwanted effects of treatment, or changes in weight.
+Inhaled antibiotics compared to placebo (2 studies, 251 people)
+Both studies compared a standard dose of vancomycin (an inhaled antibiotic) to placebo (a dummy drug) and one study also compared
+a standard dose of vancomycin to a high dose.
+• Inhaled antibiotics probably make no difference to lung function compared to placebo (2 studies), but results from one study indicated
+that inhaled antibiotics probably lead to a small increase after 20 weeks.
+• A standard dose of vancomycin probably makes no difference to the frequency of flare-ups compared to placebo (2 studies);
+• One study reported a longer time to the next flare-up with the lower dose of vancomycin;
+• One study reported a decrease in MRSA bacteria levels with a higher dose of vancomycin for up to one month;
+• Neither study reported any differences in quality of life or unwanted effects.
+Oral plus inhaled antibiotics compared to oral antibiotics plus placebo (1 study, 25 people)
+One study compared a combination of oral plus inhaled antibiotics to inhaled antibiotics plus placebo.
+• We are uncertain if either treatment made any difference to MRSA clearance;
+• There may be few or no differences between groups in lung function, quality of life or unwanted effects;
+• The study did not report changes in weight or frequency of flare-ups.
+What are the limitations of the evidence?
+Our confidence in the results ranged from high to very low. This was due to potential issues with the trial designs (people knew which
+treatment they were receiving), or because there were small numbers of people in each trial and many of them dropped out.
+How up to date is this evidence?
+This review updates our previous review published in 2022. The evidence is current to 28 April 2026.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Active treatment versus no treatment (observation only) for eradicating MRSA in people with CF
+
+Cochrane
+
+Summary of findings 1. Active treatment versus no treatment (observation only) for eradicating MRSA in people with cystic fibrosis
+
+Library
+
+Patient or population: adults or children with CF and a positive microbiological isolate of MRSA from a respiratory tract specimen
+Settings: outpatient and inpatient
+Intervention: any combination of topical, inhaled, oral or intravenous antimicrobials with the primary aim of eradicating MRSA
+Comparison: placebo, standard treatment or no treatment
+Outcomes
+
+Eradication
+of MRSA:
+Number of
+participants
+who were
+MRSA-negativea
+
+Relative effect
+(95% CI)
+
+No. of participants (trials)
+
+Certainty of
+the evidence
+(GRADE)
+
+Comments
+
+OR 2.74 (0.64
+to 11.75)
+
+32
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowb,c
+
+The 2 trials included in this outcome at up to 6
+months had different definitions of eradication:
+Dolce 2019 defined eradication as 3 negative
+MRSA respiratory cultures over a 6-month period; Muhlebach 2017 reported participants who
+were negative at day 28 and remained negative
+at day 168.
+
+572 per 1000
+
+OR
+
+36
+
+⊕⊕⊝⊝
+
+(262 to 835)
+
+1.17
+
+(1)
+
+Lowb,c
+
+Assumed risk
+
+Corresponding
+risk
+
+Observation
+only
+
+Oral antibiotics
+
+Eradication
+defined as
+3 consecutively negative MRSA
+samples by 3
+months
+
+385 per 1000
+
+631 per 1000
+
+Eradication
+defined as
+MRSA negative at day 168
+
+533 per 1000
+
+(286 to 880)
+
+(0.31 to 4.42)
+
+Muhlebach 2017 also reported on the number
+of participants who were MRSA-negative at day
+28 and found that 18/22 (82%) participants on
+active treatment were MRSA-negative compared to 5/19 (26%) participants in the control group (OR 12.60, 95% CI 2.84 to 55.84; P <
+0.001).
+Our judgement of low certainty for this outcome for Muhlebach 2017 contrasts with the
+findings of the Data Safety and Monitoring
+Committee, who recommended terminating
+the STAR-too trial due to seeing "a significant
+difference with treatment" for the primary endpoint (MRSA status at day 28) stating it would
+
+5
+
+Cochrane Database of Systematic Reviews
+
+Follow-up: up
+to 6 months
+
+Illustrative comparative risks*
+(95% CI)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+Cochrane
+
+Time until the next positive
+MRSA isolate
+
+Library
+
+This outcome was not reported.
+
+(from clinically relevant respiratory culture)
+Lung function:
+Absolute change from baseline
+in FEV1% predicted
+Follow-up: up to 6 months
+
+Quality of life: CFRSD-CRISS
+symptom score
+Follow-up: up to 6 months
+
+Growth:
+Change from baseline in weight
+(kg)
+Follow-up: up to 6 months
+
+Follow-up: up to 6 months
+
+The mean
+change in the
+intervention
+group was
+5.67% higher
+(1.43% higher
+to 9.90% higher)
+
+NA
+
+Mean change
+in CFRSDCRISS score
+in the control group was
+-5.19 points.
+
+Mean change in
+CFRSD-CRISS
+score in the
+intervention
+group was 5.14
+points higher (5.06 points
+lower to 15.34
+points higher).
+
+NA
+
+The mean
+change in
+weight in the
+control group
+was 1.97 kg.
+
+The mean
+change in
+weight in the
+intervention
+group was 0.19
+kg lower (1.70
+kg lower to 1.32
+kg higher).
+
+NA
+
+There were no differences in the
+number of adverse events experienced in either study arm.
+
+NA
+
+58
+
+⊕⊕⊝⊝
+
+(2)
+
+Lowb,c,
+
+45
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowc,d
+
+A MCID of 5% predicted has been suggested [1].
+
+The same study reported similar results for
+CFQ-R scores at 6 months (MD -3.94, 95% CI
+-13.96 to 6.08) (Muhlebach 2017).
+MCIDs of 11 points for CRISS and of 8.5 points
+for CFQ-R have been suggested [2].
+
+38
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowc,d
+
+45
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowc,d
+
+Additionally, Dolce 2019 reported the change
+in BMI and found no difference between groups
+(MD 0.92 kg/m2, 95% CI -0.12 to 1.96).
+
+The most frequently occurring adverse events
+in both treatment arms were gastrointestinal
+disorders (OR 2.71, 95% CI 0.75 to 9.79).
+We also note that this trial reported on the
+proportion of participants testing positive for
+Pseudomonas aeruginosa (infection with this
+pathogen increases as Staphylococcus aureus
+
+6
+
+Cochrane Database of Systematic Reviews
+
+Adverse effects of treatment
+
+The mean
+change in
+FEV1% predicted ranged
+across control
+groups from
+-5.24 to -1.16.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+not be ethically justified to randomise further
+participants to no treatment at this time.
+
+Follow-up: up to 6 months
+
+The mean
+number of exacerbations
+in the control group was
+0.85.
+
+NA
+
+32
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowb,c
+
+Muhlebach 2017 reported on the percentage
+of participants with a pulmonary exacerbation
+at 28 days and found no difference between
+groups (OR 0.29, 95% CI 0.06 to 1.30). The same
+study reported that the rate of hospitalisation
+of participants from screening through day 168
+was lower in the treatment arm compared to
+the observation arm (rate ratio 0.22, 95% CI
+0.05 to 0.72; P = 0.01).
+
+*The basis for the assumed risk (e.g. the median control group risk across studies) is provided in footnotes. The corresponding risk (and its 95% CI) is based on the assumed risk in the comparison group and the relative effect of the intervention (and its 95% CI).
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+The mean number of exacerbations in the
+intervention
+group was 0.15
+higher (0.54
+lower to 0.84
+higher).
+
+Cochrane
+
+Frequency of pulmonary exacerbations
+
+Library
+
+BMI: body mass index; CF: cystic fibrosis; CFQ-R: Cystic Fibrosis Questionnaire - Revised; CFRSD: Cystic Fibrosis Respiratory Symptom Diary; CI: confidence interval; CRISS:
+Chronic Respiratory Infection Symptom Score; FEV1: forced expiratory volume in 1 second; MCID: minimal clinically important difference; MD: mean difference; MRSA:
+meticillin-resistant Staphylococcus aureus; OR: odds ratio.
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate; the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited; the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate; the true effect is likely to be substantially different from the estimate of effect.
+Please note that we did not prespecify a time point for data reporting, and we have presented results at the end of each study or follow-up.
+aBoth trials included in this outcome defined eradication differently, but both reported at up to 6 months: Dolce 2019 defined eradication as 3 consecutively negative MRSA
+samples by 3 months; and Muhlebach 2017 defined eradication as MRSA-negative at day 168.
+bDowngraded once due to risk of bias, particularly across the domains of blinding of participants and outcome assessment; there was also risk of attrition bias for this outcome.
+cDowngraded once due to imprecision caused by small sample size and low event rates.
+dDowngraded once due to risk of bias, particularly across the domains of blinding of participants and outcome assessment.
+
+Summary of findings 2. Nebulised antibiotics versus placebo for eradicating MRSA in people with CF
+Patient or population: adults and children with CF and a positive microbiological isolate of MRSA from a respiratory tract specimen
+Settings: outpatients
+Intervention: inhaled vancomycin
+
+7
+
+Cochrane Database of Systematic Reviews
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+incidence decreases [3, 4, 5]), but found no difference between groups.
+
+Outcomes
+
+Assumed risk
+
+Corresponding risk
+
+Placebo
+
+Inhaled vancomycin
+
+Outcome not reported (see comments)
+
+Time to the next positive
+MRSA isolate
+
+Outcome not reported
+
+Lung function: change from
+baseline in FEV1 % predicted
+(30 or 32 mg dose)
+
+Mean change
+in FEV1% predicted in the
+control group
+ranged from
+1.15% to 1.18%.
+
+Follow up: 4 weeks
+
+Mean change in
+FEV1% predicted
+in the vancomycin
+group was 0.54%
+higher (1.71 lower to
+2.80 higher).
+
+No. of participants (trials)
+
+Certainty of
+the evidence
+(GRADE)
+
+Comments
+
+Eradication was not reported; 1 study
+did report change from baseline in the
+number of MRSA CFUs in sputum at day
+8, 15 and 29. There was no difference between vancomycin 32 mg and placebo
+at any time point. There was a decrease
+in MRSA CFUs at each time point in the
+vancomycin 64 mg group compared to
+placebo; at day 8 (MD -1.12, 95% CI -1.66
+to -0.58), at day 15 (MD -1.40, 95% CI
+-2.02 to -0.78) and day 29 (MD -0.79, 95%
+CI -1.39 to -0.19).
+
+NA
+
+168
+
+⊕⊕⊕⊝
+
+(2)
+
+Moderatea
+
+One study also reported at 12 and 20
+weeks. No difference was observed at 12
+weeks. At 20 weeks, there was a greater
+increase in the vancomycin group, (MD
+3.55% predicted, 95% CI 0.33 to 6.77).
+
+Follow-up: 4
+weeks
+
+CFQ-R respiratory scores
+
+Mean CFQ-R
+score in the
+control group
+was 3.00 (SD
+16.65).
+
+Mean CFQ-R score
+in the vancomycin
+group was 5.40
+points higher (0.33
+lower to 11.13 higher).
+
+NA
+
+133
+
+⊕⊕⊕⊕
+
+(1)
+
+High
+
+CFQ-R was also reported at 12 and 20
+weeks, but there was no difference between the groups.
+A MCID of 8.5 points for CFQ-R has been
+suggested [2].
+
+8
+
+Cochrane Database of Systematic Reviews
+
+One study also reported vancomycin
+given at 64 mg but no difference was observed between groups.
+A MCID of 5% predicted has been suggested [1].
+
+Quality of
+Life: CFQ-R
+respiratory scores/
+CFRSD CRISS
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Eradication of MRSA
+
+Relative effect (95% CI)
+
+Cochrane
+
+Illustrative comparative risks* (95%
+CI)
+
+Library
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Comparison: matched placebo
+
+Mean change in
+CFRSD/CRISS
+score in the
+control group
+was -3.02 (SD
+10.78).
+
+Mean change in
+CFRSD/CRISS score
+in the vancomycin
+group was 3.57
+points lower (10.82
+lower to 3.68 higher).
+
+64 mg
+
+64 mg
+
+Mean change in
+CFRSD/CRISS
+score in the
+control group
+was -5.43 (SD
+11.69).
+
+Mean change in
+CFRSD/CRISS score
+in the vancomycin
+group (64 mg) was
+4.88 points higher
+(2.40 lower to 12.16
+higher).
+
+NA
+
+34
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowa,b
+
+38
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowa,b
+
+Growth
+
+Outcome not reported (weight reported under adverse effects).
+
+Adverse effects of treatment:
+serious adverse events
+
+30 mg or 32 mg:
+
+30 mg or 32 mg:
+
+314 per 1000
+
+255 per 1000 (161 to
+381)
+
+Follow-up: 4 weeks
+
+64 mg
+174 per 1000
+
+64 mg
+42 per 1000 (4 to 297)
+
+Follow-up: 20 weeks
+
+Mean frequency
+of pulmonary
+exacerbations
+in the control
+group was 0.9
+(SD 1.09).
+
+Mean frequency of
+pulmonary exacerbations in the vancomycin group was
+no different (0.35
+lower to 0.35 higher).
+
+OR 0.75 (0.42
+to 1.35)
+OR
+
+228
+
+⊕⊕⊕⊝
+
+(2)
+
+Moderatea
+
+47
+
+⊕⊕⊝⊝
+
+0.21 (0.02 to
+2.01)
+
+(1)
+
+Lowa,b
+
+NA
+
+133
+
+⊕⊕⊕⊝
+
+(1)
+
+Moderateb
+
+There were no differences between vancomycin and placebo for either serious
+or non-serious adverse events.
+The most common adverse events in 1
+trial were respiratory (cough, chest discomfort, sinus problems, and a drop in
+lung function), general malaise (fatigue
+and a decrease in exercise tolerance)
+and a decrease in weight. The most
+common non-serious adverse events in
+the second trial were gastro-intestinal
+issues (particularly vomiting and nausea), pyrexia, headache and cough.
+
+*The basis for the assumed risk (e.g. the median control group risk across studies) is provided in footnotes. The corresponding risk (and its 95% CI) is based on the assumed risk in the comparison group and the relative effect of the intervention (and its 95% CI).
+9
+
+Cochrane Database of Systematic Reviews
+
+Frequency of pulmonary exacerbations
+
+A MCID of 11 points for CRISS has been
+suggested [2].
+
+Cochrane
+
+32 mg
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+32 mg
+
+Library
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+CFRSD/CRISS:
+change from
+baseline
+
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+
+Low certainty: our confidence in the effect estimate is limited; the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate; the true effect is likely to be substantially different from the estimate of effect.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Moderate certainty: we are moderately confident in the effect estimate; the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+
+Cochrane
+
+Library
+
+Please note that we did not prespecify a time point for data reporting, and we have presented results at the end of each study or follow-up.
+aDowngraded once due to uncertainty around the process of randomisation in 1 study
+bDowngraded once for imprecision due to a small number of participants
+
+Summary of findings 3. Oral plus nebulised antibiotics versus oral antibiotics plus nebulised placebo for eradicating MRSA in people with cystic
+fibrosis
+Oral plus nebulised antibiotics compared with oral antibiotics plus nebulised placebo for eradicating MRSA in people with CF
+Patient or population: adults and children with CF and a positive microbiological isolate of MRSA from a respiratory tract specimen
+Settings: outpatients
+Intervention: oral plus nebulised antibiotics
+Comparison: oral antibiotics plus nebulised placebo
+Outcomes
+
+Eradication of MRSA
+
+Illustrative comparative risks*
+(95% CI)
+Assumed risk
+
+Corresponding
+risk
+
+Oral antibiotics plus
+placebo
+
+Oral plus nebulised antibiotics
+
+133 per 1000
+
+200 per 1000
+(28 to 682)
+
+10
+
+Relative effect
+(95% CI)
+
+No. of participants (trials)
+
+Certainty of
+the evidence
+(GRADE)
+
+OR 1.63 (0.19 to
+13.93)
+
+25
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowa,b
+
+Comments
+
+Cochrane Database of Systematic Reviews
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+CF: cystic fibrosis; CFQ-R: Cystic Fibrosis Questionnaire–Revised; CFU: colony-forming unit; CI: confidence interval; CFRSD: Cystic Fibrosis Respiratory Symptom Diary;
+CRISS: Chronic Respiratory Infection Symptom Score; FEV1: forced expiratory volume in 1 second; MD: mean difference; MRSA: meticillin-resistant Staphylococcus aureus;
+NA: not available; OR: odds ratio; SD: standard deviation
+
+Cochrane
+
+Time until the next positive MRSA isolate
+
+Library
+
+This outcome was not reported.
+
+(from clinically relevant
+respiratory culture)
+Lung function:
+absolute change from
+baseline in FEV1 % predicted
+
+Authors reported that the median (IQR) absolute change
+from baseline in
+FEV1% predicted
+in the oral antibiotic plus nebulised vancomycin
+group was -1.0%
+(-5.0 to 2.0)
+
+25
+
+⊕⊕⊝⊝
+
+(1)
+
+Lowa,b
+
+There was no difference in quality of life scores reported
+between groups.
+
+25
+
+⊕⊝⊝⊝
+
+(1)
+
+Very lowa,b,c
+
+Authors reported that the median
+(IQR) absolute change from baseline in FEV1% predicted in the control group was 0.0% (-3.0 to 4.0).
+
+Follow-up: 3 months after
+treatment
+
+Quality of life: absolute
+change in CFQ-R respiratory domain score
+
+Data were presented as median (IQR) and
+so we were unable to calculate MD and have
+reported directly from the paper (Dezube
+2019). Authors reported no difference in
+median (IQR) absolute change from baseline in FEV1% predicted.
+A MCID of 5% predicted has been suggested
+[1].
+
+Follow-up: up to 3
+months after treatment
+
+No numerical results were reported for
+this outcome, and so we have presented
+the narrative results reported in the paper
+(Dezube 2019).
+MCIDs of 11 points for CRISS and of 8.5
+points for CFQ-R have been suggested (2).
+
+Growth
+
+This outcome was not reported.
+
+Adverse effects of treatment
+
+933 per 1000
+
+977 per 1000
+
+OR 3.00
+
+29
+
+⊕⊕⊝⊝
+
+(606 to 999)
+
+(0.11 to 79.91)
+
+(1)
+
+Lowa,b
+
+The most common adverse events were respiratory-related, followed by gastrointestinal events.
+4 participants were removed from the trial
+because of respiratory adverse events.
+There were 6 serious adverse events in 4
+participants, but none were related to the
+treatment regimen (Dezube 2019).
+
+This outcome was not reported.
+
+11
+
+*The basis for the assumed risk (e.g. the median control group risk across studies) is provided in footnotes. The corresponding risk (and its 95% CI) is based on the assumed risk in the comparison group and the relative effect of the intervention (and its 95% CI).
+
+Cochrane Database of Systematic Reviews
+
+Follow-up: up to 3
+months after treatment
+
+Frequency of pulmonary
+exacerbations
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Follow-up: 3 months after
+treatment
+
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate; the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+
+Very low certainty: we have very little confidence in the effect estimate; the true effect is likely to be substantially different from the estimate of effect.
+Please note that we did not prespecify a time point for data reporting, and we have presented results at the end of each study or follow-up.
+aDowngraded once due to risk of bias caused by unclear blinding of outcome assessment and incomplete outcome data
+bDowngraded once due to serious imprecision (small sample size and low event rates)
+cDowngraded once due to selective reporting as the data were not reported
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Low certainty: our confidence in the effect estimate is limited; the true effect may be substantially different from the estimate of the effect.
+
+Cochrane
+
+GRADE Working Group grades of evidence
+
+Library
+
+12
+
+Cochrane Database of Systematic Reviews
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+CF: cystic fibrosis; CFQ-R: Cystic Fibrosis Questionnaire–Revised; CI: confidence interval; FEV1: forced expiratory volume in 1 second; IQR: interquartile range; MD: mean difference; MRSA: meticillin-resistant Staphylococcus aureus; OR: odds ratio
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Cystic fibrosis (CF) is the most common autosomal inherited
+condition in white populations, with a gene carrier rate of 1
+in 25 and affecting more than 10,600 people in the United
+Kingdom (UK) [6]. It is a multi-system disorder resulting from
+a disruption in chloride transport at the cellular level, leading
+to abnormal, dehydrated secretions within the lungs. Abnormal
+chloride transport is due to an absent or abnormal protein:
+the cystic fibrosis transmembrane conductance regulator (CFTR).
+This is present in many body systems, including in the apical
+membrane of respiratory epithelial cells. This results in impaired
+mucociliary clearance, leading to recurrent pulmonary infections,
+bronchiectasis and progressively deteriorating lung function,
+which is the main cause of the morbidity and mortality seen in CF.
+In recent years, drugs which treat the underlying cellular defect in
+CF (CFTR modulators) have become available for most (but not all)
+people with CF in wealthier countries. These drugs greatly reduce
+the number of CF pulmonary exacerbations and lead to a marked
+improvement in lung function [7, 8].
+Organism
+The abbreviation MRSA stands for meticillin-resistant
+Staphylococcus aureus. Meticillin is an antibiotic no longer in
+clinical use, but MRSA is resistant to antibiotics within the
+same class, including flucloxacillin, which is prescribed both for
+prophylaxis and treatment of infection with S aureus in people
+with CF in the UK. Furthermore, MRSA is also resistant to other
+antibiotics in the beta-lactam family, such as cephalosporins (e.g.
+ceftazidime) and carbapenems (e.g. meropenem). Resistance is not
+due to the production of beta-lactamase enzymes, but rather to
+the production of altered penicillin-binding proteins coded on the
+mecA gene.
+Most MRSA infections in both CF and non-CF populations have been
+so-called 'healthcare-associated' (HA-MRSA), occurring in those
+who have been hospitalised, had surgery, are on dialysis or who
+have had invasive procedures. However, outbreaks of 'communityacquired' MRSA (CA-MRSA) have occurred in otherwise healthy
+people with no link to a healthcare facility [9]. This distinction by
+patient location at the time of infection is becoming increasingly
+difficult, given outbreaks of strains of CA-MRSA in hospitals, and the
+spread of HA-MRSA strains in the community through people with
+chronic illnesses.
+We can further classify MRSA according to the staphylococcal
+cassette chromosome mec (SCCmec) type, the mobile genetic
+element on which the mecA gene or one of its more recently
+identified homologs like mecC, is located [10]. While early
+research focused on a few primary types, there are now 14
+officially recognised SCCmec types approved by the International
+Working Group on the Classification of Staphylococcal Cassette
+Chromosome Elements (IWG-SCC). HA-MRSA is classically
+associated with types I, II, and III. These types are often larger
+and contain "J regions" (formerly known as junkyard regions)
+that can encode for resistance to other classes of antibiotics,
+making these strains overall more resistant. In contrast, CA-MRSA
+generally carries SCCmec types IV or V. While CA-MRSA typically
+utilises the smaller type IV element, which may lack some of the
+determinants for antibiotic resistance found in types I to III, it is
+
+Cochrane Database of Systematic Reviews
+
+more frequently associated with the production of the virulence
+factor Panton-Valentine leucocidin (PVL), a cytotoxin that causes
+leucocyte destruction and tissue necrosis.
+In the CF population, these differences between MRSA types
+complicate clinical care [11]. While people with CF and MRSA
+generally require more intensive treatment than those with
+meticillin-sensitive S aureus (MSSA), the emergence of PVL-positive
+CA-MRSA is particularly concerning. Some reports suggest that
+these PVL-positive strains are associated with a more severe, acute
+clinical course compared to PVL-negative CA- or HA-MRSA strains,
+though this observation has not been consistently replicated
+across all studies. To ensure accurate molecular epidemiology in
+this changing landscape, the IWG-SCC now recommends utilising
+whole-genome sequencing to verify the structure of new SCCmec
+elements.
+Prevalence
+Despite the occurrence of MRSA stabilising, or even decreasing,
+in several European countries, the percentage of MRSA amongst
+all S aureus isolates remains above 25% in six of the 30 reporting
+European countries. In the UK, 6% of S aureus isolates are MRSA
+compared to 1% in Norway [12]. In the USA, approximately 5% of
+patients in hospitals carry MRSA in their nose or on their skin [13].
+Amongst people with CF, the prevalence of chronic MSSA (defined
+as three or more recorded isolates) in the UK fell from 20.9% in
+2010 to 6.3% in 2024 in adults [14], and decreased in children from
+8.1% in 2010 to 7.2% in 2024 [14]. The prevalence of MRSA (defined
+as any single isolate) increased gradually in adults from 2.5% in
+2009 [15] to 3.4% in 2020 [16], before falling again to 1.9% in 2024
+[14]. The USA CF Foundation Registry reported a small decline in
+respiratory isolates of MSSA from 50.5% in 2010 to 48.9% in 2020,
+and any isolate of MRSA from 25.8% in 2010 to 19.6% in 2020 [17]
+and to 13% by 2024 [18].
+CFTR modulators lead to diminished production of sputum [19]
+which may lead to an apparent reduction in the prevalence of
+airway infection (as measured by the number of positive respiratory
+specimens). This makes the diagnosis of respiratory infection in CF
+(such as MRSA) more difficult.
+Condition
+One of the early key pathogens in CF-lung disease is MSSA, but
+MRSA remains a common, albeit decreasing, pathogen isolated
+from the lower respiratory tracts of people with CF. The role of MRSA
+in CF-lung disease remains debated.
+A 2007 observational study looking at 1834 participants with
+positive S aureus cultures (MRSA or MSSA) linked the presence of
+MRSA in respiratory cultures to worse lung function, more courses
+of antibiotics and longer hospital stays when compared with those
+colonised with MSSA [20]. However, the authors were unable to
+conclude whether their findings were due to cause or effect.
+Two studies from 2008 addressed this point, but came to differing
+conclusions [21, 22]. Dasenbrook and colleagues suggested that
+chronic, though not intermittent, detection of MRSA in respiratory
+tract cultures of people with CF (as defined by reports from the
+CF Foundation Registry) is associated with worse survival and
+reduced lung function [21, 23]. By contrast, Sawicki and colleagues
+concluded that, although MRSA was a marker for more aggressive
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+therapy and may reflect increased disease severity, MRSA detection
+was not associated with a significant decline in lung function [22].
+Although both were longitudinal studies, Sawicki analysed data
+from an observational study of people with CF in North America
+[24] using multivariate linear regression analysis to study the
+impact of MRSA on lung function (forced expiratory volume in
+one second (FEV1) per cent (%) predicted), while Dasenbrook used
+data from the CF Foundation Registry. Inclusion criteria for the
+studies fundamentally differed, with the Sawicki study analysing
+participants who had only one positive culture for MRSA (23% of
+cohort) [22], whilst Dasenbrook studied participants with three or
+more positive MRSA cultures, and excluded those with one or two
+cultures.
+Despite these differences, both studies reported an increased rate
+of decline in FEV1% predicted of around 0.5% in their 'before' and
+'after' MRSA groups. It is possible that this did not achieve statistical
+significance in the Sawicki paper due to the smaller cohort size (593
+versus 1732) [22]. An increased rate of decline of 0.8% was reported
+in 2012 by a Belgian group who conducted a retrospective casecontrol study based at a single centre [25].
+Dasenbrook found that the detection of MRSA from the respiratory
+tract of people with CF was associated with an increased risk of
+death when compared with individuals in whom MRSA had never
+been detected (hazard ratio (HR) 1.27, 95% confidence interval (CI)
+1.11 to 1.45) [23]. Perhaps of more clinical importance, however,
+is that they also found that those who clear MRSA within one year
+have the same risk of death as those who never have a positive
+culture for MRSA. This emphasises the importance and need for
+clear guidance on how we manage MRSA infection in CF.
+
+Description of the intervention and how it might work
+Currently in the UK, children are prescribed prophylactic antistaphylococcal antibiotics (flucloxacillin) from diagnosis until three
+years of age, with resultant fewer isolates of S aureus, though the
+clinical significance of this finding remains uncertain [26]. However,
+the US CF Foundation recommends against the use of prophylaxis
+in anticipation that this may lead to an increase in colonisation of
+Pseudomonas aeruginosa [27]; this guidance has not changed since
+it was issued in 2007.
+Some authors previously suggested a pragmatic approach would
+be to treat every isolate of MRSA or MSSA with eradication therapy
+(Solis 2003 [28]). However, this approach, with its frequent use
+of antibiotics, would run the risk of increasing the incidence of
+multiresistant organisms that are less susceptible to treatment,
+whilst potentially adding to the already substantial treatment
+burden that people with CF face.
+Certainly, in the case of HA-MRSA infections, there has been
+encouraging progress since the introduction of stringent MRSA
+screening and eradication measures in hospitals. A 2010 report by
+the Centers for Disease Control and Prevention (CDC) showed a 28%
+decline in invasive MRSA infections originating in hospitals between
+2005 and 2008 in the USA [29]. In the UK, the Department of Health
+target to reduce MRSA bloodstream infections by 50% from its peak
+levels in 2003/2004 was achieved by 2008 [30, 31].
+The presence of MRSA in the lower airways of people with CF is
+thought to be associated with worse clinical outcomes, including
+
+Cochrane Database of Systematic Reviews
+
+worse lung function and an increased risk of death. Treatment
+strategies designed to target MRSA when it is first isolated
+from the respiratory samples of people with CF, if successful
+at eradicating MRSA from subsequent respiratory cultures, may
+therefore improve clinical outcomes in people with CF. This
+includes improved lung function, reduced risk of death, and
+reduced risk of hospitalisation.
+
+Why it is important to do this review
+The clinical significance of MRSA in CF still remains unclear and
+there remains no international consensus for its management. With
+the increasing prevalence of resistant strains of S aureus, it becomes
+more important for any therapeutic approaches with antibiotics to
+be justified with the most up-to-date evidence, especially for those
+with chronic medical conditions.
+A previous Cochrane Review could not find sufficient evidence to
+support the use of any single therapy or combination of therapies
+for eradicating nasal or extra-nasal colonisation of MRSA over
+another in the general population [32]. Most studies addressing
+MRSA colonisation have been done in either healthy carriers or
+people in chronic care facilities, but not in those with chronic
+lung disease as seen in CF. Such reports include a variety of
+interventions, often focusing on nasal and skin colonisation, and
+thus such findings may not be directly applicable to CF. However, a
+retrospective review of MRSA eradication practice in a single large
+UK adult CF centre showed some promise [33]. Doe and colleagues
+used varying eradication regimens based on sensitivity patterns
+and individual tolerability, including stringent patient segregation
+and topical decolonisation, to attempt MRSA eradication from
+sputum and skin of people with CF. Over a 10-year period, they
+reported an eradication rate of 81% (defined as three consecutive
+negative sputum and peripheral cultures over six months), though
+the clinical impact of what successful MRSA eradication meant for
+patients was not reported.
+The 2008 UK CF Trust consensus statement (latest version) stated
+that, in the absence of prospective randomised clinical trials
+looking at the effect on lung function which chronic carriage
+with MRSA confers, MRSA infection will lead to a reduction in
+antibiotic treatment options and a likelihood of a deterioration in
+lung function [34]. It is therefore their recommendation that the
+eradication of MRSA should be attempted for positive cases [34].
+The rationale for this review is to determine the success of MRSA
+eradication for people with CF, and to question whether eradication
+confers improved clinical outcomes. This version of the review is
+an update of a previously published review [35, 36, 37, 38]. The
+contemporary relevance of trials of antibiotics for lung infection in
+CF, which were conducted in the pre-modulator era, is uncertain.
+
+OBJECTIVES
+To evaluate the effectiveness of antibiotic treatment designed to
+eradicate MRSA and to determine whether the eradication of MRSA
+confers better clinical and microbiological outcomes for people
+with CF.
+To ascertain whether attempts at eradicating MRSA can lead
+to increased acquisition of other resistant organisms (including
+Pseudomonas aeruginosa), increased adverse effects from drugs, or
+both.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+METHODS
+We followed the Methodological Expectations of Cochrane
+Intervention Reviews (MECIR) when conducting the review (39) and
+PRISMA 2020 for the reporting (40).
+
+Changes from protocol
+
+Cochrane Database of Systematic Reviews
+
+respiratory cultures, compared with placebo, alternative antibiotic
+treatment or no treatment.
+
+Outcome measures
+We assessed the following outcome measures at up to 14 days, up
+to one month, up to three months, up to six months and up to 12
+months after MRSA therapy.
+
+2015 update
+We changed the spelling of 'methicillin' to 'meticillin' in line with
+the change in the international non-proprietary name (although we
+are aware that, in some parts of the world, the drug is still known
+as methicillin).
+2018 update
+We reported the rate of hospitalisations of participants (from
+screening through to end of trial) under the existing outcome
+of 'Frequency of pulmonary exacerbations'. Even though the rate
+of hospitalisation was not a stated outcome within the original
+protocol, we felt that hospital admissions represent a significant
+morbidity and an important health outcome for people with CF.
+We also reported data on day 28, day 168 and six months as per the
+original included studies.
+2022 update
+We have reverted to the original reporting plan set out in the
+protocol, with time points of 14 days, up to one month, up to three
+months, up to six months and up to 12 months after MRSA therapy,
+in order not to be led by data from individual studies.
+2025 update
+We have amended the definition of interventions used in eligible
+studies such that studies no longer need to have the primary
+aim of eradication of MRSA in order to incorporate evidence
+from studies which would provide readers with enhanced context
+and understanding of the topic in question. We additionally
+acknowledged that we would report proxy measures such as
+levels of MRSA colony forming units (CFUs) under the outcome of
+eradication.
+
+Criteria for considering studies for this review
+Types of studies
+Randomised controlled trials (RCTs) or quasi-RCTs.
+Types of participants
+Children and adults diagnosed with CF clinically and by sweat
+or genetic testing with a confirmed positive microbiological
+isolate of MRSA on clinically relevant CF respiratory cultures
+(bronchoalveolar lavage (BAL), cough or oropharyngeal swab,
+spontaneous or induced sputum culture) prior to enrolment into
+the trial.
+We included all disease severities. We did not include participants
+with nasal carriage of MRSA alone in this review.
+Types of interventions
+
+Critical outcomes
+1. Eradication of MRSA (as defined by negative respiratory culture
+after completion of the eradication protocol)*
+2. Time until the next positive MRSA isolate from clinically relevant
+respiratory culture
+*if a study does not meet this definition, we will consider proxy
+measures such as levels of MRSA CFUs, such that if CFUs are
+present, then MRSA has not been eradicated.
+Important outcomes
+1. Lung function
+a. FEV1% predicted
+b. Forced vital capacity (FVC)% predicted
+c. Other validated measures of lung function
+2. Overall antibiotic use (number of days of additionally prescribed
+antibiotic courses – either oral, inhaled or intravenous)
+3. Mortality (all-cause)
+4. Quality of life (QoL) measured using a validated tool
+a. CF Questionnaire-Revised version (CFQ-R) [41]
+b. CF QoL Questionnaire (CFQoL) [42]
+5. Isolation of MRSA or other organisms with new antibioticresistant phenotypes
+a. P aeruginosa
+b. Other previously uncultured organisms
+c. Small colony variants of S aureus
+6. Growth and nutritional status
+a. Weight (kg)
+b. Height (cm)
+c. Body mass index (BMI) (kg/m2)
+d. Lean body mass (%)
+e. Fat body mass (%)
+7. Adverse effects of treatment
+a. Mild (not requiring treatment)
+b. Moderate (requiring treatment or admission or cessation of
+treatment, or a combination of these)
+c. Severe (life-threatening)
+8. Elimination of carrier status (nasal or skin)
+9. Pulmonary exacerbations (frequency or time to next event)
+10.Cost of care (assessed via proxy measures of healthcare
+utilisation)
+
+Search methods for identification of studies
+We searched for all relevant published and unpublished trials
+without restrictions on language, year or publication status.
+
+Any combination of topical, inhaled, oral or intravenous antibiotics
+for treating MRSA once detected on clinically relevant CF
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Electronic searches
+We identified relevant studies from the Group's Cystic Fibrosis
+Trials Register using the terms: (staphylococcus aureus or mixed
+infections) AND (eradication OR unknown). Relevant studies have
+been tagged with these terms for indexing purposes in the Cystic
+Fibrosis Trials Register. Each study lists every identified reference
+relevant to that study, including conference abstracts, full papers
+and any subsequent corrections or retractions.
+The Cystic Fibrosis Trials Register is compiled from electronic
+searches of the Cochrane Central Register of Controlled Trials
+(CENTRAL) (updated with each new issue of the Cochrane Library),
+weekly searches of MEDLINE, a search of Embase to 1995 and the
+prospective handsearching of two journals – Pediatric Pulmonology
+and the Journal of Cystic Fibrosis. Unpublished work is identified
+by searching the abstract books of three major cystic fibrosis
+conferences: the International Cystic Fibrosis Conference; the
+European Cystic Fibrosis Conference and the North American Cystic
+Fibrosis Conference. For full details of all searching activities for
+the register, please see the relevant sections of the Cochrane Cystic
+Fibrosis and Genetic Disorders Group website.
+Date of the latest search: 28 April 2026.
+We also searched the following databases using the Cochrane
+highly sensitive search strategy for identifying randomised
+controlled trials and controlled clinical trials (as described in the
+Cochrane Handbook for Systematic Reviews of Interventions [43])
+and trial registries:
+1. MEDLINE Ovid (1946 to 28 April 2026);
+2. PubMed (www.ncbi.nlm.nih.gov/pubmed/; 1946 to 28 April
+2026);
+3. US National Institutes of Health Ongoing Trials Register
+Clinicaltrials.gov (www.clinicaltrials.gov; searched on 28 April
+2026);
+4. World Health Organisation International Clinical Trials Registry
+Platform (WHO ICTRP) (trialsearch.who.int/; searched on 28
+April 2026);
+5. ISRCTN registry (www.isrctn.com/; searched on 28 April 2026).
+For details of our search strategies, please see Supplementary
+material 1. For the 2026 update, the search strategies for MEDLINE
+Ovid and PubMed were amended in light of previous peer review
+comments.
+
+Cochrane Database of Systematic Reviews
+
+were either DL, MM or AS; for the current version, SS and NJ
+undertook these tasks.
+Selection of studies
+Two review authors independently screened trials for inclusion
+in this review in accordance with methods described in the
+Cochrane Handbook for Systematic Reviews of Interventions [53].
+Both authors independently examined the title and abstracts to
+exclude duplicate publications, case reports, review articles and
+unrelated articles. The same authors independently examined the
+full-text publications of the remaining trials to assess eligibility.
+Data extraction and management
+Two review authors extracted information on trial methodology,
+participant characteristics and results data using standardised data
+acquisition forms, upon which all authors agreed. We resolved
+disagreements through discussion between all authors. Where
+information was incomplete or unclear, we contacted the lead
+author of the paper where possible. Where studies reported
+multiple measures for a single outcome, we have reported all
+available validated measures where data permitted.
+We grouped outcome data into those measured at up to 14 days, up
+to one month, up to three months, up to six months and up to 12
+months after MRSA therapy.
+Risk of bias assessment in included studies
+Two review authors independently assessed the risk of bias using
+methods described in the Cochrane Handbook for Systematic
+Reviews for Interventions [54]. In particular, we examined the
+methods of randomisation and blinding, and whether any
+participants lost to follow-up were accounted for and justified.
+We sought to identify selective reporting by comparing the full
+report to the protocol. Each author independently judged each
+domain as having low, high or unclear risk of bias [54]. Only one
+of our outcomes (QoL) was subjective, with the potential of being
+influenced by knowledge of intervention received (performance
+bias). We agreed to assess all outcomes (subjective and objective) in
+the same way, but carefully considered how this issue might affect
+any judgement.
+Measures of treatment effect
+
+The authors also contacted primary authors and research
+institutions of ongoing identified trials for unpublished data.
+
+For dichotomous data (e.g. eradication achieved or not), we
+analysed the data on an intention-to-treat basis, irrespective of
+compliance or dropout secondary to adverse effects. We sought
+data based on each possible outcome event for each treatment arm
+and calculated the odds ratio (OR) and its 95% confidence interval
+(CI). For continuous data, we reported the mean difference (MD) of
+the effect of each variable along with its 95% CI.
+
+Data collection and analysis
+
+Unit of analysis issues
+
+Below we report the methods we have employed up to and
+including this 2025 update, given the data which were available.
+In Supplementary material 7, we present the data collection and
+analysis plan published in our protocol [44]. In future updates
+of this review, we will employ these as available data allow.
+One author (MM) was the lead investigator on the included trial
+Muhlebach 2017 [45, 46, 47, 48, 49, 50, 51, 52] and was not involved
+in any assessment or data extraction for this trial. Up to 2025, the
+two authors undertaking independent data collection and analysis
+
+We did not include cross-over RCTs or cluster-RCTs for reasons given
+in Supplementary material 7.
+
+Searching other resources
+
+Dealing with missing data
+If data relating to our outcomes were missing, we contacted the
+primary investigator(s) for clarification.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Reporting bias assessment
+We assessed selective reporting of results by comparing (where
+available) the outcomes listed in the trials' original protocols to
+those reported in the final papers. We also searched clinical trials
+registries for details of the included trials. We contacted the primary
+investigator(s) of included trials to determine whether they were
+aware of any relevant unpublished data.
+Synthesis methods
+We analysed data using a fixed-effect meta-analysis; statistical
+heterogeneity between trials did not reach the level at which we
+would have performed a random-effects meta-analysis.
+We used the I2 statistic and the Chi2 test to assess statistical
+heterogeneity between trials. The importance of the observed
+value of I2 depends, firstly, on the magnitude and direction of
+effects, and secondly, on the strength of evidence for heterogeneity
+(e.g. P value for Chi2) [55]. We planned to consider values of 0% to
+40% to represent little to no heterogeneity, 30% to 60% as moderate
+heterogeneity, 60% to 90% as substantial heterogeneity, and values
+of more than 90% as demonstrating considerable heterogeneity.
+
+Cochrane Database of Systematic Reviews
+
+of findings 3). We reported the outcomes listed below, but did
+not prespecify a time point for data reporting and presented
+data at the end of study or follow-up. Two authors (SS and NJ)
+independently determined the certainty of the evidence using the
+GRADE approach, and rated this with regard to the risk of bias
+or trial limitations, directness, consistency of results, precision,
+publication bias and effect size [58, 59]. We downgraded the
+certainty of the evidence by one level for trial limitations related to
+bias.
+1. Eradication of MRSA from respiratory culture;
+2. Time until the next positive MRSA isolate;
+3. QoL;
+4. Lung function (change from baseline in FEV1% predicted);
+5. Growth and nutritional state (change in weight in kg);
+6. Frequency of pulmonary exacerbation;
+7. Adverse effects of treatment.
+
+Consumer involvement
+Each iteration of this review (including the protocol) has been
+reviewed by a consumer peer reviewer.
+
+Investigation of heterogeneity and subgroup analysis
+We did not need to investigate heterogeneity using our planned
+subgroup analyses [Supplementary material 7] as we were not able
+to combine a sufficient number of trials for a single outcome.
+Equity-related assessment
+Major health inequalities are not generally relevant in genetic
+conditions such as CF, but recently published ECFS standards of
+care did highlight equity issues for the global CF population [56].
+The reported prevalence of CF is higher in high compared to lowand middle-income countries (LMIC) [57], but it is not clear whether
+this observation is influenced by underdiagnosis and reduced
+survival in LMICs. We informally considered the potential effects of
+the location of the included trials and the global availability of the
+treatments assessed.
+Sensitivity analysis
+We were not able to conduct our planned sensitivity analyses
+[Supplementary material 7] due to a lack of data.
+Certainty of the evidence assessment
+In 2018, in line with Cochrane guidance, the authors added a
+summary of findings table for each comparison presented in the
+review (Summary of findings 1; Summary of findings 2; Summary
+
+RESULTS
+Description of studies
+Please see the characteristics tables and the overview of included
+studies and synthesis table for further details (Supplementary
+material 2; Supplementary material 3; Table 1).
+Results of the search
+We identified a total of 166 records (88 trials) from database
+searching, including 14 records from the ongoing trials registers
+(www.clinicaltrials.gov; www.isrctn.org; trialsearch.who.int/).
+We deemed five trials (21 records) with 410 participants eligible for
+inclusion in this review (Dasenbrook 2015 [60, 61, 62]; Dezube 2019
+[63, 64, 65, 66, 67, 68]; Dolce 2019 [69, 70, 71]; Muhlebach 2017;
+NCT03181932 [72]). In the previous version of this review, we had
+listed two of these as excluded (Dasenbrook 2015; NCT03181932).
+Currently, we have excluded a total of 84 trials with reasons, and
+listed one trial as ongoing (STAR-TER [73, 74]; there are two records
+for this trial, one of which is also listed under the included trial,
+Muhlebach 2017). There are currently no trials listed as awaiting
+classification.
+Please also see the PRISMA study flow diagram (Figure 1).
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. Flow of studies from searches
+
+164 records
+identified through
+database
+searching and 14
+records from
+ongoing trials
+registers
+
+0 records
+identified through
+other sources
+
+178 records after
+duplicates removed
+
+178 records
+screened
+
+33 records
+excluded as
+irrelevant
+
+84 studies (123
+records) excluded
+with reasons:
+Ineligible study
+design (42 trials)
+
+145 full-text
+articles assessed
+for eligibility
+
+Ineligible
+intervention (19
+trials)
+Ineligible
+participants (23
+trials)
+1 study (2 records)
+listed as ongoing (1
+of these references
+is also listed under
+an included study)
+
+5 studies (21
+records) included
+in qualitative
+synthesis
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Figure 1. (Continued)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+5 studies (21
+records) included
+in qualitative
+synthesis
+
+5 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+Included studies
+Details of the five included trials are summarised below
+(Dasenbrook 2015; Dezube 2019; Dolce 2019; Muhlebach 2017;
+NCT03181932) and further details presented in Supplementary
+material 2.
+Trial design
+Two trials were non-blinded, open-label RCTs, comparing active
+MRSA eradication treatment to observation only (Dolce 2019;
+Muhlebach 2017). Three trials were double-blind, placebocontrolled RCTs (Dasenbrook 2015; Dezube 2019; NCT03181932).
+One phase 2a trial (Dasenbrook 2015) and a phase 3 trial
+(NCT03181932) compared different vancomycin regimens to
+placebo over 28 days and 24 weeks (three treatment cycles of
+28 days on-treatment then off-treatment), respectively. The phase
+2a trial started at a lower dose for the first cohort and increased
+dosing for the second cohort after review by a safety committee;
+participants were followed for a maximum of 56 days (Dasenbrook
+2015). The phase 3 trial fed into a further 24-week open-label trial,
+where the participants who continued remained in the groups
+to which they were originally randomised (NCT03181932). The
+third trial assessing vancomycin evaluated the efficacy of a 28-day
+eradication strategy of oral and topical antibiotics only (control
+group) to oral and topical antibiotics plus inhaled vancomycin
+(intervention) (Dezube 2019).
+All trials were multicentre and of differing durations. One trial
+involved five centres in Italy where participants were followed up
+for six months (Dolce 2019). The remaining trials were conducted
+in North America; one involved 14 centres in the USA where
+participants were followed for up to six months (Muhlebach 2017),
+one involved two centres in the USA where participants were
+followed up for three months (Dezube 2019), one involved 38
+centres in the USA with participants followed up to a maximum
+of eight weeks post-treatment (Dasenbrook 2015), and the final
+trial involved 76 centres in the USA and Canada where participants
+were followed for 24 weeks during the double-blind phase
+(NCT03181932).
+Participants
+A total of 410 participants were included across the five trials,
+with sample sizes ranging from 29 participants (Dezube 2019) to
+188 participants (NCT03181932). Two trials included participants
+over four years of age (Dolce 2019; Muhlebach 2017), one trial
+included participants over six years of age (NCT03181932), while
+
+the remaining two trials included participants aged over 12 years
+(Dasenbrook 2015; Dezube 2019). The average age of participants
+in each trial ranged from a mean of 11.5 years (Muhlebach 2017) to
+a reported median of 25 years (Dezube 2019). There were virtually
+equal numbers of males and females in three trials (Dasenbrook
+2015; Dezube 2019; NCT03181932), but slightly more males in two
+studies (57%, Dolce 2019; 56%, Muhlebach 2017).
+Two trials included people with CF with newly-acquired MRSA
+from respiratory culture (Dolce 2019; Muhlebach 2017). Dezube
+2019 included participants with persistent MRSA (defined as two
+positive MRSA respiratory cultures in the prior two years at least six
+months apart, plus two positive MRSA respiratory cultures during
+the screening period). Additionally, at least 50% of the respiratory
+cultures from the time of the first MRSA culture (in the prior two
+years) had to have been positive for MRSA (Dezube 2019). Two trials
+included participants who had a positive MRSA culture at screening
+as well as at least two prior sputum or throat swab cultures positive
+for MRSA, of which at least one was over six months prior to
+screening (Dasenbrook 2015; NCT03181932).
+Further participant details are presented in Supplementary
+material 2. Across the studies, the investigators generally reported
+similar levels of lung function, weight and disease severity
+between treatment arms. In two studies, the control groups
+had more participants with P aeruginosa infection (Dolce 2019;
+NCT03181932), but one study specified that, even so, there were
+fewer participants with chronic P aeruginosa infection (Dolce 2019).
+Interventions
+Two trials compared active interventions to observation only
+(Dolce 2019; Muhlebach 2017). In both these trials, the active
+treatment comprised oral trimethoprim and sulfamethoxazole
+combined with rifampicin. However, one trial administered
+this combination for two weeks, combined with nasal, skin
+and oral decontamination and a three-week environmental
+decontamination (Muhlebach 2017), while the second trial
+administered this drug combination for 21 days, with five days
+intranasal mupirocin (Dolce 2019).
+In two trials, participants received inhaled vancomycin (AeroVanc)
+or matched placebo (Dasenbrook 2015; NCT03181932). The earlier
+phase 2a trial comprised two cohorts; the first cohort received
+32 mg inhaled vancomycin or matched placebo for 28 days,
+while the second (follow-on) cohort received 64 mg inhaled
+vancomycin or matched placebo for 28 days after approval by a data
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+monitoring committee (Dasenbrook 2015). In the later phase 3 trial,
+participants received either 30 mg inhaled vancomycin (AeroVanc)
+in two capsules (15 mg in each) or matched placebo twice daily for
+24 weeks (or three dosing cycles of 28 days of treatment followed
+by 28 days of observation) (NCT03181932).
+In the final trial, all participants received 28 days of oral
+trimethoprim and sulfamethoxazole combined with rifampicin,
+and nasal, skin and environmental decontamination (Dezube
+2019). Participants randomised to the intervention arm also
+received 28 days of nebulised vancomycin, whilst the control group
+received daily nebulised placebo.
+Outcome measures
+The primary outcome of three trials was MRSA eradication from
+the respiratory cultures of participants (Dezube 2019; Dolce 2019;
+Muhlebach 2017). Each trial used different definitions of MRSA
+eradication; one trial defined eradication as an MRSA-negative
+respiratory culture at day 28 (Muhlebach 2017), the second trial
+defined successful eradication as the absence of MRSA in at least
+three respiratory cultures over a period of six months (Dolce
+2019), whilst the primary outcome of the third trial was an
+MRSA-negative respiratory culture one month after treatment was
+completed at day 58 (Dezube 2019). One trial aimed to assess the
+clinical effectiveness of inhaled vancomycin powder in persistent
+MRSA infection in terms of successful response cycles, where
+a response in a cycle was defined by at least a 5% relative
+improvement in FEV1% predicted at the end of each respective
+cycle (NCT03181932). The final trial primarily assessed the change
+from baseline in MRSA sputum density (Dasenbrook 2015).
+All trials reported changes in spirometry (measured by FEV1 and
+FVC). Three trials reported respiratory symptoms as measured
+by CF-specific outcomes: CFQ-R respiratory domain scores
+(Dezube 2019; Muhlebach 2017; NCT03181932) and three by the
+Cystic Fibrosis Respiratory Symptom Diary-Chronic Respiratory
+Symptom Score (CFRSD-CRISS) (Dasenbrook 2015 Muhlebach
+2017; NCT03181932). Two studies reported the emergence of
+
+Cochrane Database of Systematic Reviews
+
+antibiotic-resistant organisms during the follow-up period (Dezube
+2019; Muhlebach 2017). Three trials reported details of the
+number of pulmonary exacerbations (Dolce 2019; Muhlebach
+2017; NCT03181932) and on adverse events (Dasenbrook 2015;
+Muhlebach 2017; NCT03181932). Two trials reported on nutritional
+status and the use of antibiotics (Dolce 2019; Muhlebach 2017).
+Ongoing studies
+The STaph Aureus Resistance-Treat Early and Repeat (STAR-TER)
+study, which is a USA-based, open-label, multicentre interventional
+study, is ongoing (STAR-TER). Its objective is to evaluate the
+microbiologic efficacy and safety of a streamlined treatment for
+early onset MRSA in individuals with CF aged two to 45 years. The
+six-month treatment duration will include four study visits and two
+courses of antibiotic treatment targeting MRSA. The comparator
+arm will be the observational arm of the earlier STAR-Too Trial
+(Muhlebach 2017) since a no-treatment arm would be unethical
+and conducting a non-inferiority design not feasible due to the
+required estimated sample size. To allow comparisons between
+STAR-TER and STAR-TOO, STAR-TER was designed to mirror STARTOO as closely as possible (STAR-TER). Outcomes will include MRSA
+cultures or infection and pulmonary exacerbations. The study is
+expected to be completed by the end of 2025 (STAR-TER). Details
+are presented in Supplementary material 4 .
+Excluded studies
+We excluded 84 trials. We classed 42 trials as having an incorrect
+study design, including non-randomised trials, cross-over trials
+and pharmacokinetic trials. In 19 trials, the interventions were
+not relevant to our review and in 23 trials the participants
+were not relevant to our review. Further details are presented in
+Supplementary material 3.
+
+Risk of bias in included studies
+We have described the features of the included trials in the
+Supplementary material 2 table, and present our summary of risk
+of bias judgements of the included trials in Figure 2.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding of participants and personnel (performance bias): All outcomes
+
+Blinding of outcome assessment (detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 2. Risk of bias summary: review authors' judgements about each risk of bias item for each included trial
+
+Dasenbrook 2015
+
+?
+
+?
+
++
+
++
+
++
+
++
+
+?
+
+Dezube 2019
+
++
+
++
+
++
+
+?
+
+−
+
++
+
+?
+
+Dolce 2019
+
++
+
++
+
+−
+
+?
+
+−
+
++
+
++
+
+Muhlebach 2017
+
++
+
++
+
+−
+
+?
+
++
+
++
+
+?
+
+NCT03181932
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Randomisation
+The risk of selection bias was low in four trials which used
+randomisation sequences generated by computer or statistical
+software to allocate participants to treatment groups (Dezube 2019;
+Dolce 2019; Muhlebach 2017; NCT03181932). One trial had an
+unclear risk of bias since it was described as randomised without
+specifying the method of randomisation (Dasenbrook 2015).
+Allocation concealment
+We judged the risk of bias linked to allocation concealment to
+be low for four trials (Dezube 2019; Dolce 2019; Muhlebach 2017;
+NCT03181932). Two trials used interactive web-based systems to
+allocate each enroled participant to a treatment group, so it was
+not possible for the investigators to know the allocation sequence
+in advance (Muhlebach 2017; NCT03181932). In the Dolce 2019 trial,
+treatment assignments were organised remotely via email and the
+people involved in randomisation and in treatment assignments
+were kept separate. In the Dezube 2019 trial, access to the
+randomisation code was strictly controlled to ensure concealment
+of allocation. One trial had an unclear risk of bias since no methods
+of concealing allocation were described (Dasenbrook 2015).
+Blinding
+In two trials, neither the participants nor trial personnel were
+blinded to the treatment regimen, and we judged the risk of bias
+from blinding to be high (Dolce 2019; Muhlebach 2017). It was not
+possible to blind participants as rifampicin discolours urine and
+secretions in a way that would be difficult to mimic with placebo
+(Dolce 2019; Muhlebach 2017). Furthermore, one trial involved
+enhanced house cleaning (Muhlebach 2017).
+The remaining three trials stated that investigators, research staff
+and participants were all blinded to the identity of intervention
+and placebo treatments, and we judged the risk of bias to be
+low (Dasenbrook 2015; Dezube 2019; NCT03181932). One trial
+gave further details describing the packaging and labelling of
+the intervention and taste-matched placebo treatments being
+identical, and the results of vancomycin serum concentrations not
+being available to investigators (Dezube 2019). It should be noted
+that NCT03181932 had a second open-label phase where blinding
+was lifted.
+
+Cochrane Database of Systematic Reviews
+
+The dropout rate across arms in the final trial was 48% with the
+main cause being the need for administration of a further antibiotic
+due to changes in participants' clinical condition during follow-up
+(Dolce 2019).
+Selective reporting
+There was no evidence of selective reporting in any of the included
+trials where both primary and secondary outcome measures were
+reported as described in the trials' databases (low risk of bias)
+(Dasenbrook 2015; Dezube 2019; Dolce 2019; Muhlebach 2017;
+NCT03181932).
+Other risks of bias
+We judged there to be an unclear risk of other bias in four trials
+(Dasenbrook 2015; Dezube 2019; Muhlebach 2017; NCT03181932).
+Two trials only provided results on trial registry databases without
+any corresponding peer-reviewed publications (Dasenbrook 2015;
+NCT03181932). Difficulties in the Dezube 2019 trial led to
+recruitment being closed early. In the second trial, the power
+calculation required the randomisation of 90 participants; however,
+the data monitoring committee recommended stopping the trial
+after 45 participants had been enroled on the grounds of clinical
+efficacy (Muhlebach 2017). We judged there to be a low risk of bias
+in one trial where we did not identify any other sources of potential
+bias (Dolce 2019).
+
+Synthesis of results
+We have analysed the extracted data where we are able
+(Supplementary material 5; Supplementary material 6). Using
+GRADE and incorporating the risk of bias judgements, we have
+graded the certainty of the evidence for the outcomes included in
+the summary of findings tables with the certainty of the evidence
+ranging from very low to high. For the definitions of these gradings,
+please refer to the summary of findings tables (Summary of findings
+1; Summary of findings 2; Summary of findings 3). Below we
+report only those outcomes for which we have data or narrative
+results, numbered as above in Outcome measures. For some of the
+comparisons, not all outcomes were reported because they were
+not measured by the included studies.
+Oral antibiotics versus no treatment
+
+Two trials reported blinding of outcome assessors resulting in a
+low risk of detection bias (Dasenbrook 2015; NCT03181932), but
+three trials did not specifically discuss the blinding of outcome
+assessors, resulting in an unclear risk of bias (Dezube 2019; Dolce
+2019; Muhlebach 2017).
+
+Two trials compared oral antibiotics to observation only (n = 106)
+(Dolce 2019; Muhlebach 2017); by six months, 29 participants had
+dropped out of one trial (Dolce 2019). Please see Summary of
+findings 1.
+
+Incomplete outcome data
+
+1. Eradication of MRSA
+
+We judged three trials to have a low risk of bias due to incomplete
+outcome data (Dasenbrook 2015; Muhlebach 2017; NCT03181932).
+In these trials, 15% or less of participants were missing data
+and, in two trials, reasons for all missing participants were given
+(Muhlebach 2017; NCT03181932).
+
+We elected not to combine the results for this outcome due to the
+different definitions of eradication which were employed by each
+trial (Dolce 2019; Muhlebach 2017). We graded all the evidence for
+this outcome as low certainty, meaning that oral antibiotics may
+have little or no effect on the eradication of MRSA. However, for
+one trial, this confidence contrasts with the findings of the Data
+Safety and Monitoring Committee who recommended terminating
+the STAR-TOO trial due to seeing "a significant difference with
+treatment" for the primary endpoint (MRSA status at day 28) stating
+it would not be ethically justified to randomise further participants
+to no treatment at this time (Muhlebach 2017).
+
+We judged the risk of attrition bias in the remaining two trials to
+be high (Dezube 2019; Dolce 2019). In the Dezube 2019 trial, 28%
+of participants in the intervention arm dropped out due to adverse
+respiratory events related to the treatment drug. A total of 53% of
+the observation-only arm dropped out (almost all due to the need
+for antibiotics, with one participant undergoing a lung transplant).
+
+Critical outcomes
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+One trial reported the number of participants who were MRSAnegative at day 28, and the number who remained MRSA-negative
+at day 168 (reported at up to six months) (Muhlebach 2017). At
+day 28, 18 out of 22 (82%) participants on active treatment were
+MRSA-negative compared to five out of 19 (26%) participants in the
+control group (OR 12.60, 95% CI 2.84 to 55.84; P = 0.0009; 1 trial, 41
+participants; low-certainty evidence). However, by six months, 12
+out of 21 participants (57%) in the active treatment arm compared
+to eight out of 15 (53%) participants in the control group remained
+MRSA-negative (OR 1.17, 95% CI 0.31 to 4.42; P = 0.82; 1 trial, 36
+participants; low-certainty evidence; Analysis 1.1).
+The second trial reported successful eradication, defined as three
+negative MRSA respiratory cultures over a six-month period (Dolce
+2019). In the active treatment arm, 12 out of 19 participants (63%)
+fulfilled this definition compared to five out of 13 (38%) participants
+in the control group (OR 2.74, 95% CI 0.64 to 11.75; P = 0.17; 1 trial,
+32 participants; low-certainty evidence; Analysis 1.1).
+Important outcomes
+
+Cochrane Database of Systematic Reviews
+
+in the treatment arm and nine (43%) in the control arm were treated
+with anti-MRSA antibiotics (OR 0.80, 95% CI 0.24 to 2.64; P = 0.71;
+1 trial, 45 participants; Analysis 1.5). This trial also reported that
+the use of non-MRSA antibiotics (oral, inhaled or intravenous) was
+similar across groups throughout the trial (Muhlebach 2017).
+The second trial reported the number of participants treated with
+intravenous antibiotics in each arm from baseline to six months
+(Dolce 2019). Six out of 19 participants (32%) in the treatment arm,
+and four out of 13 participants (31%) in the placebo arm were
+treated with intravenous antibiotics (OR 1.04, 95% CI 0.23 to 4.77;
+P = 0.96; 1 trial, 32 participants; Analysis 1.5). Investigators also
+reported no differences in the number of pulmonary exacerbations,
+hospitalisations, or total days of antibiotics (oral, inhaled, or
+intravenous) between treatment arms (Dolce 2019).
+3. Mortality
+
+No deaths were reported in either trial (Dolce 2019; Muhlebach
+2017).
+
+1. Lung function
+
+4. QoL
+
+a. FEV1% predicted
+
+Only one trial (n = 45) in this comparison reported QoL (Muhlebach
+2017). There may be little or no effect of oral antibiotics on
+participant-reported outcomes based on responses to the Cystic
+Fibrosis Respiratory Symptom Diary Chronic Respiratory Infection
+Symptom Scale (CFRSD- CRISS) either at day 28 (MD -6.72, 95%
+CI -14.36 to 0.92; P = 0.08; 1 trial, 41 participants; Analysis 1.6)
+or at day 168 (MD 5.14, 95% CI -5.06 to 15.34; P = 0.32; 1 trial,
+37 participants; low-certainty evidence; Analysis 1.6). Similarly, we
+are very uncertain of the intervention effect on CFQ-R respiratory
+domain scores at day 28 (MD -0.26, 95% CI -11.32 to 10.80; P = 0.96;
+1 trial, 40 participants; Analysis 1.7) or at day 168 (MD -3.94, 95% CI
+-13.96 to 6.08; P = 0.44; 1 trial, 37 participants; Analysis 1.7).
+
+One trial (n = 35) reported this outcome as FEV1% predicted
+(absolute change from baseline) at both day 28 and day 168
+(reported at up to six months) (Muhlebach 2017). The second
+trial reported the mean absolute change from baseline in FEV1%
+predicted only at six months (Dolce 2019). Although mean values
+were consistently greater in the active treatment group compared
+to the observation group at both up to one month and up to six
+months, there may be little or no effect of oral antibiotics on FEV1%
+predicted.
+The absolute change in FEV1% predicted at up to one month (n = 35)
+showed little or no difference between groups in Muhlebach 2017
+(MD 4.79%, 95% CI -0.89 to 10.47; P = 0.10; 1 trial, 35 participants;
+Analysis 1.2). However, a meta-analysis of the data from both
+included trials may show a greater absolute change from baseline
+in FEV1% predicted at six months with active treatment (n = 58)
+(MD 5.67% predicted, 95% CI 1.43 to 9.90; P = 0.009; 2 trials,
+58 participants; low-certainty evidence; Analysis 1.2; Dolce 2019;
+Muhlebach 2017).
+c. Other validated measures of lung function
+
+When data from Muhlebach 2017 were analysed, there was no
+evidence of a difference between treatment or observation in
+absolute change from baseline in FEV1 (L) at up to one month (MD
+0.11 L, 95% CI -0.01 to 0.23; P = 0.07; 1 trial, 35 participants; Analysis
+1.3) or at up to six months (MD 0.06 L, (95% CI -0.06 to 0.18; P = 0.33;
+1 trial, 31 participants; Analysis 1.3). This was replicated in the data
+for the relative change from baseline in FEV1 (L) at up to one month
+(MD 4.89%, 95% CI -0.61 to 10.39; P = 0.08; 1 trial, 35 participants;
+Analysis 1.4) and at up to six months (MD 3.08%, 95% CI -2.21 to
+8.37; P = 0.25; 1 trial, 31 participants; Analysis 1.4).
+2. Overall antibiotic use
+
+Both trials reported this outcome (n = 77).
+In one trial, there was no evidence of any difference between the
+rate of anti-MRSA antibiotic usage between the two trial arms
+(Muhlebach 2017): between day 28 to 168, nine (38%) participants
+
+5. Isolation of MRSA or other organisms with new antibiotic-resistant
+phenotypes
+
+One trial (n = 45) reported this outcome (Muhlebach 2017).
+No emergent MRSA resistance to the antibiotics used or the
+appearance of small colony variants was identified in either
+treatment arm (Muhlebach 2017). In particular, investigators found
+no difference between the treatment arms in the proportion
+of participants testing positive for P aeruginosa from screening
+through day 28 (OR 0.59, 95% CI 0.11 to 3.06; P = 0.53; 1 trial, 41
+participants; Analysis 1.8) and to day 168 (OR 0.67, 95% CI 0.11 to
+3.87; P = 0.65; 1 trial, 36 participants; Analysis 1.8).
+6. Growth and nutritional status
+
+Both trials reported this outcome (Dolce 2019; Muhlebach 2017).
+a. Weight (kg)
+
+Based on data from one study (Muhlebach 2017), there may be little
+or no effect of treatment on weight at day 28, (MD 0.07 kg, 95% CI
+-0.77 to 0.91; P = 0.87; 1 trial, 43 participants; Analysis 1.9) and at
+day 168 (MD -0.19 kg, 95% CI -1.70 to 1.32; 1 trial, 38 participants; P
+= 0.81; 1 trial, 38 participants; low-certainty evidence; Analysis 1.9).
+b. BMI
+
+At six months, data from the Dolce 2019 trial showed no difference
+in the mean change in BMI from baseline (MD 0.92 kg/m2, 95% CI
+-0.12 to 1.96; P = 0.08; 1 trial, 32 participants; Analysis 1.10).
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+7. Adverse effects of treatment
+
+One trial (n = 45) reported adverse effects (Muhlebach 2017). See
+also outcome 5 above, given that the use of anti-staphylococcal
+antibiotics, particularly in prophylactic or prolonged regimens, can
+lead to an increased risk of subsequent Pseudomonas aeruginosa
+respiratory infections [3, 4, 5] .
+The evidence suggests that treatment results in little or no
+difference to the incidence of any of the reported adverse
+event types (all reported adverse events are presented in
+Analysis 1.11) (low-certainty evidence). None of the adverse events
+were considered serious or required hospitalisation. The most
+frequently occurring adverse events in both treatment arms
+were gastrointestinal disorders, affecting 46% of participants
+randomised to active treatment and 24% to observation only
+(OR 2.71, 95% CI 0.75 to 9.79; P = 0.13; 1 trial, 45 participants;
+Analysis 1.11). Two gastrointestinal complaints led to a temporary
+discontinuation of rifampicin, whereas one participant had to
+discontinue all antibiotics due to urticaria. Other adverse events
+were: skin and subcutaneous tissue disorders (OR 5.26, 95% CI 0.56
+to 49.29; P = 0.15); injury, poisoning and procedural complications
+(OR 7.00, 95% CI 0.34 to 143.85; P = 0.21); nervous system disorders
+(OR 4.78, 95% CI 0.22 to 105.36; P = 0.32); general disorders and
+administration site conditions (OR 2.86, 95% CI 0.27 to 29.80; P =
+0.38); musculoskeletal and connective tissue disorders (OR 2.74,
+95% CI 0.11 to 71.04; P = 0.54); eye disorders (OR 1.82, 95% CI 0.15
+to 21.62; P = 0.64); ear and labyrinth disorders (OR 1.82, 95% CI
+0.15 to 21.62; P = 0.64); infections and infestations (OR 1.36, 95%
+CI 0.20 to 9.02; P = 0.75); psychiatric disorders (OR 0.87, 95% CI
+0.05 to 14.82; P = 0.92); blood and lymphatic system disorders (OR
+0.87, 95% CI 0.05 to 14.82; P = 0.92); metabolism and nutrition
+disorders (OR 0.86, 95% CI 0.11 to 6.73; P = 0.89); investigations
+(OR 0.86, 95% CI 0.15 to 4.79; P = 0.86); and congenital, familial
+and genetic disorders (OR 0.28, 95% CI 0.01 to 7.22; P = 0.44)
+(Analysis 1.11). Two serious adverse events occurred during the first
+28 days of the trial, one in the treatment arm (increased cough)
+and one in the control arm (cellulitis of the eyelid). Three instances
+of antibiotic discontinuation due to adverse events "probably"
+related to the trial drug were reported in this trial (Muhlebach 2017)
+(low-certainty evidence).
+8. Elimination of carrier status (nasal)
+
+One trial (n = 45) reported this outcome (Muhlebach 2017).
+At screening, 14 of 45 participants had nasal MRSA colonisation with
+similar distribution across groups: six out of 24 (25%) in the active
+treatment and eight out of 21 (38%) in the control arms (P = 0.52).
+No treatment-related differences emerged during the course of the
+trial. No other data were available for analysis (Muhlebach 2017).
+
+Cochrane Database of Systematic Reviews
+
+the Muhlebach 2017 trial reported for the rate of hospitalisation of
+participants from screening through day 168: this was lower in the
+treatment arm compared to the observation arm (rate ratio 0.22,
+95% CI 0.05 to 0.72; P = 0.01).
+The Dolce 2019 trial did not report any differences in the
+mean number of pulmonary exacerbations experienced by either
+treatment arm over the six months of the study (MD 0.15, 95%
+CI -0.54 to 0.84; 1 study, 32 participants; P = 0.67; low-certainty
+evidence; Analysis 1.13).
+10. Cost of care
+
+Although no health economic analysis was performed in any of
+the included trials, it could be speculated that the lower rate of
+hospitalisations in the treatment arm of one trial would equate
+to a lower cost of care (Muhlebach 2017). However, based on the
+evidence provided, we are unable to comment further.
+Nebulised antibiotics versus placebo
+Two placebo-controlled trials reported this comparison (275
+randomised; 251 analysed) (Dasenbrook 2015; NCT03181932). The
+earlier phase 2a trial lasted for four weeks and administered
+two doses of inhaled vancomycin (32 mg or 64 mg twice daily)
+(Dasenbrook 2015). The later trial (NCT03181932) consisted of two
+parts: a double-blind initial period (up to 24 weeks) followed by an
+open-label follow-on period with a 30 mg twice daily dose; below,
+we report only the data from the initial double-blind phase of this
+trial. We present our assessments of the certainty of the evidence
+in Summary of findings 2.
+Critical outcomes
+1. Eradication of MRSA (as defined by negative respiratory culture
+after completion of the eradication protocol)
+
+While not reporting the eradication of MRSA as such, Dasenbrook
+2015 did report the change from baseline in the number of MRSA
+CFUs in sputum at day 8, day 15 and day 29. While there was no
+difference between vancomycin 32 mg and placebo at any time
+point: at day 8 (MD 0.01, 95% CI -0.59 to 0.61; P = 0.97; 1 trial, 37
+participants; Analysis 2.1), at day 15 (MD -0.64, 95% CI -1.39 to 0.11;
+P = 0.09; 1 trial, 35 participants; Analysis 2.1) and day 29 (MD 0.05,
+95% CI -0.45 to 0.55; P = 0.05; 1 trial 34 participants; Analysis 2.1),
+in the vancomycin 64 mg group there was a decrease in MRSA CFUs
+at each time point: at day 8 (MD -1.12, 95% CI -1.66 to -0.58; P <
+0.0001; 1 trial, 46 participants; Analysis 2.1), at day 15 (MD -1.40,
+95% CI -2.02 to -0.78; P < 0.00001; 1 trial, 41 participants; Analysis
+2.1) and day 29 (MD -0.79, 95% CI -1.39 to -0.19; P = 0.01; 1 trial, 34
+participants; Analysis 2.1).
+Important outcomes
+
+9. Frequency of pulmonary exacerbations
+
+1. Lung function
+
+Both trials reported this outcome (Dolce 2019; Muhlebach 2017).
+Treatment may have little or no effect on the frequency of
+pulmonary exacerbations, as the evidence is very uncertain.
+
+a. FEV1% predicted
+
+In Muhlebach 2017 (n = 45), 13% of participants in the treatment
+arm experienced at least one pulmonary exacerbation between
+screening and day 28 compared to 33% in the observation arm
+(calculated as the proportion of participants experiencing an event
+per 28 days of follow-up) (OR 0.29, 95% CI 0.06 to 1.30; P = 0.10; 1
+trial, 45 participants; Analysis 1.12). Though not a stated outcome
+for this review, we feel it is important to present the data that
+
+Investigators in both trials assessed lung function in terms of
+FEV1% predicted, both as absolute change from baseline (Analysis
+2.2) and relative change from baseline (Analysis 2.3); both trials
+reported at four weeks (Dasenbrook 2015; NCT03181932), but only
+one trial reported at 12 weeks and 20 weeks (NCT03181932). The
+data showed that inhaled antibiotics probably make little or no
+difference in FEV1% predicted at four weeks for both low-dose
+groups (30 mg or 32 mg vancomycin) (MD 0.54, 95% CI -1.71 to 2.80;
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+2 studies, 168 participants; P = 0.64; moderate-certainty evidence;
+Analysis 2.2) and the 64 mg dose group (MD 1.93, 95% CI -1.49
+to 5.35; 1 study, 37 participants; P = 0.27; Analysis 2.2), although
+treatment probably increases the absolute change from baseline
+at 20 weeks (MD 3.55% predicted, 95% CI 0.33 to 6.77; P = 0.03; 1
+study, 133 participants; moderate-certainty evidence; Analysis 2.2).
+Investigators from NCT03181932 also reported the relative change
+in FEV1% predicted at four weeks (MD 3.20, 95% CI -2.14 to 8.54;
+P = 0.24; 1 trial 133 participants; Analysis 2.3), 12 weeks (MD 1.50,
+95% CI -3.84 to 6.84; P = 0.58; 1 trial 133 participants; Analysis 2.3),
+and 20 weeks (MD 3.90, 95% CI -2.07 to 9.87; P = 0.20; 1 trial 133
+participants; Analysis 2.3); the mean treatment difference across all
+post-baseline visits (at 20 weeks) (MD 26.60, 95% CI -93.04 to 146.24;
+P = 0.66; 1 trial, 133 participants; Analysis 2.4); and the number
+of successful response cycles at 20 weeks (where a successful
+cycle was defined as ≥ 5% improvement in FEV1% predicted): no
+successful cycles (OR 0.83, 95% CI 0.40 to 1.73; P = 0.63; 1 trial, 128
+participants; Analysis 2.5); one successful cycle (OR 0.59, 95% CI
+0.28 to 1.23; P = 0.16; 1 trial, 128 participants; Analysis 2.5); two
+
+Cochrane Database of Systematic Reviews
+
+successful cycles (OR 2.02, 95% CI 0.81 to 5.03; P = 0.13; 1 trial,
+128 participants; Analysis 2.5); and three successful cycles (OR 1.70,
+95% CI 0.57 to 5.09; P = 0.34; 1 trial, 128 participants; Analysis 2.5).
+There was no evidence of any difference in effect between inhaled
+vancomycin or placebo for either of these measures.
+b. FVC% predicted
+
+Additionally, Dasenbrook 2015 reported the absolute change from
+baseline in FVC% predicted at four weeks and found no evidence
+of a difference in effect between vancomycin 32 mg (MD-1.74, 95%
+CI -5.28 to 1.80; P = 0.34; 1 trial, 35 participants; Analysis 2.6) or
+vancomycin 64 mg (MD 2.01, 95% CI -2.18 to 6.20; P = 0.35; 1 trial, 37
+participants; Analysis 2.6) and the respective placebo doses.
+2. Overall antibiotic use
+
+Only one trial reported this outcome and provided the median
+(95% CI) number of days until additional antibiotics were given
+(Dasenbrook 2015).
+
+Vancomycin
+
+Placebo
+
+32 mg
+
+69.5 days (34.0 to 107.0), n = 20
+
+80.0 days (23.0 to NA1), n = 20
+
+64 mg
+
+48.0 days (14.0 to 66.0), n = 24
+
+NA2 (43.0 to NA2), n = 23
+
+1 95% CI is not calculable because 50% of participants were
+
+7. Adverse effects of treatment
+
+censored at the time of study completion
+
+Treatment results in little or no difference to the incidence of either
+serious or non-serious adverse events. Investigators found there
+are probably little to no differences between vancomycin (any dose)
+and placebo groups for serious adverse events at the lower dose
+(OR 0.75, 95% CI 0.42 to 1.35; 2 trials, 228 participants; P = 0.34;
+moderate-certainty evidence; Analysis 2.9) or the higher dose (0.21,
+95% CI 0.02 to 2.01; 1 trial, 47 participants; P = 0.17; low-certainty
+evidence; Analysis 2.9). The most common serious adverse events
+in both trials were pulmonary exacerbations (Dasenbrook 2015;
+NCT03181932). Dasenbrook 2015 reported the most common nonserious adverse events were respiratory (cough, chest discomfort,
+sinus problems, and a drop in lung function), general malaise
+(fatigue and a decrease in exercise tolerance) and a decrease
+in weight. The most common non-serious adverse events in the
+second trial were gastrointestinal issues (particularly vomiting and
+nausea), pyrexia, headache and cough (NCT03181932).
+
+2 Median and 95% CI are not calculable because more than 50% of
+
+participants were censored at the time of study completion.
+3. Mortality
+
+There were no deaths reported in either treatment group in either
+trial (Dasenbrook 2015; NCT03181932).
+4. QoL
+
+The two trials used different tools to assess QoL and we found that
+nebulised antibiotics likely result in little to no difference in any QoL
+scores.
+Investigators in one trial reported the CFQ-R respiratory scores [41]
+at 4 weeks (MD 5.40, 95% CI -0.33 to 11.13; P = 0.06; 1 trial, 133
+participants; moderate-certainty evidence; Analysis 2.7), 12 weeks
+(MD 1.70, 95% CI -4.65 to 8.05; P = 0.60; 1 trial, 133 participants; highcertainty evidence; Analysis 2.7), and 20 weeks (MD -1.70, 95% CI
+-9.03 to 5.63; P = 0.65; 1 trial, 133 participants; moderate-certainty
+evidence; Analysis 2.7) (NCT03181932); there were no differences
+observed between groups at any time point.
+The second trial reported the change from baseline in CFRSD-CRISS
+at day 29 (Dasenbrook 2015). Investigators found there may be little
+to no difference between either vancomycin dose: 32 mg (MD -3.57,
+95% CI -10.82 to 3.68; P = 0.33; 1 trial, 34 participants; low-certainty
+evidence; Analysis 2.8) or 64 mg (MD 4.88, 95% CI -2.40 to 12.16; P
+= 0.19; 1 trial, 38 participants; low-certainty evidence; Analysis 2.8)
+and the respective placebo doses.
+
+9. Frequency of pulmonary exacerbations
+
+As stated above, pulmonary exacerbations were the most
+commonly reported adverse events in both trials (Dasenbrook
+2015; NCT03181932). Investigators from NCT03181932 reported the
+frequency of pulmonary exacerbations with the number adjusted
+for length of follow-up; treatment probably results in no difference
+of effect (MD 0.00, 95% CI -0.35 to 0.35; 1 trial; 133 participants; P =
+1.00; moderate-certainty evidence; Analysis 2.10).
+Dasenbrook 2015 reported the median (95% CI) time to next
+pulmonary exacerbation (diagnosed using the Fuchs criteria [75]).
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Vancomycin
+
+Placebo
+
+32 mg
+
+107.0 days (13.0 to 107.0), n = 20
+
+n = 201
+
+64 mg
+
+49.0 days (14.0 to 84.0), n = 24
+
+n = 231
+
+1 Median and 95% CI are not calculable because more than 50% of
+
+participants were censored at the time of study completion.
+10. Cost of care
+
+Neither included trial reported on this outcome (Dasenbrook 2015;
+NCT03181932).
+Oral antibiotics plus nebulised antibiotics versus oral
+antibiotics plus placebo
+
+antibiotics may result in little to no difference for this outcome
+(OR 1.00, 95% CI 0.14 to 7.39; 1 trial, 25 participants; P = 1.00;
+low-certainty evidence; Analysis 3.1). We are equally uncertain
+of the effect of treatment at three months following completion
+of treatment, when two out of 10 participants (20%) from the
+intervention arm, and two out of 15 participants (13%) from the
+control arm remained negative for MRSA on sputum cultures (OR
+1.63, 95% CI 0.19 to 13.93; 1 trial, 25 participants; P = 0.66; Analysis
+3.1).
+
+One trial reporting on this comparison randomised 29 participants,
+but included only 25 participants in the analysis except for adverse
+events, the results for which include all randomised participants
+(Dezube 2019).
+
+Important outcomes
+
+Critical outcomes
+
+The included trial reported the median (interquartile range (IQR))
+absolute change in FEV1% predicted from baseline at several
+different time points. The mean (SD) values were not presented,
+and therefore it was not possible to calculate the MD of change
+in FEV1% predicted (Dezube 2019). The authors reported that
+there was no "statistically significant difference" between the
+intervention and placebo groups at any time point (low-certainty
+evidence). The values for the median (IQR) absolute change in
+FEV1% predicted in the intervention group versus placebo group
+are presented below.
+
+1. Eradication of MRSA
+
+In the only trial in this comparison, the primary end point was
+a negative MRSA respiratory culture at one month following
+treatment with oral antibiotics plus nebulised vancomycin versus
+oral antibiotics plus placebo (Dezube 2019). At the one-month
+follow-up visit, two out of 10 participants (20%) in the intervention
+arm had a negative MRSA sputum culture, compared to three
+out of 15 participants (20%) in the comparator arm; combination
+
+Time point
+
+1. Lung function
+a. FEV1% predicted
+
+Oral antibiotics plus nebulised vancomycin
+
+Oral antibiotics plus nebulised placebo
+
+Median
+
+IQR
+
+Median
+
+IQR
+
+End of 21 days of treatment
+
+-0.5
+
+-5.0 to 7.0
+
+1.0
+
+-4.0 to 6.0
+
+1 month post-treatment
+
+-2.5
+
+-6.0 to 1.0
+
+1.0
+
+-5.0 to 6.0
+
+3 months post-treatment
+
+-1.0
+
+-5.0 to 2.0
+
+0.0
+
+-3.0 to 4.0
+
+4. QoL
+
+The Dezube 2019 trial reported no "statistically significant
+difference" between groups in QoL based on the CFQ-R
+questionnaires, but no numerical results were presented in the
+paper (very low-certainty evidence).
+7. Adverse effects of treatment
+
+The most frequently occurring adverse events in both treatment
+arms were respiratory-related, followed by gastrointestinal events
+(Dezube 2019). Overall incidence of any adverse events was similar
+in both groups and we are unsure of the effect of treatment on
+this outcome (OR 3.0, 95% CI 0.11 to 79.91; 1 trial, 29 participants;
+P = 0.51; low-certainty evidence; Analysis 3.2). Four participants,
+
+all of whom received inhaled vancomycin, were withdrawn from
+the trial due to respiratory adverse events. There were also a total
+of six serious adverse events amongst four participants, but none
+of these were thought to be related to the trial drug or treatment
+regimen (Dezube 2019).
+8. Elimination of carrier status (nasal)
+
+Investigators reported that, at initial screening, 58% of all
+participants had MRSA-positive nasal swabs: 78% randomised
+to the oral antibiotics plus inhaled vancomycin arm, and 47%
+randomised to the oral antibiotics plus inhaled placebo arm
+(Dezube 2019). At the end of the treatment period, 100% of all
+participants in both arms were negative for MRSA on nasal swabs.
+However, by one month after treatment, 20% of participants were
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+positive again for MRSA on nasal swabs (40% in the inhaled
+vancomycin and 7% in the inhaled placebo arm) (OR 0.11, 95% CI
+0.01 to 1.17; 1 trial, 25 participants; P = 0.07; Analysis 3.3).
+
+Cochrane Database of Systematic Reviews
+
+Equity assessment
+
+28), stating it would not be ethically justified to randomise further
+participants to no treatment at this time (Muhlebach 2017). By
+six months, our analysis found treatment may result in little or
+no difference in MRSA status between participants in the active
+treatment and control arms of the trials.
+
+Given potential equity issues for the global CF population, we
+looked at where the included studies were conducted; all were
+conducted in Europe and North America. The antibiotics used in
+these studies are, however, available globally, albeit at different
+costs.
+
+At six months, a meta-analysis of data from two included studies
+identified evidence that suggests improvement in FEV1% predicted
+compared to baseline in participants receiving active treatment
+(low-certainty evidence) (Dolce 2019; Muhlebach 2017).
+
+Reporting biases
+Incomplete outcome data
+We judged three trials to have a low risk of bias due to incomplete
+outcome data (Dasenbrook 2015; Muhlebach 2017; NCT03181932).
+In these trials, 15% or less of participants were missing data
+and, in two trials, reasons for all missing participants were given
+(Muhlebach 2017; NCT03181932).
+We judged the risk of attrition bias in the remaining two trials to
+be high (Dezube 2019; Dolce 2019). In the Dezube 2019 trial, 28%
+of participants in the intervention arm dropped out due to adverse
+respiratory events related to the treatment drug. A total of 53% of
+the observation-only arm dropped out (almost all due to the need
+for antibiotics, with one participant undergoing a lung transplant).
+The dropout rate across arms in the final trial was 48% with the
+main cause being the need for administration of a further antibiotic
+due to changes in participants' clinical condition during follow-up
+(Dolce 2019).
+Selective reporting
+There was no evidence of selective reporting in any of the included
+trials where both primary and secondary outcome measures were
+reported as described in the trials databases (low risk of bias)
+(Dasenbrook 2015; Dezube 2019; Dolce 2019; Muhlebach 2017;
+NCT03181932).
+
+DISCUSSION
+Summary of main results
+Although MRSA is an important emerging pathogen in CF
+respiratory illness, there is no widely accepted consensus for
+its optimal management. The broad search terms used in this
+review identified many trials; unfortunately, only five were eligible
+for inclusion at this time (Dasenbrook 2015; Dezube 2019; Dolce
+2019; Muhlebach 2017; NCT03181932). Most of the other trials we
+identified dealt either with reduction of MRSA bacterial density or
+were retrospective reports of MRSA treatment. When interpreting
+these results, it should be noted that MCIDs of 11 points for CRISS
+and of 8.5 points for CFQ-R (2) and of 5% predicted for FEV1 [1] have
+been suggested.
+Oral antibiotics versus no treatment
+Only one of the included trials, which compared active treatment to
+observation only, suggested success in achieving MRSA eradication
+in people with CF with newly-acquired MRSA on respiratory cultures
+at a single time point of up to one month (Muhlebach 2017). For
+this trial, the Data Safety and Monitoring Committee recommended
+terminating the trial early after seeing "a significant difference
+with treatment" for the primary endpoint (MRSA status at day
+
+The intervention may result in little to no difference in terms of
+QoL, isolation of MRSA or other organisms (one trial reported
+on P aeruginosa), weight, adverse events (including isolation
+of P aeruginosa), eliminated carrier status (measured by nasal
+swabs), or pulmonary exacerbation rates. One trial reported fewer
+hospitalisations of participants who received active treatment
+when compared with controls over the trial period (Muhlebach
+2017). Neither trial reported on time until the next positive isolate
+of MRSA, mortality or cost of care.
+Nebulised antibiotics versus placebo
+Two of the included trials compared treatment with inhaled
+vancomycin versus placebo in people with CF and MRSA. Neither
+reported on MRSA eradication as the primary outcome; however,
+Dasenbrook 2015 reported a decrease in MRSA CFUs in the
+vancomycin 64 mg intervention arm (but not the 32 mg arm) at four
+weeks (each dose compared with placebo).
+There may be few or no differences in lung function (FEV1%
+predicted or FVC% predicted) observed between arms at four
+weeks (Dasenbrook 2015; NCT03181932) or in FEV1% predicted at
+12 weeks (NCT03181932). In NCT03181932, inhaled vancomycin
+probably led to a small difference in the absolute change from
+baseline in FEV1% predicted at 20 weeks (MD 3.55 % predicted, 95%
+CI 0.33 to 6.77; Analysis 2.2).
+In terms of pulmonary exacerbations, NCT03181932 found no
+difference between treatment arms. Dasenbrook 2015 reported
+that the time to next pulmonary exacerbation was approximately
+half (49 days vs 107 days) in participants receiving the higher 64
+mg dose of inhaled vancomycin compared with the 32 mg dose,
+but the time to pulmonary exacerbation in the control arm was not
+calculable as over 50% of participants were censored at the end of
+the study.
+Evidence suggests treatment results in few or no differences in QoL,
+or frequency of adverse outcomes in either trial (Dasenbrook 2015;
+NCT03181932).
+Oral plus nebulised antibiotics versus oral antibiotics plus
+placebo
+One of the included trials (n = 25) compared oral antibiotics
+with nebulised vancomycin versus oral antibiotics plus nebulised
+placebo targeted against MRSA (Dezube 2019). Combination
+antibiotic treatment may result in few or no differences in MRSA
+respiratory clearance at any reported time point or in terms of
+lung function, QoL or adverse events. Investigators reported that
+while participants had eliminated carrier status (measured by nasal
+swabs) at the end of the treatment period, more participants in the
+oral plus nebulised group were again positive after one month than
+with oral antibiotics alone; however, our analysis showed little or
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+no difference between groups. The trial did not report on time until
+the next positive MRSA isolate, overall antibiotic use, mortality,
+isolation of MRSA or other organisms, growth or nutritional status,
+frequency of pulmonary exacerbations or cost of care.
+
+Limitations of the evidence included in the review
+All five trials included relevant participants with positive MRSA
+cultures obtained from clinically relevant samples. However, two
+trials excluded children younger than four years of age (Dolce
+2019; Muhlebach 2017), one excluded children under the age of
+six years (NCT03181932), and two excluded children younger than
+12 years of age (Dasenbrook 2015; Dezube 2019). One trial also
+excluded adults over 45 years of age (Muhlebach 2017). Therefore,
+the generalisability of results for people outside this age range
+cannot be assumed.
+We judged all trials to have an overall low-to-unclear risk of bias
+and the methodology of the trials was robust (Dasenbrook 2015;
+Dezube 2019; Dolce 2019; Muhlebach 2017; NCT03181932).
+Three trials were terminated earlier than planned, and therefore
+did not achieve the calculated sample size (Dezube 2019;
+Muhlebach 2017; NCT03181932). The early termination of one
+trial was recommended by the data monitoring committee
+following an interim review, which showed a statistically significant
+microbiological effect, but this action limited power for the trial's
+secondary endpoints (Muhlebach 2017). The second trial was
+terminated early due to difficulties with recruitment (Dezube 2019).
+In the third trial, recruitment ceased early as a result of the outbreak
+of COVID-19 (NCT03181932).
+Two trials did not publish full results in a peer-reviewed journal,
+and we obtained the results we present in the review from the trial
+registry records (Dasenbrook 2015; NCT03181932).
+The design and objectives were set out clearly in all trials with no
+evidence of selective reporting of results.
+Based on GRADE criteria, we judged the certainty of the evidence to
+range from low to very low for the comparison of active treatment
+versus observation only (Dolce 2019; Muhlebach 2017; Summary
+of findings 1), from high to low for the comparison nebulised
+antibiotics versus placebo (Dasenbrook 2015; NCT03181932;
+Summary of findings 2), and from low to very low for the
+comparison of oral plus nebulised antibiotics versus oral antibiotics
+plus nebulised placebo (Dezube 2019; Summary of findings 3).
+We downgraded the evidence for all three comparisons due to
+imprecision (small sample sizes and low event rates). We also had
+concerns about the risk of bias for each comparison: bias due to
+blinding, outcome assessment and attrition for the first comparison
+(Summary of findings 1); bias due to randomisation in one study in
+the second comparison (Summary of findings 2); and bias due to
+blinding, incomplete outcome data and selective reporting in the
+third comparison (Summary of findings 3).
+
+Limitations of the review processes
+One of the co-authors of this review (MM) was the lead investigator
+for one of the included trials (Muhlebach 2017). However, MM was
+not involved in data extraction or risk of bias assessment in this
+review for her own trial. We identified no other potential biases in
+the review process.
+
+Cochrane Database of Systematic Reviews
+
+Agreements and disagreements with other studies or
+reviews
+Various strategies have been proposed for the eradication of MRSA
+when isolated from CF respiratory samples. It has become apparent
+from this review that these are based on anecdotal evidence or, at
+best, only a few observational studies involving small numbers of
+participants as detailed below.
+We identified 11 non-randomised and non-controlled studies which
+were not eligible for inclusion in this review. Similar to our included
+studies, the participants in these excluded studies represented all
+age groups. Nine of these excluded studies reported successful
+eradication of MRSA in at least a proportion of their participants
+(Bittencourt 2016 [76]; Garske 2004 [77]; Hall 2015 [78]; Kappler
+2016 [79]; Macfarlane 2007 [80]; Serisier 2004 [81]; Solis 2003;
+Vallières 2016 [82]; Vanderhelst 2013 [83]); however, in our review
+of higher-level evidence, the included studies showed mixed results
+for the eradication of MRSA between treatment and control groups.
+Only two of 11 studies reported improvements in FEV1% predicted
+(Dalbøge 2013 [84]; Vanderhelst 2013), compared to two out of
+five included studies, both of which compared oral antibiotics
+to observation only (Dolce 2019; Muhlebach 2017). Our included
+studies lasted a maximum of six months, so there is no longterm evidence for microbiological outcomes; however, one of the
+excluded cohort studies of mixed oral and inhaled therapy had a
+three-year follow-up and showed that MRSA was still detectable in
+six out of 31 participants at the final data collection (Kappler 2016).
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+We have updated this review with three additional studies to now
+include five randomised control trials (Dasenbrook 2015; Dezube
+2019; Dolce 2019; Muhlebach 2017; NCT03181932). However,
+all trials were completed before the introduction of cystic
+fibrosis transmembrane conductance regulator (CFTR) modulator
+therapies.
+One trial comparing active treatment (oral trimethoprim and
+sulfamethoxazole combined with rifampicin) to observation only
+(Muhlebach 2017), demonstrated success in achieving meticillinresistant Staphylococcus aureus (MRSA) eradication in people
+with cystic fibrosis (CF) with newly-acquired MRSA on respiratory
+cultures at 28 days, though this eradication may not be sustained
+long term and the certainty of evidence is low.
+Two trials compared treatment with inhaled vancomycin versus
+placebo in people with cystic fibrosis (CF) and MRSA (Dasenbrook
+2015, NCT03181932), but used different vancomycin regimens.
+Neither trial reported MRSA eradication as the primary outcome.
+However, Dasenbrook 2015 reported a decrease in MRSA colony
+forming units (CFUs) in the vancomycin 64 mg intervention arm (but
+not the 32 mg arm) at each time point compared with placebo.
+One trial targeted MRSA, comparing oral antibiotics with nebulised
+vancomycin to oral antibiotics plus nebulised placebo, but
+investigators reported no difference in MRSA respiratory clearance
+at any reported time point (Dezube 2019).
+Only one trial reported MRSA eradication, with results favouring the
+treatment arm compared to controls (observation only) at up to
+one month (Muhlebach 2017). However, results from the three trials
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+reporting microbiological follow-up data failed to show differences
+between treatment arms at either three months (Dezube 2019)
+or six months (Dolce 2019; Muhlebach 2017). Fewer hospital
+admissions during follow-up were seen in participants in the active
+treatment arm of one trial (Muhlebach 2017). The included trials
+were unable to demonstrate differences in other clinically relevant
+outcomes.
+The currently available evidence does not demonstrate that routine
+treatment of respiratory MRSA in people with CF is effective.
+Equity-related implications for practice
+Given the global availability of the antibiotics used in the
+treatments assessed, we did not find any equity-related
+implications for practice.
+
+Implications for research
+This updated review has again shown limited evidence to guide
+decisions for the treatment of MRSA respiratory infections in people
+with CF. These findings emphasise the need for well-designed,
+adequately-powered trials with long-term follow-up in order to
+address this issue.
+Such trials will need to address these questions:
+1. Does eradication of MRSA confer a favourable long-term
+prognosis (see Outcome measures) for people with CF?
+2. What is the optimal duration of treatment?
+3. Should there be recurrent treatment cycles to avoid recurrence?
+4. What is the most effective method of providing treatment (oral
+or intravenous or inhaled)?
+5. Are there any pitfalls to treating MRSA aggressively (i.e. selection
+for other resistant pathogens, reduced tolerability, increased
+adverse effects)?
+6. When should treatment be initiated?
+7. What is the impact and potential clearance of MRSA infection in
+people on cystic fibrosis transmembrane conductance regulator
+(CFTR) modulator therapy?
+Equity-related implications for research
+We did not identify any equity-related implications for research.
+
+SUPPLEMENTARY MATERIALS
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD009650.pub6.
+
+Cochrane Database of Systematic Reviews
+
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+Supplementary material 4 Characteristics of ongoing studies
+Supplementary material 5 Analyses
+Supplementary material 6 Data package
+Supplementary material 7 Full methods for data collection and
+analysis published in original protocol
+
+ADDITIONAL INFORMATION
+Acknowledgements
+No artificial intelligence tools, models or technologies were used
+when preparing the current or any previous versions of the review.
+The authors would like to thank Tracey Remmington for all her
+support with the development of this review. We would also like to
+thank Natalie Hall for her help with the earlier literature searches.
+Editorial and peer-reviewer contributions
+Cochrane Cystic Fibrosis supported the authors in the development
+of this review.
+The following people conducted the editorial process for this
+article:
+• Sign-off Editor (final editorial decision): Toby Lasserson, Deputy
+Editor-in-Chief;
+• Managing Editor (provided editorial guidance to authors, collated
+peer-reviewer comments, edited the article): Marwah Anas ElWegoud, Cochrane Central Editorial Service;
+• Editorial Assistant (conducted editorial policy checks, selected
+peer reviewers, and supported the editorial team): Lisa Wydrzynski,
+Cochrane Central Editorial Service;
+• Copy Editor (copy editing and production): Anne Lethaby,
+Cochrane Central Production Service
+• Peer-reviewers (provided comments and recommended an
+editorial decision): Clare Miles, Evidence Production and
+Methods Directorate (methods review); Jo Platt, Central Editorial
+Information Specialist (search review).
+
+Contributions of authors
+
+Supplementary material 1 Search strategies
+Roles and responsibilities
+TASK
+
+WHO UNDERTOOK THE TASK?
+
+Protocol stage: drafted the protocol
+
+David Lo
+
+Review stage: selected which trials to include (2 + 1 arbiter)
+
+David Lo, Marianne Muhlebach, Alan Smyth
+
+Review stage: extracted data from trials (2 people)
+
+David Lo, Alan Smyth
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Review stage: entered data into RevMan
+
+David Lo
+
+Review stage: carried out the analysis
+
+David Lo
+
+Review stage: interpreted the analysis
+
+David Lo, Marianne Muhlebach, Alan Smyth
+
+Review stage: drafted the final review
+
+David Lo
+
+Update stage: updated the review up to and including 2022
+
+David Lo, Marianne Muhlebach, Alan Smyth
+
+Update stage: updated the review in 2025
+
+Nikki Jahnke, Sherie Smith, David Lo, Marianne
+Muhlebach, Alan Smyth
+
+Declarations of interest
+
+Update (2015): DOI: 10.1002/14651858.CD009650.pub3
+
+David Lo: none known.
+
+Update (2018): DOI: 10.1002/14651858.CD123456.pub4
+
+Nikki Jahnke: declares employment as Managing Editor, Cochrane
+CF, but had no involvement in the editorial process of the 2026
+update.
+
+Update (2022): DOI: 10.1002/14651858.CD123456.pub5
+
+Sherie Smith: declares employment as Information Specialist and
+Systematic Reviewer, Cochrane CF, but had no involvement in the
+editorial process of the 2026 update.
+
+Internal sources
+
+As part of the published Cochrane Review, the following is made
+available for download for users of the Cochrane Library (full
+search strategies for each database (Supplementary material 1);
+full citations of each unique report and study information for all
+included studies (Supplementary material 2) and ongoing studies
+(Supplementary material 4), as well as those excluded at the full
+text screen (Supplementary material 3); consensus risk of bias
+assessments for included studies (Supplementary material 2); and
+analysis data, including overall estimates and settings, subgroup
+estimates, and individual data rows (Supplementary material 5,
+Supplementary material 6)). Appropriate permissions have been
+obtained for such use. Analyses and data management were
+conducted within Cochrane’s authoring tool, RevMan, using the
+inbuilt computation methods. The original statistical and analysis
+plan is available (Supplementary material 7) and template data
+extraction forms are available from the authors on reasonable
+request.
+
+• Institutional support, UK
+
+Notes
+
+The University of Nottingham is the home institution of Nikki
+Jahnke and Sherie Smith; the University of Leicester is the home
+institution of Dr David Lo; Queen's University Belfast is the home
+institution of Prof Alan Smyth.
+• Insitutional support, USA
+
+We note the following changes from the original protocol.
+
+Marianne Muhlebach is one of the principal investigators for
+a randomised controlled trial evaluating early treatment of
+meticillin-resistant Staphylococcus aureus (MRSA) included in this
+review (Muhlebach 2017) and an ongoing trial (STAR-TER).
+Alan Smyth is the Co-ordinating Editor of the Cochrane CF Group,
+but had no involvement in the editorial process of the 2026 update.
+He declares holding a patent for alkyl quinolones as biomarkers of
+Pseudomonas aeruginosa infection and uses thereof; however, he
+has not benefited from this financially.
+
+Sources of support
+
+The University of North Carolina is the home institution of Prof
+Marianne Muhlebach.
+External sources
+• CF Foundation, USA
+This updated systematic review was supported by core funding
+to the Cochrane CF Group.
+
+Registration and protocol
+Protocol (2012): DOI: 10.1002/14651858.CD009650
+Original review (2013): DOI: 10.1002/14651858.CD009650.pub2
+
+Data, code and other materials
+
+2015
+In this update, we changed the spelling of 'methicillin' to 'meticillin'
+in line with the change in the international non-proprietary name
+(although we are aware that, in some parts of the world, the drug
+is still known as methicillin).
+2018
+In this update, we reported the rate of hospitalisations of
+participants (from screening through to end of trial) under the
+existing outcome of 'Frequency of exacerbations'. Even though the
+rate of hospitalisation was not a stated outcome within the original
+protocol, we felt that hospital admissions represent a significant
+morbidity and important health outcome for people with CF. We
+also reported data at day 28, day 168 and six months as per the
+original included studies. For the 2022 update, we have reverted to
+the original reporting plan set out in the protocol, with time points
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+of 14 days, up to one month, up to three months, up to six months
+and up to 12 months after MRSA therapy.
+2025
+
+Cochrane Database of Systematic Reviews
+
+the primary aim of eradication of MRSA. We have also replaced
+the comparator of 'standard antibiotic treatment' with ' alternative
+antibiotic treatment' since there is no agreed standard treatment
+or indeed any agreement that antibiotic treatment is appropriate.
+
+In this update, we have amended the definition of interventions
+used in eligible studies such that studies no longer need to have
+
+What's new
+Date
+
+Event
+
+Description
+
+27 August 2026
+
+New search has been performed
+
+In the 2026 update, we have amended the definition of interventions used in eligible studies such that studies no longer need to
+have the primary aim of eradication of MRSA. As a result of this,
+we have included two Aerovanc studies with a total of 275 participants (Dasenbrook 2015; NCT03181932) which were previously
+excluded.
+
+27 August 2026
+
+New citation required but conclusions
+have not changed
+
+Two new authors have joined the team (N. Jahnke, S. Smith).
+We have included two new studies at this update, but our conclusions remain the same.
+
+History
+Protocol first published: Issue 2, 2012
+Review first published: Issue 2, 2013
+
+Date
+
+Event
+
+Description
+
+11 January 2023
+
+Amended
+
+Data entered for eradication of MRSA at six months in comparison 'Active treatment versus observation only' has been corrected. The result is still not statistically significant and does not
+change our conclusions.
+
+3 August 2022
+
+New search has been performed
+
+A search of the Cochrane Cystic Fibrosis and Genetic Disorders
+Review Group's Cystic Fibrosis Trials Register identified 18 new
+references potentially eligible for inclusion in this review.
+Two references were added to two included studies (four references in total) (Dolce 2019; Muhlebach 2017).
+Two references were added to one study previously listed as ongoing and which has now been included in this review (Dezube
+2019).
+14 references were not eligible for inclusion and excluded with
+reasons (Supplementary material 3).
+A search of the ongoing trials registries identified no new trials
+eligible for inclusion.
+
+3 August 2022
+
+New citation required but conclusions
+have not changed
+
+Despite the addition of a single study, our conclusions have not
+changed.
+
+28 June 2018
+
+New citation required and conclusions
+have changed
+
+The inclusion of two trials in a previously empty review has enabled us to revise our earlier conclusions.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Date
+
+Event
+
+Description
+
+28 June 2018
+
+New search has been performed
+
+A search of the Group's Cystic Fibrosis Register identified nine
+new references (Frederiksen 2006 [85, 86], Singh 2013 [87], Sharma 2016 [88], Khorasani 2009 [89], Flume 2015 [90, 91, 92, 93, 94,
+95, 96], Hodges 2014 [97]; Muhlebach 2017; Dolce 2019). Two trials were eligible for inclusion (Dolce 2019; Muhlebach 2017). One
+article reports the data from a recently completed study identified in a previous version of this review (Muhlebach 2017).
+A search of PubMed and MEDLINE identified a further four trials, none of which were not eligible and are listed under 'Excluded studies' (Bittencourt 2016; Hall 2015; Kappler 2016; Vallières
+2016).
+A search of two ongoing trials registers (www.clinicaltrials.gov;
+www.isrctn.org) identified one new trial, which is not eligible for
+inclusion in the review (NCT03181932).
+Two of the ongoing trials identified in the previous version of this
+review are now listed as completed - NCT01349192 (Muhlebach
+2017) and NCT01746095 (Dasenbrook 2015a). Data from one of
+these are included in this review (Muhlebach 2017), but currently the only published data identified from the Dasenbrook trial
+has been in abstract form only and does not provide sufficient information to assess eligibility for inclusion (Dasenbrook 2015a).
+Therefore this trial is currently listed under "Studies awaiting
+classification". The third previously identified ongoing trial is
+still ongoing but no longer recruiting participants (Dasenbrook
+2012a).
+At this update a summary of findings table has been added to the
+review.
+
+18 February 2015
+
+New search has been performed
+
+A search of the Cystic Fibrosis and Genetic Disorders Group's Cystic Fibrosis Trials Register identified no new studies to be included in this review.
+A search of PUBMED, Embase and MEDLINE identified a further
+three studies, none of which were eligible for inclusion in the
+analysis (Dalbøge 2013; Serisier 2004; Vanderhelst 2013).
+A search of the ongoing trials registers (www.clinicaltrials.gov;
+www.isrctn.org) identified one further ongoing study, which has
+been listed in the review (Dasenbrook 2015a).
+
+18 February 2015
+
+New citation required but conclusions
+have not changed
+
+Given that no new data have been added to this review, our conclusions remain the same.
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Taylor-Robinson D, Whitehead M, Diderichsen F, Olesen HV,
+Pressler T, Smyth RL, et al. Understanding the natural
+progression in %FEV1 decline in patients with cystic fibrosis:
+a longitudinal study. Thorax 2012;67(10):860-6. [DOI: 10.1136/
+thoraxjnl-2011-200953]
+2. Perrem L, Stanojevic S, Shaw M, Pornillos M, Guido J,
+Sanders DB, et al. Comparative analysis of respiratory symptom
+scores to detect acute respiratory events in children with cystic
+fibrosis. Journal of Cystic Fibrosis 2023;22(2):296-305.
+3. Emerson J, Rosenfeld M, McNamara S, Ramsey B, Gibson RL.
+Pseudomonas aeruginosa and other predictors of mortality
+and morbidity in young children with cystic fibrosis. Pediatric
+Pulmonology 2002;34(2):91-100. [DOI: 10.1002/ppul.10127]
+4. Hurley MN, Fogarty A, McKeever TM, Goss CH, Rosenfeld M,
+Smyth AR. Early respiratory bacterial detection and
+antistaphylococcal antibiotic prophylaxis in young children
+with cystic fibrosis. Annals of the American Thoracic Society
+2018;15(1):42-8. [DOI: 10.1513/AnnalsATS.201705-376OC]
+5. Ratjen F, Comes G, Paul K, Posselt HG, Wagner TO,
+Harms K, et al. Effect of continuous antistaphylococcal
+therapy on the rate of P. aeruginosa acquisition in patients
+with cystic fibrosis. Pediatric Pulmonology 2001;31(1):13-6.
+[DOI: 10.1002/1099-0496(200101)31:1&lt;13::aidppul1001&gt;3.0.co;2-n]
+6. CF Trust. Registry report highlights 2024. Available at https://
+www.cysticfibrosis.org.uk/about-us/uk-cf-registry/reportingand-resources/2024-registry-report-highlights.
+7. Middleton PG, Mall MA, Dřevínek P, Lands LC, McKone EF,
+Polineni D, et al. Elexacaftor-tezacaftor-ivacaftor for cystic
+fibrosis with a single Phe508del allele. New England Journal of
+Medicine 2019;381:1809-19.
+8. Taylor-Cousar JL, Robinson PD, Shteinberg M, Downey DG.
+CFTR modulator therapy: transforming the landscape of clinical
+care in cystic fibrosis. Lancet 2023;402(10408):1171-84. [DOI:
+10.1016/S0140-6736(23)01609-4]
+9. Kao CM, Fritz SA. Infection prevention - how can we prevent
+transmission of community-onset methicillin-resistant
+Staphylococcus aureus? Clinical Microbiology and Infection
+2025;31(2):166-72. [DOI: 10.1016/j.cmi.2024.01.004]
+10. Uehara Y. Current status of staphylococcal cassette
+chromosome mec (SCCmec). Antibiotics (Basel, Switzerland)
+2022;11(1):86. [DOI: 10.3390/antibiotics11010086]
+11. Muhlebach MS, Miller M, LaVange LM, Mayhew G,
+Goodrich JS, Miller MB. Treatment intensity and characteristics
+of MRSA infection in CF. Journal of Cystic Fibrosis
+2011;10(3):201-6.
+12. European Centre for Disease Prevention and Control.
+Surveillance Atlas of Infectious Diseases. ecdc.europa.eu/en/
+healthtopics/antimicrobial-resistance-and-consumption/
+antimicrobial_resistance/database/Pages/map_reports.aspx
+(accessed 9 March 2022).
+
+13. Centers for Disease Control and Prevention. Methicillinresistant Staphylococcus aureus (MRSA). www.cdc.gov/mrsa/
+healthcare/index.html (accessed 9 March 2022).
+14. Cystic Fibrosis Trust. UK CF Registry Annual Data Report
+2024. Available at https://www.cysticfibrosis.org.uk/about-us/
+uk-cf-registry/reporting-and-resources.
+15. Cystic Fibrosis Trust. UK CF Registry Annual Data Report
+2009. Available at https://www.cysticfibrosis.org.uk/about-us/
+uk-cf-registry/reporting-and-resources.
+16. Cystic Fibrosis Trust. UK Cystic Fibrosis Registry
+2020 Annual Data Report. Available at https://
+www.cysticfibrosis.org.uk/about-us/uk-cf-registry/reportingand-resources.
+17. Cystic Fibrosis Foundation. Cystic Fibrosis Foundation
+Patient Registry Annual Data report 2020. Availalble at https://
+www.cff.org/medical-professionals/patient-registry.
+18. Cystic Fibrosis Foundation. Cystic Fibrosis Foundation
+Patient Registry Annual Data report 2024. Availalble at https://
+www.cff.org/medical-professionals/patient-registry.
+19. Donaldson SH, Corcoran TE, Pilewski JM, Mogayzel P,
+Laube BL, Boitet ER, et al. Effect of elexacaftor/tezacaftor/
+ivacaftor on mucus and mucociliary clearance in cystic fibrosis.
+Journal of Cystic Fibrosis 2024;23:155-60.
+20. Ren CL, Morgan WJ, Konstan MW, Schechter MS,
+Wagener JS, Fisher KA, et al. Presence of methicillin-resistant
+Staphylococcus aureus in respiratory cultures from cystic
+fibrosis patients is associated with lower lung function.
+Pediatric Pulmonology 2007;42(6):513-8.
+21. Dasenbrook EC, Merlo CA, Diener-West M, Lechtzin N,
+Boyle MP. Persistent Methicillin-resistant Staphylococcus aureus
+and rate of FEV1 decline in cystic fibrosis. American Journal of
+Respiratory and Critical Care Medicine 2008;178(8):814-21.
+22. Sawicki GS, Rasouliyan L, Pasta DJ, Regelmann WE,
+Wagener JS, Waltz DA, et al. The impact of incident
+methicillin-resistant Staphylococcus aureus detection on
+pulmonary function in cystic fibrosis. Pediatric Pulmonology
+2008;43(11):1117-23.
+23. Dasenbrook EC, Checkley W, Merlo CA, Konstan MW,
+Lechtzin N, Boyle MP. Association between respiratory tract
+methicillin-resistant Staphylococcus aureus and survival in
+cystic fibrosis. JAMA 2010;303(23):2386-92.
+24. Morgan WJ, Butler SM, Johnson CA, Colin AA,
+FitzSimmons SC, Geller DE, et al. Epidemiologic study of
+cystic fibrosis: design and implementation of a prospective,
+multicenter, observational study of patients with cystic fibrosis
+in the US and Canada. Pediatric Pulmonology 1999;28(4):231-41.
+25. Vanderhelst E, De Meirleir L, Verbanck S, Pierard D,
+Vincken W, Malfroot A. Prevalence and impact on FEV1 decline
+of chronic methicillin-resistant Staphylococcus aureus (MRSA)
+colonization in patients with cystic fibrosis. A single-center,
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+case control study of 165 patients. Journal of Cystic Fibrosis
+2012;11(1):2-7.
+
+Systematic Reviews 2018, Issue 2. Art. No: CD123456. [DOI:
+10.1002/14651858.CD123456.pub4]
+
+26. Smyth AR, Rosenfeld M. Prophylactic anti-staphylococcal
+antibiotics for cystic fibrosis. Cochrane Database of
+Systematic Reviews 2017, Issue 4. Art. No: CD001912. [DOI:
+10.1002/14651858.CD001912.pub4]
+
+38. Lo DK, Muhlebach MS, Smyth AR. Interventions for the
+eradication of meticillin-resistant Staphylococcus aureus
+(MRSA) in people with cystic fibrosis. Cochrane Database of
+Systematic Reviews 2022, Issue 12. Art. No: CD009650. [DOI:
+10.1002/14651858.CD009650.pub5]
+
+27. Flume PA, O'Sullivan BP, Robinson KA, Goss CH, Mogayzel
+PJ Jr, Willey-Courand DB, et al. Cystic fibrosis pulmonary
+guidelines: chronic medications for maintenance of lung health.
+American Journal of Respiratory and Critical Care Medicine
+2007;176(10):957-69.
+
+39. Higgins JPT, Lasserson T, Thomas J, Flemyng E, Churchill R.
+Methodological Expectations of Cochrane Intervention Reviews.
+https://www.cochrane.org/authors/handbooks-and-manuals/
+mecir-manual Version August 2023.
+
+28. Solís A, Brown D, Hughes J, Van Saene HK, Heaf DP.
+Methicillin-resistant Staphylococcus aureus in children with
+cystic fibrosis: an eradication protocol. Pediatric Pulmonology
+2003;36(3):189-95.
+
+40. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. BMJ 2021;372:n71.
+[DOI: 10.1136/bmj.n71]
+
+29. Kallen AJ, Mu Y, Bulens S, Reingold A, Petit S, Gershman K,
+et al. Health care-associated invasive MRSA infections,
+2005-2008. JAMA 2010;304(6):641-9.
+
+41. Quittner AL, Modi AC, Wainwright C, Otto K, Kirihara J,
+Montgomery AB. Determination of the minimal clinically
+important difference scores for the Cystic Fibrosis
+Questionnaire-Revised respiratory symptom scale in
+two populations of patients with cystic fibrosis and
+chronic Pseudomonas aeruginosa airway infection. Chest
+2009;135(6):1610-8.
+
+30. Liebowitz LD. MRSA burden and interventions. International
+Journal of Antimicrobial Agents 2009;34 Suppl 3:S11-3.
+31. Pearson A, Chronias A, Murray M. Voluntary and mandatory
+surveillance for methicillin-resistant Stapylococcus aureus
+(MRSA) and methicillin-susceptible S. aureus (MSSA)
+bacteraemia in England. Journal of Antimicrobial Chemotherapy
+2009;64 Suppl 1:i11-7.
+32. Loeb MB, Main C, Eady A. Antimicrobial drugs for treating
+methicillin-resistant Staphylococcus aureus colonization.
+Cochrane Database of Systematic Reviews 2003, Issue 4. Art. No:
+CD003340. [DOI: 10.1002/14651858.CD003340]
+33. Doe SJ, McSorley A, Isalska B, Kearns AM, Bright-Thomas R,
+Brennan AL, et al. Patient segregation and aggressive
+antibiotic eradication therapy can control methicillin-resistant
+Staphylococcus aureus at large cystic fibrosis centres. Journal of
+Cystic Fibrosis 2010;9(2):104-9.
+34. UK Cystic Fibrosis Trust. Methicillin-resistant
+Staphylococcus aureus (MRSA) 2008. Available at https://
+www.cysticfibrosis.org.uk/sites/default/files/2020-12/MRSA.pdf
+2008.
+35. Lo DK, Hurley MN, Muhlebach MS, Smyth AR. Interventions
+for the eradication of methicillin-resistant Staphylococcus
+aureus (MRSA) in people with cystic fibrosis. Cochrane Database
+of Systematic Reviews 2013, Issue 2. Art. No: CD009650. [DOI:
+10.1002/14651858.CD009650.pub2]
+36. Lo DK, Hurley MN, Muhlebach MS, Smyth AR. Interventions
+for the eradication of methicillin-resistant Staphylococcus
+aureus (MRSA) in people with cystic fibrosis. Cochrane Database
+of Systematic Reviews 2015, Issue 2. Art. No: CD009650. [DOI:
+10.1002/14651858.CD009650.pub3]
+37. Lo DK, Muhlebach MS, Smyth AR. Interventions for the
+eradication of meticillin-resistant Staphylococcus aureus
+(MRSA) in people with cystic fibrosis. Cochrane Database of
+
+42. Gee L, Abbott J, Conway S, Etherington C, Webb A.
+Development of a disease specific health related quality of life
+measure for adults and adolescents with cystic fibrosis. Thorax
+2000;55(11):946-54.
+43. Lefebvre C, Glanville J, Briscoe S, Featherstone R,
+Littlewood A, Metzendorf M-I, et al. Chapter 4: Searching for
+and selecting studies [last updated March 2025]. In: Higgins
+JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et
+al, editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5.1 Cochrane, 2025. Available from
+www.training.cochrane.org/handbook.
+44. Lo DK, Hurley MN, Muhlebach MS, Smyth AR. Interventions
+for the eradication of methicillin resistant Staphylococcus
+aureus in people with cystic fibrosis. Cochrane Database of
+Systematic Reviews 2012, Issue 2. Art. No: CD009650. [DOI:
+10.1002/14651858.CD009650]
+45. Muhlebach MS, Beckett V, Popowitch E, Miller MB, Baines A,
+Mayer-Hamblett N, et al. Microbiological efficacy of early
+MRSA treatment in cystic fibrosis in a randomised controlled
+trial. Thorax 2017;72(4):318-26. [CENTRAL: 1292548] [CFGD
+REGISTER: PI286b] [EMBASE: 613492003] [PMID: 27852955]
+46. Muhlebach MS, Sidders A, Conlon B. Occurrence of
+high-persister strains of MRSA in cystic fibrosis. Pediatric
+Pulmonology 2019;54 Suppl 2:275. [ABSTRACT NO.: 318] [CFGD
+REGISTER: PI286g]
+47. Cunningham F, Caldwell E, Mayer-Hamblett N, Goss CH,
+Muhlebach MS. Eradication of early MRSA infection in cystic
+fibrosis: a novel study design for the STAR-TER trial. European
+Respiratory Journal Open Research 2022;8(4):2022. [CF
+REGISTER: PI286h]
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+48. Muhlebach MS, Thompson V, Popowitch E, Miller MB,
+Howe D, Baines A, et al. MRSA types in new onset infection –
+results from Star-TOO trial. Pediatric Pulmonology 2015;50
+Suppl 41:327. [ABSTRACT NO: 360] [CENTRAL: 1198456] [CFGD
+REGISTER: PI286d ] [EMBASE: 72081639]
+49. Goss CH, Thompson V, Popowitch E, Howe DL, Baines A,
+Mayer-Hamblett N, et al. Efficacy of a protocol for eradication
+of newly acquired MRSA: results of the STAR-TOO trial. Journal
+of Cystic Fibrosis 2015;14 Suppl 1:S3. [ABSTRACT NO: WS02.1]
+[CFGD REGISTER: PI286a]
+50. Muhlebach MS, Beckett V, Popowitch E, Miller MB, Baines A,
+Mayer-Hamblett N, et al. Microbiological efficacy of early
+MRSA treatment in cystic fibrosis in a randomised controlled
+trial. Thorax 2017;72(4):318-26 (Online supplementary data).
+[CENTRAL: 1383326] [CFGD REGISTER: PI286c]
+51. NCT01349192. Early methicillin-resistant Staphylococcus
+aureus (MRSA) therapy in cystic fibrosis (CF) (STAR-TOO) [Early
+MRSA therapy in CF - culture based vs. observant therapy
+(treat or observe) (Star-TOO - STaph Aureus Resistance - Treat
+or Observe)]. clinicaltrials.gov/ct2/show/NCT01349192 (first
+received 6 May 2011). [CFGD REGISTER: PI286f]
+52. Somayaji R, Muhlebach MS, Ramos KJ, Beckett V,
+Popowitch E, Miller M, et al. Risk factors for methicillin-resistant
+staphylococcus aureus (MRSA) persistence in persons with
+cystic fibrosis (CF): analysis of the STAR-TOO cohort. Pediatric
+Pulmonology 2017;52 Suppl 47:350. [JCFGD REGISTER: PI286e]
+53. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, et al, editor(s). Cochrane Handbook for Systematic
+Reviews of Interventions version 6.5 (updated August 2024).
+Cochrane, 2024. Available from www.training.cochrane.org/
+handbook.
+54. Higgins JP, Altman DG, Sterne JA, editor(s). Chapter
+8: Assessing risk of bias in included studies. In: Higgins JP,
+Churchill R, Chandler J, Cumpston MS, editor(s). Cochrane
+Handbook for Systematic Reviews of Interventions Version
+5.2.0 (updated June 2017), Cochrane, 2017. Available from
+training.cochrane.org/handbook/archive/v5.2.
+55. Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA,
+editor(s). Chapter 10: Analysing data and undertaking metaanalyses [last updated November 2024]. In: Higgins JP,
+Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al,
+editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5. Cochrane, 2024. Available from
+www.training.cochrane.org/handbook.
+56. Gramegna A, Addy C, Allen L, Bakkeheim E, Brown C,
+Daniels T, et al. Standards for the care of people with cystic
+fibrosis (CF); planning for a longer life. Journal of Cystic Fibrosis
+2024;23(3):375-87.
+57. Guo J, Garratt A, Hill A. Worldwide rates of diagnosis and
+effective treatment for cystic fibrosis. Journal of Cystic Fibrosis
+2022;21:456-62.
+58. Schünemann HJ, Higgins JP, Vist GE, Glasziou P, Akl EA,
+Skoetz N, et al. Chapter 14: Completing ‘Summary of findings’
+tables and grading the certainty of the evidence [last updated
+
+Cochrane Database of Systematic Reviews
+
+August 2023]. In: Higgins JP, Thomas J, Chandler J, Cumpston
+M, Li T, Page MJ, et al, editor(s). Cochrane Handbook for
+Systematic Reviews of Interventions version 6.5. Cochrane, 2024.
+Available from www.training.cochrane.org/handbook.
+59. Schünemann HJ, Vist GE, Higgins JP, Santesso N, Deeks JJ,
+Glasziou P, et al. Chapter 15: Interpreting results and drawing
+conclusions [last updated August 2023]. In: Higgins JP,
+Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al,
+editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5. Cochrane, 2024. Available from
+www.training.cochrane.org/handbook.
+60. Dasenbrook EC. Emerging therapies in cystic fibrosis:
+Aerovanc for the treatment of chronic MRSA. Pediatric
+Pulmonology 2015;50 Suppl 41:149. [ABSTRACT NO: S11.4]
+[CENTRAL: 1092196] [CFGD REGISTER: PI289a]
+61. NCT01746095. Efficacy and safety study of AeroVanc
+for the treatment of persistent MRSA lung infection in cystic
+fibrosis patients [A phase 2, randomized, double blind,
+placebo-controlled study of AeroVanc for the treatment of
+persistent methicillin-resistant staphylococcus aureus lung
+Infection in cystic fibrosis patients]. clinicaltrials.gov/ct2/show/
+NCT01746095 (first registered 10 December 2012).
+62. Marich C, Lord J, Dasenbrook EC, Flume PA, Jouhikainen T.
+Pharmacokinetics of vancomycin in plasma and sputum
+following pulmonary administration in cystic fibrosis patients
+with persistent methicillin-resistant Staphylococcus aureus
+infection. Pediatric Pulmonology 2016;51 Suppl 45:298-9.
+[ABSTRACT NO: 282] [CENTRAL: 1212605] [CFGD REGISTER:
+PI289b] [EMBASE: 612358635]
+63. Dezube R, Jennings MT, Rykiel M, Diener-West M, Boyle MP,
+Chmiel JF, et al. Eradication of persistent methicillin-resistant
+Staphylococcus aureus infection in cystic fibrosis. Journal of
+Cystic Fibrosis 2019;18(3):357-63. [CFGD REGISTER: PI285e]
+64. Dezube R, Jennings M, Rykiel M, Weaver D, Boyle MP,
+Dasenbrook E. Update on the persistent methicillin-resistant
+Staphylococcus aureus eradication protocol (PMEP) trial.
+Pediatric Pulmonology 2015;50 Suppl 41:314. [ABSTRACT NO:
+327] [CENTRAL: 1092176] [CFGD REGISTER: PI285b]
+65. Jennings MT, Dezube R, Rykiel M, Boyle MP, Chmiel J,
+Dasenbrook EC. Results of the persistent methicillin-resistant
+Staphylococcus aureus eradication protocol (PMEP) trial.
+Pediatric Pulmonology 2017;52(Suppl 47):361. [CFGD REGISTER:
+PI285d]
+66. Dasenbrook EC. Design of a clinical trial to eradicate
+persistent MRSA: the path from hypothesis to implementation.
+Pediatric Pulmonology 2012;47 Suppl:123-4. [CENTRAL:
+1004547] [CFGD REGISTER: PI285c] [EMBASE: 70891676]
+67. Jennings MT, Boyle MP, Weaver D, Callahan KA,
+Dasenbrook EC. Eradication strategy for persistent methicillinresistant Staphylococcus aureus infection in individuals with
+cystic fibrosis - the PMEP trial: study protocol for a randomized
+controlled trial. Trials 2014;15(1):223. [CENTRAL: 995772] [CFGD
+REGISTER: PI285a] [DOI: 10.1186/1745-6215-15-223] [EMBASE:
+2014424291]
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+35
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+68. NCT01594827. Persistent methicillin resistant
+Staphylococcus aureus eradication protocol (PMEP) [Persistent
+MRSA eradication protocol (PMEP)]. clinicaltrials.gov/ct2/show/
+NCT01594827 (first received 9 May 2012).
+69. Dolce D, Neri S, Grisotto L, Campana S, Ravenni N, Miselli F,
+et al. Methicillin-resistant Staphylococcus aureus eradication in
+cystic fibrosis patients: a randomized multicenter study. PLOS
+One 2019;14(3):e0213497. [CFGD REGISTER: PI291b]
+70. Neri S, Campana S, Dolce D, Ravenni N, Braggion C, Galici V,
+et al. Early antibiotic treatment for MRSA eradication in cystic
+fibrosis patients: a multicenter RCT. Pediatric Pulmonology
+2016;51 Suppl 45:309. [ABSTRACT NO: 309] [CENTRAL: 1212553]
+[CFGD REGISTER: PI291a] [EMBASE: 612359126]
+
+Cochrane Database of Systematic Reviews
+
+79. Kappler M, Nagel F, Feilcke M, Kröner C, Pawlita I, Naehrig S,
+et al. Eradication of methicillin resistant Staphylococcus aureus
+detected for the first time in cystic fibrosis: a single center
+observational study. Pediatric Pulmonology 2016;51(10):1010-9.
+[DOI: 10.1002/ppul.23519]
+80. Macfarlane M, Leavy A, McCaughan J, Fair R, Reid AJ.
+Successful decolonization of methicillin-resistant
+Staphylococcus aureus in paediatric patients with cystic fibrosis
+(CF) using a three-step protocol. Journal of Hospital Infection
+2007;65(3):231-6.
+81. Serisier D, Jones G, Carroll M. Eradication of pulmonary
+methicillin-resistant Staphylococcus aureus (MRSA) in cystic
+fibrosis with linezolid. Journal of Cystic Fibrosis 2004;3(1):61.
+
+71. EUCTR2013-000219-25-IT. MRSA study [Early eradication of
+S. Aureus (MRSA) in patients with cystic fibrosis: a randomized
+multicenter study]. www.who.int/trialsearch/Trial2.aspx?
+TrialID=EUCTR2013-000219-25-IT (first posted 18 July 2013).
+[CFGD REGISTER: PI291c]
+
+82. Vallières E, Rendall JC, Moore JE, McCaughan J,
+Hoeritzauer AI, Tunney MM, et al. MRSA eradication of
+newly acquired lower respiratory tract infection in cystic
+fibrosis. ERJ Open Research 2016;2(1):pii: 00064-2015. [DOI:
+10.1183/23120541.00064-2015]
+
+72. NCT03181932. A study of AeroVanc for the treatment of
+MRSA infection in CF patients [A phase III, randomized, doubleblind, placebo-controlled study of AeroVanc for the treatment
+of persistent methicillin-resistant Staphylococcus aureus lung
+Infection in cystic fibrosis patients]. clinicaltrials.gov/ct2/show/
+NCT03181932 (first posted 9 June 2017). [CFGD REGISTER:
+PI325]
+
+83. Vanderhelst E, Wachter E, Willekens J, Piérard D, Vincken W,
+Malfroot A. Eradication of chronic methicillin-resistant
+Staphylococcus aureus infection in cystic fibrosis patients. An
+observational prospective cohort study of 11 patients. Journal
+of Cystic Fibrosis 2013;12(6):662-6.
+
+73. Cunningham F, Caldwell E, Mayer-Hamblett N, Goss CH,
+Muhlebach MS. Eradication of early MRSA infection in cystic
+fibrosis: a novel study design for the STAR-ter trial. ERJ Open
+Research 2022;8(4):2022. [CF REGISTER: PI286h]
+74. NCT03489629. Staph aureus resistance-treat early and
+repeat (STAR-TER) (STAR-TER). clinicaltrials.gov/study/
+NCT03489629 (date first posted 2019 April 5).
+75. Fuchs HJ, Borowitz DS, Christiansen DH, Morris EM,
+Nash ML, Ramsey BW, et al. Effect of aerosolized recombinant
+human DNase on exacerbations of respiratory symptoms and
+on pulmonary function in patients with cystic fibrosis. The
+Pulmozyme Study Group. New England Journal of Medicine
+1994;331(10):637-42.
+76. Bittencourt PH, Pimentel CS, Bonfim BS, de Godoy
+Almeida C, Marostica PJ, de Souza EL. Incidence and treatment
+of methicillin-resistant Staphylococcus aureus infection in cystic
+fibrosis patients: a cohort study. Pediatric Pulmonology 2016;51
+Suppl 42:S40. [ABSTRACT NO: 115]
+77. Garske LA, Kidd TJ, Gan R, Bunting JP, Franks CA, Coulter C,
+et al. Rifampicin and sodium fusidate reduces the frequency of
+methicillin-resistant Staphylococcus aureus (MRSA) isolation in
+adults with cystic fibrosis and chronic MRSA infection. Journal
+of Hospital Infection 2004;56(3):208-14.
+78. Hall H, Gadhok R, Alshafi K, Bilton D, Simmonds NJ.
+Eradication of respiratory tract MRSA at a large adult cystic
+fibrosis centre. Respiratory Medicine 2015;109(3):357-63. [DOI:
+10.1016/j.rmed.2015.01.013]
+
+84. Dalbøge C, Pressler T, Høiby N, Nielsen K, Johansen H. A
+cohort study of the Copenhagen CF Centre eradication strategy
+against Staphylococcus aureus in patients with CF. Journal of
+Cystic Fibrosis 2013;12(1):42-8.
+85. Frederiksen B, Pressler T, Hansen A, Koch C, Hoiby N.
+Effect of aerosolized rhDNase (Pulmozyme) on pulmonary
+colonization in patients with cystic fibrosis. Acta Paediatrica
+2006;95(9):1070-4. [CENTRAL: 571885] [CFGD REGISTER: BD97b]
+[EMBASE: 2006449673] [PMID: 16938752]
+86. Frederiksen B, Koch C, Hoiby N, Pressler T, Hansen A. Effect
+of aerosolised rhDnase (Pulmozyme®) on pulmonary infections
+in CF: an open randomised study. Pediatric Pulmonology
+2000;Suppl 20:246. [CENTRAL: 792917] [CFGD REGISTER:
+BD97a]
+87. Singh SB, Shelton AU, Kotek K, Starner TD. A clinicallyembedded trial to evaluate the efficacy of interventions for
+pre-pseudomonal pathogens. Pediatric Pulmonology 2013;48
+Suppl 36:335. [ABSTRACT NO: 358] [CENTRAL: 999884] [CFGD
+REGISTER: PI274]
+88. Sharma G, Lodha R, Shastri S, Saini S, Kapil A, Singla M,
+et al. Zinc supplementation for one year among children
+with cystic fibrosis does not decrease pulmonary infection.
+Respiratory Care 2016;61(1):78-84. [CFGD REGISTER: GN256]
+[PMID: 26443019]
+89. Khorasani EN, Mansouri F. Effect of zinc supplementation
+on respiratory infections in children with cystic fibrosis. In:
+European Respiratory Society Annual Congress; 2009; Sept
+12-16; Vienna, Austria. 2009:722s. [ABSTRACT NO: P4032]
+[CENTRAL: 793188] [CFGD REGISTER: GN255]
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+36
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+90. Flume P, VanDevanter DR, Cohen F, Fleming R, Elborn JS.
+Safety profile of levofloxacin inhalation solution from 3
+controlled cystic fibrosis trials. Journal of Cystic Fibrosis
+2015;14 Suppl 1:S87. [ABSTRACT NO: 117] [CENTRAL:
+CN-01077213] [CFGD REGISTER: PI240f // PI283c // PI284c]
+91. Geller DE, Flume PA, Staab D, Fischer R, Loutit JS,
+Conrad DJ. Levofloxacin inhalation solution (MP-376) in
+patients with cystic fibrosis with Pseudomonas aeruginosa.
+American Journal of Respiratory and Critical Care Medicine
+2011;183(11):1510-6. Online supplemental methods. [CENTRAL:
+CN-01073292] [CFGD REGISTER: PI240e]
+92. Flume P, Geller DE, Sindel L, Staab D, Fischer R,
+Riethmuller J, et al. Effects of inhaled MP-376 (Aeroquin,
+levofloxacin inhalation solution) on lung function in stable
+cystic fibrosis (CF) patients with chronic Pseudomonas
+aeruginosa (PA) lung infection. Journal of Cystic Fibrosis 2010;9
+Suppl 1:S23. [ABSTRACT NO.: 86] [CENTRAL: CN-00774683]
+[CFGD REGISTER: PI240a]
+93. Conrad D, Flume P, Sindel L, Andrews S, Morgan L, Loutit J,
+et al. Phase 2b study of inhaled MP-376 (Aeroquin, levofloxacin
+inhalation solution) in stable cystic fibrosis (CF) patients
+with chronic Pseudomonas aeruginosa (PA) lung infection.
+American Journal of Respiratory and Critical Care Medicine
+2010;181(Meeting Abstracts):A2239. [CENTRAL: CN-01031676]
+[CFGD REGISTER: PI240g] [EMBASE: 70839804]
+
+94. Flume PA, Geller DE, Loutit JS, Dudly MN, Conrad D;
+Mpex 204 Study Group. Effects of inhaled MP-376 (Aeroquin™
+levofloxacin inhalation solution) on cystic fibrosis patients with
+both Staphylococcus aureus (SA) and Pseudomonas aeruginosa
+(PA) lung infection. Journal of Cystic Fibrosis 2011;10 Suppl
+1:S22. [ABSTRACT NO: 87] [CENTRAL: CN-00849020] [CFGD
+REGISTER: PI240b]
+95. Geller DE, Flume PA, Staab D, Fischer R, Loutit JS,
+Conrad DJ, et al. Levofloxacin inhalation solution (MP-376) in
+patients with cystic fibrosis with Pseudomonas aeruginosa.
+American Journal of Respiratory and Critical Care Medicine
+2011;183(11):1510-6. [CENTRAL: CN-00800852] [CFGD
+REGISTER: PI240d] [PMID: 21471106]
+96. Geller DF, Sindel L, Staab D, Fischer R, Loutit J,
+Conrad D. Effects of inhaled MP-376 (aeroquin, levofloxacin
+inhalation solution) on the need for other anti-pseudomonal
+antimicrobials in stable CF patients with chronic pseudomonas
+aeruginosa lung infection. Pediatric Pulmonology 2010;45 Suppl
+33:301. [ABSTRACT NO: 232] [CENTRAL: CN-00848914] [CFGD
+REGISTER: PI240c]
+97. Hodges L, MacGregor G, Stevens H, Dessen A, Myrset A.
+An open label, randomised, two-way crossover scintigraphic
+study to investigate lung deposition of radiolabelled alginate
+oligosaccharide delivered as a dry powder and as a nebulised
+solution in cystic fibrosis patients. Pediatric Pulmonology
+2014;49 Suppl 38:305. [ABSTRACT NO: 251] [CENTRAL: 1012384]
+[CFGD REGISTER: BD215]
+
+ADDITIONAL TABLES
+Table 1. Overview of included studies and synthesis table
+Study
+
+Design
+
+Participants
+
+Intervention
+
+Comparator
+
+Outcome
+domain
+
+Outcome reported
+
+Dasenbrook 2015
+
+Double-blind,
+placebo-controlled RCT
+(phase 2a)
+Parallel design
+
+87 participants (21
+aged 12-18
+years and
+66 were 18
+years and
+older)
+
+32 mg vancomycin
+(AeroVanc) inhaled
+twice daily for 28
+days
+or
+64 mg vancomycin
+(AeroVanc) twice
+daily for 28 days
+
+Matched
+placebo
+
+Eradication
+of MRSA
+
+Change from baseline in the
+number of MRSA CFUs in sputum
+at day 8, day 15 and day 29
+
+Lung function
+
+FEV1% predicted, absolute
+change from baseline at 4 weeks
+
+38 locations in the
+USA
+
+FEV1% predicted relative change
+from baseline at 4 weeks
+Overall antibiotic use
+
+Number of days until additional
+antibiotics given
+
+Mortality
+
+Number of deaths
+
+QoL
+
+Change from baseline in Cystic Fibrosis Respiratory Symptom Diary at day 29
+Change from baseline in Chronic
+Respiratory Infection Symptom
+Scores at day 29
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+37
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of included studies and synthesis table (Continued)
+
+Dezube
+2019
+
+Double-blind,
+placebo-controlled RCT
+Parallel design
+2 locations
+in the USA
+
+Dolce 2019
+
+Open-label
+RCT
+Parallel design
+5 locations
+in Italy
+
+Muhlebach
+2017
+
+Open-label
+RCT
+Parallel design
+14 locations in the
+USA
+
+25 participants aged
+12 years
+and older (median age in
+treatment
+group was
+25.5 years
+and in control group
+was 25
+years)
+
+250 mg of vancomycin was inhaled twice daily,
+plus oral rifampicin
+and oral TMP-SMX
+for 28 days
+
+61 participants aged
+4 years
+and older
+(treatment
+arm mean
+age 16.97
+years; control arm
+mean age
+17.19 years)
+
+Oral rifampicin and
+oral TMP-SMX for 21
+days plus 2% nasal
+mupirocin (each
+nostril 3 times daily) for 5 days
+
+45 participants aged
+4 years and
+up to 45
+years of age
+(mean age
+11.5 years)
+
+Tastematched
+inhaled
+placebo
+(sterile water) plus
+oral rifampicin
+and oral
+TMP-SMX
+
+Observation only
+
+Adverse effects
+
+Number of adverse events
+
+Pulmonary
+exacerbations
+
+Median (95% CI) time to next exacerbation in days
+
+Eradication
+of MRSA
+
+Number with a negative MRSA
+respiratory culture at 1 month
+following treatment
+
+Lung function
+
+FEV1% predicted absolute
+change from baseline
+
+QoL
+
+CFQ-R
+
+Adverse effects
+
+Number of adverse events
+
+Elimination of carrier status
+(nasal)
+
+Number of negative MRSA nasal
+swabs
+
+Eradication
+of MRSA
+
+3 negative MRSA respiratory cultures over a 6-month period
+
+Lung function
+
+FEV1% predicted absolute
+change from baseline at 6
+months
+
+Overall antibiotic use
+
+Number treated with intravenous
+antibiotics
+Total days of antibiotics (oral, inhaled, or intravenous)
+
+Oral rifampicin
+(adult dose: 300 mg
+2x daily for 14 days;
+paediatric dose:
+< 40 kg: 15 mg/kg
+daily for 14 days
+divided every 12
+hours) plus TMPSMX (adult dose:
+320/1600 mg orally 2x daily for 14
+
+Observation with
+current
+standard
+of care, i.e.
+treatment
+for MRSA
+only with
+pulmonary
+exacerbations
+
+Mortality
+
+Number of deaths
+
+Growth and
+nutritional
+status
+
+BMI (change from baseline)
+
+Pulmonary
+exacerbations
+
+Mean number of exacerbations
+over 6 months
+
+Eradication
+of MRSA
+
+Number of participants who were
+MRSA-negative at day 28, and the
+number who remained MRSAnegative at day 168
+
+Lung function
+
+FEV1 L absolute change from
+baseline at day 28 and day 168
+FEV1 L relative change from baseline at day 28 and day 168
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+38
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of included studies and synthesis table (Continued)
+days; paediatric
+dose: < 40 kg: 8
+mg/kg trimethoprim, > 40 mg/
+kg sulfamethoxazole twice daily) or
+minocycline (adult
+dose: 100 mg orally 2x daily; paediatric dose: < 50 kg: 2
+mg/kg orally twice
+daily not to exceed 200 mg/day)
+plus chlorhexidine
+mouthwash (0.12%
+chlorhexidine gluconate) plus nasal
+mupirocin (1 g 2%
+nasal ointment generously applied to
+each nostril using a
+cotton swab twice
+daily) for 14 days
+plus 2% chlorhexidine solution body
+wipes for 5 days
+and environmental
+decontamination
+for 21 days.
+
+NCT03181932 Double-blind,
+placebo-controlled RCT
+(with openlabel extension)
+Parallel design
+
+188 participants aged
+6 years
+and older
+(mean age
+19.2 years)
+
+30 mg vancomycin
+(AeroVanc) inhaled
+twice daily for 24
+weeks (or 3 dosing
+cycles of 28 days of
+treatment followed
+by 28 days of observation)
+
+FEV1% predicted absolute
+change from baseline at day 28
+and day 168
+Overall antibiotic use
+
+Number treated with anti-MRSA
+antibiotics (any route of administration)
+Number treated with non-MRSA
+antibiotics (any route of administration)
+
+Mortality
+
+Number of deaths
+
+QoL
+
+Cystic Fibrosis Respiratory Symptom Diary Chronic Respiratory Infection Symptom Scale at day 28
+and day 168
+CFQ-R respiratory domain scores
+at day 28 and day 168
+
+Matched
+placebo
+
+Isolation of
+MRSA or other organisms
+with new antibiotic-resistant phenotypes
+
+Number of MRSA resistance to
+antibiotics used
+
+Growth and
+nutritional
+status
+
+Weight (change from baseline)
+
+Adverse
+effects of
+treatment
+
+Number experiencing adverse
+events
+
+Elimination of carrier status
+(nasal)
+
+Number of participants
+
+Pulmonary
+exacerbations
+
+Number experiencing at least one
+pulmonary exacerbation
+
+Lung function
+
+FEV1% predicted, absolute
+change from baseline at 4, 12 and
+20 weeks
+
+Number of isolates of other
+pathogens
+
+FEV1% predicted relative change
+from baseline at 4, 12 and 20
+weeks
+Mortality
+
+Number of deaths
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+39
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of included studies and synthesis table (Continued)
+76 sites
+in North
+America
+
+QoL
+
+CFQ-R respiratory scores at 4
+weeks, 12 weeks and 20 weeks
+
+Adverse effects
+
+Number of adverse events
+
+Pulmonary
+exacerbations
+
+Frequency of exacerbations with
+the number adjusted for length of
+follow-up
+
+BMI: Body Mass Index
+CFQ-R: Cystic Fibrosis Questionnaire – Revised
+CFU: colony forming unit
+CI: confidence interval
+FEV1%: forced expiratory volume in one second per cent (%) predicted
+MRSA: meticillin-resistant Staphylococcus aureus
+QoL; quality of life
+RCT: randomised controlled trial
+TMP-SMX: trimethoprim-sulfamethoxazole
+
+Interventions for the eradication of meticillin-resistant Staphylococcus aureus (MRSA) in people with cystic fibrosis (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+40
+
+

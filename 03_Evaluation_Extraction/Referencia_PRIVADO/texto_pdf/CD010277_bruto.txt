@@ -1,0 +1,4711 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Chest physiotherapy for pneumonia in children (Review)
+Santino TA, Chaves GSS, Penha THS, Souza BMM, Brito VJTD, Monteiro KS, Mendonça KMPP
+
+Santino TA, Chaves GSS, Penha THS, Souza BM M, Brito VJ T D, Monteiro KS, Mendonça KM P P.
+Chest physiotherapy for pneumonia in children.
+Cochrane Database of Systematic Reviews 2026, Issue 11. Art. No.: CD010277.
+DOI: 10.1002/14651858.CD010277.pub4.
+
+www.cochranelibrary.com
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+Figure 4..................................................................................................................................................................................................
+Figure 5..................................................................................................................................................................................................
+Figure 6..................................................................................................................................................................................................
+Figure 7..................................................................................................................................................................................................
+Figure 8..................................................................................................................................................................................................
+Figure 9..................................................................................................................................................................................................
+Figure 10................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+DECLARATIONS AND CONTRIBUTIONS.......................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+2
+4
+6
+7
+7
+9
+11
+13
+14
+16
+17
+17
+18
+19
+20
+21
+21
+23
+23
+23
+26
+30
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Chest physiotherapy for pneumonia in children
+Thayla A Santino1, Gabriela SS Chaves2, Tito HS Penha3, Brenda M M Souza4, Vitória J T D Brito3, Karolinne S Monteiro5, Karla M P P
+Mendonça3
+1Department of Physical Therapy, State University of Paraiba, Campina Grande, Brazil. 2Clinical Science, Myant Corp., Mississauga,
+
+Canada. 3Department of Physical Therapy, Federal University of Rio Grande do Norte, Natal, Brazil. 4Health School, Universidade
+Potiguar (UnP), Natal, Brazil. 5Faculty of Health Science of Trairi, Federal University of Rio Grande do Norte, Santa Cruz, Brazil
+
+Contact: Karla M P P Mendonça, karla-morganna@hotmail.com.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New search for studies and content updated (no change to conclusions), published in Issue 11, 2026.
+Citation: Santino TA, Chaves GSS, Penha THS, Souza BM M, Brito VJ T D, Monteiro KS, Mendonça KM P P. Chest
+physiotherapy for pneumonia in children. Cochrane Database of Systematic Reviews 2026, Issue 11. Art. No.: CD010277. DOI:
+10.1002/14651858.CD010277.pub4.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Pneumonia is the single largest infectious cause of death in children aged under five years and remains a relevant cause of illness and death
+amongst older children and adolescents worldwide. Most pneumonia-related deaths occur in low- and middle-income countries, where
+access to healthcare resources, diagnostic services, and supportive treatments may be more limited than in high-income settings. Chest
+physiotherapy is widely used as adjuvant treatment for pneumonia. Physiotherapy is thought to help remove inflammatory exudates,
+tracheobronchial secretions, and airway obstructions, and reduce airway resistance to improve breathing and enhance gas exchange. This
+is an update of a review first published in 2013 and updated in 2019.
+Objectives
+To assess the effectiveness of chest physiotherapy regarding time until clinical resolution in children (from birth to 18 years) of either gender
+with any type of pneumonia, irrespective of aetiology or clinical classification.
+Search methods
+We searched the Cochrane Central Register of Controlled Trials (CENTRAL), MEDLINE, Embase, CINAHL, LILACS, Web of Science, and PEDro
+and two clinical trial registries on 8 June 2026.
+Eligibility criteria
+We included randomised controlled trials (RCTs) that compared any type of chest physiotherapy with no chest physiotherapy (i.e. usual
+care for pneumonia treatment) in children with pneumonia. We did not apply any eligibility restrictions based on gestational age at birth.
+Outcomes
+Our critical outcomes were mortality, duration of hospital stay, and time to clinical resolution. Adverse events was an important outcome.
+Risk of bias
+We used the Cochrane RoB 1 tool for RCTs.
+Synthesis methods
+We used standard Cochrane methodological procedures. Two review authors independently selected studies for inclusion, extracted data,
+and assessed the risk of bias. For dichotomous outcomes, we calculated risk ratios (RRs) with 95% confidence intervals (CIs). For continuous
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+outcomes measured on the same scale, we calculated mean differences (MDs) with 95% CIs. We synthesised the results for each outcome
+of interest using a random-effects meta-analysis. When pooling of data was not possible, we described the results narratively. We used
+GRADE to assess the certainty of evidence for each outcome.
+Included studies
+We included six new RCTs (2304 children) in this update, for a total of 12 RCTs involving 2863 children aged from 29 days to 14 years with
+pneumonia who were treated as inpatients. Pneumonia severity was described as moderate in two trials, severe in five trials, and was
+not stated in five trials. The included studies were conducted in Bangladesh, Brazil, China, Egypt, Ethiopia, Malawi, and South Africa. The
+studies assessed the effects of conventional (4 studies, 287 children), modern (1 study, 29 children), and instrumental chest physiotherapy
+(7 studies, 2547 children), comprising continuous positive airway pressure (CPAP), bubble CPAP (bCPAP), and thoracic high-frequency chest
+wall oscillation (HFCWO) devices, compared to no chest physiotherapy. The studies were at overall low risk of bias. Blinding of participants
+was not possible in most studies, but we considered that the outcomes were unlikely to be influenced by the lack of blinding.
+Synthesis of results
+Six studies (2294 children) reported mortality. Three studies reported no deaths. However, three studies of bCPAP reported contrasting
+results: one reported higher mortality in the intervention group (RR 1.52, 95% CI 1.02 to 2.27), whereas the other two found lower mortality
+in the bCPAP group (RR 0.14, 95% CI 0.03 to 1.16; and RR 0.28, 95% CI 0.08 to 0.90). Due to high heterogeneity amongst the studies, a pooled
+analysis was not possible (I2 = 83%; low-certainty evidence). However, the evidence suggests that chest physiotherapy results in little to
+no difference in mortality.
+Nine studies (2069 children) evaluated the duration of hospital stay. Five studies reported no difference between groups, whilst the other
+four studies found a shorter hospital stay in the group receiving chest physiotherapy. Due to high heterogeneity amongst the studies, a
+pooled analysis was not possible (I2 = 88%; low-certainty evidence).
+Eleven studies (2219 children) assessed time to clinical resolution. Chest physiotherapy may result in little to no difference in time to clinical
+resolution of increased respiratory rate (MD −1.21, 95% CI −3.55 to 1.13; 4 studies, 1446 children; low-certainty evidence). Moreover, five
+studies reported the time to resolution of fever; however, pooling of data was not possible due to high heterogeneity (I2 = 94%; very lowcertainty evidence). Five studies assessed peripheral capillary oxygen saturation (SpO2), but pooling of data was not possible due to high
+heterogeneity (I2 = 79%; very low-certainty evidence). Two out of five studies showed that children assigned to the intervention group had
+a significant increase in SpO2 compared to the control group.
+Regarding symptom improvement, three studies (336 children) found shorter cough and sputum duration in children receiving
+physiotherapy, whereas one study (89 children) observed a longer coughing period.
+Six studies (2382 children) reported adverse events. Most studies found no serious adverse events, but mild complications such as nasal
+irritation, skin breakdown, or abdominal distension were more common in children receiving CPAP or bCPAP. Due to high heterogeneity
+amongst the studies, a pooled analysis was not possible (I2 = 80%; low-certainty evidence).
+Overall, the evidence was limited by small sample sizes, wide CIs, high risk of reporting bias, heterogeneity across interventions, and
+variations in outcome definitions. The certainty of evidence ranged from very low to low.
+Authors' conclusions
+We could draw no reliable conclusions regarding the effectiveness of chest physiotherapy for children with pneumonia due to substantial
+variability in study characteristics and limitations in how data were presented and analysed across the included trials. Future research
+should ensure adequate methodological rigour, standardisation of physiotherapy techniques, appropriate outcome measures (such as
+duration of leukocytosis and airway clearance), and careful reporting of potential adverse effects.
+Funding
+The review authors declare no funding support or financial conflicts of interest.
+Registration
+Protocol (2012) DOI: doi.org/10.1002/14651858.CD010277
+Original review (2013) DOI: doi.org/10.1002/14651858.CD010277.pub2
+Review update (2019) DOI: doi.org/10.1002/14651858.CD010277.pub3
+
+PLAIN LANGUAGE SUMMARY
+What are the effects of chest physiotherapy for pneumonia in children?
+Key messages
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+• It is unclear whether chest physiotherapy is helpful for children with pneumonia. Studies tested different kinds of chest physiotherapy,
+but results varied across studies. Some techniques showed small improvements in recovery, whilst others showed no clear effect.
+• Future studies should use similar methods and reporting of results to enable a clearer understanding of the effectiveness of chest
+physiotherapy for children with pneumonia.
+What is pneumonia and chest physiotherapy?
+Pneumonia is a type of lung infection. It is the deadliest infectious disease amongst children aged up to five years worldwide. Most
+pneumonia-related deaths occur in low- and middle-income countries, where access to healthcare services may be more limited than in
+high-income countries.
+Chest physiotherapy is a type of physical therapy that loosens mucus in the lungs so it can be coughed out, making breathing easier.
+Because it can help to open airways and assist breathing, chest physiotherapy may contribute to children's recovery from pneumonia.
+Some forms of chest physiotherapy are administered by another person, such as a physiotherapist, whilst others are self-administered or
+require the use of a mechanical device.
+What did we want to find out?
+We wanted to find out if chest physiotherapy could reduce the number of deaths and length of hospital stay and improve symptoms in
+children with pneumonia. We also looked at any unwanted effects of chest physiotherapy.
+What did we do?
+We searched for studies that compared any type of chest physiotherapy with no chest physiotherapy in children with pneumonia. We
+compared and summarised the results of the studies and rated our confidence in the evidence based on factors such as study methods
+and sizes.
+What did we find?
+We included 12 studies involving a total of 2863 children with pneumonia aged from 29 days to 14 years. This is an update of a review first
+published in 2013 and updated in 2019, and includes six new studies. Studies were conducted in hospitals in Bangladesh, Brazil, China,
+Egypt, Ethiopia, Malawi, and South Africa. Pneumonia was described as moderate to severe in seven studies; severity was not described
+in the remaining five studies. All children also received standard medical treatment for pneumonia.
+Main results
+• There may be little to no difference between groups in number of deaths (6 studies, 2294 children).
+• Of 9 studies (2069 children) that looked at length of hospital stay, 5 studies reported no difference between groups, whilst the other 4
+studies found a shorter hospital stay in the group receiving chest physiotherapy.
+• There may be little to no difference between groups in time to resolution of increased number of breaths taken per minute (respiratory
+rate) (11 studies, 2219 children).
+• Three studies (336 children) found shorter cough and phlegm duration in children receiving chest physiotherapy, whereas 1 study (89
+children) reported a longer coughing period.
+• Six studies (2382 children) reported unwanted effects. Most studies found no serious unwanted effects, but mild complications such as
+nasal irritation, skin breakdown, or swollen belly were more common in children receiving chest physiotherapy.
+Because the included studies were relatively small, tested different treatments, and reported results in different ways, we could not
+confirm whether chest physiotherapy is helpful or not for children with pneumonia. Decisions about the use of chest physiotherapy should
+therefore be based on the individual needs of the child and their condition.
+What are the limitations of the evidence?
+We have little to very low confidence in the evidence because studies were small and had problems with their methods, and results differed
+amongst studies. Studies used different methods and ways of reporting results, making it hard to clearly understand how effective these
+treatments are.
+How up to date is this evidence?
+The evidence is current to 8 June 2026.
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Chest physiotherapy compared to no chest physiotherapy for children age 29 days to 14 years old with pneumonia
+
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with chest
+physiotherapy
+
+Mortality
+
+Not pooled
+
+Not pooled
+
+Not pooled
+
+2294
+(6 RCTs)
+
+⊕⊕⊝⊝
+Lowa,b
+
+6 studies reported this outcome (3 new studies were included in the analysis for this outcome). 3 studies reported no deaths. 2 studies reported more deaths in
+the control group, whilst 1 study reported more deaths
+in the intervention group. Pooling the data in metaanalysis was not possible due to high heterogeneity (I2 =
+83%).
+
+Duration of hospital stay (days)
+– total
+
+0
+
+Not pooled
+
+-
+
+2069
+(9 RCTs)
+
+⊕⊕⊝⊝
+Lowa,c
+
+9 studies reported this outcome (3 new studies were included in the analysis for this outcome). 5 studies reported no difference between the intervention and control groups, whilst 4 studies reported a shorter length
+of hospital stay in the intervention group. However, it
+was not possible to pool the data in meta-analysis for all
+subgroups due to high heterogeneity (I2 = 88%).
+
+Time to clinical resolution
+(fever)
+
+0
+
+Not pooled
+
+-
+
+454
+(5 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d
+
+5 studies reported this outcome. 3 studies reported no
+difference between groups in time for fever resolution. 2
+studies showed a difference in time for fever resolution
+between groups, favouring the treatment group. The
+data presented are from an attempt to pool the data in
+meta-analysis, but as heterogeneity was high (I2 = 94%),
+it was impossible to keep the meta-analysis.
+
+4
+
+Cochrane Database of Systematic Reviews
+
+Risk with no
+chest physiotherapy
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: children age 29 days to 14 years old with pneumonia
+Setting: hospital
+Intervention: chest physiotherapy
+Comparison: no chest physiotherapy
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Chest physiotherapy compared to no chest physiotherapy for children age 29 days to 14 years
+old with pneumonia
+
+Library
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+-
+
+1446
+(4 RCTs)
+
+⊕⊕⊝⊝
+Lowc,e
+
+2 new studies were included in the analysis for this outcome.
+
+Time to clinical resolution
+(SpO2)
+
+0
+
+Not pooled
+
+-
+
+346
+(5 RCTs)
+
+⊕⊝⊝⊝
+Very lowa,d
+
+5 studies reported this outcome. 2 out of 5 studies
+showed that participants assigned to the intervention
+group had a significant increase in SpO2 compared to
+the control group. Although 3 studies presented usable
+data for meta-analysis, we were not able to pool the data due to high heterogeneity (I2 = 79%).
+
+Adverse events
+
+Not pooled
+
+Not pooled
+
+Not pooled
+
+2382
+(6 RCTs)
+
+⊕⊕⊝⊝
+Lowa,b
+
+6 studies reported this outcome (3 new studies were included in the analysis). 2 studies reported no adverse
+events. 2 studies reported a higher number or adverse
+events in the control group, whilst the other two studies
+reported more adverse events in the intervention group.
+Pooling the data in meta-analysis was not possible due
+to high heterogeneity (I2 = 80%).
+
+Cochrane
+
+MD 1.21 lower
+(3.55 lower to
+1.13 higher)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+The mean time
+to clinical resolution (respiratory rate) was
+39.5
+
+Library
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Time to clinical
+resolution (respiratory rate)
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; MD: mean difference; RR: risk ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+a Downgraded one level for inconsistency due to high heterogeneity.
+b Downgraded one level for imprecision due to the wide confidence interval.
+c Downgraded one level for risk of bias due to the presence of reporting bias.
+d Downgraded two levels for imprecision due to the small sample size.
+e Downgraded one level for imprecision due to the small sample size.
+
+5
+
+Cochrane Database of Systematic Reviews
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_467845210948403032.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Pneumonia is a lower respiratory tract infection that affects normal
+respiratory function. When pneumonia develops, the pulmonary
+alveoli become filled with pathogens, fluids, and inflammatory
+cells, leading to difficulty in oxygen exchange. Diagnosis is usually
+based on clinical symptoms and signs indicating an acute lower
+respiratory tract infection. A chest X-ray can confirm the diagnosis if
+it reveals new shadowing not attributable to other conditions, such
+as pulmonary oedema or infarction [1].
+This acute respiratory infection remains the leading infectious
+cause of death amongst children worldwide [2]. Pneumonia is
+classified based on where it is acquired, with the main types being
+community-acquired pneumonia (CAP) and hospital-acquired
+pneumonia (HAP) [3]. CAP is contracted outside healthcare
+facilities, whereas HAP occurs at least 48 hours after hospital
+admission [3]. A specific form of HAP, known as ventilatorassociated pneumonia, arises in patients more than 48 hours after
+they have been placed on mechanical ventilation [4]. Additionally,
+pneumonia can be categorised by its causative agents – such as
+bacteria, viruses, or fungi – or by the specific lung regions affected,
+including lobar pneumonia, bronchopneumonia, and interstitial
+pneumonia [5]. Amongst the most common causative agents are
+Streptococcus pneumoniae, Haemophilus influenzae type b, and
+respiratory syncytial virus. In infants with HIV, Pneumocystis jiroveci
+is a leading cause of pneumonia [2].
+Pneumonia remains the deadliest infectious disease for children,
+responsible for over 700,000 deaths annually in those under the
+age of five, equating to approximately 2000 deaths per day. Most
+of these fatalities could be prevented with proper medical care
+and public health interventions. Mortality in paediatric pneumonia
+is strongly associated with socioeconomic factors, including
+malnutrition, poor access to clean water and sanitation, exposure
+to indoor and outdoor air pollution, and limited healthcare access.
+Whilst pneumonia cases peak during the fall and winter due to
+increased circulation of respiratory pathogens, infections can occur
+throughout the year [6]. To effectively prevent, diagnose, and treat
+pneumonia whilst advancing global health goals, an additional 18
+million healthcare workers will be needed by 2030 [7].
+
+Description of the intervention and how it might work
+Chest physiotherapy constitutes a fundamental adjunctive
+approach in the therapeutic management of a wide range of
+respiratory pathologies [8, 9]. Airway obstruction involving the
+upper and lower respiratory tracts is a frequent clinical feature
+of various acute and chronic respiratory diseases in paediatric
+populations [10]. The primary objective of chest physiotherapy
+for children is to facilitate the elimination of tracheobronchial
+secretions and inflammatory exudates, thereby decreasing airway
+resistance, enhancing gas exchange, and reducing the work of
+breathing [11, 12, 13]. To promote effective secretion removal,
+airway clearance techniques targeting both the upper and lower
+airways are commonly prescribed [10].
+The mechanical principles of chest physiotherapy techniques
+applied to children are similar to those used for adults, based
+on respiratory physiology [10]. However, it is important to
+consider the specific characteristics of the respiratory system
+
+Cochrane Database of Systematic Reviews
+
+of children, which are constantly changing in structure and
+function, requiring adaptation in the application of respiratory
+physiotherapy techniques according to age [14, 15]. These
+characteristics limit or even contraindicate the use of some
+physiotherapy techniques [16].
+Whilst improving the child's respiratory condition and speeding
+recovery, physiotherapy in certain situations may not be useful,
+and may even be harmful, increasing bronchospasm, inducing
+pulmonary hypertension, and discomfort, particularly in younger
+children, along with the potential for hypoxaemia if chest
+physiotherapy is applied too intensely or for prolonged durations or
+destabilising a sick infant [17]. However, some chest physiotherapy
+techniques have been developed for exclusive use in children
+[18]. Furthermore, chest physiotherapy interventions may differ in
+people with pneumonia who breathe spontaneously compared to
+those who are sedated and invasively ventilated, due to changes in
+respiratory mechanics [19, 20, 21, 22].
+Chest physiotherapy techniques can be classified into
+conventional, modern, and instrumental techniques [13, 23,
+24]. Despite the wide variety of techniques, they generally rely
+on distinct physiological principles aimed at removing airway
+obstruction, such as enhancing expiratory airflow, generating
+airflow oscillations, and promoting greater lung volumes [24].
+Some techniques utilise body position to improve mucociliary
+clearance, re-expansion, and lung ventilation, with the literature
+presenting divergent views on this technique [24, 25]. Other
+techniques use flow variation through breathing control, such as
+the Active Cycle of Breathing Technique (ACBT), which alternates
+controlled breathing with forced expiration to mobilise secretions
+effectively [13, 26]. Additionally, there are available devices to
+maintain airway patency and improve ventilation by keeping the
+airway open during expiration [8].
+Postural drainage, vibration, percussion, blowing and coughing,
+and chest compression are conventional techniques that can be
+self-administered or performed with the assistance of another
+person (a physiotherapist, parent, or caregiver), for example, when
+performing techniques that involve manual handling, such as
+manual vibration, chest compression, and percussion [13, 27, 28,
+29, 30].
+Modern techniques utilise variations in flow through breath control
+to mobilise secretions. Techniques include forced expiration, active
+breathing cycle, autogenic drainage, assisted autogenic drainage,
+slow prolonged expiration, increased expiratory flow, slow full
+expiration with the glottis open in a lateral posture, and controlled
+inspiratory flow exercises [18, 23, 26, 28, 30]. Whilst autogenic
+drainage is suitable for children over eight due to the need for
+active breath modulation, its assisted form is adapted for younger
+children, as it does not require patient co-operation [31, 32, 33, 34].
+Instrumental techniques are a useful adjunctive therapy for airway
+clearance and to provide respiratory support [31, 34, 35]. The
+positive expiratory pressure (PEP) devices enhance secretion
+clearance by promoting collateral airflow, which builds up pressure
+on the mucus and temporarily raises the functional residual
+capacity (FRC) [36]. Non-invasive ventilation has been shown
+to produce favourable outcomes in individuals with respiratory
+distress and is widely used by physiotherapists [37, 38, 39, 40].
+Bilevel positive airway pressure (BiPaP) is used for ventilatory
+support and as a useful adjunct to other airway clearance
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+6
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+techniques [40]. Amongst instrumental techniques, continuous
+positive airway pressure (CPAP) can be delivered conventionally or
+as bubble CPAP (bCPAP), maintaining an open airway [41, 42]. CPAP
+is an effective tool for treating children, including preterm and lowbirthweight infants, with respiratory distress [43]. Experience in
+treating respiratory distress in neonates suggests that bCPAP may
+be an effective treatment for severe pneumonia in children [44].
+bCPAP differs from conventional CPAP in that it uses an underwater
+system that generates 'bubbles' by submerging the expiratory tube
+with the pressure being determined by the depth at which the tube
+is submerged in the water [45, 46]. Pressure helps recruit alveoli and
+increase FRC [43]. High-frequency chest wall oscillation (HFCWO)
+devices are commonly employed to enhance mucus clearance
+across different respiratory disorders [47].
+Chest physiotherapy techniques are described in Supplementary
+material 7.
+
+Why it is important to do this review
+This Cochrane review was first published in 2013 and the last
+update, published in 2019, concluded that the results were limited
+by the lack of studies, variation in the characteristics of the included
+studies, high risk of performance bias, and statistical presentation
+of data [48, 49]. In addition, the number of studies analysing the
+effects of chest physiotherapy in children with pneumonia has
+increased. Thus, this update aimed to incorporate the most recent
+study data and to reassess the effectiveness of chest physiotherapy
+for children with pneumonia.
+
+OBJECTIVES
+To assess the effectiveness of chest physiotherapy regarding time
+until clinical resolution in children (from birth to 18 years) of either
+gender with any type of pneumonia, irrespective of aetiology or
+clinical classification.
+
+METHODS
+
+Cochrane Database of Systematic Reviews
+
+Types of participants
+We included children (from birth up to 18 years old) of either
+gender with any type of pneumonia, regardless of the underlying
+aetiology or clinical classification. No eligibility restrictions were
+applied based on gestational age at birth.
+Types of interventions
+We compared chest physiotherapy of any type with no chest
+physiotherapy (i.e. usual care for pneumonia treatment).
+For this review, chest physiotherapy included conventional,
+modern, and instrumental techniques aimed to facilitate the
+elimination of tracheobronchial secretions and inflammatory
+exudates, decrease airway resistance, enhance gas exchange, and
+reduce the work of breathing.
+
+Outcome measures
+Critical outcomes
+1. Mortality.
+2. Duration of hospital stay (days).
+3. Time to clinical resolution (days) of the following clinical
+parameters: fever, increase in respiratory work (chest indrawing,
+nasal flaring, tachypnoea, respiratory rate), and peripheral and
+oxygen saturation levels.
+Important outcomes
+1. Change in adventitious sounds.
+2. Change in chest X-ray.
+3. Duration of days of antibiotic therapy, cough, and sputum
+production.
+4. Duration in days of leukocytosis.
+5. Airway clearance (measured by sputum weight or volume).
+6. Number of adverse events (any undesired outcome due to the
+intervention).
+
+We conducted this update according to the Methodological
+Expectations of Cochrane Intervention Reviews (MECIR), and
+adhered to the PRISMA 2020 guidelines for reporting [50, 51].
+
+Search methods for identification of studies
+
+Differences between protocol and review
+
+For this 2026 update, we searched the following databases from 22
+February 2018 to 8 June 2026.
+
+Four new authors joined the review team for the 2026 update.
+Although the protocol indicated that we planned to include crossover trials, we decided to exclude any such studies because the
+study design is not appropriate for the population under study.
+Regarding the critical outcome measure 'time to clinical resolution
+(days)', we have included respiratory rate as a parameter to
+assess the increase of respiratory work, such as chest indrawing,
+nasal flaring, and tachypnoea. We also included arterial oxygen
+saturation, as the protocol specified only peripheral oxygen
+saturation for the outcome 'time to clinical resolution (days)'. We
+included a summary of findings table and GRADE assessment of the
+certainty of the evidence.
+
+Criteria for considering studies for this review
+Types of studies
+We included randomised controlled trials (RCTs), cluster-RCTs, or
+quasi-RCTs.
+
+Electronic searches
+
+1. Cochrane Central Register of Controlled Trials (CENTRAL; 2026,
+Issue 6)
+2. MEDLINE via Ovid (22 February 2018 to 8 June 2026)
+3. Embase via Elsevier (22 February 2018 to 8 June 2026)
+4. CINAHL (Cumulative Index to Nursing and Allied Health
+Literature) via EBSCO (22 February 2018 to 8 June 2026)
+5. LILACS (Latin American and Caribbean Health Science
+Information database) via BVS (22 February 2018 to 8 June 2026)
+6. Web of Science (Thomson Reuters) (22 February 2018 to 8 June
+2026)
+7. PEDro (Physiotherapy Evidence Database) (www.pedro.org.au)
+(22 February 2018 to 8 June 2026)
+For this 2026 update, we adapted the MEDLINE search strategy
+(Supplementary material 1) to search Embase (Supplementary
+material 1), CINAHL (Supplementary material 1), LILACS
+(Supplementary material 1), Web of Science (Supplementary
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+7
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+material 1), and PEDro (Supplementary material 1). Additionally,
+we applied the Cochrane Highly Sensitive Search Strategy for
+identifying randomised trials in MEDLINE and Embase [52]. We
+imposed no language or publication restrictions.
+Details of previous searches are presented in Supplementary
+material 1.
+Searching other resources
+We searched the following trial registries on 8 June 2026.
+1. US National Institutes of Health Ongoing Trials Register
+ClinicalTrials.gov (www.clinicaltrials.gov)
+2. World Health Organization (WHO) International Clinical Trials
+Registry Platform (ICTRP) (apps.who.int/trialsearch/)
+We assessed the reference lists of relevant articles for additional
+studies. To identify retractions and errata, we searched the
+Retraction Watch Database and screened CENTRAL records using
+publication type filters.
+
+Cochrane Database of Systematic Reviews
+
+Data collection and analysis
+Selection of studies
+Two review authors (VB, BMS) independently screened the
+titles and abstracts of all studies identified by the search for
+potential relevance. We retrieved the full-text reports of studies
+deemed potentially relevant, and two review authors (VB, BMS)
+independently screened the full-texts and identified studies for
+inclusion, and identified and recorded reasons for the exclusion
+of ineligible studies. We resolved any disagreements through
+discussion or by consulting a third review author (KM) when
+necessary. We identified and excluded duplicates and collated
+multiple reports of the same study so that each study, rather than
+each report, was the unit of interest in the review. We recorded
+the selection process in sufficient detail to complete a PRISMA
+flow diagram (Figure 1) and 'Characteristics of included studies'
+and 'Characteristics of excluded studies' tables (Supplementary
+material 2; Supplementary material 3) [50]. We did not impose any
+language restrictions.
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+8
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. Study flow diagram.
+
+6 records
+identified through
+database searching
+
+18,888 records
+identified from the
+database searches
+
+0 records
+identified through
+other sources
+
+16,343 records
+after duplicates
+removed
+
+16,343 records
+screened
+
+16,327 records
+excluded
+
+9 full-text articles
+excluded, with reasons:
+16 full-text articles
+assessed for
+eligibility
+
+• wrong population (n
+= 7)
+• wrong intervention
+(n = 1)
+• wrong control group
+(n = 1)
+1 ongoing study
+
+6 new studies
+included
+
+12 studies included
+in qualitative
+synthesis
+
+12 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+9
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Data extraction and management
+We used a data collection form for study characteristics and
+outcome data that we piloted on one study in the review. One
+review author (BMS) extracted study characteristics from the
+included studies. We extracted the following information.
+1. Methods: study design, total duration of study, details of any 'run
+in' period, number of study centres and location, study setting,
+withdrawals, and date of study.
+2. Participants: N, mean age, age range, gender, severity of
+condition, diagnostic criteria, baseline lung function, smoking
+history, inclusion criteria, and exclusion criteria.
+3. Interventions:
+intervention,
+comparison,
+concomitant
+medications, and excluded medications.
+4. Outcomes: primary and secondary outcomes specified and
+collected, and time points reported.
+5. Notes: funding for the trial, and notable conflicts of interest of
+trial authors.
+Two review authors (BMS, GC) independently extracted outcome
+data from the included studies. We noted in the Supplementary
+material 2 table if outcome data were not reported in a usable way.
+We resolved disagreements by consensus or by involving a third
+review author (TAS). One review author (GC) transferred data into
+RevMan [53]. We double-checked that data were entered correctly
+by comparing the data presented in the systematic review with the
+study reports. A second review author (TAS) spot-checked study
+characteristics for accuracy against the trial report.
+
+Cochrane Database of Systematic Reviews
+
+at high risk of bias overall if more than four domains were assessed
+as high risk [55].
+We conducted the review according to the published protocol and
+reported any deviations from it in the Differences between protocol
+and review section.
+Measures of treatment effect
+We entered outcome data for each study into data tables in
+RevMan to calculate treatment effects [53]. We used risk ratios
+(RRs) for dichotomous outcomes and mean differences (MDs) or
+standardised mean differences (SMDs) for continuous outcomes,
+along with 95% confidence intervals (CIs).
+We conducted meta-analyses only where this was meaningful, that
+is where the treatments, participants, and the underlying clinical
+question were similar enough for pooling to make sense.
+For those studies that reported median and interquartile ranges,
+we extracted and converted the results into means and standard
+deviations using the online calculator (www.math.hkbu.edu.hk/
+~tongt/papers/median2mean.html) [56].
+Unit of analysis issues
+Studies with multiple treatment groups
+In studies with more than one eligible comparator, we split the
+shared group into two groups with smaller sample sizes, and
+included two comparisons [57].
+
+Risk of bias assessment in included studies
+
+Cluster-RCTs
+
+Two review authors (TAS, KSM) independently assessed risk of
+bias for each study using the criteria outlined in the Cochrane
+Handbook for Systematic Reviews of Interventions [54]. We resolved
+any disagreements by discussion or by involving another review
+author (KM). We assessed risk of bias according to the following
+domains.
+
+For any included cluster-RCTs, we planned to adjust the results
+when the unit of analysis was presented as the total number of
+individual participants rather than the number of clusters, using the
+mean cluster size and intracluster correlation coefficient (ICC) [57].
+We planned to combine individually randomised trials for metaanalysis using the generic inverse-variance method, as described
+in Chapter 10 of the Cochrane Handbook for Systematic Reviews of
+Interventions [58].
+
+1. Random sequence generation
+2. Allocation concealment
+3. Blinding of participants and personnel
+4. Blinding of outcome assessment
+5. Incomplete outcome data
+6. Selective outcome reporting
+7. Other bias
+We graded each potential source of bias as low, high, or unclear and
+provided quotes from the study report together with a justification
+for our judgement in the risk of bias table. We summarised the
+risk of bias judgements across different studies for each of the
+domains listed. We considered blinding separately for different key
+outcomes where necessary. Where information on risk of bias is
+related to unpublished data or correspondence with a trialist, we
+noted this in the risk of bias table.
+When considering treatment effects, we took into account the risk
+of bias for the studies that contributed to that outcome.
+We assessed studies as at low risk of bias overall if at least four of
+seven domains were assessed as low risk. We assessed studies as
+
+Dealing with missing data
+We contacted trial authors to request additional information and to
+obtain missing data.
+Reporting bias assessment
+The number of included studies was insufficient to construct
+funnel plots to assess reporting bias amongst studies. If future
+updates include sufficient studies, we will reassess the possibility
+of constructing funnel plots, as described in the Cochrane
+Handbook for Systematic Reviews of Interventions [59]. We also
+plan that if asymmetry is present, we will explore possible causes,
+including publication bias, poor methodological quality, and true
+heterogeneity.
+Synthesis methods
+We pooled data from studies that were clinically homogeneous
+using RevMan [53]. We determined heterogeneity to be moderate,
+substantial, or significant, as indicated by I2 statistic values greater
+than 30%, and used the random-effects model to summarise the
+results. We meta-analysed data for one outcome (time for clinical
+resolution: respiratory rate). As we could not undertake meta-
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+analyses for most outcomes, we provided a narrative synthesis of
+the available data.
+Investigation of heterogeneity and subgroup analysis
+We evaluated the heterogeneity of study results by inspecting the
+forest plots to detect non-overlapping CIs, with the application
+of the Chi2 test (with a P value of 0.10 indicating statistical
+significance) and the I2 statistic. We interpreted the I2 value
+as follows, according to the Cochrane Handbook for Systematic
+Reviews of Interventions [58]:
+1. 0% to 40%: heterogeneity may not be important;
+2. 30% to 60%: moderate heterogeneity;
+3. 50% to 90%: substantial heterogeneity;
+4. 75% to 100%: considerable heterogeneity.
+We planned to carry out the following subgroup analyses if
+sufficient data were available.
+1. Age (infant, children and adolescents)
+2. Type of pneumonia (community acquired, nosocomial, etc.)
+3. Type of diagnosis (gold standard and non-gold standard)
+4. Treatment setting (inpatient or outpatient)
+5. Techniques (conventional, modern, or instrumental)
+Sensitivity analysis
+We planned to perform sensitivity analyses to explore the influence
+on the results of the following factors in the case of sufficient data.
+1. Study quality (RCTs with poor methodology)
+2. Study size (stratified by sample size)
+3. Allocation concealment (high risk of bias versus low risk of bias)
+4. Participant blinding (high risk of bias versus low risk of bias)
+5. Assessor blinding (high risk of bias versus low risk of bias)
+Certainty of the evidence assessment
+We created a summary of findings table including the following
+outcomes: mortality, duration of hospital stay, time to clinical
+resolution (in days, respiratory rate and fever), and adverse events
+(Summary of findings 1). We used the five GRADE considerations
+(study limitations, consistency of effect, imprecision, indirectness,
+and publication bias) to assess the certainty of a body of evidence
+as it relates to the studies that contribute data to the metaanalyses for the prespecified outcomes [60]. We used the methods
+and recommendations described in Chapters 10, 14, and 15 of
+the Cochrane Handbook for Systematic Reviews of Interventions,
+employing GRADEpro GDT software [58, 61, 62, 63]. We justified all
+decisions to downgrade the certainty of evidence in footnotes, and
+made comments to aid the readers' understanding of the review
+where necessary.
+
+Equity considerations
+We did not undertake an equity assessment in this review.
+
+Consumer involvement
+There was no consumer involvement.
+
+Cochrane Database of Systematic Reviews
+
+RESULTS
+Description of studies
+See 'Characteristics of included studies' table (Supplementary
+material 2) and Overview of Synthesis and Included Studies (Table
+1).
+Results of the search
+Our previous review included a total of six studies [49]. We
+conducted a search from February 2018 to June 2026 for this update
+and identified 18,888 records from the database searches. A total of
+16,343 records remained after de-duplication, of which we assessed
+16 full-text reports for eligibility. We included six new trials in this
+update (Gebre 2024 [64, 65, 66]; Huang 2025 [67]; Li 2023 [68]; Liu
+2020 [69]; McCollum 2019 [70, 71]; Xue 2025 [72]). Figure 1 shows
+the screening process for this update.
+Included studies
+We included 12 studies that involved a total of 2863 children
+(Abdelbasset 2015 [73]; Chisti 2015 [74]; Corten 2017a [75]; Gebre
+2024; Huang 2025; Li 2023; Liu 2020; Lukrafka 2012 [76]; McCollum
+2019; Paludo 2008 [77]; Xue 2025; Zhao 2010 [78]). The studies
+were conducted in China (Huang 2025; Li 2023; Liu 2020; Xue 2025;
+Zhao 2010), Brazil (Lukrafka 2012; Paludo 2008), Ethiopia (Gebre
+2024), Malawi (McCollum 2019), Bangladesh (Chisti 2015), Egypt
+(Abdelbasset 2015), and South Africa (Corten 2017a). Eleven trials
+were published in English (Abdelbasset 2015; Chisti 2015; Corten
+2017a; Gebre 2024; Huang 2025; Li 2023; Liu 2020; Lukrafka 2012;
+McCollum 2019; Paludo 2008; Xue 2025), and one in Chinese (Zhao
+2010). Table 1 summarises the key characteristics of each included
+study.
+Study design
+Eleven included studies were RCTs. Corten 2017a was described as
+a pilot RCT.
+Participants
+The 12 included studies involved 2863 children (aged from 29 days
+to 14 years), of which 1383 children were randomised to treatment
+groups and 1451 to control groups. Lukrafka 2012 stated that
+only previously healthy children were enrolled, while the other 11
+studies did not report this information. Lukrafka 2012 only included
+children with CAP; Corten 2017a included children with CAP or HAP;
+and six trials did not describe the type of pneumonia (Abdelbasset
+2015; Chisti 2015; Huang 2025; Paludo 2008; Xue 2025; Zhao 2010).
+McCollum 2019 included children with pneumonia associated with
+HIV infection, HIV exposure, or severe malnutrition. Subsequently,
+a subgroup was defined as children with hypoxaemic pneumonia
+without HIV infection or severe malnutrition. Li 2023 included
+children with refractory Mycoplasma pneumoniae. Gebre 2024
+included children with severe pneumonia and hypoxaemia, defined
+according to the 2013 WHO criteria. Liu 2020 included children
+with severe pneumonia without indications for emergency tracheal
+intubation. All studies were conducted in hospital settings. In
+summary, pneumonia severity was described as severe in five trials
+(Chisti 2015; Gebre 2024; Huang 2025; McCollum 2019; Zhao 2010),
+moderate in two trials (Liu 2020; Lukrafka 2012), and was not stated
+in five trials (Abdelbasset 2015; Corten 2017a; Li 2023; Paludo 2008;
+Xue 2025).
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Interventions
+The included studies used different types of chest physiotherapy,
+including conventional, modern, and instrumental chest
+physiotherapy.
+Four studies used conventional chest physiotherapy techniques
+(Abdelbasset 2015; Li 2023; Lukrafka 2012; Paludo 2008). Two trials
+compared postural drainage, thoracic squeezing, chest percussion,
+vibration, cough stimulation, and aspiration of secretions plus
+standard treatment for pneumonia with standard treatment
+for pneumonia alone (Abdelbasset 2015; Paludo 2008). One
+trial compared conventional chest physiotherapy with a nonmandatory request to maintain lateral positioning to improve air
+exchange, coughing to clear secretions, and diaphragmatic and
+deep breathing for five minutes once daily during the hospital
+stay. However, the requested lateral positioning was not evaluated
+(Lukrafka 2012). Another trial compared respiratory rehabilitation
+training with routine treatment, including antibiotics, intravenous
+hydration, and symptomatic care as needed. The intervention
+consisted of respiratory function training guidance, which included
+pursed-lip breathing, abdominal breathing, and the use of a threeball breathing trainer with expiratory resistance (Li 2023).
+Corten 2017a compared a modern chest physiotherapy technique
+(assisted autogenic drainage) with standard nursing care.
+Seven studies used different instrumental techniques
+encompassing positive airway pressure and HFCWO (Chisti 2015;
+Gebre 2024; Huang 2025; Liu 2020; McCollum 2019; Xue 2025; Zhao
+2010).
+Three studies compared bCPAP with oxygen therapy. Chisti 2015
+compared bCPAP with low- and high-flow oxygen, according to
+WHO recommendations. This trial compared the intervention
+group with two control groups (Chisti 2015). For this review,
+we compared the intervention group with both control groups
+separately (i.e. we split the intervention group in half and compared
+each half with each control group). We considered the mean
+and standard deviation presented in the original paper and then
+compared one half with the first control group (i.e. low-flow
+oxygen), and the other half with the second control group (i.e. highflow oxygen). Two other studies compared bCPAP with low-flow
+oxygen therapy. Initial pressures were adjusted according to the
+child's age, whilst oxygen flow was titrated to maintain peripheral
+oxygen saturation above 90% (Gebre 2024; McCollum 2019).
+
+Cochrane Database of Systematic Reviews
+
+standard pharmacological treatment. Parameters were adjusted to
+the highest tolerable levels and did not cause discomfort due to
+age, chest circumference, moist rales, and severity. The control
+group received standard pharmacological treatment, including
+antibiotics and symptomatic relief medications, as per routine
+clinical guidelines.
+All children received antibiotic treatment and oxygen support if
+clinically indicated (Abdelbasset 2015; Chisti 2015; Corten 2017a;
+Gebre 2024; Huang 2025; Li 2023; Liu 2020; Lukrafka 2012;
+McCollum 2019; Paludo 2008; Xue 2025; Zhao 2010).
+Outcomes
+Mortality
+
+Six studies reported mortality (Chisti 2015; Corten 2017a; Gebre
+2024; Liu 2020, Lukrafka 2012; McCollum 2019).
+Duration of hospital stay
+
+Nine studies assessed duration of hospital stay (Chisti 2015; Corten
+2017a; Gebre 2024; Liu 2020; Li 2023; Lukrafka 2012; Paludo 2008;
+Xue 2025; Zhao 2010).
+Time to clinical resolution
+
+Four studies evaluated time to clinical resolution of radiological
+findings (in days) (Huang 2025; Li 2023; Lukrafka 2012; Xue 2025).
+Nine studies evaluated clinical resolution and reported at least one
+of the following clinical parameters:
+1. peripheral and arterial oxygen saturation levels (Abdelbasset
+2015; Corten 2017a; Liu 2020; Paludo 2008; Zhao 2010);
+2. time to normalisation of peripheral oxygen saturation (Chisti
+2015; Paludo 2008);
+3. fever (Corten 2017a; Huang 2025; Li 2023; Paludo 2008; Xue
+2025);
+4. normalisation of respiratory rate (Abdelbasset 2015; Chisti 2015;
+Corten 2017a; Liu 2020; Lukrafka 2012; Paludo 2008); and
+5. levels of inflammatory factors (Huang 2025; Li 2023; Xue 2025).
+Adverse events
+
+Six studies reported adverse events (Chisti 2015; Corten 2017a;
+Gebre 2024; Liu 2020; McCollum 2019; Xue 2025).
+Study funding sources
+
+Two studies used conventional CPAP (Liu 2020; Zhao 2010).
+Liu 2020 compared conventional CPAP with a high-flow nasal
+cannula (HFNC). Both interventions used oxygen supplementation
+to maintain peripheral oxygen saturation between 92% and 94%.
+Zhao 2010 compared CPAP plus standard treatment for pneumonia
+with standard treatment for pneumonia alone.
+
+Five studies were supported by government sources (Chisti 2015;
+Gebre 2024; Liu 2020; Lukrafka 2012; Paludo 2008), one by nongovernmental entities (McCollum 2019), and two by academic
+funding sources (Corten 2017a; Xue 2025). Four studies did not
+report funding sources (Abdelbasset 2015; Huang 2025; Li 2023;
+Zhao 2010).
+
+Two studies used thoracic HFCWO devices (Huang 2025; Xue
+2025). In Huang 2025, the intervention group received airway
+clearance technique (ACT) therapy based on standard therapy
+plus an HFCWO vest. The device settings were manually
+adjusted based on age. The vibration intensity was set to the
+maximum level tolerated without causing discomfort. The control
+group received anti-inflammatory, cough, phlegm, and asthma
+treatment. In Xue 2025, the intervention group received both
+mechanical vibration-assisted sputum clearance therapy and
+
+Excluded studies
+We excluded a total of 19 trials, of which nine were related to
+the current update. We identified one study as ongoing. The
+most common reasons for exclusion were the inclusion of adults
+(Brambilla 2014 [79]; Ivanov 2015 [80]; Kuyrukluyildiz 2016 [81];
+Liu 2018 [82]; Marques 2020 [83]; NCT04357340 [84]; NCT05218200
+[85]; NCT04540510 [86]) and the lack of a suitable control group
+(Brunetto 2002 [87]; Campos 2007 [88]; Santos 2009 [89]). Two
+studies did not include children with pneumonia (Jayashree 2016
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[90]; Leelarungrayub 2016 [91]); one study included children with
+other respiratory conditions (NCT03575091 [92]); and one study
+did not clearly describe whether children with pneumonia were
+included (Marforio 2023 [93]). We excluded one study due to the
+inclusion of aerobic exercises to a protocol of chest physiotherapy
+as the intervention (Eldin 2025 [94]). Moreover, we excluded three
+studies due to the inclusion of physiotherapy techniques amongst
+children in the control group (Kole 2014 [95]; Lanza 2009 [96]; Wang
+
+2025 [97]). See Supplementary material 3; Supplementary material
+4.
+
+Risk of bias in included studies
+We assessed no studies as at low risk of bias for all domains. A risk
+of bias graph and risk of bias summary are presented in Figure 2
+and Figure 3.
+
+Figure 2. Risk of bias graph: review authors' judgements about each risk of bias item presented as percentages
+across all included studies.
+Random sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding of participants and personnel (performance bias): All outcomes
+Blinding of outcome assessment (detection bias): All outcomes
+Incomplete outcome data (attrition bias): All outcomes
+Selective reporting (reporting bias)
+Other bias
+0%
+Low risk of bias
+
+Unclear risk of bias
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding of participants and personnel (performance bias): All outcomes
+
+Blinding of outcome assessment (detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 3. Risk of bias summary: review authors' judgements about each risk of bias item for each included study.
+
+Abdelbasset 2015
+
+?
+
+?
+
++
+
+?
+
++
+
++
+
++
+
+Chisti 2015
+
++
+
++
+
++
+
+?
+
++
+
++
+
++
+
+Corten 2017a
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+Gebre 2024
+
++
+
+?
+
++
+
++
+
++
+
++
+
+?
+
+Huang 2025
+
+?
+
+?
+
+?
+
++
+
+?
+
++
+
+?
+
+Li 2023
+
++
+
+?
+
++
+
++
+
++
+
++
+
+?
+
+Liu 2020
+
++
+
+?
+
++
+
++
+
++
+
++
+
+?
+
+Lukrafka 2012
+
++
+
++
+
++
+
++
+
++
+
+−
+
++
+
+McCollum 2019
+
++
+
++
+
++
+
++
+
+?
+
++
+
+?
+
+Paludo 2008
+
++
+
+?
+
++
+
++
+
++
+
++
+
++
+
+Xue 2025
+
++
+
++
+
++
+
++
+
++
+
+−
+
+?
+
+Zhao 2010
+
+?
+
+?
+
+?
+
+?
+
++
+
++
+
++
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Allocation
+Nine studies described random sequence generation adequately
+and were judged to be at low risk of bias (Chisti 2015; Corten
+2017a; Gebre 2024; Li 2023; Liu 2020; Lukrafka 2012; McCollum
+2019; Paludo 2008; Xue 2025). Four trials used computer-generated
+sequences for randomisation (Corten 2017a; Lukrafka 2012;
+McCollum 2019; Xue 2025). Three studies used random numbers
+tables (Chisti 2015; Li 2023; Paludo 2008), whilst Gebre 2024
+applied cluster randomisation conducted by an independent
+statistician using a random numbers table. In Liu 2020, participants
+were randomised using sequentially numbered envelopes. Three
+trials did not provide sufficient information regarding random
+sequence generation and were assessed as at unclear risk of bias
+(Abdelbasset 2015; Huang 2025; Zhao 2010).
+We assessed five studies as at low risk of bias for allocation
+concealment. All five trials used sequentially numbered, sealed,
+opaque envelopes to ensure allocation concealment (Chisti 2015;
+Corten 2017a; Lukrafka 2012; McCollum 2019; Xue 2025). Seven
+studies provided insufficient information regarding the allocation
+concealment process and were judged as at unclear risk of bias
+(Abdelbasset 2015; Gebre 2024; Huang 2025; Li 2023; Liu 2020;
+Paludo 2008; Zhao 2010).
+Blinding
+We assessed 10 studies as at low risk of bias for blinding of
+participants and personnel (Abdelbasset 2015; Chisti 2015; Corten
+2017a; Gebre 2024; Li 2023; Liu 2020; Lukrafka 2012; McCollum
+2019; Paludo 2008; Xue 2025). Abdelbasset 2015 described that
+the paediatrician, physicians, and nurses were blinded to group
+assignment and study protocol. Although participants were not
+blinded, we judged that the outcomes were unlikely to have been
+influenced by the lack of blinding. Nine of the 10 studies did not
+blind participants and personnel; however, we judged that the
+outcomes were not likely to have been influenced by the absence of
+blinding (Chisti 2015; Corten 2017a; Gebre 2024; Li 2023; Liu 2020;
+Lukrafka 2012; McCollum 2019; Paludo 2008; Xue 2025). Two studies
+provided insufficient information regarding blinding of participants
+and personnel and were judged as at unclear risk of bias (Huang
+2025; Zhao 2010).
+Five studies described blinding of outcome assessors and were
+classified as at low risk of bias (Corten 2017a; Gebre 2024; Lukrafka
+2012; Paludo 2008; Xue 2025). We assessed four additional studies
+to be at low risk of bias (Huang 2025; Li 2023; Liu 2020; McCollum
+2019); although three did not report blinding of outcome assessors
+(Huang 2025; Li 2023; Liu 2020), and one was conducted as an openlabel trial without blinding (McCollum 2019), we judged that the
+outcomes were unlikely to have been influenced by the lack of
+blinding. Moreover, we assessed three trials as at unclear risk of bias
+for blinding of outcome assessment due to insufficient reporting
+(Abdelbasset 2015; Chisti 2015; Zhao 2010).
+Incomplete outcome data
+Four trials described withdrawals and dropouts and were judged
+as at low risk of bias as missing outcome data were balanced
+numerically across the intervention groups (Corten 2017a; Liu 2020;
+Lukrafka 2012; Paludo 2008). Six trials had no withdrawals or
+dropouts and were assessed as at low risk of bias (Abdelbasset
+2015; Chisti 2015; Gebre 2024; Li 2023; Xue 2025; Zhao 2010).
+
+Cochrane Database of Systematic Reviews
+
+We judged two studies to be at unclear risk of bias (Huang
+2025; McCollum 2019): McCollum 2019 reported withdrawals and
+conducted an intention-to-treat analysis; however, the method of
+data imputation was not described; and Huang 2025 presented
+data only in graphical form without indicating the sample size for
+each outcome, providing no clear evidence that outcome data were
+reported for all or nearly all participants.
+All participants in Abdelbasset 2015 (N = 50, intervention/control =
+25/25), Chisti 2015 (N = 255, intervention/control = 79/146), Gebre
+2024 (N = 1240, intervention/control = 620/620), Li 2023 (N = 76,
+intervention/control = 38/38), Xue 2025 (N = 160, intervention/
+control = 80/80), and Zhao 2010 (N = 94, intervention/control =
+47/47) completed treatment.
+Selective reporting
+Chisti 2015, Gebre 2024, and McCollum 2019 were registered on
+ClinicalTrials.gov, Corten 2017a on the Pan African Clinical Trials
+Registry, and Liu 2020 on the Chinese Clinical Trials Registry; these
+studies reported all prespecified outcomes and were assessed as
+at low risk of bias (Chisti 2015; Corten 2017a; Gebre 2024; Liu 2020;
+McCollum 2019). Lukrafka 2012 was registered on ClinicalTrials.gov,
+but there was no information regarding outcomes, therefore this
+study was assessed as at high risk of bias. Xue 2025 did not
+report some outcomes prespecified in the trial registry and was
+assessed as at high risk of bias. We did not find the remaining five
+studies on trials registers (Abdelbasset 2015; Huang 2025; Li 2023;
+Paludo 2008; Zhao 2010). However, as these studies adequately
+reported all outcome data, we assessed them as at low risk of bias
+(Abdelbasset 2015; Huang 2025; Li 2023; Paludo 2008; Zhao 2010).
+Other potential sources of bias
+Six included studies appeared to be free of other sources of bias and
+were assessed as at low risk of bias (Abdelbasset 2015; Chisti 2015;
+Corten 2017a; Lukrafka 2012; Paludo 2008; Zhao 2010).
+
+Synthesis of results
+See Summary of findings 1.
+Critical outcomes
+1. Mortality
+Six studies (2294 children) reported mortality (Chisti 2015; Corten
+2017a; Gebre 2024; Liu 2020; Lukrafka 2012; McCollum 2019).
+Corten 2017a, Liu 2020, and Lukrafka 2012 reported that no deaths
+had occurred. Chisti 2015 reported 23 deaths amongst 225 children,
+with 20 deaths occurring in the control group and three in the
+intervention group (RR 0.28, 95% CI 0.08 to 0.90). McCollum 2019
+described 88 deaths amongst 644 children, with 35 deaths in the
+control group and 53 in the intervention group (RR 1.52, 95% CI
+1.02 to 2.27). Gebre 2024 reported eight deaths amongst 1240
+children, of which seven occurred in the control group and one
+in the intervention group (RR 0.14, 95% CI 0.03 to 1.16). In all
+three studies, the control groups received oxygen therapy, whilst
+the intervention groups used bCPAP. Pooling the data in the metaanalysis was not possible due to high heterogeneity (I2 = 83%; lowcertainty evidence; Figure 4; Analysis 1.1). Six studies did not report
+if deaths occurred (Abdelbasset 2015; Huang 2025; Li 2023; Paludo
+2008; Xue 2025; Zhao 2010).
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 4. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.1
+Mortality.
+Study or Subgroup
+Chisti 2015
+Corten 2017a
+Gebre 2024
+Liu 2020
+Lukrafka 2012
+McCollum 2019
+
+Chest physiotherapy
+Events
+Total
+
+Usual care
+Events
+Total
+
+3
+0
+1
+0
+0
+53
+
+20
+0
+7
+0
+0
+35
+
+79
+14
+620
+41
+35
+321
+
+Risk Ratio
+M-H, Random, 95% CI
+
+146
+15
+620
+43
+37
+323
+
+Risk Ratio
+M-H, Random, 95% CI
+
+0.28 [0.08 , 0.90]
+Not estimable
+0.14 [0.02 , 1.16]
+Not estimable
+Not estimable
+1.52 [1.02 , 2.27]
+0.002
+0.1
+Favours chest physiotherapy
+
+Risk of Bias
+A B C D E F G
++
++
++
++
++
++
+
+1
+
++
++
+?
+?
++
++
+
++
++
++
++
++
++
+
+?
++
++
++
++
++
+
++
++
++
++
++
+?
+
++
++
++
++
+−
++
+
++
++
+?
+?
++
+?
+
+10
+500
+Favours usual care
+
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+2. Duration of hospital stay (days)
+Nine studies (2069 children) reported length of hospital stay (Chisti
+2015; Corten 2017a; Gebre 2024; Li 2023; Liu 2020; Lukrafka 2012;
+Paludo 2008; Xue 2025, Zhao 2010). Five studies reported no
+differences between the intervention and control groups (Chisti
+2015; Corten 2017a; Liu 2020; Lukrafka 2012; Paludo 2008). Zhao
+2010 reported that the treatment group (CPAP) presented a
+significantly shorter duration of hospitalisation compared to the
+control group (7.21 ± 1.64 versus 10.92 ± 3.21 days; P < 0.01). Li
+2023 also showed a reduced duration of hospital stay favouring the
+intervention group (respiratory training) (10.38 ± 1.16 versus 12.38 ±
+
+1.09 days; P < 0.001), as did Gebre 2024: duration of hospitalisation
+was reduced in the intervention group (bCPAP) compared to the
+control group (median 53 hours, interquartile range (IQR) 44.9 to
+76.0 hours versus median 62.2 hours, IQR 44.5 to 96.0 hours; P <
+0.024). Lastly, Xue 2025 reported that length of hospital stay was
+shorter in the thoracic HFCWO group compared with the control
+group (6 versus 7 days; P < 0.001). Although all studies presented
+usable data for meta-analysis, we were not able to pool the data
+due to high heterogeneity (I2 = 88%; low-certainty evidence; Figure
+5; Analysis 1.2). We attempted a subgroup analysis by age groups for
+this outcome; however, the heterogeneity was also high (I2 = 96%;
+Figure 6; Analysis 1.3).
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 5. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.2
+Duration of hospital stay.
+Study or Subgroup
+1.2.1 Conventional
+Li 2023
+Paludo 2008
+Lukrafka 2012
+
+Chest physiotherapy
+Mean
+SD
+Total
+
+Mean
+
+Usual care
+SD
+Total
+
+Mean Difference
+IV, Random, 95% CI
+
+Mean Difference
+IV, Random, 95% CI
+
+Risk of Bias
+A B C D E F G
+
+10.38
+6.3
+8
+
+1.16
+3.82
+8.44
+
+38
+47
+35
+
+12.38
+6
+6
+
+1.09
+3.07
+2.69
+
+38
+42
+37
+
+-2.00 [-2.51 , -1.49]
+0.30 [-1.13 , 1.73]
+2.00 [-0.93 , 4.93]
+
++
++
++
+
+?
+?
++
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
+−
+
+?
++
++
+
+1.2.2 Modern
+Corten 2017a
+
+7.3
+
+1.64
+
+14
+
+8.7
+
+3.51
+
+15
+
+-1.40 [-3.37 , 0.57]
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+1.2.3 Instrumental
+Zhao 2010
+Xue 2025
+Gebre 2024
+Chisti 2015
+Liu 2020
+Chisti 2015
+
+7.21
+6
+2.05
+5
+8
+5
+
+1.64
+1.51
+1.73
+3.02
+1.54
+3.02
+
+47
+80
+620
+40
+41
+39
+
+10.92
+7.35
+2.82
+5
+8
+4.7
+
+3.21
+0.75
+1.59
+3.02
+1.53
+3.03
+
+47
+80
+620
+79
+43
+67
+
+-3.71 [-4.74 , -2.68]
+-1.35 [-1.72 , -0.98]
+-0.77 [-0.95 , -0.59]
+0.00 [-1.15 , 1.15]
+0.00 [-0.66 , 0.66]
+0.30 [-0.89 , 1.49]
+
+?
++
++
++
++
++
+
+?
++
+?
++
+?
++
+
+?
++
++
++
++
++
+
+?
++
++
+?
++
+?
+
++
++
++
++
++
++
+
++
+−
++
++
++
++
+
++
+?
+?
++
+?
++
+
+-4 -2
+Favours chest physiotherapy
+
+0
+
+2 4
+Favours usual care
+
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Figure 6. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.3
+Duration of hospital stay – subgroup by age.
+Study or Subgroup
+
+Chest physiotherapy
+Mean
+SD
+Total
+
+Mean
+
+Usual care
+SD
+Total
+
+Mean Difference
+IV, Random, 95% CI
+
+Mean Difference
+IV, Random, 95% CI
+
+Risk of Bias
+A B C D E F G
+
+1.3.1 0-12 months
+Chisti 2015
+Chisti 2015
+Corten 2017a
+Gebre 2024
+Liu 2020
+Zhao 2010
+
+5
+5
+7.3
+2.05
+8
+7.21
+
+3.02
+3.02
+1.64
+1.73
+1.54
+1.64
+
+39
+40
+14
+620
+41
+47
+
+4.7
+5
+8.7
+2.82
+8
+10.92
+
+3.03
+3.02
+3.51
+1.59
+1.53
+3.21
+
+67
+79
+15
+620
+43
+47
+
+0.30 [-0.89 , 1.49]
+0.00 [-1.15 , 1.15]
+-1.40 [-3.37 , 0.57]
+-0.77 [-0.95 , -0.59]
+0.00 [-0.66 , 0.66]
+-3.71 [-4.74 , -2.68]
+
++
++
++
++
++
+?
+
++
++
++
+?
+?
+?
+
++
++
++
++
++
+?
+
+?
+?
++
++
++
+?
+
++
++
++
++
++
++
+
++
++
++
++
++
++
+
++
++
++
+?
+?
++
+
+1.3.2 13-36 months
+Paludo 2008
+
+6.3
+
+3.82
+
+47
+
+6
+
+3.07
+
+42
+
+0.30 [-1.13 , 1.73]
+
++
+
+?
+
++
+
++
+
++
+
++
+
++
+
+1.3.3 >36 months
+Li 2023
+Lukrafka 2012
+Xue 2025
+
+10.38
+8
+6
+
+1.16
+8.44
+1.51
+
+38
+35
+80
+
+12.38
+6
+7.35
+
+1.09
+2.69
+0.75
+
+38
+37
+80
+
+-2.00 [-2.51 , -1.49]
+2.00 [-0.93 , 4.93]
+-1.35 [-1.72 , -0.98]
+
++
++
++
+
+?
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
++
+−
+−
+
+?
++
+?
+
+-4 -2
+Favours chest physiotherapy
+
+0
+
+2 4
+Favours usual care
+
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+3. Time to clinical resolution (days) of fever, increase in
+respiratory work (chest indrawing, nasal flaring, tachypnoea,
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+respiratory rate), and peripheral and arterial oxygen saturation
+levels
+Eleven studies assessed time to clinical resolution considering at
+least one of the outcomes of interest (Abdelbasset 2015; Chisti 2015;
+Corten 2017a; Gebre 2024; Huang 2025; Li 2023; Liu 2020; Lukrafka
+2012; Paludo 2008; Xue 2025; Zhao 2010). However, Abdelbasset
+2015, Huang 2025, Li 2023, Liu 2020, Lukrafka 2012, and Xue 2025
+did not provide detailed reporting for some parameters considered
+for time to clinical resolution. Abdelbasset 2015 did not report
+detailed information about fever, chest indrawing, and nasal flaring
+separately. Lukrafka 2012 did not report detailed information about
+tachypnoea, fever, and oxygen saturation. Li 2023, Huang 2025, and
+Xue 2025 reported data exclusively on duration of fever. Liu 2020
+did not report information about fever, chest indrawing, or nasal
+flaring.
+Abdelbasset 2015 reported a significant difference between the
+intervention (conventional chest physiotherapy plus standard
+treatment for pneumonia) and the control group (standard
+treatment for pneumonia) for time to clinical resolution in days (P
+= 0.01). Abdelbasset 2015 defined time to clinical resolution as the
+number of days needed for a child to achieve the following clinical
+parameters: no fever (daily maximum body temperature < 37.5 °C),
+absence of severe signs (chest indrawing, nasal flaring), normal
+respiratory rate, and arterial oxygen saturation > 95%.
+
+Lukrafka 2012 reported time to clinical resolution as a severity
+score, respiratory rate, fever, and oxygen saturation. There
+were differences between baseline and discharge in both the
+intervention and the control group in severity score and respiratory
+rate (P < 0.001), favouring the intervention group (conventional
+chest physiotherapy).
+Fever
+
+Paludo 2008 reported no significant differences between
+conventional chest physiotherapy plus standard treatment for
+pneumonia and standard treatment for children with pneumonia
+in terms of fever as a parameter of clinical resolution (P = 0.78).
+Corten 2017a found no significant differences between autogenic
+assisted drainage and standard nursing care (mean standard
+deviation 1.00, range −0.6 to 2.6). Similarly, Li 2023 reported no
+significant difference in the duration of fever between respiratory
+rehabilitation and routine care groups. However, two studies
+showed a difference in time for fever resolution between groups,
+favouring the treatment group (Huang 2025; Xue 2025). Pooled
+analysis was not possible due to substantial heterogeneity amongst
+the studies (I2 = 94%; 5 studies, 454 children; very low-certainty
+evidence; Figure 7; Analysis 1.4).
+
+Figure 7. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.4
+Time to clinical resolution (fever).
+Study or Subgroup
+Corten 2017a
+Huang 2025
+Li 2023
+Paludo 2008
+Xue 2025
+
+Chest physiotherapy
+Mean
+SD
+Total
+1.63
+0
+4.93
+1.29
+2.38
+
+0.82
+0
+0.34
+1.53
+0.36
+
+Mean
+14
+50
+38
+47
+80
+
+Usual care
+SD
+Total
+
+2.09
+0
+4.91
+1.35
+3.32
+
+2.45
+0
+0.35
+2.3
+0.41
+
+Mean Difference
+IV, Random, 95% CI
+15
+50
+38
+42
+80
+
+Mean Difference
+IV, Random, 95% CI
+
+-0.46 [-1.77 , 0.85]
+Not estimable
+0.02 [-0.14 , 0.18]
+-0.06 [-0.88 , 0.76]
+-0.94 [-1.06 , -0.82]
+-4
+-2
+Favours chest physiotherapy
+
+Risk of Bias
+A B C D E F G
++
+?
++
++
++
+
+0
+
++
+?
+?
+?
++
+
++
+?
++
++
++
+
++
++
++
++
++
+
++
+?
++
++
++
+
++
++
++
++
+−
+
++
+?
+?
++
+?
+
+2
+4
+Favours usual care
+
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Increased respiratory effort (chest indrawing, nasal flaring,
+tachypnoea, respiratory rate)
+
+Seven studies evaluated respiratory rate as a clinical parameter
+of time to clinical resolution (Abdelbasset 2015; Chisti 2015;
+Corten 2017a; Gebre 2024; Liu 2020; Lukrafka 2012; Paludo 2008).
+Chisti 2015 and Paludo 2008 evaluated time to normalisation
+of respiratory rate. Paludo 2008 found no difference between
+conventional chest physiotherapy and no chest physiotherapy (P
+= 0.75), whilst Chisti 2015 reported a difference between bCPAP
+and low-flow oxygen therapy (P = 0.04), but no difference between
+bCPAP and high-flow oxygen therapy (P = 0.35). Chisti 2015
+and Paludo 2008 also reported no significant difference in the
+duration of chest indrawing between groups. Corten 2017a found
+
+no significant difference between assisted autogenic drainage
+and standard nursing care. Liu 2020 also reported no significant
+difference in respiratory rate when comparing HFNC with CPAP (P =
+0.899). However, Gebre 2024 found a difference between low-flow
+oxygen therapy and bCPAP (RR 0.24, 95% CI 0.06 to 0.93; P = 0.039).
+Data from Abdelbasset 2015, Gebre 2024, Liu 2020, and Lukrafka
+2012 did not demonstrate a significant difference between chest
+physiotherapy and control (MD −1.21, 95% CI −3.55 to 1.13; I2 = 28%;
+4 studies, 1446 children; low-certainty evidence; Figure 8; Analysis
+1.5). No difference was found between subgroups (test for subgroup
+differences: Chi2 = 1.44, df = 1 (P = 0.23), I2 = 30.4%). Corten 2017a
+was excluded from the meta-analysis because data were reported
+as median and IQR only.
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 8. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.5
+Time to clinical resolution (respiratory rate).
+Study or Subgroup
+
+Chest physiotherapy
+Mean
+SD
+Total
+
+Mean
+
+Usual care
+SD
+Total
+
+1.5.1 Conventional
+Abdelbasset 2015
+30.2
+5.3
+25
+34.1
+8.7
+Lukrafka 2012
+31.6
+6.9
+35
+32.5
+8.3
+Subtotal (Walda)
+60
+Test for overall effect: Z = 1.50 (P = 0.13)
+Heterogeneity: Tau² (DLb) = 0.81; Chi² = 1.22, df = 1 (P = 0.27); I² = 18%
+1.5.2 Instrumental
+Gebre 2024
+0
+0
+Liu 2020
+52.2
+5.7
+Subtotal
+Test for overall effect: Z = 0.20 (P = 0.84)
+Heterogeneity: Not applicable
+Total (Walda)
+
+620
+41
+661
+
+0
+51.9
+
+721
+
+0
+8
+
+Weight
+
+Mean Difference
+IV, Random, 95% CI
+
+25
+37
+62
+
+26.7%
+32.3%
+59.0%
+
+-3.90 [-7.89 , 0.09]
+-0.90 [-4.42 , 2.62]
+-2.25 [-5.17 , 0.68]
+
+?
++
+
+?
++
+
++
++
+
+?
++
+
++
++
+
++
+−
+
++
++
+
+620
+43
+663
+
+41.0%
+41.0%
+
+Not estimable
+0.30 [-2.66 , 3.26]
+0.30 [-2.66 , 3.26]
+
++
++
+
+?
+?
+
++
++
+
++
++
+
++
++
+
++
++
+
+?
+?
+
+725
+
+100.0%
+
+-1.21 [-3.55 , 1.13]
+
+Test for overall effect: Z = 1.01 (P = 0.31)
+Test for subgroup differences: Chi² = 1.44, df = 1 (P = 0.23), I² = 30.4%
+Heterogeneity: Tau² (DLb) = 1.19; Chi² = 2.76, df = 2 (P = 0.25); I² = 28%
+
+Mean Difference
+IV, Random, 95% CI
+
+-20 -10 0
+Favours chest physiotherapy
+
+Risk of Bias
+A B C D E F G
+
+10 20
+Favours usual care
+
+Footnotes
+aCI calculated by Wald-type method.
+bTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Peripheral and arterial oxygen saturation
+
+Five studies reported peripheral or arterial oxygen saturation
+levels (Abdelbasset 2015; Corten 2017a; Liu 2020; Paludo 2008;
+Zhao 2010). Abdelbasset 2015 reported that children receiving
+conventional chest physiotherapy showed a greater improvement
+in peripheral oxygen saturation levels (P = 0.002) than those
+receiving standard treatment for pneumonia. Corten 2017a found
+no significant difference between assisted autogenic drainage and
+standard nursing care (mean standard deviation 0.1, 95% CI −2.6
+to 2.8). Liu 2020 reported that after 24 hours of oxygen therapy,
+
+the peripheral capillary oxygen saturation (SpO2) levels in both
+the HFNC and CPAP groups were significantly improved (P < 0.05),
+but there was no significant difference between groups. Paludo
+2008 reported no significant difference between conventional
+chest physiotherapy and no chest physiotherapy for time to
+normalisation of peripheral oxygen saturation (P = 0.98). Zhao
+2010 reported that children who received CPAP had improved
+peripheral oxygen saturation levels (P < 0.001). Although three
+studies presented usable data for meta-analysis, we were not able
+to pool the data due to high heterogeneity (I2 = 79%; very lowcertainty evidence; Figure 9; Analysis 1.6).
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 9. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy; outcome: 1.6
+Time to clinical resolution (SpO2).
+Study or Subgroup
+
+Chest physiotherapy
+Mean
+SD
+Total
+
+Abdelbasset 2015
+Corten 2017a
+Liu 2020
+Paludo 2008
+Zhao 2010
+
+98
+98.6361
+96
+0
+0
+
+2.1
+2.4712
+1.5365
+0
+0
+
+Mean
+25
+14
+41
+47
+47
+
+Usual care
+SD
+Total
+
+95
+96.637
+95
+0
+0
+
+1.2
+5.7253
+1.5339
+0
+0
+
+Mean Difference
+IV, Random, 95% CI
+25
+15
+43
+42
+47
+
+Mean Difference
+IV, Random, 95% CI
+
+3.00 [2.05 , 3.95]
+2.00 [-1.17 , 5.17]
+1.00 [0.34 , 1.66]
+Not estimable
+Not estimable
+
+Risk of Bias
+A B C D E F G
+?
++
++
++
+?
+
+-100
+-50
+Favours usual care
+
+0
+
+?
++
+?
+?
+?
+
++
++
++
++
+?
+
+?
++
++
++
+?
+
++
++
++
++
++
+
++
++
++
++
++
+
++
++
+?
++
++
+
+50
+100
+Favours chest physiotherapy
+
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Important outcomes
+
+Huang 2025, Paludo 2008, and Xue 2025 assessed changes
+in adventitious sounds. Paludo 2008 reported that children
+who received conventional chest physiotherapy plus standard
+treatment for pneumonia had a longer median duration of rhonchi
+on lung auscultation (P = 0.03) than children who received standard
+care. Xue 2025 and Huang 2025 reported that lung rales resolved
+in a shorter period in the HFCWO group compared with the control
+group (5 versus 8 days; P < 0.001 and P < 0.01, respectively).
+
+time of a cough. Li 2023 reported that coughs disappeared in
+fewer days (6.31 ± 1.03 days) in the group that received respiratory
+rehabilitation training compared to the control group (10.04 ± 1.02
+days; P < 0.001). Xue 2025 and Huang 2025 reported that cough
+resolution time was shorter in the HFCWO group compared with
+the control group (P < 0.001 and P < 0.01, respectively). Huang 2025
+also analysed the time to sputum relief, yielding results similar to
+those observed for the time to cough relief (P < 0.01). McCollum
+2019 assessed the use of antibiotics in terms of the methods of
+application and if the child was eligible for an antibiotic switch.
+However, the duration of antibiotic therapy was not reported.
+
+2. Change in chest X-ray
+
+4. Duration (days) of leukocytosis
+
+Li 2023, Lukrafka 2012, Huang 2025, and Xue 2025 included chest
+X-ray in their assessments. Lukrafka 2012 assessed the presence of
+pleural effusion on a chest X-ray as a measure of severity, which
+was measured as a score that also included other variables such
+as tachypnoea, recession (suprasternal, intercostal, and subcostal),
+desaturation, and fever. There were no differences between
+children who received conventional chest physiotherapy and those
+who did not receive chest physiotherapy. Huang 2025 assessed
+treatment effectiveness when chest radiographs demonstrated a
+reduction of more than 50% in the lung shadow area. The time
+for the lung shadow to resolve was significantly shorter in the
+HFCWO group compared with the control group (P < 0.01). Li
+2023 reported that the disappearance time of pulmonary shadow
+was shorter in the group that received respiratory rehabilitation
+training compared to the control group (7.03 ± 0.45 and 9.21 ±
+0.56 days, respectively, P < 0.001). Xue 2025 also reported that the
+disappearance time of pulmonary rales was significantly shorter in
+the HFCWO group (5 days) than in the control group (8 days, P <
+0.001).
+
+None of the included studies reported this outcome.
+
+1. Change in adventitious sounds
+
+3. Duration (days) of antibiotic therapy, cough, and sputum
+production
+Paludo 2008 assessed days of cough and sputum production
+and reported that children who received conventional chest
+physiotherapy had a longer median duration of coughing (P = 0.04)
+than those who received standard treatment for pneumonia only.
+Li 2023, Huang 2025, and Xue 2025 assessed the disappearance
+
+5. Airway clearance (measured by sputum weight or volume)
+None of the included studies reported this outcome.
+6. Number of adverse events (any undesired outcome due to the
+intervention)
+Six studies reported on adverse events (Chisti 2015; Corten 2017a;
+Gebre 2024; Liu 2020; McCollum 2019; Xue 2025). Corten 2017a
+reported no adverse events in either the intervention group
+(assisted autogenic drainage) or the control group (standard
+nursing care). Gebre 2024 reported no serious adverse events
+that were attributed to bCPAP. However, of the 620 children
+that received the intervention, one had abdominal distension
+and another developed heart failure, whereas in the control
+group, two out of 620 children had nasal obstruction, one had
+nasal trauma, and one developed heart failure. Xue 2025 did
+not observe adverse events in any group. Chisti 2015 reported
+that 34 children (15%) developed clinical signs of heart failure;
+9 (4%) developed generalised convulsions; 17 (8%) developed
+hyponatraemia; and 28 (12%) developed hypernatraemia. The
+number of adverse events in Chisti 2015 was higher in the usual
+care group compared to the bCPAP group (RR 1.28, 95% CI 0.98
+to 1.67). McCollum 2019 reported a higher frequency of adverse
+events in the intervention group (bCPAP) compared to the control
+group (low-flow oxygen therapy). In the bCPAP group, 11 out
+of 321 children (3%) experienced adverse events, including six
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+cases (1.87%) of nasal skin breakdown and five deaths (1.55%). In
+contrast, in the control group, one out of 323 children (< 1%) died, a
+case considered likely to have been related to an aspiration episode
+(RR 11.07, 95% CI 1.44 to 85.23). Similarly, Liu 2020 reported that
+the incidence of adverse events was lower in the control group
+(HFNC) (5%) compared with the experimental group (CPAP) (27%;
+P < 0.05). Specifically, two out of 43 infants (5%) in the HFNC group
+developed abdominal distension, whereas this occurred in seven
+
+out of 41 infants (17%) in the CPAP group (P > 0.05). Moreover, no
+cases of nasal mucosal injury were observed in the HFNC group,
+whilst four out of 41 infants (10%) in the CPAP group experienced
+this complication (RR 5.77, 95% CI 1.36 to 24.46). Pooling the data in
+a meta-analysis was not possible due to substantial heterogeneity
+amongst studies (I2 = 80%; 6 studies, 2382 children; low-certainty
+evidence; Figure 10; Analysis 1.7).
+
+Figure 10. Forest plot of comparison: 1 Chest physiotherapy compared with no chest physiotherapy, outcome: 1.6
+Adverse events.
+Study or Subgroup
+
+Chest physiotherapy
+Events
+Total
+
+Usual care
+Events
+Total
+
+45
+0
+0
+11
+11
+0
+
+65
+0
+0
+2
+1
+0
+
+Chisti 2015
+Corten 2017a
+Gebre 2024
+Liu 2020
+McCollum 2019
+Xue 2025
+
+79
+14
+620
+41
+321
+80
+
+146
+15
+620
+43
+323
+80
+
+Risk Ratio
+M-H, Random, 95% CI
+
+Risk Ratio
+M-H, Random, 95% CI
+
+1.28 [0.98 , 1.67]
+Not estimable
+Not estimable
+5.77 [1.36 , 24.46]
+11.07 [1.44 , 85.23]
+Not estimable
+0.02 0.1
+Favours chest physiotherapy
+
+Risk of Bias
+A B C D E F G
++
++
++
++
++
++
+
+1
+
++
++
+?
+?
++
++
+
++
++
++
++
++
++
+
+?
++
++
++
++
++
+
++
++
++
++
+?
++
+
++
++
++
++
++
+−
+
++
++
+?
+?
+?
+?
+
+10
+50
+Favours usual care
+
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Equity assessment
+We did not conduct an equity assessment because we did not find
+sufficient data to explore PROGRESS-Plus variables. All included
+studies were conducted in low- or middle-income countries; the
+study population was restricted to children; and there were
+insufficient data to conduct subgroup analyses according to age.
+Reporting biases
+Due to the small number of studies included in each meta-analysis,
+we were unable to formally assess publication bias using funnel
+plots.
+
+techniques) and control groups. Low-certainty evidence suggests
+that chest physiotherapy may reduce the duration of hospital
+stay in children with pneumonia. In addition, the evidence is
+uncertain regarding its effects on time to clinical resolution (fever
+duration and respiratory rate) (low- to very low-certainty evidence).
+Two studies reported improvements in blood oxygen levels after
+chest physiotherapy (CPAP and conventional chest physiotherapy).
+Children receiving bCPAP or CPAP experienced adverse events, but
+these were mild.
+
+DISCUSSION
+
+Eight studies reported sources of funding (Chisti 2015; Corten
+2017a; Gebre 2024; Liu 2020; Lukrafka 2012; McCollum 2019; Paludo
+2008; Xue 2025), whilst four studies did not provide this information
+(Abdelbasset 2015; Huang 2025; Li 2023; Zhao 2010).
+
+Summary of main results
+
+Limitations of the evidence included in the review
+
+We assessed the effectiveness of chest physiotherapy with regard
+to mortality rate, duration of hospital stay, time to clinical
+resolution, and adverse events in children with pneumonia. We
+included 12 RCTs (2863 children) that appraised different types of
+chest physiotherapy including conventional techniques, positive
+expiratory pressure, CPAP, bCPAP, respiratory rehabilitation
+training, ACT, mechanical vibration-assisted sputum clearance
+therapy, and assisted autogenic drainage. This update included
+new studies on thoracic HFCWO devices, which had not been
+included previously due to a lack of available evidence.
+
+We assessed the evidence as of very low certainty to low
+certainty according to GRADE criteria. Our review was limited by
+heterogeneity amongst studies and the quality of the existing
+evidence. We downgraded the certainty of the evidence because
+outcome measures were ascertained using different criteria and
+involved small numbers of children, and related to the risk of bias
+assessment.
+
+Six studies reported mortality, with low-certainty evidence
+indicating no clear difference in the number of deaths between
+chest physiotherapy (conventional, modern, and instrumental
+
+We downgraded the certainty of the evidence for mortality,
+duration of hospital stay, and adverse events because of
+substantial heterogeneity across studies. Although three new
+studies contributed data on mortality in this update, heterogeneity
+remained high and continued to limit confidence in the pooled
+estimate. Similarly, three new studies were added for the outcome
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+of duration of hospital stay. However, the certainty of the evidence
+for this outcome remains low, due to substantial heterogeneity
+and concerns regarding selection bias. Inadequately reported
+randomisation has been associated with bias in estimating
+the effectiveness of interventions. Inadequate reporting of trial
+methods can severely impede the assessment of trial quality and
+the risk of bias in trial results [98, 99]. This is particularly a
+problem for assessment of sequence generation and allocation
+concealment, which are often not described in trial publications.
+In an RCT, at least three distinct groups (trial participants, trial
+personnel, and outcome assessors) can potentially be blinded [99].
+The description of these methodological items is recommended by
+the CONSORT 2025 statement [100]. Moreover, there are challenges
+in obtaining high-quality evidence for physiotherapy interventions
+due to the difficulties in blinding the intervention, standardising the
+method of chest physiotherapy, and defining clinically meaningful
+outcomes [13]. We identified seven trial protocols in clinical trial
+registries. However, three of these did not provide information on
+reported outcomes (Chisti 2015; Corten 2017a; Lukrafka 2012). This
+aspect is covered in the CONSORT 2025 statement of information
+to include when reporting a randomised trial [100]. A study's
+protocol registration provides information such as the main
+objective of the study, inclusion and exclusion criteria, primary and
+secondary outcomes, and other methodological aspects. Clinical
+trial registration minimises or avoids the consequences of nonpublication of entire trials and selective reporting of outcomes
+within trials [101, 102].
+We assessed the effectiveness of chest physiotherapy with regard
+to time to clinical resolution in children (from birth to 18 years) of
+either gender, with any type of pneumonia. However, the included
+studies only assessed inpatient children aged from 29 days to 14
+years. This wide age spectrum highlights the need to consider the
+applicability of the evidence within each age range. The included
+studies did not address all of our prespecified outcomes. Most of
+our prespecified outcomes were reported by at least one study;
+however, different parameters (e.g. number of days, respiratory
+rate, and oxygen saturation) were considered.
+Lukrafka 2012 evaluated some parameters such as fever,
+tachypnoea, and peripheral oxygen saturation levels, but these
+were reported as a severity score. In Paludo 2008, the trial
+authors expressed the baseline values as mean deviations and
+standard deviations, and postintervention values as median and
+IQRs. In Zhao 2010 and Abdelbasset 2015, the baseline and
+postintervention values were reported as mean deviations and
+standard deviations. In Chisti 2015, Corten 2017a, Liu 2020, Gebre
+2024, and Xue 2025, some or all outcome data were reported
+as median and IQRs. In addition, Huang 2025 presented data in
+low-resolution graphs, which limited data extraction and analysis.
+Consequently, we were able to perform meta-analyses for few
+outcomes (mortality, duration of hospitalisation, time to clinical
+resolution, and adverse events).
+The chest physiotherapy techniques evaluated in the included
+studies did not encompass all techniques currently used in the
+treatment of children with pneumonia.
+Variation occurs in the application of specific chest physiotherapy
+techniques, both in the literature and in practice. Different
+airway clearance techniques can be considered heterogeneous
+due to their distinct mechanisms of action and underlying
+physiological principles, such as enhancing collateral ventilation,
+
+Cochrane Database of Systematic Reviews
+
+increasing expiratory airflow velocity, using gravity to facilitate
+secretion drainage, changing airway pressure, and promoting
+airway oscillations [103]. Some techniques involve the assistance
+of another person, such as a physiotherapist, whilst others must be
+self-administered or require mechanical devices [23, 28]. However,
+these techniques may be used alone or in combination [104, 105].
+Moreover, the different levels of severity, types of pneumonia, and
+medications used may have affected the practice of physiotherapy
+as well as the duration of hospital stay. Whilst the application of
+chest physiotherapy led to improvement in some clinical aspects, it
+also led to a worsening of other factors, such as cough and rhonchi
+on lung auscultation (Paludo 2008). An explanation for this is that
+some of the chest physiotherapy techniques applied in children (in
+these trials) are also used in adults, and may not be appropriate for
+children considering their anatomical and physiological differences
+[16].
+Furthermore, some limitations related to methodological aspects
+in the included studies may have compromised the quality of the
+evidence of this review. Randomisation, allocation concealment,
+and blinding were the main sources of bias. In addition, whilst most
+trials reported the results of their outcomes, these were reported in
+such a way that prevented pooling of the results in a meta-analysis.
+
+Limitations of the review processes
+We undertook a systematic search of the literature to identify
+all studies that met our inclusion criteria. Two review authors
+independently cross-checked study selection, data extraction, and
+risk of bias decisions.
+Although we included 12 studies, most of them reported the
+available data differently. As a result, most outcomes could not
+be pooled in a meta-analysis, and this may be considered a
+potential source of bias in our review. Another factor to consider
+was the inability to conduct subgroup analysis by age because the
+included studies did not report results separately for different age
+groups. Although two studies included preterm infants, outcomes
+for this population were not reported separately, limiting subgroup
+analyses.
+Where possible, we contacted trial authors to obtain additional
+information about unpublished data in an effort to resolve these
+problems. However, we were not able to obtain further data from
+some included trials. The time of application of the techniques
+and the different techniques applied and follow-up can also be
+considered a potential source of bias. All of these factors varied
+between studies or were not reported.
+
+Agreements and disagreements with other studies or
+reviews
+Chest physiotherapy has been widely used to treat people with
+pneumonia. However, the certainty of the available evidence
+remains low for most clinical outcomes [106, 107, 108]. To our
+knowledge, this is the only systematic review to specifically
+evaluate the effects of chest physiotherapy in children with
+pneumonia. A previous Cochrane review assessed the effects
+of chest physiotherapy in adults with pneumonia and reported
+similar, very uncertain evidence regarding its impact on mortality,
+cure rate, length of hospital stay, duration of fever, intensive
+care unit stay, and need for mechanical ventilation [20]. Likewise,
+another systematic review investigated the effectiveness of
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+physiotherapy interventions in hospitalised adults with pneumonia
+[109]. The included studies also used a variety of techniques,
+including manual therapy and early mobilisation. Although some
+findings suggested potential reductions in hospital stay and
+improvements in dyspnoea, the effects of chest physiotherapy
+alone could not be isolated due to the small number of eligible trials
+and methodological heterogeneity [109].
+Overall, the conclusions of our review are in agreement with
+those of previous systematic reviews, emphasising the limited
+and low-certainty evidence supporting the routine use of chest
+physiotherapy in pneumonia. Further high-quality RCTs are needed
+to better define its role and to identify which subgroups of patients
+might benefit most from this intervention.
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+We could draw no reliable conclusions concerning the use of chest
+physiotherapy for children with pneumonia. One small study of one
+technique, bubble continuous positive airway pressure, showed
+potentially favourable results in terms of mortality and respiratory
+rate. The results of the review were limited by the lack of wellconducted studies, variation in the characteristics of the included
+studies, high risk of performance bias, and statistical presentation
+of data.
+Equity-related implications for practice
+We did not perform an equity assessment.
+
+Implications for research
+Although we included six additional studies in this update, wellconducted randomised controlled trials addressing the use of
+chest physiotherapy in children with pneumonia are needed.
+Future studies should report methodological aspects such as
+adequate random sequence generation, allocation concealment,
+and blinding of outcome assessors. Moreover, studies should
+consider the following key points: appropriate sample size with
+power to detect expected differences, standardisation of chest
+physiotherapy techniques, appropriate outcomes (such as duration
+of leukocytosis and airway clearance), adverse effects, and
+reporting the results in such a way that permits meta-analysis.
+Furthermore, the reporting of randomised trials should follow the
+CONSORT statement [100].
+
+SUPPLEMENTARY MATERIALS
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD010277.pub4.
+Supplementary material 1 Search strategies
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+Supplementary material 4 Characteristics of ongoing studies
+Supplementary material 5 Analyses
+Supplementary material 6 Data package
+
+Cochrane Database of Systematic Reviews
+
+Supplementary material 7 Descriptions of chest physiotherapy
+techniques
+
+DECLARATIONS AND CONTRIBUTIONS
+Acknowledgements
+We acknowledge Guilherme Fregonezi, Diana Freitas, and Patricia
+Nogueira for their contributions as co-authors of the previous
+versions of this review.
+Guilherme Fregonezi: extracted data.
+Diana Freitas: risk of bias assessment, entered data into RevMan,
+carried out and interpreted the analysis, drafted the final review,
+and checked grammar.
+Patricia Nogueira: selected the studies, extracted data from studies
+to resolve differences when necessary, risk of bias assessment to
+resolve differences when necessary, and drafted the final review.
+Editorial and peer-reviewer contributions
+Cochrane Acute Respiratory Infections supported the authors in the
+development of this updated review.
+The following people conducted the editorial process for this
+review:
+• Sign-off Editor (final editorial decision): WH van Geffen, MD
+PhD, Radboudumc, Department of Respiratory Medicine, the
+Netherlands (first decision); Toby Lasserson, Cochrane Deputy
+Editor-in-Chief (final decision);
+• Managing Editor (selected peer reviewers, provided editorial
+guidance to authors, edited the article): Anne-Marie Stephani,
+Cochrane Central Editorial Service;
+• Editorial Assistant (conducted editorial policy checks, collated
+peer-reviewer comments, and supported the editorial team):
+Andrew Savage, Cochrane Central Editorial Service;
+• Copy Editor (copy editing and production): Lisa Winer, Cochrane
+Central Production Service;
+• Peer reviewers (provided comments and recommended an
+editorial decision): Luis-David García-Basto, Physiotherapist
+(patient and public review); Lindsay Robertson, Cochrane
+(methods review); Jo Platt, Central Editorial Information
+Specialist (search review).
+
+Contributions of authors
+Thayla Santino (TS): analysis interpretation, data checking
+(RevMan), data entry (RevMan), data extraction, drafted review,
+resolved differences in data extraction, risk of bias assessment,
+search update.
+Gabriela Chaves (GC): analysis, analysis interpretation, data entry
+(RevMan), drafted review.
+Tito Penha (TP): analysis interpretation, data extraction, drafted
+review.
+Brenda Mendonça de Souza (BMS): data extraction, drafted review,
+grammar checking, study selection.
+Vitória Brito (VB): study selection.
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Karolinne S Monteiro (KSM): analysis interpretation, drafted review,
+risk of bias assessment, study selection.
+Karla Mendonça (KM): analysis interpretation, drafted review,
+resolved differences in study selection, review co-ordination,
+resolved differences in risk of bias assessment, study selection.
+
+Declarations of interest
+Thayla A Santino: none known.
+Gabriela SS Chaves: none known.
+Tito HS Penha: none known.
+Brenda M M Souza: none known.
+Vitória J T D Brito: none known.
+Karolinne S Monteiro: none known.
+Karla M P P Mendonça: none known.
+
+Sources of support
+Internal sources
+• None, Other
+The review authors declare that no such funding was received
+for this systematic review.
+
+Cochrane Database of Systematic Reviews
+
+Registration and protocol
+Protocol (2012) DOI: doi.org/10.1002/14651858.CD010277
+Original
+review
+(2013)
+doi.org/10.1002/14651858.CD010277.pub2
+Review
+update
+(2019)
+doi.org/10.1002/14651858.CD010277.pub3
+
+DOI:
+DOI:
+
+Data, code and other materials
+As part of the published Cochrane review, the following is made
+available for download for users of the Cochrane Library.
+• Full search strategies for each database (see Supplementary
+material 1); full citations of each unique report for all studies
+(included or excluded at the full-text screen) in the final review.
+• Study data, including study information, study arms,
+and study results or test data; consensus risk of bias
+assessments; and analysis data, including overall estimates
+and settings, subgroup estimates, and individual data rows
+(see Supplementary material 2; Supplementary material 3;
+Supplementary material 5; Supplementary material 6).
+Appropriate permissions have been obtained for such use.
+Analyses and data management were conducted within Cochrane’s
+authoring tool, RevMan, using the inbuilt computation methods.
+Template data extraction forms from Excel are available from the
+authors on reasonable request.
+
+Disclosure of artificial intelligence use
+
+External sources
+• Coordenação de Aperfeiçoamento de Pessoal de Nível Superior
+(CAPES), Brazil
+
+We used artificial intelligence (AI) to review the English grammar
+and improve the writing. We used the following AI platforms:
+Grammarly Inc. v.1.2.266.1896 and ChatGPT v. 5.5.
+
+TP is a PhD scholarship holder funded by CAPES (Finance Code
+001).
+
+What's new
+Date
+
+Event
+
+Description
+
+6 November 2026
+
+New search has been performed
+
+We updated the searches 8 June 2026. We included six new trials
+(Gebre 2024; Huang 2025; Li 2023; Liu 2020; McCollum 2019; Xue
+2025), excluded nine new trials (Eldin 2025; Liu 2018; Marforio
+2023; Marques 2020; NCT03575091; NCT04357340; NCT04540510;
+NCT05218200; Wang 2025), and identified one ongoing study
+(NCT07593989).
+
+6 November 2026
+
+New citation required but conclusions
+have not changed
+
+Our conclusions remain unchanged. Authorship of this review
+update has changed. Brenda Mendonça de Souza, Karolinne S
+Monteiro, and Tito Hugo Penha da Silva are new co-authors of
+this review update.
+
+History
+Protocol first published: Issue 12, 2012
+Review first published: Issue 9, 2013
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Date
+
+Event
+
+Description
+
+18 September 2019
+
+Amended
+
+We amended the 'mortality' outcome data analysis. We performed a subgroup analysis by techniques (conventional, modern, and instrumental) for the 'duration of hospital stay' outcome. In both adjustments no change was observed in the results of the analysis. Therefore, our conclusions remain unchanged. In the Methods section ('Measures of treatment effect'),
+we have explained how the mean and standard deviation were
+calculated.
+
+22 February 2018
+
+New citation required but conclusions
+have not changed
+
+Authorship of this review update has changed. Thayla A Santino
+and Patricia Angelica MS Nogueira are new co-authors of this review.
+
+22 February 2018
+
+New search has been performed
+
+Searches updated. We included three new trials (Abdelbasset
+2015; Chisti 2015; Corten 2017a) and excluded six new trials
+(Brambilla 2014; Ivanov 2015; Jayashree 2016; Kole 2014; Kuyrukluyildiz 2016; Leelarungrayub 2016). Our conclusions remain unchanged.
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. National Institute for Health and Care Excellence.
+Pneumonia: diagnosis and management. https://
+www.nice.org.uk/guidance/ng250/resources/pneumoniadiagnosis-and-management-pdf-66144010347205 (accessed 21
+May 2026).
+2. World Health Organization. Neumonía infantil. https://
+www.who.int/es/news-room/fact-sheets/detail/pneumonia.
+3. Metlay JP, Waterer GW, Long AC, Anzueto A, Brozek J,
+Crothers K, et al. Diagnosis and treatment of adults with
+community-acquired pneumonia. An official clinical practice
+guideline of the American Thoracic Society and Infectious
+Diseases Society of America. American Journal of Respiratory
+and Critical Care Medicine 2019;200(7):213. [DOI: 10.1164/
+rccm.201908-1581ST]
+4. Miron M, Blaj M, Ristescu AI, Iosep G, Avădanei A-N, Iosep DG, et al. Hospital-acquired pneumonia and ventilator-associated
+pneumonia: a literature review. Microorganisms 2024;12(1):213.
+[DOI: 10.3390/microorganisms12010213]
+5. Kalil AC, Metersky ML, Klompas M, Muscedere J, Sweeney DA,
+Palmer LB, et al. Management of adults with hospital-acquired
+and ventilator-associated pneumonia: 2016 clinical practice
+guidelines by the Infectious Diseases Society of America and
+the American Thoracic Society. Clinical Infectious Diseases
+2016;63(5):e61-111. [DOI: 10.1093/cid/ciw353]
+6. US Centers for Disease Control and Prevention. https://
+www.cdc.gov/pneumonia/index.html (accessed 21 May 2026).
+7. United Nations Children's Fund. Pneumonia. https://
+data.unicef.org/topic/child-health/pneumonia/.
+8. Grillo LJ, Housley GM, Gangadharan S, Majid A,
+Hull JH. Physiotherapy for large airway collapse: an ABC
+approach. ERJ Open Research 2022;8(1):00510-2021. [DOI:
+10.1183/23120541.00510-2021]
+9. Rodrigues A, Muñoz Castro G, Jácome C, Langer D, Parry SM,
+Burtin C. Current developments and future directions in
+respiratory physiotherapy. European Respiratory Review
+2020;29:158. [DOI: 10.1183/16000617.0264-2020]
+10. Audag N, Dubus JC, Combret Y. Respiratory physiotherapy
+in pediatric practice [La kinésithérapie respiratoire en
+pédiatrie]. Revue des Maladies Respiratoires 2022;39(6):547-60.
+[DOI: 10.1016/j.rmr.2022.05.001] [PMID: 35738979]
+11. Lauwers E, Ides K, Van Hoorenbeeck K, Verhulst S.
+Outcome measures for airway clearance techniques in
+children with chronic obstructive lung diseases: a systematic
+review. BMC Respiratory Research 2020;21:217. [DOI: 10.1186/
+s12931-020-01484-z]
+12. Roqué i Figuls M, Giné-Garriga M, Granados Rugeles C,
+Perrotta C, Vilaró J. Chest physiotherapy for acute bronchiolitis
+in paediatric patients between 0 and 24 months old. Cochrane
+Database of Systematic Reviews 2023, Issue 4. Art. No:
+CD004873. [DOI: 10.1002/14651858.CD004873.pub6]
+
+13. Yang M, Yan Y, Yin X, Wang BY, Wu T, Liu GJ, et al. Chest
+physiotherapy for pneumonia in adults. Cochrane Database
+of Systematic Reviews 2013, Issue 2. Art. No: CD006338. [DOI:
+10.1002/14651858.CD006338.pub3]
+14. Di Cicco M, Kantar A, Masini B, Nuzzi G, Ragazzo V, Peroni D.
+Structural and functional development in airways throughout
+childhood: children are not small adults. Pediatric Pulmonology
+2021;56(1):240-51. [DOI: 10.1002/ppul.25169]
+15. Walsh B. Pediatric airway maintenance and clearance in the
+acute care setting: how to stay out of trouble. Respiratory Care
+2011;56(9):1424-40. [DOI: 10.4187/respcare.01323]
+16. Morrow BM. Airway clearance therapy in acute paediatric
+respiratory illness: a state-of-the-art review. South African
+Journal of Physiotherapy 2019;75(1):1295. [DOI: 10.4102/
+sajp.v75i1.1295]
+17. Wallis C, Prasad A. Who needs chest physiotherapy? Moving
+from anecdote to evidence. Archives of Disease in Childhood
+1999;80(4):393-7.
+18. Postiaux G. Slow expiratory techniques for the purification
+of the distal airways [Des techniques expiratoires lentes
+pour l'épuration des voies aériennes distales]. Annales de
+Kinésithérapie 1997;24(4):166-77.
+19. Berney S, Haines K, Denehu L. Physiotherapy in critical
+care in Australia. Cardiopulmonary Physical Therapy Journal
+2012;23(1):19-25. [PMID: 22807651]
+20. Chen X, Jiang J, Wang R, Fu H, Lu J, Yang M. Chest
+physiotherapy for pneumonia in adults. Cochrane Database
+of Systematic Reviews 2022, Issue 9. Art. No: CD006338. [DOI:
+10.1002/14651858.CD006338.pub4]
+21. Paulus F, Binnekade JM, Vroom MB, Schultz MJ.
+Benefits and risks of manual hyperinflation in intubated
+and mechanically ventilated intensive care unit patients:
+a systematic review. Critical Care (London, England)
+2012;3(16):R145. [DOI: 10.1186/cc11457]
+22. Van der Lee L, Hill AM, Jacques A, Patman S. Efficacy
+of respiratory physiotherapy interventions for intubated
+and mechanically ventilated adults with pneumonia: a
+systematic review and meta-analysis. Physiotherapy Canada
+2021;73(1):6-18. [DOI: 0.3138/ptc-2019-0025]
+23. Morrison L, Milroy S. Oscillating devices for airway
+clearance in people with cystic fibrosis. Cochrane Database
+of Systematic Reviews 2020, Issue 4. Art. No: CD006842. [DOI:
+10.1002/14651858.CD006842.pub5]
+24. Belli S, Prince I, Savio G, Paracchini E, Cattaneo D,
+Bianchi M, et al. Airway clearance techniques: the right
+choice for the right patient. Frontiers in Medicine (Lausanne)
+2021;4(8):544826. [DOI: 10.3389/fmed.2021.544826]
+25. Alcoforado L, Pessôa Filho LC, Brandão DC, Galvão AM,
+Reinaux CM, Andrade AD. Influence of change in lateral
+decubitus on pulmonary aerosol deposition. Revista
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Brasileira de Fisioterapia (Sao Carlos (Sao Paulo, Brazil))
+2011;15(4):278-83.
+26. Wilson LM, Saldanha IJ, Robinson KA. Active cycle of
+breathing technique for cystic fibrosis. Cochrane Database
+of Systematic Reviews 2023, Issue 2. Art. No: CD007862. [DOI:
+10.1002/14651858.CD007862.pub5]
+27. Flude LJ, Agent P, Bilton D. Chest physiotherapy techniques
+in bronchiectasis. Clinics in Chest Medicine 2012;33(2):351-61.
+28. Main E, Rand S. Conventional chest physiotherapy
+compared to other airway clearance techniques for cystic
+fibrosis. Cochrane Database of Systematic Reviews 2023, Issue 5.
+Art. No: CD002011. [DOI: 10.1002/14651858.CD002011.pub3]
+29. Yousefnia-Darzi F, Hasavari F, Khaleghdoost T,
+Kazemnezhad-Leyli E, Khalili M. Effects of thoracic squeezing
+on airway secretion removal in mechanically ventilated
+patients. Iranian Journal of Nursing and Midwifery Research
+2016;21(3):337-42.
+30. Postiaux G. Kinesitherapy and deep lung pathology: slow
+inspiratory techniques for the peripheral airway purification
+[Kinésithérapie et pathologie du poumon profond: les
+techniques inspiratoires lentes pour l'épuration des voies
+aériennes périphériques]. Revue des Maladies Respiratoires
+2000;17:IS315-8.
+
+Cochrane Database of Systematic Reviews
+
+38. Gosselink R, Bott J, Johnson M, Dean E, Nava S,
+Norrenberg M, et al. Physiotherapy for adult patients with
+critical illness: recommendations of the European Respiratory
+Society and European Society of Intensive Care Medicine Task
+Force on Physiotherapy for Critically Ill Patients. Intensive Care
+Medicine 2008;34(7):1188-99.
+39. Tani B, Ullmann N, Leone P, Boni A, Barbieri E, D'Angelo M,
+et al. National survey on pediatric respiratory physiotherapy
+units: primary ciliary dyskinesia and non-CF bronchiectasis.
+Italalian Journal of Pediatrics 2025;51:67. [DOI: 10.1186/
+s13052-025-01904-0]
+40. Chaudary N, Balasa G. Airway clearance therapy in
+cystic fibrosis patients insights from a clinician providing
+cystic fibrosis care. International Journal of General Medicine
+2021;14:2513-21. [DOI: 10.2147/IJGM.S274196]
+41. World Health Organization. Oxygen therapy
+for children. https://iris.who.int/server/api/core/
+bitstreams/65ff6910-368f-416c-8ad3-958fc75d1dc1/content
+(accessed prior to 3 August 2017).
+42. Machen HE, Mwanza ZV, Brown JK, Kawaza KM, Newberry L,
+Richards-Kortum RR, et al. Outcomes of patients with
+respiratory distress treated with bubble CPAP on a pediatric
+ward in Malawi. Journal of Tropical Pediatrics (London, England:
+1955) 2015;61(6):421-7.
+
+31. Button BM, Wilson C, Dentice R, Cox NS, Middleton A,
+Tannenbaum E, et al. Physiotherapy for cystic fibrosis in
+Australia and New Zealand: a clinical practice guideline.
+Respirology (Carlton, Vic) 2016;21(4):656-67.
+
+43. Kawaza K, Machen HE, Brown J, Mwanza Z, Iniguez S,
+Gest A, et al. Efficacy of a low cost bubble CPAP system in
+treatment of respiratory distress in a neonatal ward in Malawi.
+PLOS One 2014;9(1):e86327.
+
+32. Burnham P, Stanford G, Stewart R. Autogenic drainage
+for airway clearance in cystic fibrosis. Cochrane Database of
+Systematic Reviews 2021, Issue 12. Art. No: CD009595. [DOI:
+10.1002/14651858.CD009595.pub3]
+
+44. Shann F, Lange T. Bubble CPAP for pneumonia: perils of
+stopping trials early. Lancet 2015;386(9998):1020-2.
+
+33. de Souza Franco SR, Figueirêdo BB, Bezerra NK,
+Magalhães PA. Immediate impact of assisted autogenic drainage
+on diaphragmatic function: a case report. Physiotherapy
+Research International 2025;30:e70039. [DOI: 10.1002/pri.70039]
+34. Holland AE, Denehy L, Ntoumenopoulos G, Naughton MT,
+Wilson JW. Non-invasive ventilation assists chest physiotherapy
+in adults with acute exacerbations of cystic fibrosis. Thorax
+2003;58(10):880-4.
+35. Hansmann A, Morrow BM, Lang HJ. Review of supplemental
+oxygen and respiratory support for paediatric emergency care
+in sub-Saharan Africa. African Journal of Emergency Medicine
+2017;7(Suppl):S10-9.
+36. McIlwaine M, Button B, Nevitt SJ. Positive expiratory
+pressure physiotherapy for airway clearance in people
+with cystic fibrosis. Cochrane Database of Systematic
+Reviews 2019, Issue 11. Art. No: CD003147. [DOI:
+10.1002/14651858.CD003147.pub5]
+37. Baudouin S, Blumenthal S, Cooper B, Davidson C,
+Davison A, Elliott M. BTS Standards of Care Committee.
+Non-invasive ventilation in acute respiratory failure. Thorax
+2002;57:192-211.
+
+45. Martin S, Duke T, Davis P. Efficacy and safety of bubble
+CPAP in neonatal care in low and middle income countries:
+a systematic review. Archives of Disease in Childhood: Fetal &
+Neonatal 2014;99(6):F495-504.
+46. Poli JA, Richardson CP, DiBlasi RM. Volume oscillations
+delivered to a lung model using 4 different bubble CPAP
+systems. Respiratory Care 2015;60(3):371-81.
+47. Marin A, Chiaradia VC, Dobre M, Brateanu A, Baltatu OC,
+Campos LA. High-frequency chest wall oscillation devices:
+an umbrella review and bibliometric analysis. Computers
+in Biology and Medicine 2024;182:109135. [DOI: 10.1016/
+j.compbiomed.2024.109135]
+48. Chaves GS, Fregonezi GA, Dias FA, Ribeiro CT, Guerra RO,
+Freitas DA, et al. Chest physiotherapy for pneumonia in children.
+Cochrane Database of Systematic Reviews 2013, Issue 9. Art. No:
+CD010277. [DOI: 10.1002/14651858.CD010277.pub2]
+49. Chaves GS, Freitas DA, Santino TA, Nogueira PA,
+Fregonezi GA, Mendonça KM. Chest physiotherapy
+for pneumonia in children. Cochrane Database of
+Systematic Reviews 2019, Issue 1. Art. No: CD010277. [DOI:
+10.1002/14651858.CD010277.pub3]
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+50. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. PLOS Medicine
+2021;18(3):e1003583. [DOI: 10.1371/journal.pmed.1003583]
+51. Higgins JPT, Lasserson T, Thomas J, Flemyng E, Churchill R.
+Methodological Expectations of Cochrane Intervention Reviews.
+Cochrane: London, Version August 2023.
+52. Lefebvre C, Glanville J, Briscoe S, Featherstone R,
+Littlewood A, Metzendorf M-I, et al. Chapter 4: Searching for
+and selecting studies. In: Higgins JP, Thomas J, Chandler
+J, Cumpston M, Li T, Page MJ, Welch VA, editor(s). Cochrane
+Handbook for Systematic Reviews of Interventions Version 6.5
+(updated August 2024). Cochrane, 2024. Available from https://
+www.cochrane.org/handbook.
+53. Review Manager (RevMan). Version 7.12.0. The Cochrane
+Collaboration, 2024. Available at https://revman.cochrane.org.
+54. Higgins JP, Altman DG, Sterne JA. Chapter 8: Assessing
+risk of bias in included studies. In: Higgins JP, Green S,
+editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions Version 5.1.0 (updated March 2011). The
+Cochrane Collaboration, 2011. Available from https://
+training.cochrane.org/handbook/archive/v5.1/.
+55. Anderson L, Thompson DR, Oldridge N, Zwisler AD,
+Rees K, Martin N, et al. Exercise-based cardiac rehabilitation
+for coronary heart disease. Cochrane Database of
+Systematic Reviews 2016, Issue 1. Art. No: CD001800. [DOI:
+10.1002/14651858.CD001800.pub3]
+56. Wan X, Wang W, Liu J, Tong T. Estimating the sample mean
+and standard deviation from the sample size, median, range
+and/or interquartile range. BMC Medical Research Methodology
+2014;14(135):no pagination. [DOI: 10.1186/1471-2288-14-135]
+57. Higgins JP, Eldridge S, Li T (editors). Chapter 23: Including
+variants on randomized trials (chapter last updated October
+2019). In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, Welch VA (editors). Cochrane Handbook for Systematic
+Reviews of Interventions Version 6.5 (updated August 2024).
+Cochrane, 2024. Available from https://www.cochrane.org/
+handbook.
+58. Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki
+AA (editors). Chapter 10: Analysing data and undertaking
+meta-analyses. In: Higgins JPT, Thomas J, Chandler J,
+Cumpston M, Li T, Page MJ, Welch VA (editors). Cochrane
+Handbook for Systematic Reviews of Interventions Version 6.5
+(updated August 2024). Cochrane, 2024. Available from https://
+www.cochrane.org/handbook.
+59. Page MJ, Higgins JP, Sterne JA. Chapter 13: Assessing risk
+of bias due to missing evidence in a meta-analysis (chapter
+last updated August 2024). In: Higgins JP, Thomas J, Chandler
+J, Cumpston M, Li T, Page MJ, Welch VA (editors). Cochrane
+Handbook for Systematic Reviews of Interventions Version 6.5
+(updated August 2024). Cochrane, 2024. Available from https://
+www.cochrane.org/handbook.
+
+Cochrane Database of Systematic Reviews
+
+60. Atkins D, Best D, Briss PA, Eccles M, Falck-Ytter Y, Flottorp S,
+et al; GRADE Working Group. Grading quality of evidence and
+strength of recommendations. BMJ 2004;328(7454):1490.
+61. GRADEpro GDT. Version accessed 11 July 2025. Hamilton
+(ON): McMaster University (developed by Evidence Prime), 2025.
+Available at https://www.gradepro.org.
+62. Schünemann HJ, Higgins JP, Vist GE, Glasziou P, Akl EA,
+Skoetz N, et al. Chapter 14: Completing ‘Summary of findings’
+tables and grading the certainty of the evidence (chapter last
+updated August 2023). In Higgins JP, Thomas J, Chandler
+J, Cumpston M, Li T, Page MJ, Welch VA (editors). Cochrane
+Handbook for Systematic Reviews of Interventions Version 6.5
+(updated August 2024). Cochrane, 2024. Available from https://
+www.cochrane.org/handbook.
+63. Schünemann HJ, Vist GE, Higgins JP, Santesso N, Deeks JJ,
+Glasziou P, Akl EA, Guyatt GH. Chapter 15: Interpreting results
+and drawing conclusions (chapter last updated August 2023).
+In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ,
+Welch VA (editors). Cochrane Handbook for Systematic Reviews
+of Interventions Version 6.5 (updated August 2024). Cochrane,
+2024. Available from https://www.cochrane.org/handbook.
+64. Gebre M, Haile K, Duke T, Faruk MT, Kamal M, Kabir MF, et al.
+Effectiveness of bubble continuous positive airway pressure for
+treatment of children aged 1-59 months with severe pneumonia
+and hypoxaemia in Ethiopia: a pragmatic cluster-randomised
+controlled trial. Lancet Global Health 2024;12(5):e804-14. [DOI:
+10.1016/S2214-109X(24)00032-9]
+65. NCT03870243. Feasibility and acceptability followed by
+effectiveness of bCPAP for treatment of children aged 1-59
+months with severe pneumonia in Ethiopia [Feasibility and
+acceptability followed by effectiveness of bubble continuous
+positive airway pressure (bCPAP) for treatment of children
+aged 1-59 months with severe pneumonia in Ethiopia: a cluster
+randomized controlled clinical trial]. https://clinicaltrials.gov/
+study/NCT03870243 (first posted 07 March 2019).
+66. Gebre M, Haile K, Duke T, Faruk MT, Kamal M, Kabir MF, et
+al. Effectiveness of bubble continuous positive airway pressure
+(BCPAP) for treatment of children aged 1-59 months with severe
+pneumonia and hypoxemia in Ethiopia: a pragmatic cluster
+randomized controlled clinical trial. Journal of Clinical Medicine
+2022;11(17):4934. [DOI: 10.3390/jcm11174934]
+67. Huang Y, Bo Y. Effect of an airway clearance technique in the
+treatment of children with severe pneumonia. African Journal of
+Reproductive Health 2025;29(4):142-9. [DOI: 10.29063/ajrh2025/
+v29i4.13]
+68. Li W, Liu T, Yao M, Yu R, Shu M, Zhang M, et al. Effect of
+interesting respiratory rehabilitation training for the treatment
+of refractory Mycoplasma pneumoniae pneumonia in children.
+BMC Infectious Diseases 2023;23(1):561. [DOI: 10.1186/
+s12879-023-08513-4]
+69. Liu C, Cheng WY, Li JS, Tang T, Tan PL, Yang L. High-flow
+nasal cannula vs. continuous positive airway pressure therapy
+for the treatment of children < 2 years with mild to moderate
+respiratory failure due to pneumonia. Frontiers in Pediatrics
+2020;8:590906. [DOI: 10.3389/fped.2020.590906]
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+70. McCollum ED, Mvalo T, Eckerle M, Smith AG, Kondowe D,
+Makonokaya D, et al. Bubble continuous positive airway
+pressure for children with high-risk conditions and severe
+pneumonia in Malawi: an open label, randomised, controlled
+trial. Lancet Respiratory Medicine 2019;7(11):964-74. [DOI:
+10.1016/S2213-2600(19)30243-7]
+71. NCT02484183. Effectiveness of bubble continuous positive
+airway pressure (CPAP) in reducing childhood pneumonia
+mortality in Malawi. http://clinicaltrials.gov/show/NCT02484183
+(first posted 23 June 2015).
+72. Xue S, Lin K, Lin L, Zhou H, Dong L, Chen H, et al.
+Effectiveness of mechanical vibration-assisted sputum
+clearance in pediatric pneumonia: a randomized controlled
+trial with development of an intelligent parameter optimization
+model. Frontiers in Pediatrics 2025;13:1539218. [DOI: 10.3389/
+fped.2025.1539218]
+73. Abdelbasset WK, Elnegamy TE. Effect of chest physical
+therapy on pediatrics hospitalized with pneumonia.
+International Journal of Health and Rehabilitation Sciences
+2015;4(4):219-26.
+74. Chisti MJ, Salam MA, Smith JH, Ahmed T, Pietroni MA,
+Shahunja KM, et al. Bubble continuous positive airway pressure
+for children with severe pneumonia and hypoxaemia in
+Bangladesh: an open, randomised controlled trial. Lancet
+2015;386(9998):1057-65.
+75. Corten L, Jelsma J, Human A, Rahim S, Morrow B. Assisted
+autogenic drainage in infants and young children hospitalised
+with uncomplicated pneumonia, a pilot study. Physiotherapy
+Research International 2017. [DOI: 10.1002/pri.1690]
+76. Lukrafka JL, Fuchs SC, Fischer GB, Flores JA, Fachel JM,
+Castro-Rodriguez JA. Chest physiotherapy in paediatric
+patients hospitalised with community-acquired pneumonia:
+a randomised clinical trial. Archives of Disease in Childhood
+2012;97(11):967-71.
+77. Paludo C, Zhang L, Lincho CS, Lemos DV, Real GG,
+Bergamin JA. Chest physical therapy for children hospitalised
+with acute pneumonia: a randomised controlled trial. Thorax
+2008;63(9):791-4.
+78. Zhao SK. Nasal continuous positive airway pressure
+for the treatment of severe pneumonia in children from the
+plateau area: clinical analysis of 47 cases. Zhongguo Dang
+Dai Er Ke za Zhi [Chinese Journal of Contemporary Pediatrics]
+2010;12(3):226-7.
+79. Brambilla AM, Aliberti S, Prina E, Nicoli F, Del Forno M,
+Nava S, et al. Helmet CPAP vs. oxygen therapy in severe
+hypoxemic respiratory failure due to pneumonia. Intensive Care
+Medicine 2014;40(7):942-9.
+80. Ivanov VV, Kharitonov MA, Pugachev MI, Dantsev VV,
+Grishaev SL. Chest vibration-compression therapeutic
+effect in community-acquired pneumonia. Pulmonologiya
+2015;25(2):187-95.
+81. Kuyrukluyildiz U, Binici O, Kupeli I, Erturk N, Gulhan B,
+Akyol F, et al. What is the best pulmonary physiotherapy
+
+Cochrane Database of Systematic Reviews
+
+method in ICU? Canadian Respiratory Journal 2016;2016:1-5.
+[DOI: 10.1155/2016/4752467]
+82. Liu W, Mu X, Wang X, Zhang P, Zhao L, Li Q. Effects
+of comprehensive pulmonary rehabilitation therapy on
+pulmonary functions and blood gas indexes of patients with
+severe pneumonia. Experimental and Therapeutic Medicine
+2018;16(3):1953–7. [DOI: 10.3892/etm.2018.6396]
+83. Marques A, Pinho C, De Francesco S, Martins P, Neves J,
+Oliveira A. A randomized controlled trial of respiratory
+physiotherapy in lower respiratory tract infections. Respiratory
+Medicine 2020;162:105861. [DOI: 10.1016/j.rmed.2019.105861]
+84. NCT04357340. The effects of pulmonary physiotherapy
+treatments on patients with COVID-19. https://clinicaltrials.gov/
+study/NCT04357340 (first posted 22 April 2020).
+85. NCT05218200. The effect of deep breathing and cough
+exercise on pneumonia. https://clinicaltrials.gov/study/
+NCT05218200 (first posted 01 February 2022).
+86. NCT04540510. Oscillatory positive expiratory pressure
+devices in acute inpatient treatment of pneumonia. https://
+www.clinicaltrials.gov/study/NCT04540510 (first posted 07
+September 2020).
+87. Brunetto AF, Paulin E. The importance of pulmonary
+physiotherapy in the treatment of pneumonia in children
+[Importância da fisioterapia pulmonar no tratamento de
+pneumonias em crianças]. Fisioterapia em Movimento [Physical
+Therapy in Movement] 2002;15(1):39-45.
+88. Campos RS, Couto MD, Albuquerque CL, Siqueira AA,
+Abreu LC. Effects of active-assisted expiratory flow increase in
+pneumopathic children [Efeito do aumento do fluxo expiratório
+ativo-assistido em crianças com pneumonia]. Arquivos Médicos
+do ABC [ABC Medical Files] 2007;32(Suppl 2):S38-41.
+89. Santos CI, Ribeiro M, Ribeiro JD, Morcillo AM. Respiratory
+physiotherapy in children with community-acquired
+pneumonia. Canadian Journal of Respiratory Therapy
+2009;45(3):23-8.
+90. Jayashree M, KiranBabu HB, Singhi S, Nallasamy K. Use
+of nasal bubble CPAP in children with hypoxemic clinical
+pneumonia - report from a resource limited set-up. Journal of
+Tropical Pediatrics (London, England: 1955) 2016;62(1):69-74.
+91. Leelarungrayub J, Borisuthibandit T, Yankai A, Boontha K.
+Changes in oxidative stress from tracheal aspirates sampled
+during chest physical therapy in hospitalized intubated infant
+patients with pneumonia and secretion retention. Therapeutics
+and Clinical Risk Management 2016;12:1377-86.
+92. NCT03575091. Physiotherapy for infants with bronchiolities.
+https://clinicaltrials.gov/study/NCT03575091 (first posted 02
+July 2018).
+93. Marforio SA, Hansen C, Hansson EE, Josenby AL. Frequent
+body position changes and physical activity as effective as
+standard care for infants hospitalised with acute respiratory
+infections - a randomised controlled trial. Multidisciplinary
+Respiratory Medicine 2023;18:885. [DOI: 10.4081/mrm.2023.885]
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+94. Eldin RI, Ahmed MM, Mohamed A, Korney SS, Ghaly LA.
+Conventional chest physiotherapy accelerates recovery and
+attenuates inflammatory response in hospitalized children
+with acute pneumonia. Vascular and Endovascular Review
+2025;8(5):333-340.
+
+102. Boutron I, Altman DG, Moher D, Schulz KF, Ravaud P, For
+the CONSORT Group. CONSORT statement for randomized
+trials of nonpharmacologic treatments: a 2017 update and
+a CONSORT extension for nonpharmacologic trial abstracts.
+Annals of Internal Medicine 2017;167(1):40-7.
+
+95. Kole J, Metgud D. Effect of lung squeeze technique
+and reflex rolling on oxygenation in preterm neonates with
+respiratory problems: a randomized controlled trial. Indian
+Journal of Health Sciences 2014;7(1):15-21.
+
+103. Herrero-Cortina B, Lee AL, Oliveira A, O'Neill B, Jácome C,
+Dal Corso S, et al. European Respiratory Society statement on
+airway clearance techniques in adults with bronchiectasis.
+European Respiratory Journal 2023;62(1):2202053. [DOI:
+10.1183/13993003.02053-2022]
+
+96. Lanza FC, Gazzotti MR, Augusto LA, Mendes LM, Paula C,
+Solé D. High frequency oral oscillation can improve lung
+obstruction in children with pneumonia? [Oscilacao oral de alta
+frequencia reduz a obstrucao das vias aereas em criancas com
+pneumonia?]. Revista Brasileira de Alergia e Imunopatologia
+[Brazilian Journal of Allergy and Immunopathology]
+2009;32(2):59-62.
+97. Wang S, Cai J, Yu M, Zhou R. Application value of
+oscillatory positive expiratory pressure through acapella in
+the nursing of children with lobar pneumonia complicated by
+mycoplasma infection. Journal of Clinical Nursing in Practice
+2025;11(10):177-80. [DOI: 10.11997/nitcwm.202510045]
+98. Moher D, Schulz KF, Altman DG. The CONSORT statement:
+revised recommendations for improving the quality
+of reports of parallel-group randomised trials. Lancet
+2001;357(9263):1191-4.
+99. Savović J, Jones H, Altman D, Harris R, Jüni P, Pildal J,
+et al. Influence of reported study design characteristics on
+intervention effect estimates from randomised controlled trials:
+combined analysis of meta-epidemiological studies. Health
+Technology Assessment 2012;16(35):1-82.
+100. Hopewell S, Chan A, Collins GS, Hróbjartsson A, Moher D,
+Schulz KF, et al. CONSORT 2025 statement: updated guideline
+for reporting randomised trials. BMJ 2025;389:e081123. [DOI:
+10.1136/bmj-2024-081123]
+101. Schulz KF, Altman DG, Moher D, For the CONSORT Group.
+CONSORT 2010 statement: updated guidelines for reporting
+parallel group randomised trials. BMC Medicine 2010;8:18.
+
+104. Boeck KB, Vermeulen F, Vreys M, Moens M, Proesmans M.
+Airway clearance techniques to treat acute respiratory disorders
+in previously healthy children: where is the evidence? European
+Journal of Pediatrics 2008;167(6):607-12.
+105. Snijders D, Dominguez BF, Calgaro S, Bertozzi I,
+Montaner AE, Perilongo G, et al. Mucociliary clearance
+techniques for treating non-cystic fibrosis bronchiectasis: is
+there evidence? International Journal of Immunopathology and
+Pharmacology 2015;28(2):150-9.
+106. Bowen SJ, Thomson AH. British Thoracic Society
+Paediatric Pneumonia Audit: a review of 3 years of data. Thorax
+2013;68(7):682-3.
+107. Harris M, Clark J, Coote N, Fletcher P, Harnden A,
+McKean M, et al. British Thoracic Society guidelines for the
+management of community acquired pneumonia in children:
+update 2011. Thorax 2011;66(Suppl 2):ii1-23.
+108. Damiani F, Adasme R. What is the effect of chest
+physiotherapy in hospitalized children with pneumonia?
+Medwave 2015;15(Suppl 2):e6287.
+109. Tanaka T, Yanagita Y, Morishita T, Nagata F, Granados
+Santiago M, López-López L, et al. Effectiveness of physical
+and therapy interventions for non-ICU hospitalized
+pneumonia patients: a systematic review of randomized
+controlled trials. Healthcare 2025;13(12):1444. [DOI: 10.3390/
+healthcare13121444]
+
+ADDITIONAL TABLES
+Table 1. Overview of Synthesis and Included Studies (OSIS) table
+Study
+Country
+
+Study
+type
+
+of conduct
+
+Abdelbasset 2015
+Egypt
+
+RCT
+
+Population (sample size:
+intervention/control)
+
+Intervention
+
+Comparator
+
+Duration of
+the intervention
+
+Specific outcomes
+
+Children
+(50:25/25)
+
+Postural drainage,
+thoracic squeezing,
+chest percussion, vibration, cough stimulation and aspiration of secretions (if
+needed)
+
+Standard treatment for pneumonia with antibiotic therapy, fluid therapy, and oxy-
+
+3 times daily, 20 min
+each session
+
+1. Time to clinical resolution: afebrile, absence of
+severe signs (chest indrawing, nasal flaring, and
+cyanosis), normal RR, and
+SaO2 > 95%
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2. Changes of RR and SaO2
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis and Included Studies (OSIS) table (Continued)
+gen therapy (if
+needed)
+Chisti 2015
+
+RCT
+
+Children
+(225:79
+in bCPAP
+therapy
+group/67
+in low-flow
+oxygen
+therapy
+group/79
+in highflow oxygen therapy group)
+
+Standard management for very severe
+pneumonia plus bCPAP system – constructed locally using standard nasal
+oxygen prongs, PEEP
+started at 5 cm H2O
+and increased up
+to 10 cm H2O if the
+child was not responding
+
+1. Low-flow
+oxygen via
+nasal cannula at 0.5 to
+2 L/min (< 2
+years) or 2 to
+4 L/min (≥ 2
+years)
+2. High-flow
+oxygen therapy humidified and delivered via
+nasal prongs
+at 2 L/kg/
+min (up to 12
+L/min)
+
+Not described
+
+1. Treatment failure
+2. Length of hospital stay
+3. Nosocomial infections
+4. Rate of isolation of Mycobacterium tuberculosis
+5. Bacterial aetiology
+6. Multi-organ failure at 7
+days
+
+Pilot RCT
+
+Children
+(29:14/15)
+
+Standard nursing
+care, which included
+oxygen support, suctioning as needed,
+and regular change
+of body position plus
+additional bi-daily
+assisted autogenic
+drainage for 10 to 30
+minutes
+
+Standard nursing care, which
+included oxygen support,
+suctioning as
+needed, and
+regular change
+of body position
+
+5 consecutive days.
+The length
+of therapy
+was determined by
+the attending physiotherapist.
+
+1. Duration of hospitalisation
+2. Days of fever
+3. Duration of oxygen support
+4. RR and HR adjusted for
+age at admission, recruitment, and discharge
+(change over time)
+5. Oxygen saturation in room
+air at admission, recruitment, and discharge
+6. Adverse events
+7. Mortality rate
+
+RCT
+
+Children
+bCPAP therapy with
+(1240:620/620) locally made devices
+delivering 5 to 10 L/
+min oxygen and 5 to
+10 cm water pressure
+
+Low-flow oxygen therapy via
+nasal prongs
+delivering 1 to
+2 L/min for infants (children
+1 month to 2
+years) and 1 to
+4 L/min for children older than
+2 years
+
+Not described
+
+1. Treatment failure, defined
+as any of the following: severe hypoxaemia SpO2 <
+85% at any time after at
+least 1 h of intervention
+plus signs of respiratory
+distress; need for mechanical ventilation; death during hospital stay or within 72 h of leaving hospital against medical advice;
+or leaving against medical
+advice whilst still on study
+intervention
+2. Mortality
+3. Pneumothorax
+4. Aspiration pneumonia
+5. Incidence of adverse
+events
+6. Duration of intervention
+therapy
+7. Length of hospital stay
+
+Bangladesh
+
+Corten
+2017a
+South
+Africa
+
+Gebre 2024
+Ethiopia
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis and Included Studies (OSIS) table (Continued)
+8. Time from decision to start
+bCPAP to time of start of
+bCPAP
+Huang 2025
+
+RCT
+
+China
+
+Children
+(100:50/50)
+
+ACT therapy based
+on standard therapy (anti-inflammatory, cough, phlegm,
+asthma treatment)
+was performed with
+a sputum discharge
+vest, manually adjusted based on age:
+0 to 6 months, 2 to 4
+Hz; 6 to 12 months,
+3 to 6 Hz; and 1 to 3
+years, 5 to 10 Hz.
+
+Standard therapy only (anti-inflammatory,
+cough, phlegm,
+asthma treatment)
+
+10 min,
+twice a day,
+for 5 to 7
+days
+
+1. Clinical efficacy rate (total
+effective rate): obvious effects were significant improvement of signs and
+symptoms of severe pneumonia
+2. Symptom relief times
+(cough, sputum, rales,
+lung shadow) and defervescence time
+3. Pulmonary function: PEF,
+FEV1, FVC
+4. Airway recovery using a
+scale to assess the following dimensions: cough
+reflex, secretion viscosity
+and volume
+5. Blood gas indices: PaO2,
+SaO2
+6. Inflammatory
+markers:
+CRP, TNF-α, IL-6
+
+Li 2023
+
+RCT
+
+Children
+(76:38/38)
+
+Respiratory rehabilitation training, including fun-based
+activities combined
+with standard respiratory training (lip
+breathing, abdominal breathing, and 3ball breathing trainer with 8-level and 9level expiratory conditioning)
+
+Conventional treatment
+(azithromycinbased regimen,
+symptom relief,
+and organ protection)
+
+The training was
+performed
+continuously for
+1 month,
+twice a day,
+15 to 20
+min every
+time.
+
+1. Antipyretic time and fever
+duration
+2. Disappearance time of
+pulmonary shadow and
+cough
+3. Hospital stay duration
+4. Pulmonary function tests
+(FEV1, FVC, FEV1/FVC)
+5. Inflammatory
+markers
+(IL-6, CRP, TNF-α)
+6. Quality of life (PedsQL 4.0
+scale)
+
+RCT
+
+Children
+(84:43/41)
+
+CPAP with initial parameter set at 50%
+to 60% oxygen concentration, the pressure set at 4 to 6 cm
+H2O, and the flow
+rate of oxygen supply
+set at 5 to 10 L/min
+to maintain the transcutaneous oxygen
+saturation ≥ 92% to
+94%
+
+High-flow nasal
+cannula therapy with initial
+parameters set
+at 50% to 60%
+oxygen concentration, and the
+inhaled oxygen
+flow set at 2 L/
+kg/min to a limit of 20 L/min
+to maintain the
+transcutaneous
+oxygen saturation ≥ 92% to
+94%
+
+Not described
+
+1. Incidence of treatment
+failure
+2. Hospital stay duration and
+PICU stay
+3. Duration of non-invasive
+respiratory support
+4. Mortality
+5. Adverse events
+6. Changes in vital signs (HR,
+RR, SpO2, PaO2, PaCO2)
+
+RCT
+
+Children
+(72:35/37)
+
+Standardised respiratory physiotherapy
+
+A non-mandatory request to
+
+3 times daily
+
+1. Respiratory rate
+2. Temperature
+
+China
+
+Liu 2020
+China
+
+Lukrafka
+2012
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis and Included Studies (OSIS) table (Continued)
+Brazil
+
+McCollum
+2019
+
+(positioning, thoracic
+vibration, thoracic
+compression, PEEP,
+breathing exercises
+and forced exhalation with the glottis
+open or "huffing")
+
+Children
+bCPAP initiated
+(644:321/323) at 7 cmH2O (1 to 2
+months of age) or
+8 cmH2O (2 to 59
+months of age), using the minimum
+oxygen flow needed to achieve these
+pressures
+
+Low-flow nasal
+cannula oxygen
+
+Not described
+
+1. Survival to hospital discharge
+2. Antibiotic and hospital
+treatment failure
+3. 30-day post-discharge vital status
+4. Hospital adverse events
+
+RCT
+
+Children
+(89:47/42)
+
+Postural drainage,
+thoracic squeezing,
+chest percussion, vibration, cough stimulation and aspiration of secretions (if
+necessary)
+
+Standard treatment for pneumonia alone
+
+Twice daily, roughly
+30 min per
+session
+
+1. Time to clinical resolution:
+afebrile, absence of severe
+signs, normal RR, and SaO2
+> 95%
+2. Length of hospital stay and
+persistence of respiratory
+symptoms and signs
+
+RCT
+
+Children
+(160:80/80)
+
+Standard pharmacological treatment
+and mechanical vibration-assisted sputum clearance therapy. Frequency of 4 to
+12 Hz, pressure 3 to
+12 mmHg, adjusted
+to the highest tolerable levels, which did
+not cause discomfort
+by age, chest circumference, moist rales,
+and severity
+
+Standard pharmacological
+treatment, including antibiotics and symptomatic relief
+medications, as
+per routine clinical guidelines
+
+Once daily,
+10 min per
+session, for
+5 consecutive days
+
+1. Clinical
+efficacy
+rate
+("markedly effective" or
+"effective") – degree of
+symptom improvement,
+resolution of pulmonary
+signs, and radiographic
+changes
+a. Symptom resolution
+times
+b. Length of hospital stay
+c. Lung function (FEV1,
+FEV1/FVC)
+d. Blood gas parameters
+(pH, PaO2, PaCO2)
+
+Brazil
+
+Xue 2025
+
+3. Tachypnoea
+4. Nasal flaring
+5. Suprasternal, intercostal,
+and subcostal recession
+6. Oxygen saturation
+7. X-ray
+8. Duration of hospitalisation
+
+RCT
+
+Malawi
+
+Paludo
+2008
+
+breathe deeply,
+expectorate the
+sputum, and
+maintain a lateral body position once a day
+
+China
+
+e. Inflammatory markers
+(CRP and procalcitonin)
+f. Radiographic changes
+Zhao 2010
+China
+
+RCT
+
+Children
+(94:47/47)
+
+CPAP
+
+Standard treatment for pneumonia with
+oxygen support
+
+Until the
+stabilisation of the
+child based
+on oxygen
+saturation
+
+1. SaO2 and PaO2
+2. Arterial carbon dioxide
+pressure
+3. Duration of hospitalisation
+
+ACT: airway clearance technique
+bCPAP: bubble continuous positive airway pressure
+CPAP: continuous positive airway pressure
+CRP: C-reactive protein
+FEV1: forced expiratory volume in 1 second
+FEV1/FVC: ratio of forced expiratory volume in 1 second to forced vital capacity
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+FVC: forced vital capacity
+H2O: water
+HR: heart rate
+IL-6: interleukin 6
+PaCO2: partial pressure of carbon dioxide
+PaO2: partial pressure of oxygen
+PEEP: positive end-expiratory pressure
+PedsQL 4.0: Pediatric Quality of Life Inventory version 4.0
+PEF: peak expiratory flow
+PICU: paediatric intensive care unit
+pH: potential of hydrogen
+RCT: randomised controlled trial
+RR: respiratory rate
+SaO2: arterial oxygen saturation
+SpO2: peripheral capillary oxygen saturation
+TNF-α: tumour necrosis factor-α
+
+Chest physiotherapy for pneumonia in children (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+

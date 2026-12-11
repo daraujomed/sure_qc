@@ -1,0 +1,4399 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Ergonomic interventions for treating work-related complaints of the
+arm, neck or shoulder in adults (Review)
+Mehta P, Stubbs PW, Tamminga SJ, Trøstrup J, Stynes SM, Koes BW, Verhagen AP
+
+Mehta P, Stubbs PW, Tamminga SJ, Trøstrup J, Stynes SM, Koes BW, Verhagen AP.
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults.
+Cochrane Database of Systematic Reviews 2026, Issue 10. Art. No.: CD014644.
+DOI: 10.1002/14651858.CD014644.pub2.
+
+www.cochranelibrary.com
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+DECLARATIONS AND CONTRIBUTIONS.......................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+10
+11
+11
+14
+15
+18
+19
+25
+26
+27
+27
+29
+34
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Ergonomic interventions for treating work-related complaints of the
+arm, neck or shoulder in adults
+Poonam Mehta1a, Peter W Stubbs1, Sietske J Tamminga2, Jeanette Trøstrup3, Siobhán M Stynes4, Bart W Koes5, Arianne P Verhagen1
+1Discipline of Physiotherapy, School of Human Performance, Rehabilitation and Population Health, Faculty of Health, University of
+
+Technology Sydney, Sydney, Australia. 2Department of Public and Occupational Health, Amsterdam UMC, Location AMC, Amsterdam,
+Netherlands. 3The Danish Healthcare Quality Institute, Aarhus, Denmark. 4Arthritis Research UK Primary Care Centre, Keele University,
+Keele, UK. 5Center for Muscle and Health, University of Southern Denmark, Odense, Denmark
+aORCID iD: https://orcid.org/0000-0002-9307-9648
+
+Contact: Poonam Mehta, poonam.mehta@uts.edu.au.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New, published in Issue 10, 2026.
+Citation: Mehta P, Stubbs PW, Tamminga SJ, Trøstrup J, Stynes SM, Koes BW, Verhagen AP. Ergonomic interventions for treating workrelated complaints of the arm, neck or shoulder in adults. Cochrane Database of Systematic Reviews 2026, Issue 10. Art. No.: CD014644.
+DOI: 10.1002/14651858.CD014644.pub2.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Work-related complaints of the arm, neck or shoulder (CANS) are disorders that develop as a result of repetitive movements, awkward
+postures or external forces (e.g. vibrating tools), and significantly affect the working population globally. Ergonomic interventions (which
+aim to enhance efficiency and comfort in the working environment) can be used to manage CANS. This review is based on a new protocol
+but updates part of a 2013 Cochrane review.
+Objectives
+To assess the effectiveness of ergonomic interventions for work-related complaints of the arm, neck or shoulder (CANS) in adults, in terms
+of their effects on pain, functional status and work-related outcomes.
+Search methods
+We updated the 2013 review searches, searching from 31 May 2013 to 1 June 2026 in eight bibliographic databases and one trials register.
+Eligibility criteria
+Randomised controlled trials (RCTs), cluster-RCTs and quasi-RCTs that evaluated single or combined ergonomic interventions (e.g. office
+furniture, biomechanical or ergonomic education) compared to no treatment/usual care/placebo or another active intervention (exercise/
+another ergonomic intervention/other treatment), or as an add-on treatment.
+Outcomes
+Critical outcomes: pain, functional status (disability) and work-related outcomes (e.g. sickness absence, return to work, productivity loss
+at work, change of occupation).
+Important outcomes: global perceived effect (e.g. overall improvement), quality of life, healthcare consumption, and recurrence of injury,
+disorder or complaint.
+We prioritised outcomes in the short term (up to three months after the intervention) and were also interested in long-term results (over
+three months).
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Risk of bias
+We assessed the risk of bias in the studies using Cochrane's RoB 1 tool.
+Synthesis methods
+Two authors independently screened the search records, selected trials, extracted data and assessed risk of bias. When we judged studies
+to have sufficient clinical and statistical homogeneity, we performed meta-analysis.
+We assessed overall certainty of the evidence using GRADE for key outcomes at the short-term time point.
+Included studies
+We brought forward 13 studies from the 2013 review. We identified two new articles relating to one of those 13 studies, along with seven
+new studies. Therefore, in total, we included 20 studies involving 2478 participants. In 16 studies, the participants had non-specific CANS;
+in four studies, the participants had specific CANS (e.g. carpal tunnel syndrome).
+Synthesis of results
+Results below are presented at the short-term time point.
+Ergonomic interventions versus no treatment, usual care or placebo in people with CANS
+Data were available only for trials that focused on non-specific CANS.
+Ergonomic interventions may result in little to no difference in pain compared to no treatment, usual care or placebo in people with CANS
+(SMD −0.23, 95% CI −0.54 to 0.08; 4 RCTs, 692 participants; low-certainty evidence).
+Ergonomic interventions probably result in little to no difference in functional status (disability) compared to being on a waiting list (RR
+1.06, 95% CI 0.84 to 1.34; 1 RCT (2 comparisons), 383 participants; moderate-certainty evidence).
+Ergonomic interventions may result in little to no difference in sick leave compared to no treatment (MD for continuous data −0.32, 95% CI
+−0.73 to 0.09; 1 RCT, 98 participants; low-certainty evidence; RR for dichotomous data 0.87, 95% CI 0.63 to 1.21; 3 RCTs, 759 participants;
+moderate-certainty evidence).
+Ergonomic interventions probably result in little to no difference in recovery compared to no treatment (RR 1.32, 95% CI 0.89 to 1.97; 1 RCT
+(2 comparisons), 386 participants, moderate-certainty evidence).
+Ergonomic interventions may result in little to no difference in quality of life compared to no treatment (MD 0.10, 95% CI 0.00 to 0.20; 1
+RCT, 68 participants; low-certainty evidence).
+Ergonomic interventions may result in little to no difference in healthcare consumption compared to no treatment when measured using
+continuous outcomes (MD −0.10. 95% CI −0.30 to 0.10; 1 RCT, 68 participants; low-certainty evidence), and may result in a reduction in
+healthcare consumption compared to usual care when measured using dichotomous outcomes (RR 0.49, 95% CI 0.31 to 0.78; 1 RCT, 210
+participants; low-certainty evidence).
+No data were available for recurrence of injury, disorder or complaint.
+Ergonomic intervention versus active intervention (exercise or another type of ergonomic intervention or other treatment) in
+people with CANS
+Data were available from trials involving participants with specific CANS and with non-specific CANS.
+The evidence is very uncertain about the effects of ergonomic interventions on pain (SMD 0.41, 95% CI −0.02 to 0.84; 8 RCTs, 364
+participants; very-low-certainty evidence) and on functional status (disability) (SMD −0.09, 95% CI −0.85 to 0.68; 3 RCTs, 180 participants;
+very-low-certainty evidence) compared to active intervention in people with specific or non-specific CANS.
+Intense ergonomic interventions may result in little to no difference in recovery (RR 1.29, 95% CI 0.85 to 1.94; 1 RCT, 257 participants; lowcertainty evidence) or healthcare consumption (RR 0.86, 95% CI 0.50 to 1.47; 1 RCT, 217 participants; low-certainty evidence) compared to
+ergonomic education in people with non-specific CANS.
+Ergonomic interventions may improve quality of life compared to exercise in people with non-specific CANS (MD −10.10, 95% CI −19.87 to
+−0.33; 1 RCT, 61 participants; low-certainty evidence).
+No data were available for work-related outcomes or recurrence of injury, disorder or complaint.
+Ergonomic intervention plus another treatment versus the other treatment alone in people with CANS
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Data were available only from trials of participants with non-specific CANS.
+The evidence is very uncertain about the effects of ergonomic intervention as an add-on treatment to exercise on pain (SMD −0.50, 95% CI
+−1.64 to 0.63; 2 RCTs, 137 participants; very-low-certainty evidence).
+No data were available for our other outcomes of interest.
+Authors' conclusions
+Overall, ergonomic interventions for work-related CANS may have no meaningful effects on pain, function, recovery, quality of life or workrelated outcomes (sick leave) compared with no treatment or usual care. Findings are inconsistent for healthcare consumption. There may
+be a possible benefit for quality of life when ergonomic interventions are compared to exercise. The evidence for ergonomic interventions
+as an add-on treatment is very uncertain. High-quality, well-designed trials are needed to establish the role of ergonomic interventions
+in the management of CANS.
+Funding
+The Danish Working Environment Research fund - Arbejdsmiljøforskningsfonden - project no 10-2022-03
+Registration
+Protocol (2022) DOI: 10.1002/14651858.CD014644
+
+PLAIN LANGUAGE SUMMARY
+What changes can be made to the workplace (ergonomic adaptations) to treat work-related complaints of the arm, neck or
+shoulder?
+Key messages
+• Ergonomic adaptations for people with complaints of the arm, neck, and shoulder (CANS) may have no benefit over no treatment or
+usual care for reducing pain or for improving function, recovery, quality of life or sick leave, measured up to three months after the
+adaptations. Findings are inconsistent for healthcare use. Ergonomic adaptations may improve quality of life compared to exercise.
+• High-quality studies with a large number of people taking part are needed to understand the role of ergonomic interventions in
+managing CANS and to identify if this varies for different types of people.
+What are work-related complaints of the arm, neck or shoulder?
+Many people whose work involves repeated tasks, such as computer workers or manual labourers, develop pain in their arms, neck or
+shoulders due to repetitive movements, remaining in an awkward posture for a long time and external factors such as vibrating tools.
+Examples of these work-related complaints of the arm, neck and shoulder (CANS) are carpal tunnel syndrome in the wrist from frequent
+mouse-clicking, rotator cuff injury in the shoulder from repeated lifting, and more general aches and pains in the neck and upper limbs.
+CANS are common and have a considerable impact on individuals and society. They frequently result in lost working hours due to longlasting sick leave.
+How can they be managed or treated?
+There are several ways in which CANS can be treated, such as taking frequent breaks or alternating tasks. Another way is to adapt the
+worker’s equipment and environment to ‘fit’ them better. This is called ‘ergonomics’. Ergonomic adaptations include:
+• adjusting the height and layout of workstations;
+• altering computer equipment and operator chairs; and
+• educating people to change their behaviour where necessary, and be aware of their movements and posture.
+What did we want to find out?
+We wanted to know whether ergonomic adaptations in workplaces help people with work-related CANS. We were interested in whether
+they reduce pain and improve the ability to carry out tasks (function), and how they affect work-related measures like sickness absence,
+return to work, productivity loss at work and change of occupation.
+What did we do?
+We searched for studies that evaluated ergonomic adaptations in the workplace for adults with work-related CANS. People whose
+workplaces were not ergonomically adapted either received no treatment or a different treatment (for example, exercise).
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+We compared, analysed and summarised the results of the studies. We rated our confidence in the evidence, based on factors such as the
+number and quality of the studies.
+What did we find?
+We found 20 studies with 2478 people. Nine studies took place in Europe, six in North America, three in Asia and two in the Middle East.
+Sixteen studies included people with general pain in the neck, shoulder or hands and four included people with carpal tunnel syndrome
+and rotator cuff tendinitis. Thirteen studies included computer or office workers and seven included factory workers, sewing machine
+operators and slaughterhouse workers. Three studies included only women.
+The studies compared ergonomic changes with:
+•
+•
+•
+•
+
+no treatment, placebo ('sham' treatment), being on a waiting list or usual care (12 studies);
+exercise (8 studies);
+another ergonomic change (6 studies); and
+active treatment such as customised glasses and supportive tape (2 studies).
+
+Main results
+The results below were measured up to three months after the intervention (short term).
+Compared to no treatment or usual care, ergonomic changes for people with general work-related CANS:
+• may make little to no difference to
+◦ pain (4 studies, 692 people); or
+◦ well-being (1 study, 68 people).
+• probably make little to no difference in
+◦ functioning (1 study, 383 people); or
+◦ recovery (1 study, 386 people).
+• probably makes little to no difference to sick leave (3 studies, 759 people) (sick leave was measured differently in one study of 98 people
+and the result was less certain).
+• may reduce healthcare use or may make little to no difference to healthcare use depending on how healthcare use is measured.
+Compared to exercise, ergonomic changes for people with general work-related CANS:
+• probably make little to no difference to
+◦ recovery (1 study, 257 people); or
+◦ healthcare use (1 study, 217 people)
+• may improve well-being (1 study, 61 people).
+We do not know the effects of ergonomic changes compared to other active treatment for people with general work-related CANS or specific
+injuries on:
+• pain (8 studies, 364 people); or
+• functioning (3 studies, 180 people).
+Compared to an ‘add-on’ treatment, we do not know the effects of ergonomic changes plus the same add-on treatment on pain (2 studies,
+137 people).
+What are the limitations of the evidence?
+We are not sure about the findings of the review. Our confidence is affected by the:
+•
+•
+•
+•
+•
+
+low number of studies;
+small number of study participants;
+poor quality of the studies;
+varied results across studies; and
+people taking part in the studies knowing what intervention they received, which may have affected how they judged their results.
+
+How up to date is the evidence?
+The evidence is current to 1 June 2026.
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Ergonomic intervention compared to no treatment, usual care or placebo for work-related CANS
+
+Outcomes
+
+Anticipated absolute effects* (95% CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with ergonomic intervention
+
+Pain intensity
+
+-
+
+SMD 0.23 SD lower
+(0.54 lower to 0.08
+higher)
+
+-
+
+692
+(4 RCTs)
+
+⊕⊕⊝⊝
+Lowa
+
+In the short-term, an ergonomic intervention may result in little to no difference in pain intensity.
+
+Functional status
+
+435 per 1000
+
+461 per 1000
+(365 to 583)
+
+RR 1.06
+(0.84 to 1.34)
+
+383
+(1 RCT)
+
+⊕⊕⊕⊝
+Moderateb
+
+In the short term, an ergonomic intervention probably results in little to no difference in functional status (disability).
+
+Work-related
+outcomes (sick
+leave)
+
+The mean workrelated outcomes (sick
+leave) was 0.58
+days
+
+MD 0.32 days lower
+(0.73 lower to 0.09
+higher)
+
+-
+
+98
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowc
+
+In the short term, an ergonomic intervention may result in little to no difference in sick leave.
+
+Work-related
+outcomes (sick
+leave)
+
+161 per 1000
+
+140 per 1000
+(102 to 195)
+
+RR 0.87
+(0.63 to 1.21)
+
+759
+(3 RCTs)
+
+⊕⊕⊕⊝
+Moderateb
+
+In the short term, an ergonomic intervention probably results in little to no difference in sick leave.
+
+Recovery
+
+202 per 1000
+
+266 per 1000
+(179 to 397)
+
+RR 1.32
+(0.89 to 1.97)
+
+386
+(1 RCT)
+
+⊕⊕⊕⊝
+Moderateb
+
+In the short term, an ergonomic intervention probably results in little to no difference in recovery.
+
+Quality of life
+
+The mean quality of life was 0
+
+MD 0.1 higher
+(0.2 higher to 0 )
+
+-
+
+68
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowc
+
+In the short term, an ergonomic intervention may result in little to no difference in quality of life.
+
+5
+
+Cochrane Database of Systematic Reviews
+
+Risk with no
+treatment, usual care or placebo
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: pain intensity, functional status, work-related outcomes (sick leave), recovery, quality of life, healthcare consumption, and recurrence of injury, disorder or complaint for work-related CANS
+Setting: office staff (computer workers) & industry workers
+Intervention: ergonomic intervention
+Comparison: no treatment, usual care or placebo
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Ergonomic intervention compared to no treatment, usual care or placebo for work-related CANS
+
+Library
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+-
+
+68
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowc
+
+In the short term, an ergonomic intervention may result in little to no difference in healthcare consumption.
+
+Healthcare consumption
+
+376 per 1000
+
+184 per 1000
+(117 to 293)
+
+RR 0.49
+(0.31 to 0.78)
+
+210
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowc
+
+In the short term, an ergonomic intervention may result in a reduction in healthcare consumption.
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of
+ergonomic interventions on recurrence of injury, disorder or complaint.
+
+Recurrence of
+injury, disorder
+or complaint
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+
+Cochrane
+
+MD 0.1 lower
+(0.3 lower to 0.1
+higher)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+The mean
+healthcare consumption was
+0.1
+
+Library
+
+CI: confidence interval; MD: mean difference; RR: risk ratio; SMD: standardised mean difference
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_459938808807622885.
+a The certainity of evidence was downgraded by two levels for risk of bias and inconsistency.
+b The certainity of evidence was downgraded by one level for risk of bias.
+c The certainty of evidence was downgraded by two levels for risk of bias and Imprecision, as based on the number of participants, findings cannot be generalised to a wider
+
+population.
+
+Summary of findings 2. Summary of findings table - Ergonomic Intervention compared to exercise, another type of ergonomic intervention, or active
+treatment for work-related CANS
+Ergonomic Intervention compared to exercise, another type of ergonomic intervention, or active treatment for work-related CANS
+Patient or population: pain intensity, functional status, work-related outcomes (sick leave), recovery, quality of life, healthcare consumption, and recurrence of injury, disorder or complaint for work-related CANS
+Setting: office staff (computer workers) & industry workers
+Intervention: ergonomic intervention
+Comparison: exercise, another type of ergonomic intervention, or active treatment
+
+6
+
+Cochrane Database of Systematic Reviews
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Healthcare consumption
+
+Anticipated absolute effects* (95% CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with ergonomic intervention
+
+Pain intensity
+
+-
+
+SMD 0.41 SD higher
+(0.02 lower to 0.84
+higher)
+
+-
+
+364
+(8 RCTs)
+
+⊕⊝⊝⊝
+Very lowa
+
+In the short term, the evidence is very uncertain
+about the effects of ergonomic interventions on
+pain.
+
+Functional status
+
+-
+
+SMD 0.09 SD lower
+(0.85 lower to 0.68
+higher)
+
+-
+
+180
+(3 RCTs)
+
+⊕⊝⊝⊝
+Very lowa
+
+In the short term, the evidence is very uncertain
+about the effects of ergonomic interventions on
+functional status (disability).
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of
+ergonomic interventions on sick leave.
+
+234 per 1000
+
+254 per 1000
+(124 to 374)
+
+RR 1.29
+(0.85 to 1.94)
+
+257
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowb
+
+In the short term, an intense ergonomic intervention
+may result in little to no difference in recovery.
+
+Quality of life
+
+The mean quality of life was
+2.8
+
+MD 10.1 lower
+(19.87 lower to 0.33
+lower)
+
+-
+
+61
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowb
+
+In the short term, an ergonomic intervention may
+improve the quality of life.
+
+Healthcare consumption
+
+213 per 1000
+
+183 per 1000
+(106 to 313)
+
+RR 0.86
+(0.50 to 1.47)
+
+217
+(1 RCT)
+
+⊕⊕⊝⊝
+Lowb
+
+In the short term, an ergonomic intervention may result in little to no difference in reducing healthcare
+consumption.
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect or
+ergonomic intervention on recurrence of injury, disorder or complaint.
+
+Recurrence of
+injury, disorder
+or complaint
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; MD: mean difference; RR: risk ratio; SMD: standardised mean difference
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+7
+
+Cochrane Database of Systematic Reviews
+
+Recovery
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Work-related
+outcomes (sick
+leave)
+
+Cochrane
+
+Risk with exercise, another type of ergonomic intervention, or active treatment
+
+Library
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Outcomes
+
+Cochrane
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_459939719621732534.
+
+Library
+
+a The certainty of evidence was downgraded by three levels for risk of bias, accompanied by inconsistency, and imprecision.
+b The certainty of evidence was downgraded by two levels for risk of bias, accompanied by Imprecision.
+
+Summary of findings 3. Summary of findings table - Ergonomic intervention plus active treatment compared to other treatment only for workrelated CANS
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Ergonomic intervention plus active treatment compared to other treatment only for work-related CANS
+Patient or population: pain intensity, functional status, work-related outcomes (sick leave), recovery, quality of life, healthcare consumption, recurrence of injury, disorder
+or complaint for work-related CANS
+Setting: office staff (computer workers) & industry workers
+Intervention: ergonomic intervention plus active treatment
+Comparison: other treatment only
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with other
+treatment only
+
+Risk with ergonomic intervention plus active treatment
+
+-
+
+SMD 0.5 SD
+lower
+(1.64 lower to
+0.63 higher)
+
+-
+
+137
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowa
+
+In the short term, the evidence is very uncertain about
+the effects of ergonomic intervention plus another
+treatment on pain.
+
+Functional status
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of ergonomic intervention plus another treatment on functional status.
+
+Work-related
+outcomes (sick
+leave)
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of ergonomic intervention plus another treatment on sick
+leave.
+
+Pain intensity
+
+8
+
+Cochrane Database of Systematic Reviews
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of ergonomic intervention plus another treatment on recovery.
+
+Quality of life
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of ergonomic intervention plus another treatment on quality
+of life.
+
+Healthcare consumption
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of ergonomic intervention plus another treatment on healthcare consumption.
+
+Recurrence of
+injury, disorder
+or complaint
+
+0
+(0 to 0 )
+
+-
+
+(0 RCTs)
+
+-
+
+In the short term, no studies reported the effect of ergonomic intervention plus another treatment on recurrence of injury, disorder or complaint.
+
+Cochrane
+
+-
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+0
+(0 to 0 )
+
+Library
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; SMD: standardised mean difference
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_460233530327831165.
+a The certainty of evidence was downgraded by three levels for risk of bias, in combination with inconsistency and imprecision.
+
+9
+
+Cochrane Database of Systematic Reviews
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Recovery
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Work-related complaints of the arm, neck or shoulder (CANS),
+work-related upper limb disorder (WRULD), repetitive strain injury
+(RSI), cumulative trauma disorders (CTD) or occupational overuse
+syndrome (OOS) are frequently used umbrella terms for disorders
+that develop as a result of repetitive movements, awkward
+postures and the impact of external forces such as when operating
+vibrating tools [1]. Many different classification systems have
+been introduced for these conditions experienced by the working
+population. The classification systems differ in the disorders they
+include, the labels used to identify the disorders and the criteria
+used to describe the disorders. CANS is defined as "musculoskeletal
+complaints of [the] arm, neck and/or shoulder not caused by
+acute trauma or by any systemic disease" [2]. These disorders are
+common in working populations, including manual labourers and
+computer users [3, 4].
+CANS can be divided into specific and non-specific conditions,
+based on the underlying pathology, characteristic features and
+diagnostic criteria [2]. Twenty-three disorders are classified as
+'specific' CANS, with relatively well-defined diagnostic criteria and
+identifiable pathology, such as carpal tunnel syndrome, lateral
+epicondylitis and frozen shoulder. In contrast, complaints that
+cannot be attributed to a specific diagnosis are referred to as
+'non-specific' CANS, such as tension neck syndrome and radiating
+neck problems [2, 5]. We used the CANS model of specific
+and non-specific conditions in this review in order to improve
+accurate and meaningful communication amongst healthcare
+workers and facilitate comparisons across studies [2]. Like other
+upper extremity musculoskeletal disorder(s), work-related CANS
+are usually characterised by recurrent episodes of pain, are often
+accompanied by disability, and vary in severity and impact. Most
+episodes of work-related CANS are self-limiting and can present as
+either short-term (acute) or long-lasting (chronic) conditions [6].
+In the USA, the incidence of work-related musculoskeletal disorders
+(i.e. involving shoulders, arms, hands and fingers) has shown
+an increasing trend: 23.2 per 10,000 workers in 2007, 22.9 in
+2009, 31.5 in 2011, 31.6 in 2012, 31.5 in 2014, and 32.6 in 2015
+in private industries (https://www.bls.gov/iif/oshcdnew.htm; [7]).
+Overall, the prevalence of work-related CANS is around 30% [8,
+9], and several studies report a rapidly increasing incidence in
+low- to middle-income countries [10, 11, 12, 13, 14, 15, 16, 17,
+18, 19, 20, 21]. Approximately one-third of worker compensation
+costs in the USA are due to work-related CANS [5, 22]. These
+complaints are responsible for many lost working days. In the UK,
+an estimated 4.1 million working days were lost in 2014 and 2015
+due to musculoskeletal disorders, mainly those affecting the upper
+limbs or neck, often caused or worsened by work. On average, this
+equates to 15% of all days lost due to work-related ill-health [23].
+The aetiology of CANS is considered multifactorial, and in most
+people, no specific diagnosis can be made [2, 24] and no
+pathological, neurological or radiological characteristics can be
+found to support the diagnosis of non-specific CANS [5]. Several
+personal and physical risk factors are associated with CANS [25, 26,
+27]. People exposed to occupational factors such as sustained neck
+flexion or extension, heavy lifting or forceful work involving the neck
+or shoulders (or both), elevated arm postures and repetitive arm
+
+Cochrane Database of Systematic Reviews
+
+movements are more likely to develop neck or neck-and-shoulder
+complaints [28].
+There has been an increased focus on the treatment of CANS
+with interventions aiming to enhance employees’ self-efficacy and
+empowerment while addressing potential risk factors, symptoms
+and factors related to the work environment, social environment
+and individual characteristics [22, 29, 30, 31].
+
+Description of the intervention and how it might work
+The occupational origins of CANS may be exposure in the
+workplace to the use of high and prolonged force, repetitive
+movements, awkward positions or prolonged static postures, and
+work organisation factors [6, 32]. Ergonomic interventions play
+a major role in the treatment of CANS [5, 30, 33]. Ergonomics
+is defined as the study of how work tasks, workers and
+the work environment can be optimally aligned to promote
+efficiency while minimising the risk of injury [34, 35]. Ergonomic
+interventions can include specially designed devices such as office
+furniture (e.g. ergonomically designed chairs, desks, computer
+keyboards and computer mice); biomechanical and ergonomic
+education (e.g. adjusting sitting positions, adjusting screen height,
+keyboard or mouse adjustments in computer users); and advice/
+guidance about behaviour change/interventions with regard to
+posture or work style (e.g. awareness of their own workplace
+and body posture, frequent breaks and physical activity). The
+aim of ergonomic interventions and workplace adjustments
+used as an intervention is to influence these exposures by
+correcting sitting and standing positions, and making adjustments
+(such as changing keyboard and mouse) to prevent repetitive
+movements. These interventions aim to reduce the physical strain
+on the musculoskeletal system, thus reducing the risk of injury.
+Therefore, multifaceted ergonomic interventions, which integrate
+physical, cognitive and training-based strategies, may offer a more
+comprehensive approach to prevent and manage work-related
+CANS [36].
+
+Why it is important to do this review
+Work-related CANS are common disorders that have a considerable
+impact on individuals and society, and frequently result in a loss
+of work-hours. The role of physical and psychosocial factors in the
+treatment of CANS is well established, with physical workload and
+psychological well-being influencing pain perception and recovery
+[37]. There is also evidence that some ergonomic interventions
+have a significant effect on CANS-related disorders [36, 38]. They
+can reduce or eliminate harmful load conditions to treat workrelated CANS. In the presence of already established disorders,
+these interventions act as a treatment tool for any work-related
+musculoskeletal disorders. However, the context of intervention
+delivery in workplaces and clinical settings is complex, which
+arguably means that rarely would the same intervention work in the
+same way in different settings.
+It is important to establish the most effective interventions to treat
+people with CANS to enable them to return to work as promptly
+as possible. Cochrane originally published two reviews on this
+topic [39, 40], which were then replaced by a single updated
+review in 2013 when Verhagen and colleagues evaluated the effect
+of conservative interventions for work-related CANS in adults on
+pain, function and work-related outcomes [41]. The Verhagen 2013
+review found insufficient evidence to determine the effectiveness
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+of frequently applied intervention strategies for CANS. However,
+several new studies have since been published. Therefore, it is
+important to evaluate these studies and integrate their results
+into the evidence base (if appropriate), in order to provide the
+most up-to-date evidence on this topic to people who need to
+understand the place of ergonomic interventions in the treatment
+of work-related CANS. We decided to divide the 2013 review into
+two separate reviews, and so we produced two new protocols: one
+examining ergonomic interventions for CANS [42] and the other
+focusing on exercise interventions for CANS [43].
+
+OBJECTIVES
+To assess the effectiveness of ergonomic interventions for workrelated complaints of the arm, neck or shoulders (CANS) in adults,
+in terms of their effects on pain, functional status and work-related
+outcomes.
+
+METHODS
+We conducted this review in accordance with the Methodological
+Expectations of Cochrane Intervention Reviews (MECIR) standards
+[44] and reported it in line with the Preferred Reporting Items for
+Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement
+[45].
+
+Differences between protocol and review
+• Byline: an additional author (JT) has been included in the review
+team. JT contributed by selecting studies, extracting data and
+performing risk of bias (RoB) assessment of the included trials.
+• Objectives: minor edit made to improve readability.
+• Risk of bias assessment: the protocol stated that included
+studies would be assessed for risk of bias using a modified
+version of the Cochrane assessment tool. However, all the
+studies have been assessed using the Cochrane risk of bias
+assessment tool RoB 1.
+• Heterogeneity assessment: review team members PM and APV
+assessed the clinical heterogeneity of the included studies
+instead of SS and BK as planned in the protocol.
+• Publication bias: we planned to assess publication bias with a
+funnel plot, but we were unable to do so because of the limited
+number of included studies. If, in future updates of this review,
+we are able to pool more than 10 trials in any single metaanalysis, we will create and examine a funnel plot to explore
+possible small study biases.
+• Subgroup analysis: we planned to perform several subgroup
+analyses: cause and duration of CANS; setting of treatment
+(work versus outside work location); ergonomic intervention
+provider (general practitioner, physiotherapist or occupational
+therapist); and location of the complaint (neck/shoulder
+versus arm). However, because of the limited number of
+trials, we could perform only two of these: cause of painspecific work-related CANS (e.g. a specific cause and diagnosis
+is established) versus non-specific work-related CANS; and
+different ergonomic interventions (i.e. ergonomic advice,
+specially designed furniture, and biomechanical and ergonomic
+education).
+• Sensitivity analysis: we planned sensitivity analysis based on
+pooling results only from studies that were considered to have
+a low risk of bias. However, no trials in our meta-analyses were
+at low risk of bias.
+
+Cochrane Database of Systematic Reviews
+
+Criteria for considering studies for this review
+Types of studies
+We included randomised controlled trials (RCTs) and quasirandomised trials (i.e. using allocation methods that are not
+random, e.g. by date of birth, hospital record number or
+alternation) that evaluated ergonomic interventions for people
+with work-related CANS. We also considered cluster-RCTs (where
+randomisation is by groups of patients) and cross-over RCTs (in
+which the participants, upon completion of the course of one
+treatment, are changed to the other intervention).
+Types of participants
+We included studies conducted with adults (aged 18 years and over)
+where all participants were experiencing work-related CANS. We
+considered complaints to be work-related when this was stated in
+the text, or when people were selected from a specific working
+population such as an office, factory or laboratory. We included
+studies involving both eligible and ineligible participants in the
+review if more than 75% of participants met our eligibility criteria
+or if the study had performed subgroup analysis of relevant
+participants.
+We excluded studies where participants had acute trauma,
+neoplasms, or inflammatory or neurological diseases, and studies
+where not all participants had work-related complaints or the
+work-relatedness of the complaints could not be determined. We
+analysed data only from participants reporting neck pain, even
+when symptoms in other regions (e.g. shoulder or lower back) were
+also reported.
+Types of interventions
+We included studies on ergonomic interventions, such as the
+following.
+• Specially designed office furniture (e.g. ergonomically designed
+chairs, desks, computer keyboards and computer mice)
+• Biomechanical and ergonomic education (e.g. adjusting
+sitting positions, adjusting screen height, keyboard or mouse
+adjustments in computer users)
+• Advice/guidance about behaviour change/interventions with
+regard to posture or work style (e.g. awareness of their own
+workplace and body posture, frequent breaks and physical
+activity)
+These interventions or adjustments were applied within the
+workplace. We included trials evaluating single ergonomic
+interventions or combinations of ergonomic interventions. We did
+not include studies that compared pharmacological and surgical
+interventions.
+We included trials that evaluated the effectiveness of an ergonomic
+intervention:
+• compared to no treatment (e.g. waiting list control, work as
+usual), usual care (advice, discussion, counselling) or placebo;
+• compared to another active intervention (i.e. exercise, another
+ergonomic intervention or another active treatment); or
+• as an add-on intervention to another treatment in comparison
+to that other treatment alone.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Outcome measures
+We included studies using the following outcome measures, based
+on the recommendations for musculoskeletal research proposed
+by the Outcome Measures in Rheumatology (OMERACT) [46].
+
+Cochrane Database of Systematic Reviews
+
+We also searched the World Health Organization International
+Clinical Trials Registry Platform (WHO ICTRP) from inception to 1
+June 2026 for any unpublished and ongoing studies.
+We did not apply language restrictions.
+
+Critical outcomes
+
+Searching other resources
+
+• Pain (e.g. measured by visual analogue scale (VAS) [47],
+numerical rating scale (NRS), Likert scale, ordinal scale [48])
+• Functional status (e.g. measured by VAS [47], NRS, Neck
+Disability Index (NDI) [49], Health Assessment Questionnaire
+[50], Disabilities of the Arm, Shoulder and Hand Measurement
+Tool (DASH) [51])
+• Work-related outcomes (e.g. sick leave (days off work), return to
+work, productivity loss at work, change of occupation)
+
+We searched reference lists of included articles and relevant
+reviews.
+
+Important outcomes
+• Global perceived effect (e.g. overall improvement [52], global
+rating of change, recovery, satisfaction)
+• Quality of life (e.g. measured by 36-item Short Form Survey
+(SF-36) [53], EQ-5D (a generic measure of health status; [54]),
+Sickness Impact Profile [55])
+• Healthcare consumption (e.g. physician consultations,
+physiotherapy, ergonomic adjustments, intake of analgesics)
+• Recurrence of injury, disorder or complaint
+We considered the following follow-up times for outcome
+measurement.
+• Short term (up to and including three months after the
+intervention has been completed)
+• Long term (more than three months after the intervention has
+been completed)
+
+Search methods for identification of studies
+Electronic searches
+Verhagen and colleagues conducted the original Cochrane review
+on this topic, with searches up to 31 May 2013 [41]. As the current
+review updates the part of the 2013 version, we searched the
+bibliographic databases listed below from 31 May 2013 to 1 June
+2026. In MEDLINE, CINAHL and Embase, we combined the subjectspecific strategy with the sensitivity- and precision-maximising
+version of the Cochrane Highly Sensitive Search Strategy for
+identifying randomised trials [56], and modified this for use in other
+databases. Our search strategies for all the databases we searched
+are shown in Supplementary material 1.
+• Cochrane Central Register of Controlled Trials (CENTRAL; 2026,
+Issue 5) via the Cochrane Library
+• MEDLINE (Ovid)
+• Embase (Elsevier)
+• CINAHL (EBSCOhost)
+• AMED - Allied and Complementary Medicine Database (Ovid)
+• PsycINFO (EBSCOhost)
+• PEDro – the Physiotherapy Evidence Database
+• OTseeker – The Occupational Therapy Systematic Evaluation of
+Evidence Database
+
+We assessed all studies included in the review and any studies
+considered eligible for inclusion for evidence of retraction,
+expressions of concern, or other post-publication amendments. We
+checked bibliographic database records and publisher websites.
+If any concerns about research integrity were identified, we
+evaluated their implications for study eligibility, risk of bias and
+the certainty of the review findings, in accordance with Cochrane
+guidance [56].
+
+Data collection and analysis
+Selection of studies
+Two review authors (from PM, PS, JT and ST) independently
+selected trials by inspecting titles and abstracts to determine
+whether the studies met the review's eligibility criteria. We
+retrieved the full publications of any potentially relevant studies
+for full-text assessment. Next, two review authors independently
+performed a full-text assessment of the trials to be included in
+the review. Disagreements were resolved by consensus and, if
+necessary, by third-party adjudication (i.e. by review author APV).
+We did not include studies that were reported only as conference
+abstracts or published theses.
+Data extraction and management
+Two review authors (from PM, PS, JT and ST) independently
+extracted data on trial methods, participants, settings,
+interventions, care providers, type of outcome measures,
+duration of follow-up, loss to follow-up and results, using a
+standardised data extraction form used in the Verhagen 2013
+review of conservative interventions for work-related CANS [41]
+(Supplementary material 7). Disagreements were resolved by
+consensus and, if necessary, by third-party adjudication (review
+author APV).
+Risk of bias assessment in included studies
+Two review authors (from PM, PS, JT and ST) independently
+assessed the risk of bias in the included studies, using the Cochrane
+RoB 1 tool, for the outcome of pain in the short term [57]. This
+risk of bias tool involves assessment of randomisation (sequence
+generation and allocation concealment), blinding (of participants,
+care providers and outcome assessors), completeness of outcome
+data, selection of outcomes reported and other sources of bias
+(Supplementary material 8).
+For the domain 'incomplete outcome data', we considered dropout
+of less than 20 per cent to be acceptable.
+For other sources of bias, we assessed the following characteristics:
+potential source of bias related to the specific study design, extreme
+baseline imbalance, intervention stopped early due to a datadependent process, or reports that the study could be fraudulent.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+If we had insufficient information to assess whether an important
+risk of bias existed or whether an identified problem would have
+introduced bias, we documented it as 'unclear'. We resolved
+disagreement by consensus or, where disagreement persisted, a
+third review author (APV) made a final decision.
+We assessed the 'overall' risk of bias in each study as:
+• 'low' when we judged the study to be at low risk of bias in all riskof-bias domains;
+• 'unclear' when the study raised some concerns in at least one
+domain, but was not at high risk of bias for any domain; and
+• 'high' when we rated the study as high risk in at least one
+domain, or if we judged it to raise some concerns in multiple
+domains in a way that substantially lowered our confidence in
+the result.
+Measures of treatment effect
+For dichotomous data, we expressed results as risk ratio (RR) with
+95% confidence intervals (CI). For continuous data, we calculated
+mean differences (MD) with 95% CIs, or, where different outcome
+measures were used to measure the same or construct, we
+used standardised mean differences (SMD) with 95% CIs [58]. We
+categorised the effect sizes in SMD as small (< 0.40), moderate (0.40
+to 0.70) or large > 0.70 [59].
+Unit of analysis issues
+Most treatment is targeted to individuals. However, in some
+trials, groups or clusters rather than individuals are allocated to
+treatments.
+For cluster-RCTs that reported sufficient data to be included in the
+meta-analysis but did not adjust for the cluster effect, we calculated
+the design effect based on a fairly large assumed intracluster
+correlation (ICC) of 0.10. Even if we did not find information about
+the ICC for these types of studies, we assumed that 0.10 was a
+realistic estimate. We used studies from implementation research
+to support this assumption [60]. We followed the methods stated
+in the Cochrane Handbook for Systematic Reviews of Interventions
+[61] for the calculations: design effect = 1+(M-1)*ICC, where M
+is the average cluster size and ICC is the intracluster correlation
+coefficient.
+For studies with multiple study arms and one control condition, we
+presented results of all study arms, with each pairwise comparison
+entered separately. In such cases, shared intervention groups were
+proportionally divided across the comparison.
+For cross-over trials, unless the methodology was appropriate (i.e.
+washout between the first and second treatment periods), we
+used only data from the first phase. When it was not possible to
+separate the phases, we used the paired analysis reported by the
+trial authors to account for the design.
+Dealing with missing data
+For dichotomous data, we performed an intention-to-treat analysis
+where all missing participants were considered to have had a poor
+outcome. For continuous data, where dropouts were identified,
+we used the actual number of participants contributing data at
+the relevant outcome assessment. Furthermore, we refrained from
+imputing values for standard deviations, unless missing standard
+
+Cochrane Database of Systematic Reviews
+
+deviations could be derived from confidence intervals and standard
+errors in the same study.
+Reporting bias assessment
+To explore the possibility of publication and other reporting biases,
+we constructed funnel plots for any analyses that contained 10 or
+more trials.
+Synthesis methods
+We conducted meta-analyses using Review Manager (RevMan) [62]
+with the inverse-variance method and the random-effects model.
+The DerSimonian and Laird (DL) estimator was used to estimate
+between-study heterogeneity [62].
+We performed the following analyses to evaluate the effects of
+ergonomic interventions on work-related CANS.
+• Ergonomic intervention versus no intervention (e.g. waiting
+list control, work as usual), usual care (advice, discussion,
+counselling) or placebo
+• Ergonomic intervention versus exercise, another type of
+ergonomic intervention or another active treatment (e.g.
+kinesio-taping, VDU progressive lenses)
+• Ergonomic intervention plus another treatment versus the
+other treatment alone (ergonomic intervention as an add-on
+treatment)
+Investigation of heterogeneity and subgroup analysis
+Two review authors (PM and APV) assessed clinical heterogeneity
+based on information about the study populations (chronic
+versus acute, specific versus non-specific CANS), interventions
+(e.g. behaviour change, specifically designed equipment,
+biomechanical and ergonomic education), control interventions
+(no treatment versus active treatment), outcomes (pain, function,
+recovery and work-related outcomes (sick leave)) and timing of
+follow-up (short term versus long term).
+We assessed statistical heterogeneity between pooled trials using
+a combination of visual inspection of the graphs and consideration
+of the I2 statistic [61] as presented in the forest plots in RevMan [62].
+We quantified the degree of heterogeneity using the I2 measure,
+where an I2 value of less than 40% indicates heterogeneity that is
+unimportant, 30% to 60% may indicate moderate heterogeneity,
+50% and 90% may indicate substantial heterogeneity and 75% to
+100% indicates very substantial ('considerable') heterogeneity [61,
+63].
+When we deemed the heterogeneity to be important, we performed
+the following subgroup analyses to evaluate the effects of
+ergonomic interventions for specific work-related CANS (e.g. a
+specific cause and diagnosis has been established) versus nonspecific work-related CANS. In order to further explore the
+potential effects the different forms of ergonomic interventions, we
+conducted subgroup analyses that compared a) behaviour change/
+interventions, b) biomechanical and ergonomic education, and c)
+specially designed office furniture, versus no treatment or active
+interventions, for critical outcome measures (i.e. pain, functional
+status and work-related outcome (sick leave)). We considered a P
+value of < 0.05 for the Chi-square test as indicative of substantial
+subgroup differences across interventions.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Sensitivity analysis
+We performed sensitivity analysis by comparing results when we
+restricted our analysis to studies that we judged to be at low risk of
+bias.
+
+Cochrane Database of Systematic Reviews
+
+• indirectness (i.e. generalisability of the findings assumed);
+• imprecision (e.g. the total number of participants being less than
+300 for a dichotomous outcome and less than 400 for continuous
+outcome); and
+• publication bias (e.g. selective publication of studies) [63, 66].
+
+Certainty of the evidence assessment
+We used GRADE as implemented in software GRADEpro GDT to
+evaluate the overall certainty of the evidence [64, 65]. We presented
+the following comparisons in our summary of findings tables.
+• Ergonomic intervention versus no treatment (e.g. waiting
+list control, work as usual), usual care (advice, discussion,
+counselling) or placebo
+• Ergonomic intervention versus exercise, another type of
+ergonomic intervention, or active treatment (e.g. kinesiotaping, VDU (visual display unit) progressive lenses)
+• Ergonomic intervention plus another treatment versus the other
+treatment alone (i.e. an ergonomic intervention as an add-on
+treatment)
+We included the following outcomes at the short-term time point:
+pain intensity; functional status (disability); work-related outcomes
+(sick leave); recovery; quality of life; healthcare consumption; and
+recurrence of injury, disorder or complaint.
+Two review authors (PM and PS) independently judged the
+certainty of the evidence for each outcome based upon five
+domains. We downgraded by one level for each of the factors
+observed:
+• limitations in design (> 25% of participants from studies with a
+high risk of bias);
+• inconsistency of results (statistical heterogeneity (I2 > 40%) or
+inconsistent findings among studies (≤ 75% of the participants
+reported findings in the same direction));
+
+Equity considerations
+This topic was not part of our protocol.
+
+Consumer involvement
+This topic was not part of our protocol.
+
+RESULTS
+Description of studies
+Results of the search
+Of the included studies in the earlier Cochrane review [41], we
+included 13 eligible articles. In our new searches, we retrieved
+11,447 references and removed 2432 duplicates, leaving 9015
+references. Based on titles and abstracts, we selected 196
+references for full-text retrieval, and finally selected 9 studies
+(including two updates of previously included trials). In total, we
+included 20 trials in this review: 13 from the previous review [41],
+and seven from the updated search. Sixteen included trials involved
+participants with non-specific CANS, and four trials focused on
+specific CANS (i.e. rotator cuff tendinitis, carpal tunnel syndrome).
+We identified nine studies that met the inclusion criteria but
+did not have results that could be included. Five of these
+studies are listed in the Characteristics of ongoing studies’ table
+(Supplementary material 5) and four in the 'Awaiting classification'
+table (Supplementary material 4). See Figure 1.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. Flow chart of study selection
+
+13 studies included
+in previous version
+of review
+
+11,447 records
+identified through
+database searching
+
+9015 records after
+duplicates removed
+
+9015 records
+screened
+
+8819 records
+excluded
+
+180 full-text articles
+excluded, with reasons:
+
+196 full-text
+articles assessed
+for eligibility
+
+• 128 ineligible
+population
+• 36 ineligible
+intervention
+• 10 ineligible study
+design
+•3
+abstract/conference
+proceeding
+• 2 ineligible outcome
+• 1 double publication
+5 studies ongoing
+4 studies awaiting
+classification
+
+7 new studies
+included
+
+20 studies included
+in qualitative
+synthesis
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. (Continued)
+
+16 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+In addition to screening the reference lists of included studies and
+relevant reviews, we searched for post-publication amendments,
+corrections, expressions of concern, and retractions of all eligible
+studies using publisher websites and relevant retraction databases
+[56]. From these searches, we found that none of the eligible
+studies had post-publication amendments, expressions of concern
+or retractions at the time of the searches.
+Included studies
+The participant and study characteristics and an overview of our
+synthesis are presented in Table 1.
+Study design
+Of the 20 included studies, nine studies described their method
+of randomisation and randomly assigned participants individually
+to intervention or control groups (Bernaards 2006 [67, 68, 69, 70];
+Cagnie 2017 [71]; Dropkin 2015 [72]; Elabd 2020 [73]; Lidegaard
+2013 [74, 75, 76]; Martimo 2010 [77, 78, 79]; Shariat 2018 [80];
+Sundstrup 2014 [81, 82, 83, 84]; Tittiranonda 1999 [85]), and two
+studies used cluster-randomisation (Esmaeilzadeh 2012 [86, 87];
+Heuvel 2003 [88]). Nine trials were randomised but did not describe
+their method of randomisation (Cheng 2007 [89]; Kamwendo 1991
+[90]; Ketola 2002 [91, 92]; Lee 2017 [93]; Lundblad 1999 [94];
+Marangoni 2010 [95]; Rempel 1999 [96]; Rempel 2007 [97, 98]; Ripat
+2006 [99]).
+Ten studies had two study arms (Cagnie 2017; Cheng 2007; Dropkin
+2015; Esmaeilzadeh 2012; Lee 2017; Lidegaard 2013; Martimo 2010;
+Rempel 1999; Ripat 2006; Sundstrup 2014); eight studies had three
+arms (Bernaards 2006; Elabd 2020; Heuvel 2003; Kamwendo 1991;
+Ketola 2002; Lundblad 1999; Marangoni 2010; Rempel 2007); and
+two studies had four arms (Shariat 2018; Tittiranonda 1999). See
+Supplementary material 2 - Characteristics of included studies.
+We adjusted the study outcome data for an assumed cluster effect
+for Heuvel 2003. For Esmaeilzadeh 2012, groups were clustered only
+on the basis of the most convenient timing for participants, and we
+assumed that the cluster effect would be negligible. We contacted
+study authors from four trials to obtain additional information
+(Kamwendo 1991; Ripat 2006; Marangoni 2010; Rempel 2007). Only
+one author responded (Ripat 2006), and indicated that the original
+dataset was unavailable; as the study had been conducted more
+than 20 years ago, ethical requirements had required the deletion
+of individual participant data.
+Sample sizes
+The number of participants in ergonomic intervention groups
+varied from 9 to 152 (median 36, interquartile range (IQR) 21 to
+
+53.5). The largest study included 466 participants with work-related
+non-specific neck pain (Bernaards 2006). In six of the remaining
+19 studies, the ergonomic intervention group had fewer than 25
+participants.
+Country and time period
+Of the 20 studies, six were from Scandinavian countries (Finland,
+Denmark and Sweden) (Kamwendo 1991; Ketola 2002; Lidegaard
+2013; Lundblad 1999; Martimo 2010; Sundstrup 2014), six from
+the USA or Canada (Dropkin 2015; Marangoni 2010; Rempel 1999;
+Rempel 2007; Ripat 2006; Tittiranonda 1999), three from Western
+Europe (Belgium and The Netherlands) (Bernaards 2006; Cagnie
+2017; Heuvel 2003), three from Asia (China, Republic of Korea and
+Malaysia) (Cheng 2007; Lee 2017; Shariat 2018) and two from the
+Middle East (Egypt and Turkey) (Elabd 2020; Esmaeilzadeh 2012).
+Most studies (n = 16 (80%)) were conducted after the year 2000
+(Bernaards 2006; Cagnie 2017; Cheng 2007; Dropkin 2015; Elabd
+2020; Esmaeilzadeh 2012; Heuvel 2003; Ketola 2002; Lee 2017;
+Lidegaard 2013; Marangoni 2010; Martimo 2010; Rempel 2007; Ripat
+2006; Shariat 2018; Sundstrup 2014), with the most recent study
+being conducted in 2020 (Elabd 2020).
+Participants
+In total, we included data from 2478 participants. Thirteen
+studies, with 1679 participants, selected study populations such
+as computer workers or office staff (Bernaards 2006; Cagnie
+2017; Dropkin 2015; Elabd 2020; Esmaeilzadeh 2012; Heuvel 2003;
+Ketola 2002; Lee 2017; Lidegaard 2013; Marangoni 2010; Rempel
+1999; Ripat 2006; Shariat 2018). The remaining seven studies
+included factory workers recruited from insurance companies,
+sewing machine operations and slaughterhouse workers (Cheng
+2007; Kamwendo 1991; Lundblad 1999; Martimo 2010; Rempel
+2007; Sundstrup 2014; Tittiranonda 1999).
+Sixteen studies included people with non-specific complaints
+in the neck, shoulder or extremities (Bernaards 2006; Cagnie
+2017; Dropkin 2015; Elabd 2020; Esmaeilzadeh 2012; Heuvel 2003;
+Kamwendo 1991; Ketola 2002; Lee 2017; Lidegaard 2013; Lundblad
+1999; Marangoni 2010; Martimo 2010; Rempel 2007; Shariat 2018;
+Sundstrup 2014), and four studies included people with specific
+complaints (carpal tunnel syndrome (Rempel 1999; Ripat 2006;
+Tittiranonda 1999), and rotator cuff tendinitis (Cheng 2007)).
+Twelve studies included people with chronic complaints varying in
+duration from three to 12 months (Bernaards 2006; Cheng 2007;
+Dropkin 2015; Esmaeilzadeh 2012; Kamwendo 1991; Lee 2017;
+Lidegaard 2013; Lundblad 1999; Rempel 1999; Rempel 2007; Ripat
+2006; Sundstrup 2014). Six studies involved people with an acute (<
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+3 months) onset of complaints (Cagnie 2017; Heuvel 2003; Ketola
+2002; Marangoni 2010; Martimo 2010; Tittiranonda 1999). Two
+studies did not specify the onset of complaints and were analysed
+as chronic complaints (Elabd 2020; Shariat 2018). Three studies
+included only women (Kamwendo 1991; Lidegaard 2013; Lundblad
+1999), and the remaining 17 studies included men and women.
+We evaluated the definition of 'work-relatedness' in all studies.
+Fourteen studies stated that the work-relatedness was due
+to having office or computer workers with musculoskeletal
+complaints or complaints caused by the work, or repetitive stress.
+Authors used statements such as: "reported a gradual onset of
+symptoms neck/shoulder pain or discomfort that were apparently
+work-related" (Cagnie 2017; Heuvel 2003); "performed computer
+tasks for 6 to 8 hours a day” (Lee 2017; Lidegaard 2013; Marangoni
+2010); “mouse used for more than 5% of the worktime” (Ketola
+2002); "had two or more symptoms of work related upper extremity
+disorders (i.e. paraesthesia, numbness, loss of strength, shooting
+sensation or pain, tingling, clumsiness, or night pain) in their
+fingers, hand, wrist or forearm” (Esmaeilzadeh 2012).
+Ergonomic interventions
+Various ergonomic interventions were evaluated in the included
+studies. We grouped these into three categories: a) specially
+designed office furniture, such as ergonomically designed chairs,
+keyboard/mouse trays (Cagnie 2017; Dropkin 2015; Ketola 2002;
+Martimo 2010; Rempel 1999; Rempel 2007; Ripat 2006; Tittiranonda
+1999); b) biomechanical and ergonomic education, such as
+strategies related to workplace computer or keyboard use (Cheng
+2007; Esmaeilzadeh 2012; Kamwendo 1991; Lee 2017; Sundstrup
+2014); and c) behaviour change interventions with regard to
+posture or work style (Bernaards 2006; Elabd 2020; Heuvel 2003;
+Lidegaard 2013; Lundblad 1999; Marangoni 2010; Shariat 2018).
+Control interventions
+Twelve studies included no treatment (Dropkin 2015; Esmaeilzadeh
+2012; Heuvel 2003; Kamwendo 1991; Lundblad 1999; Marangoni
+2010; Shariat 2018), placebo (Tittiranonda 1999) or usual care
+(Bernaards 2006; Kamwendo 1991; Ketola 2002; Martimo 2010).
+Eight studies compared an ergonomic intervention versus an
+exercise group (Cheng 2007; Heuvel 2003; Lee 2017; Lidegaard
+2013; Lundblad 1999; Marangoni 2010; Shariat 2018; Sundstrup
+2014); six studies compared ergonomic interventions with each
+other (Bernaards 2006; Ketola 2002; Rempel 1999; Rempel 2007;
+Ripat 2006; Tittiranonda 1999); and two compared ergonomic
+intervention with an active control group (progressive lenses
+(Cagnie 2017), kinesio-taping (Elabd 2020)).
+
+Cochrane Database of Systematic Reviews
+
+Three studies compared ergonomic interventions and another
+treatment compared to the other treatment alone (Elabd 2020;
+Rempel 2007; Shariat 2018).
+Outcomes
+A total of eight studies reported on more than one of the review's
+outcomes (Bernaards 2006; Cagnie 2017; Esmaeilzadeh 2012; Lee
+2017; Lundblad 1999; Martimo 2010; Sundstrup 2014; Tittiranonda
+1999).
+• Fourteen studies (1597 participants) used pain as an outcome,
+usually measured on a visual analogue scale (VAS), a numerical
+rating scale (NRS), or a Likert scale (Bernaards 2006; Cagnie
+2017; Dropkin 2015; Elabd 2020; Esmaeilzadeh 2012; Ketola
+2002; Lee 2017; Lidegaard 2013; Lundblad 1999; Martimo 2010;
+Rempel 1999; Shariat 2018; Sundstrup 2014; Tittiranonda 1999).
+• Eight studies (961 participants) used functional status as
+an outcome, usually using a Neck Disability Index (NDI),
+an NRS, or the Disabilities of Arm, Shoulder, and Hand
+questionnaire (DASH) (Bernaards 2006; Cagnie 2017; Cheng
+2007; Esmaeilzadeh 2012; Lee 2017; Lundblad 1999; Sundstrup
+2014; Tittiranonda 1999).
+• Five studies used sick leave as a work-related outcome measure
+(Bernaards 2006; Cagnie 2017; Esmaeilzadeh 2012; Heuvel 2003;
+Martimo 2010).
+• One study measured recovery (Bernaards 2006).
+• Two studies used quality of life as an outcome using a 36item Short Form Health Survey (SF-36) (Esmaeilzadeh 2012;
+Sundstrup 2014).
+• Two studies reported on healthcare consumption (i.e. seeking
+medical help for neck and upper limb functions) (Bernaards
+2006; Esmaeilzadeh 2012).
+• Data were not available for the outcome of 'recurrence of injury,
+disorder or complaint'.
+Excluded studies
+The main reason we excluded studies (n = 128) was because they
+did not differentiate between participants with musculoskeletal
+disorders and those without, or between healthy workers and
+workers with CANS pain, and did not report the results separately
+for these groups. The second most common reason for exclusion
+(n = 36) was either that the intervention was not ergonomic or that
+the ergonomic intervention had an add-on intervention that was
+not present in the other group (see Supplementary material 3 Characteristics of excluded studies).
+
+Risk of bias in included studies
+The results of the risk of bias assessment are presented in the
+Supplementary material 2, Figure 2 and Figure 3.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 2. Risk of bias graph of the included studies
+Random sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding (performance bias and detection bias): All outcomes
+Incomplete outcome data (attrition bias): All outcomes
+Selective reporting (reporting bias)
+Other bias
+0%
+Low risk of bias
+
+Unclear risk of bias
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding (performance bias and detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 3. Risk of bias summary of the included studies
+
+Bernaards 2006
+
++
+
++
+
+−
+
+−
+
+−
+
++
+
+Cagnie 2017
+
++
+
+?
+
+−
+
+−
+
+?
+
++
+
+Cheng 2007
+
+?
+
+?
+
+−
+
+?
+
+?
+
++
+
+Dropkin 2015
+
++
+
++
+
+−
+
++
+
+?
+
+−
+
+Elabd 2020
+
++
+
++
+
+−
+
++
+
+?
+
++
+
+Esmaeilzadeh 2012
+
++
+
+?
+
+−
+
+−
+
+?
+
++
+
+Heuvel 2003
+
++
+
+?
+
+−
+
+−
+
+?
+
+?
+
+Kamwendo 1991
+
+?
+
+?
+
+−
+
++
+
+?
+
++
+
+Ketola 2002
+
+?
+
+?
+
+−
+
++
+
+?
+
++
+
+Lee 2017
+
+?
+
+?
+
+−
+
++
+
+?
+
++
+
+Lidegaard 2013
+
++
+
++
+
+−
+
++
+
+?
+
++
+
+Lundblad 1999
+
+?
+
+?
+
+−
+
+−
+
+?
+
++
+
+Marangoni 2010
+
+−
+
+−
+
+−
+
++
+
+?
+
++
+
+Martimo 2010
+
++
+
+?
+
+−
+
+?
+
+−
+
++
+
+Rempel 1999
+
+?
+
+−
+
+−
+
+−
+
+?
+
+?
+
+Rempel 2007
+
+?
+
+−
+
+−
+
+−
+
+?
+
++
+
+Ripat 2006
+
+−
+
+?
+
+−
+
++
+
+?
+
++
+
+Shariat 2018
+
++
+
++
+
+−
+
+−
+
+−
+
++
+
+Sundstrup 2014
+
++
+
+?
+
+−
+
++
+
++
+
++
+
+Tittiranonda 1999
+
++
+
+?
+
+−
+
+−
+
+?
+
++
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Figure 3. (Continued)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Sundstrup 2014
+Tittiranonda 1999
+
+Overall, the amount of information not reported in the trials (i.e.
+items that scored unclear risk of bias) varied between 10% (other
+bias) to 75% (selective outcome reporting). The items that scored
+high risk of bias were non-blinded participants/clinicians/assessors
+(100%) and incomplete outcome data (45%) (see Figure 2). All 20
+studies were at overall high risk of bias (Bernaards 2006; Cagnie
+2017; Cheng 2007; Dropkin 2015; Elabd 2020; Esmaeilzadeh 2012;
+Heuvel 2003; Kamwendo 1991; Ketola 2002; Lee 2017; Lidegaard
+2013; Lundblad 1999; Marangoni 2010; Martimo 2010; Rempel
+1999; Rempel 2007; Ripat 2006; Shariat 2018; Sundstrup 2014;
+Tittiranonda 1999).
+We judged five studies to have described an adequate procedure
+for generating the random sequence and concealing allocation
+(Bernaards 2006; Dropkin 2015; Elabd 2020; Lidegaard 2013; Shariat
+2018); six studies had performed random sequence generation
+adequately but information about allocation concealment was
+unclear (Cagnie 2017; Esmaeilzadeh 2012; Heuvel 2003; Martimo
+2010; Sundstrup 2014; Tittiranonda 1999). One study did not
+provide any information on the randomisation procedure or
+allocation concealment (Kamwendo 1991). Additionally, one study
+reported treatment allocation procedures that deviated from the
+intended randomisation process (Ripat 2006) (Figure 3).
+We judged all studies to have used an inadequate blinding
+procedure for all three domains (blinding of participants,
+personnel, outcome assessment) (Figure 3).
+We judged nine (45%) studies to have a high risk of bias for
+attrition bias, as they clearly had more than 20% dropout and did
+not perform an intention-to-treat (ITT) analysis (Bernaards 2006;
+Cagnie 2017; Esmaeilzadeh 2012; Heuvel 2003; Lundblad 1999;
+Rempel 1999; Rempel 2007; Shariat 2018; Tittiranonda 1999). In
+another nine (45%) studies, the dropout rate was described as
+acceptable, meaning less than 20% (Dropkin 2015; Elabd 2020;
+Kamwendo 1991; Ketola 2002; Lee 2017; Lidegaard 2013; Marangoni
+2010; Ripat 2006; Sundstrup 2014). Reasons for dropout were
+similar between intervention and control groups, with most losses
+attributed to failure to attend follow-up assessments and missed
+appointments. Overall, attrition was balanced across study arms,
+with no evidence of differential dropout between groups. The
+remaining two studies did not report how missing data were
+handled and were judged to have unclear risk of bias (Cheng 2007;
+Martimo 2010) (Figure 3).
+We could retrieve a study protocol for only one study (Sundstrup
+2014). As the study did not deviate from the protocol, this was the
+only study that had a low risk of bias due to selective outcome
+reporting. We judged three studies to have a high risk of bias for
+selective reporting (Bernaards 2006; Martimo 2010; Shariat 2018),
+and all the remaining studies to have an unclear risk of bias as
+analysis intentions were unknown (Figure 3).
+We judged 17 studies (85%) to have a low risk of bias as there
+was no indication of other sources of bias (Bernaards 2006; Cagnie
+2017; Cheng 2007; Elabd 2020; Esmaeilzadeh 2012; Kamwendo
+1991; Ketola 2002; Lee 2017; Lidegaard 2013; Lundblad 1999;
+
++
+
+?
+
+−
+
+−
+
+?
+
++
+
+Marangoni 2010; Martimo 2010; Ripat 2006; Rempel 2007; Shariat
+2018; Sundstrup 2014;Tittiranonda 1999). We judged one study to
+have a high risk of bias due to reporting non-dominant pain severity
+for work-related musculoskeletal disorders (Dropkin 2015). Two
+studies did not clearly report on their methodology, and it was
+unclear if there were other sources of bias (Heuvel 2003; Rempel
+1999) (Figure 3). We could not explore the possibility of publication
+bias due to the limited number of studies (< 10) in each analysis.
+
+Synthesis of results
+The effects of ergonomic interventions, based on the primary metaanalyses, are summarised in Tables 1, 2 and 3 (Supplementary
+material 6), along with the associated GRADE assessments. We
+provided GRADE assessments for pain intensity, functional status
+(disability), work-related outcomes (sick leave), recovery, quality
+of life, healthcare consumption, and recurrence of injury, disorder
+or complaint, at the short-term time point. We did not perform
+GRADE assessments for long-term time points because most of the
+included studies reported only short-term outcomes, with limited
+or inconsistent long-term follow-up data.
+1. Ergonomic intervention versus no treatment, usual care or
+placebo
+Primary outcomes
+1.1. Pain
+Twelve studies evaluated pain as an outcome, which was measured
+using either a visual analogue scale (VAS), a numerical rating scale
+(NRS) or a Likert scale.
+Eight studies compared ergonomic interventions with no
+treatment, usual care or placebo for short-term pain (Analysis 1.1)
+and long-term pain (Analysis 1.2) (Bernaards 2006; Dropkin 2015;
+Esmaeilzadeh 2012; Ketola 2002; Lundblad 1999; Martimo 2010;
+Shariat 2018; Tittiranonda 1999). Seven studies investigated nonspecific CANS (Bernaards 2006; Dropkin 2015; Esmaeilzadeh 2012;
+Ketola 2002; Lundblad 1999; Martimo 2010; Shariat 2018), and one
+study investigated specific CANS (Tittiranonda 1999).
+1.1.1 Pain, short term
+
+Four studies investigating non-specific CANS provided sufficient
+data for a pooled analysis (Bernaards 2006 (two comparisons);
+Ketola 2002 (two comparisons); Martimo 2010; Shariat 2018).
+Ergonomic interventions may result in little to no difference in
+short-term pain (SMD −0.23, 95% CI −0.54 to 0.08; 4 RCTs, 692
+participants; I2 = 71%; Analysis 1.1). This is low-certainty evidence
+(downgraded based on limitations in design, and inconsistency).
+1.1.2 Pain, long term
+
+Eight studies investigating non-specific CANS provided data for
+long-term outcomes (Bernaards 2006; Dropkin 2015; Esmaeilzadeh
+2012; Ketola 2002; Lundblad 1999; Martimo 2010; Shariat 2018;
+Tittiranonda 1999).
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Overall, ergonomic interventions probably reduce pain in the long
+term (SMD −0.28, 95% CI −0.42 to −0.14; 8 RCTs (12 comparisons),
+873 participants; I2 = 0%; Analysis 1.2). This is moderate-certainty
+evidence (downgraded one level based on limitations in design).
+Subgroup analyses by condition
+
+For non-specific CANS, seven studies (Bernaards 2006 (two
+comparisons); Dropkin 2015; Esmaeilzadeh 2012; Ketola 2002 (two
+comparisons); Lundblad 1999; Martimo 2010; Shariat 2018) showed
+that ergonomic interventions slightly reduce pain in the long term
+(SMD −0.27, 95% CI −0.42 to −0.11; 7 RCTs, 793 participants; I2 = 10%;
+Analysis 1.2).
+
+Cochrane Database of Systematic Reviews
+
+1.2. Functional status
+Four studies used functional status as an outcome measure, using
+the Neck Disability Index (NDI), a numerical rating scale (NRS), or
+the Disabilities of Arm, Shoulder, and Hand questionnaire (DASH).
+Four studies compared ergonomic interventions with no treatment,
+usual care or placebo for their effect on short-term and long-term
+functional status (Bernaards 2006; Esmaeilzadeh 2012; Lundblad
+1999; Tittiranonda 1999). Three studies investigated non-specific
+CANS (Bernaards 2006; Esmaeilzadeh 2012; Lundblad 1999), and
+one trial investigated specific CANS (Tittiranonda 1999).
+1.2.1 Functional status, short term
+
+For specific CANS, one study evaluated various keyboards versus
+placebo in people with carpal tunnel syndrome (CTS) (Tittiranonda
+1999 (three comparisons)). It showed ergonomic keyboards do not
+reduce pain in the long term more than placebo keyboards (SMD
+−0.51, 95% CI −1.02 to 0.00; 1 RCT (3 comparisons), 80 participants;
+I2 = 0%; Analysis 1.2). However, the confidence intervals are
+wide and include no effect through to a large effect, resulting in
+uncertainty about the true effect.
+
+One study (Bernaards 2006 (two comparisons)), investigating
+non-specific CANS, reported data to assess the effectiveness of
+ergonomic interventions on short-term functional status outcome.
+The evidence suggests that ergonomic interventions probably
+results in little to no difference in functional status (disability)
+(RR 1.06, 95% CI 0.84 to 1.34; 1 RCT (2 comparisons), 383
+participants; I2 = 0%; Analysis 1.3). This is moderate-certainty
+evidence (downgraded based on limitations in design).
+
+The test for subgroup differences indicated no significant
+differences between intervention types (Chi2 = 0.79, df = 1, P = 0.37;
+I2 = 0%), suggesting no differential effect across specific and nonspecific CANS subgroups.
+
+1.2.2 Functional status, long term
+
+The remaining studies did not provide data on pain outcomes and
+were not included in the comparisons above (Kamwendo 1991;
+Marangoni 2010; Rempel 2007; Ripat 2006).
+Subgroup analyses by type of ergonomic intervention
+
+The subgroup analysis comparing behavioural change
+interventions with no treatment, usual care or placebo, showed
+that behaviour-change interventions do not reduce pain in the
+short term (SMD −0.34, 95% CI −0.72 to 0.05; 3 RCTs (5 comparisons),
+542 participants, I2 = 74%; Analysis 4.1) or long term (SMD −0.18,
+95% CI −0.37 to 0.01; 4 RCTs (6 comparisons), 506 participants; I2
+= 0%; Analysis 4.1). However, the confidence intervals in the shortterm result are wide and include no effect to a large effect, resulting
+in uncertainty about the true effect.
+Subgroup analyses comparing biomechanical and ergonomic
+education interventions with no treatment, usual care, placebo or
+waiting list were not feasible for the pain domain because only one
+trial contributed data (Esmaeilzadeh 2012).
+For the subgroup analyses comparing specially designed office
+furniture with no treatment, usual care or placebo, two trials
+contributed data on short-term pain (SMD −0.44, 95% CI −1.15 to
+0.27; 2 RCTs (3 comparisons), 235 participants; I2 = 80%; Analysis
+6.1), indicating specially designed offices do not reduce pain.
+However, the confidence intervals are wide and include no effect
+to a very large effect, resulting in uncertainty about the true effect.
+Substantial heterogeneity was observed across studies, indicating
+variability in effect estimates. Four trials contributed data on longterm pain (Analysis 6.1), and showed that ergonomic interventions
+slightly reduce pain (SMD −0.30, 95% CI −0.52 to −0.09; 4 RCTs (7
+comparisons), 383 participants; I2 = 0%; Analysis 6.1).
+
+Four studies compared ergonomic interventions with no treatment
+on long-term functional status (Bernaards 2006; Esmaeilzadeh
+2012; Lundblad 1999; Tittiranonda 1999).
+Overall, ergonomic interventions may improve functional status
+(SMD −0.49, 95% CI −0.80 to −0.18; 3 RCTs (5 comparisons), 187
+participants; I2 = 0%; Analysis 1.4). This is low-certainty evidence
+(downgraded based on limitations in design, and imprecision).
+Subgroup analyses by condition
+
+For non-specific CANS, two studies provided data on ergonomic
+interventions compared to no treatment (Esmaeilzadeh 2012;
+Lundblad 1999). They showed ergonomic interventions do not
+improve functional status (SMD −0.33, 95% CI −0.71 to 0.06; 2 RCTs,
+107 participants; I2 = 0%; Analysis 1.4). However, the confidence
+intervals are wide and include no effect to a large effect, resulting
+in uncertainty about the true effect.
+For specific CANS, one study (Tittiranonda 1999) evaluated various
+keyboards (Apple adjusted keyboard or Comfort keyboard or
+Microsoft natural keyboard) versus placebo in people with carpal
+tunnel syndrome (CTS) and found that ergonomic keyboards
+may result in a small to large improvement in functional status
+compared to placebo keyboards (SMD −0.79, 95% CI −1.32 to -0.27;
+1 RCT (three comparisons), 80 participants; I2 = 0%; Analysis 1.4).
+The test for subgroup differences indicated no significant
+differences between intervention types (Chi2 = 1.98, df = 1, P = 0.16;
+I2 = 49.5%), suggesting no differential effect across specific and nonspecific CANS subgroups.
+Another study (Bernaards 2006), investigating non-specific CANS
+and dichotomous outcomes (disability at work - yes and no),
+showed that intensive ergonomic interventions result in little to
+no difference in functional status over no treatment in the long
+term (RR 0.98, 95% CI 0.75 to 1.28; 1 RCT (two comparisons), 310
+participants; I2 = 0%; Analysis 1.5).
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Subgroup analyses by type of ergonomic intervention
+
+Subgroup analysis for the comparison of behavioural change
+interventions versus no treatment, usual care or placebo was not
+feasible for the outcome of functional status because only one trial
+contributed data (Lundblad 1999).
+Subgroup analyses comparing biomechanical and ergonomic
+education interventions with no treatment, usual care, placebo
+or waiting list was not feasible for the functional status domain
+because only one trial contributed data (Bernaards 2006).
+For the subgroup analyses comparing specially designed office
+furniture with no treatment, usual care or placebo, two trials
+contributed data on short-term pain (SMD −0.44, 95% CI −1.15 to
+0.27; 2 RCTs (3 comparisons), 235 participants, I2 = 80%; Analysis
+6.1). The evidence suggests that specially designed office furniture
+does not reduce pain. However, the confidence intervals are wide
+and include no effect to a large effect, resulting in uncertainty about
+the true effect. Further, substantial heterogeneity was observed
+across studies, indicating some variability in effect estimates. Four
+trials contributed data on long-term pain and showed ergonomic
+interventions may result in slight improvement in pain (SMD −0.30,
+95% CI −0.52 to -0.09; 4 RCT (7 comparisons), 383 participants; I2 =
+0%; Analysis 6.1).
+1.3. Work-related outcomes (sick leave)
+Five studies provided data on ergonomic intervention versus no
+treatment on short-term and long-term sickness absence as a
+work-related outcome measure (Bernaards 2006; Cagnie 2017;
+Esmaeilzadeh 2012; Heuvel 2003; Martimo 2010). All four studies
+investigated non-specific CANS.
+1.3.1. Sick leave, short term
+
+One study compared ergonomic intervention over no treatment
+for short-term sick leave (Cagnie 2017). The evidence suggests
+ergonomic interventions may result in little to no difference in sick
+leave on a continuous 1-to-5-point Likert scale (MD −0.32, 95% CI
+−0.73 to 0.09; 1 RCT, 98 participants; I2 = NA; Analysis 1.6), with lowcertainty evidence (downgraded based on limitations in design,
+and imprecision).
+Three studies compared the effects of ergonomic interventions and
+no treatment on sick leave (dichotomous outcomes - sick absence)
+in the short-term (Bernaards 2006 (two comparisons), Heuvel 2003;
+Martimo 2010). The evidence suggests ergonomic interventions
+may result in little to no difference in sick days (RR 0.87, 95% CI
+0.63 to 1.21; 3 RCTs, 759 participants, I2 = 0%; Analysis 1.7), with
+moderate-certainty evidence (downgraded based on limitations in
+design).
+1.3.2. Sick leave, long term
+
+One study compared ergonomic intervention over no treatment for
+long-term sick leave (Esmaeilzadeh 2012). The evidence suggests
+ergonomic interventions may result in little to no difference in sick
+days on a continuous 1-to-5-point Likert scale (MD 0.00, 95% CI
+−0.09 to 0.09; 1 RCT, 69 participants, I2 = NA; Analysis 1.8), with lowcertainty evidence (downgraded based on limitations in design,
+and imprecision).
+
+Cochrane Database of Systematic Reviews
+
+in the long term (Bernaards 2006 (two comparisons); Martimo
+2010). The evidence suggests ergonomic interventions probably
+do not reduce sick days (RR 0.66, 95% CI 0.38 to 1.14; 2 RCTs
+(3 comparisons), 606 participants; I2 = 0%; Analysis 1.9), with
+moderate-certainty evidence (downgraded based on limitations in
+design).
+Subgroup analyses by type of ergonomic intervention
+
+Subgroup analyses comparing different types of ergonomic
+interventions with no treatment, usual care, placebo or waiting list
+were not feasible for the sick-leave domain because only one trial
+contributed data (Esmaeilzadeh 2012).
+Secondary outcomes
+1.4. Global perceived effect (recovery)
+One study of participants with non-specific CANS assessed
+recovery; it compared two different forms of ergonomic
+interventions (intensive and ergonomic education; rest breaks)
+versus no treatment (Bernaards 2006 (two comparisons)). Both
+short- and long-term analyses showed that ergonomic intervention
+probably results in little to no difference in recovery (RR 1.32,
+95% CI 0.89 to 1.97; 1 RCT (2 comparisons), 386 participants;
+I2 = 0%; Analysis 1.10) and (RR 1.40, 95% CI 0.92 to 2.12; 1
+RCT (2 comparisons), 311 participants; I2 = 0%; Analysis 1.11),
+with moderate-certainty evidence (downgraded for limitations of
+design).
+1.5 Quality of life
+One study, including non-specific CANS, provided data on
+ergonomic intervention versus no treatment for short-term quality
+of life (36-item Short Form Health Survey - SF-36 questionnaire)
+(Esmaeilzadeh 2012). For the physical component summary, the
+evidence suggests ergonomic interventions may result in little to no
+difference in quality of life (MD 0.10, 95% CI 0.20 to 0.00; 1 RCT, 68
+participants; I2 = NA; Analysis 1.12). This is low-certainty evidence
+(downgraded for limitations of design and imprecision).
+1.6 Healthcare consumption
+Two studies, which included people with non-specific CANS,
+provided data on ergonomic intervention versus no treatment
+on healthcare consumption (for seeking medical help for neck
+and upper limb functions) (Bernaards 2006; Esmaeilzadeh 2012).
+Healthcare consumption showed varied results.
+For continuous outcomes, the evidence suggests ergonomic
+interventions may result in little to no difference in healthcare
+consumption (MD −0.10. 95% CI −0.30 to 0.10; 1 RCT, 68 participants;
+low-certainty evidence; Analysis 1.13). For dichotomous outcomes,
+the evidence suggests ergonomic interventions may reduce
+healthcare consumption (RR 0.49, 95% CI 0.31 to 0.78; 1
+RCT, 210 participants; low-certainty evidence; Analysis 1.14). We
+downgraded both comparisons due to limitations of design and
+imprecision. Physiotherapists and general practitioners were the
+most frequently visited healthcare practitioners in the studies.
+1.7 Recurrence of injury, disorder or complaint
+Data were not available for this outcome measure.
+
+Two studies compared the effects of ergonomic interventions and
+no treatment on sick leave (dichotomous outcome - sick absence)
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+2. Ergonomic intervention versus active treatment (exercise,
+another type of ergonomic intervention or another active
+intervention)
+Primary outcomes
+2.1 Pain
+Eleven studies compared ergonomic interventions with exercise,
+another form of ergonomic intervention or another active
+intervention (progressive lenses and kinesio-taping), on short-term
+and long-term pain (Bernaards 2006; Cagnie 2017; Elabd 2020;
+Ketola 2002; Lee 2017; Lidegaard 2013; Lundblad 1999; Rempel
+1999; Shariat 2018; Sundstrup 2014; Tittiranonda 1999). Nine
+studies investigated non-specific CANS (Bernaards 2006; Cagnie
+2017; Elabd 2020; Ketola 2002; Lee 2017; Lidegaard 2013; Lundblad
+1999; Shariat 2018; Sundstrup 2014) and two studies investigated
+specific CANS (Rempel 1999; Tittiranonda 1999).
+2.1.1 Pain, short term
+
+Eleven studies compared ergonomic interventions with active
+interventions (Bernaards 2006; Cagnie 2017; Elabd 2020; Ketola
+2002; Lee 2017; Lidegaard 2013; Lundblad 1999; Rempel 1999;
+Shariat 2018; Sundstrup 2014; Tittiranonda 1999). The evidence is
+very uncertain about the effects of ergonomic interventions on pain
+(SMD 0.41, 95% CI −0.02 to 0.84; 8 RCTs, 364 participants; I2 = 73%),
+with very low certainty evidence (downgraded based on limitations
+in design, inconsistency, and imprecision).
+Subgroup analyses by condition
+
+For non-specific CANS, seven studies provided data on ergonomic
+interventions compared to active treatments (Cagnie 2017; Elabd
+2020; Ketola 2002; Lee 2017; Lidegaard 2013; Shariat 2018;
+Sundstrup 2014). Pooled analysis showed the active treatment
+reduces pain more than ergonomic interventions (SMD 0.55, 95%
+CI 0.17 to 0.93; 7 RCTs, 344 participants; I2 = 65%; Analysis 2.1).
+Moderate heterogeneity was observed across studies, indicating
+some variability in effect estimates.
+For specific CANS, one study evaluated two different keyboards
+in people with carpal tunnel syndrome (CTS) (Rempel 1999). The
+evidence suggests Protouch keypad results in a reduction in pain
+over MacPro Plus keyboards on a 0-to-10 NRS (SMD −0.98, 95% CI
+−1.92 to −0.04; 1 RCT, 20 participants; I2 = NA; Analysis 2.1).
+The test for subgroup differences indicated significant differences
+between intervention types (Chi2 = 8.77, df = 1, P = 0.003; I2 =
+88.6%), suggesting that the intervention effect was significantly
+different across specific and non-specific CANS subgroups.
+Further, considerable heterogeneity was observed across studies,
+indicating some variability in effect estimates.
+
+Cochrane Database of Systematic Reviews
+
+Subgroup analyses by condition
+
+For non-specific CANS, five studies provided data on ergonomic
+interventions compared to active treatments (Bernaards 2006;
+Cagnie 2017; Ketola 2002; Lundblad 1999; Shariat 2018). Pooled
+analysis showed exercise treatment does not reduce pain
+compared to work style education, i.e. biomechanical and
+ergonomics education (SMD 0.02, 95% CI −0.25 to 0.29; 5 RCTs, 419
+participants; I2 = 36%; Analysis 2.2).
+For specific CANS, one study (two comparisons) evaluated three
+different forms of keyboards (Apple adjusted keyboard versus
+Comfort keyboard versus Microsoft natural keyboard) in people
+with carpal tunnel syndrome (Tittiranonda 1999). The study
+showed no difference between keyboards (SMD −0.20, 95% CI −0.74
+to 0.34; 1 RCT, 60 participants; I2 = NA; Analysis 2.2).
+The test for subgroup differences indicated no significant
+differences between intervention types (Chi2 = 0.51, df = 1, P = 0.48;
+I2 = 0%), suggesting no differential effect across specific and nonspecific CANS subgroups.
+The remaining studies did not provide data on pain outcomes and
+were not included in the comparisons above (Marangoni 2010;
+Rempel 2007; Ripat 2006).
+Subgroup analyses by type of ergonomic intervention
+
+Subgroup analysis comparing behavioural change interventions
+with active treatments (e.g. exercise, ergonomic interventions or
+other active interventions) suggested that active interventions did
+not reduce pain more than behavioural change interventions in the
+short term (SMD 0.37, 95% CI −0.02 to 0.76; 3 RCTs, 171 participants;
+I2 = 36%; Analysis 5.1) or long term (SMD −0.24, 95% CI −0.84 to
+0.35; 2 RCTs, 115 participants; I2 = 54%; Analysis 5.1). However, the
+confidence intervals are wide, resulting in uncertainty about the
+true effect.
+Subgroup analyses comparing biomechanical and ergonomic
+education intervention with active treatments were not feasible
+for pain because there were no studies with this comparison and
+outcome.
+Subgroup analyses compared specially designed office furniture
+with active treatments (e.g. exercise, ergonomic interventions or
+other active interventions). Active interventions did not reduce pain
+compared to specially designed office furniture in the short term
+(SMD 0.04, 95% CI −1.93 to 2.01; 2 RCTs, 48 participants; I2 = 90%;
+Analysis 7.2) or long term (SMD 0.09, 95% CI −0.48 to 0.66; 2 RCTs
+(3 comparisons), 88 participants; I2 = 41%; Analysis 7.2). However,
+the confidence intervals are wide, resulting in uncertainty about the
+true effect.
+
+2.1.2 Pain, long term
+
+2.2 Functional status
+
+Six studies provided data on ergonomic interventions compared
+to active treatments (Bernaards 2006; Cagnie 2017; Ketola 2002;
+Lundblad 1999; Shariat 2018; Tittiranonda 1999). Pooled analysis
+showed ergonomic interventions probably result in little to no
+difference in pain compared to active treatments (SMD −0.01, 95%
+CI −0.22 to 0.19; 6 RCTs (7 comparisons), 479 participants; I2 =
+11%; Analysis 2.2), with moderate-certainty evidence (downgraded
+based on limitations in design).
+
+Seven studies compared ergonomic interventions with exercise
+or another active treatment (e.g. progressive lenses) on shortterm and long-term functional status (Bernaards 2006; Cagnie
+2017; Cheng 2007; Lee 2017; Lundblad 1999; Sundstrup 2014;
+Tittiranonda 1999). Five studies investigated non-specific CANS
+(Bernaards 2006; Cagnie 2017; Lee 2017; Lundblad 1999; Sundstrup
+2014) and two studies investigated specific CANS (Cheng 2007;
+Tittiranonda 1999).
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+2.2.1 Functional status, short term
+
+Three studies provided data for functional status in the short
+term (Cheng 2007; Lee 2017; Sundstrup 2014). The evidence is
+very uncertain about the effects of ergonomic interventions on
+functional status (disability) (SMD −0.09, 95% CI −0.85 to 0.68;
+3 RCTs, 180 participants; I2 = 82%), with very low certainty
+evidence (downgraded for limitations of design, inconsistency and
+imprecision).
+Subgroup analyses by condition
+
+For non-specific CANS, two studies provided data on short-term
+functional status for people with non-specific CANS (Lee 2017;
+Sundstrup 2014). Pooled analysis suggested that exercise does
+not reduce functional status (disability) more than ergonomic
+intervention (SMD 0.28, 95% CI −0.31 to 0.87; 2 RCTs, 86
+participants, I2 = 36%; Analysis 2.3). However, the confidence
+intervals are wide, resulting in uncertainty about the true effect.
+For specific CANS, one study evaluated ergonomic education versus
+exercise (mobilisation, strength and endurance training) in people
+with rotator cuff tendinitis (Cheng 2007). The study suggests
+ergonomic treatment may reduce functional status (disability)
+(SMD −0.60, 95% CI −1.01 to −0.18; 1 RCT, 94 participants, I2 = NA;
+Analysis 2.3).
+The test for subgroup differences indicated significant differences
+between intervention types (Chi2 = 5.65, df = 1, P = 0.02; I2 =
+82.3%), suggesting that the intervention effect was significantly
+different across specific and non-specific CANS subgroups.
+Further, considerable heterogeneity was observed across studies,
+indicating some variability in effect estimates.
+2.2.2 Functional status, long term
+
+Three studies compared ergonomic interventions with active
+treatment on long-term functional status (Cagnie 2017; Lundblad
+1999; Tittiranonda 1999).
+Overall, evidence suggests ergonomic interventions may result in
+little to no difference in reducing functional status (disability) in the
+long term compared to active treatment (SMD 0.07, 95% CI -0.32
+to 0.46; 3 RCTs (4 comparisons), 123 participants; I2= 11%; Analysis
+2.4), with low-certainty evidence (downgraded based on limitations
+in design, and imprecision).
+Subgroup analyses
+
+Two studies compared ergonomic interventions with active
+treatment (Cagnie 2017; Lundblad 1999), and the evidence suggests
+that active treatment may result in little to no difference in reducing
+functional status (disability) (SMD 0.21, 95% CI -0.29 to 0.71; 2 RCTs,
+63 participants; I2 = 0%; Analysis 2.4), with low-certainty evidence
+(downgraded based on limitations in design, and imprecision).
+One study (Tittiranonda 1999 (two comparisons)) suggests
+ergonomic treatment may result in little to no difference in reducing
+functional status (disability) versus exercise treatment (on a 10 cm
+VAS scale) in the long term (SMD −0.08, 95% CI -0.97 to 0.81; 1
+RCT, 60 participants, I2 = 63%; Analysis 2.4), with very-low certainty
+evidence (downgraded by limitations of design, inconsistency and
+imprecision).
+
+Cochrane Database of Systematic Reviews
+
+The test for subgroup differences indicated no significant
+differences between intervention types (Chi2 = 0.31, df = 1, P = 0.58;
+I2 = 0%), suggesting no differential effect across specific and nonspecific CANS subgroups.
+One study compared intensive ergonomic intervention over
+ergonomic education for long-term disability (Bernaards 2006).
+Intensive ergonomic intervention may not reduce functional status
+(disability) compared to ergonomic education (RR 0.94, 95% CI 0.69
+to 1.27; 1 RCT, 210 participants; I2 = NA; Analysis 2.5), with lowcertainty evidence (downgraded based on limitations in design,
+and imprecision).
+Subgroup analyses by type of ergonomic intervention
+
+Subgroup analyses comparing behaviour change intervention with
+active treatments were not feasible for functional status because
+there were no studies assessing this comparison and outcome.
+Subgroup analyses comparing biomechanical and ergonomic
+education intervention with active treatments were not feasible for
+pain because there were no studies assessing this comparison and
+outcome.
+From subgroup analysis comparing specially designed office
+furniture with active treatments (e.g. exercise, ergonomic
+interventions or other active interventions), the evidence suggests
+that specially designed office furniture does not improve functional
+status (disability) in the long term (SMD −0.01, 95% CI −0.54 to 0.51;
+2 RCTs (3 comparisons); 88 participants, I2 = 30%; Analysis 7.2).
+2.3 Work-related outcome (sick leave)
+Data were not available for this outcome measure.
+Secondary outcomes
+2.4. Global perceived effect (recovery)
+One study compared two different forms of ergonomic
+interventions: intensive ergonomics versus ergonomic education
+in people with chronic non-specific complaints (Bernaards 2006).
+The evidence suggests intensive ergonomic treatment may result
+in little to no difference in recovery in the short term (RR 1.29, 95%
+CI 0.85 to 1.94; 1 RCT, 257 participants; I2 = NA; Analysis 2.6) or
+long term (RR 0.94, 95% CI 0.64 to 1.39; 1 RCT, 215 participants; I2
+= NA; Analysis 2.7), with low-certainty evidence (downgraded for
+limitations of design and imprecision).
+2.5 Quality of life
+One study provided data on ergonomic intervention versus active
+treatment on short-term quality of life (36-item Short Form Health
+Survey - SF-36 (Sundstrup 2014). The evidence suggests that
+ergonomic intervention may improve quality of life (MD −10.10,
+95% CI −19.87 to −0.33; 1 RCT, 61 participants; I2 = NA; Analysis 2.8),
+with low-certainty evidence (downgraded for limitations of design
+and imprecision).
+2.6 Healthcare consumption
+One study provided data on ergonomic intervention versus active
+treatment on healthcare consumption for seeking medical help
+for neck and upper limb functions (Bernaards 2006). The evidence
+suggests ergonomic intervention may make little to no difference
+in reducing healthcare consumption (RR 0.86, 95% CI 0.50 to 1.47;
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+1 RCT, 217 participants; I2 = NA; Analysis 2.9), with low-certainty
+evidence (downgraded for limitations of design and imprecision).
+2.7 Recurrence of injury, disorder or complaint
+Data were not available for this outcome measure.
+3. Ergonomic intervention plus another treatment versus the
+other treatment only
+Primary outcomes
+3.1 Pain
+Three studies compared ergonomic interventions plus another
+treatment with the other treatment only (e.g. exercise and
+miscellaneous items, such as foot rest, side table, etc) for nonspecific CANS (Elabd 2020; Rempel 2007; Shariat 2018).
+Pooled analysis of Elabd 2020 and Shariat 2018 suggests that
+the evidence is very uncertain about the effects of ergonomic
+interventions as an add-on treatment on short-term pain (SMD
+−0.50, 95% CI −1.64 to 0.63; 2 RCTs, 137 participants; I2 = 90%;
+Analysis 3.1), with very low certainty evidence (downgraded based
+on limitations in design, inconsistency and imprecision).
+Shariat 2018 suggests that additional treatment may result
+in little to no difference in long-term pain using the 54-item
+Cornell Musculoskeletal Discomfort Questionnaire (MD 0.67, 95%
+CI −6.36 to 7.70; 1 RCT, 77 participants; Analysis 3.2), with lowcertainty evidence (downgraded based on limitations in design and
+imprecision).
+The other study did not provide data and was not included in the
+comparisons above (Rempel 2007).
+Subgroup analyses comparing different types of ergonomic
+interventions plus another treatment versus the other treatment
+only were not feasible for the outcome of pain because there were
+too few studies.
+3.2 Functional status
+Data were not available for this outcome.
+3.3 Work-related outcome (sick leave)
+Data were not available for this outcome.
+Secondary outcomes
+3.4 Global perceived effect (recovery)
+Data were not available for this outcome.
+3.5 Quality of life
+Data were not available for this outcome.
+3.6. Healthcare consumption
+Data were not available for this outcome.
+3.7 Recurrence of injury, disorder or complaint
+Data were not available for this outcome.
+
+Cochrane Database of Systematic Reviews
+
+DISCUSSION
+Summary of main results
+This systematic review identified 20 RCTs (2478 participants) that
+evaluated the effectiveness of ergonomic interventions for treating
+work-related complaints of the arm, neck and shoulder (CANS) in
+adults. All the studies had an overall high risk of bias.
+Overall, we found little to no difference in ergonomic interventions
+compared to no treatment, care as usual, placebo, exercise or
+another active treatment, or as additional treatment, for the
+outcomes of pain, functional status, work-related outcomes (sick
+leave) or recovery in the short term, but findings are uncertain.
+Ergonomic interventions probably reduce long-term pain and may
+improve functional status (disability) in the long term compared to
+no treatment, usual care or placebo in people with specific or nonspecific CANS.
+Ergonomic interventions may result in little to no difference in
+quality of life in the short term compared to no treatment, and
+may improve quality of life in the short term compared to an active
+intervention (exercise).
+Ergonomic interventions may result in little to no difference in
+healthcare consumption compared to no treatment in people
+with non-specific CANS for continuous outcomes. For dichotomous
+outcomes, ergonomic interventions may reduce healthcare
+consumption compared to no treatment in the short term and may
+result in little to no difference in healthcare consumption in the long
+term.
+
+Limitations of the evidence included in the review
+We assessed the certainty of evidence for both primary and
+secondary outcomes (primary: pain, functional status, and workrelated outcomes; and secondary: global perceived effect, quality
+of life, healthcare consumption, and recurrence of injury, disorder
+or complaint) in the short term using the GRADEpro GDT software
+(GRADEpro GDT) [64, 65].
+There was moderate- to low-certainty evidence for ergonomic
+interventions compared to no treatment, usual care or placebo;
+low- to very low certainty evidence for ergonomic interventions
+compared to exercise, other ergonomic interventions or another
+active treatment; and very low certainty evidence for ergonomics
+interventions as an add-on to active treatment versus the active
+treatment alone for short-term pain, physical function, and workrelated (sick-leave) outcomes. We downgraded our certainty
+assessment due to small sample sizes and risk of bias. Most studies
+had flawed designs, lacking information on the randomisation
+procedure (n = 10) and allocation concealment (i.e. selection
+bias) (Cagnie 2017; Cheng 2007; Heuvel 2003; Kamwendo 1991;
+Ketola 2002; Lee 2017; Lundblad 1999; Rempel 1999; Rempel
+2007; Tittiranonda 1999), and the intention-to-treat analysis (n =
+12) (i.e. attrition bias) (Cheng 2007; Dropkin 2015; Esmaeilzadeh
+2012; Heuvel 2003; Kamwendo 1991; Ketola 2002; Lundblad
+1999; Marangoni 2010; Martimo 2010; Rempel 1999; Rempel 2007;
+Shariat 2018). Furthermore, blinding was not possible in many
+of these pragmatic studies (i.e. performance or detection bias).
+Therefore, drawing certain conclusions about the effectiveness of
+interventions was difficult.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+The aim of this review was to summarise the existing evidence
+concerning the efficacy of ergonomic interventions in work-related
+CANS. We performed a broad search strategy aimed at finding
+all trials including people suffering from work-related CANS, with
+two independent review authors checking a large number of
+references. Although we included 20 RCTs overall, the number
+of studies for each individual comparison was small (range of
+one to six studies per meta-analysis). Acute and chronic CANS
+may differ in symptom duration, prognosis, and response to
+intervention, but subgroup analyses based on symptom duration
+were not feasible due to the limited number of included studies.
+Ergonomic interventions primarily target workplace exposures and
+biomechanical risk factors, which are relevant across both acute
+and chronic presentations. Therefore, we combined acute and
+chronic conditions in the analysis to maximise statistical power and
+provide a more stable and reliable overall estimate of effect.
+A wide range of outcomes were used to evaluate the interventions,
+and the analyses were further subdivided across different
+intervention-outcome combinations that we considered too
+different to be combined (i.e. specific versus non-specific CANS;
+continuous and dichotomous outcomes). The small sample sizes
+(six studies had less than 25 participants in the smallest treatment
+arm) included in these intervention-outcome combinations may
+also have led to a lack of power to detect small differences in
+outcomes.
+There were studies involving men and women and different age
+groups. The studies mostly involved people with non-specific CANS
+(n = 16 studies). This review contributes to the body of knowledge
+of non-specific work-related disorders. Furthermore, most studies
+(n = 14) included only office workers or computer operators. Thus,
+the evidence might be less applicable to manual labourers or
+technicians.
+
+Limitations of the review processes
+To eliminate bias, we conducted this review based on the
+peer-reviewed and pre-approved published protocol [42]. The
+important steps of the review, such as study selection, data
+extraction, and assessment of the risk of bias, were independently
+carried out by a team of three or four review authors, and
+we resolved disagreements through discussion and consensus
+decision-making. We carried out a comprehensive search strategy
+without any restrictions on language; we screened the references of
+identified trials and systematic reviews; and we contacted experts
+in the field of research.
+Even though our search strategy was comprehensive, there is
+still a risk that relevant studies may not have been identified.
+Most importantly, difficulties we found were: lack of a definition
+of work-relatedness, the wide variety of ergonomic interventions
+used to treat people with possible CANS, and the overall poor
+methodological quality. There is no clear definition of the workrelatedness of complaints. In the included trials, the definition of
+the study population was difficult and subjective. Therefore, it is
+possible we have missed studies that could be included in this
+review.
+Clinical heterogeneity was another problem. We included three
+main groups of interventions: each of these intervention groups
+consists of participants with specific and non-specific CANS,
+with variation in occupations (e.g. office workers or manual
+
+Cochrane Database of Systematic Reviews
+
+labourers), duration of complaints (acute and chronic), and
+location of symptoms. We were unable to assess the risk of
+publication bias adequately because of the small number of
+studies assessing similar interventions and outcomes. We avoided
+duplicate publication bias by dividing the number of participants
+appropriately in cases where study data were used for multiple
+comparisons. We were not able to obtain missing data for four
+studies (Kamwendo 1991; Marangoni 2010; Rempel 2007; Ripat
+2006).
+
+Agreements and disagreements with other studies or
+reviews
+Although this version of the review includes five additional trials
+compared to the previous version [41], the main conclusion that
+no clear evidence was found for the effectiveness of ergonomic
+intervention remains. The results of this updated review are
+consistent with the previous review.
+Most reviews in this area have focused on evaluating the
+efficacy of ergonomic interventions for preventing or reducing
+work-related musculoskeletal disorders. Two previous systematic
+reviews involving the general working population have reported
+conflicting results of workplace ergonomics on musculoskeletal
+disorders [36, 100]. Hoe and colleagues [36] included 15 studies
+(only one study had low risk of bias), and found inconsistent
+evidence regarding the effect of ergonomic interventions, such as
+using an arm support with a computer mouse, to prevent workrelated musculoskeletal disorders (MSDs) amongst office workers.
+By contrast, Hoosain and colleagues [100] included 28 studies
+and found positive effects for the use of ergonomic controls (job
+task adaptations, job rotation or alternate placement), ergonomic
+training and workstation adjustments (work environment/work
+station or alternate ergonomic modifications) to reduce pain,
+reduce musculoskeletal sick leave and improve functional status
+amongst office employees with work-related upper extremity
+disorders, although these intervention categories had only a few
+high-quality studies.
+Our conclusion is similar to that of a large systematic review
+by Sundstrup and colleagues [38], which included 13 studies
+and found no effect of workplace ergonomics (based on five
+interventions from high-quality studies, and five interventions
+from medium-quality studies) and no benefit of participatory
+ergonomics (based on three interventions from high-quality
+studies, and four interventions from medium-quality studies) to
+reduce musculoskeletal pain, symptoms and discomfort in adult
+workers with physically demanding work and MSD.
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+• Current evidence does not support the use of ergonomic
+interventions as a stand-alone treatment for reducing pain,
+improving function or facilitating recovery in people with
+complaints of the arm, neck, or shoulder (CANS) in the short
+term.
+• Ergonomic strategies may still have value in specific subgroups
+(e.g. specific CANS) or as part of a broader workplace or
+rehabilitation programme, but supporting evidence is limited
+and uncertain.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+• Considering the methodological flaws and high risk of bias
+amongst included studies, we cannot make recommendations
+for practice. Future studies with low risk of bias are likely to affect
+the conclusions of this review.
+
+Implications for research
+We identified that there is no clear information on how to define
+work-related musculoskeletal complaints of the arm, neck or
+shoulder. This meant it was challenging for review authors to agree
+on the definition of the study population. We excluded a number
+of trials because it was unclear: 1) if a complaint was work-related
+or not, and 2) if participants had pain or were at risk of pain or if
+it was a combination of the two. Consequently, there is a need for
+more high-quality randomised controlled trials (RCTs) with a clear
+definition and explanation of work-related CANS.
+We identified significant heterogeneity between the studies, and
+all studies were at high risk of bias. Consequently, there is a need
+for more trials with a low risk of bias that examine the effect of
+ergonomic interventions for work-related CANS. The main risks of
+bias that we identified in the included studies concerned blinding
+and allocation concealment (performance bias), and data analysis
+(attrition bias). Although blinding of participants and personnel is
+difficult to achieve for ergonomic interventions, researchers need
+to consider adequately powered trials that focus on appropriate
+allocation concealment, blinding of participants and the person
+delivering the intervention (e.g. therapist) where possible or use of
+independent blinded assessors, and adequate data presentation
+and analysis.
+
+Cochrane Database of Systematic Reviews
+
+DECLARATIONS AND CONTRIBUTIONS
+Acknowledgements
+We thank Ms Julitta Boschman and Mr Jani Ruotsalainen, former
+Managing Editors of the Cochrane Work Review Group, for their
+assistance and advice in setting up and managing this review.
+We also thank Ms Ana Shah Hosseani, GSH UTS librarian support
+personal for her help with the search strategies for this review.
+Professor Sita Bierma Zeinstra (SBZ) contributed to the conception
+and design of the study. Prior to manuscript submission, SBZ
+requested withdrawal from authorship and is therefore not
+included in the author list.
+Editorial and peer-reviewer contributions
+Cochrane Work Review Group supported the authors in the
+development of this systematic review.
+The following people conducted the editorial process for this
+review.
+
+Finally, the inclusion criteria of the selected trials were limited
+to office workers and computer operators, which may limit
+the applicability of the findings to other occupational groups,
+such as manual workers and technicians. This limitation should
+be considered when interpreting the results. It is worth
+emphasising that future studies should include a wider range of
+occupations and workplace exposures to determine whether the
+effects of ergonomic interventions are consistent across different
+occupational settings. This would contribute to the generalisability
+and applicability of findings to a broader workforce.
+
+• Sign-off Editor (final editorial decision): Professor Roger Chou,
+Oregon Health Sciences University, USA
+• Managing Editor (selected peer reviewers, provided editorial
+guidance to authors, edited the article): Jessica R Thomas,
+Cochrane Work Review Group
+• Editorial Assistant (conducted editorial policy checks, selected
+peer reviewers, collated peer-reviewer comments and
+supported editorial team): Cynthia Stafford, Cochrane Central
+Editorial Service
+• Copy Editor (copy editing and production): Cochrane Central
+Production Service
+• Peer reviewers (provided comments and recommended an
+editorial decision): Professor Alexis Descatha, MD, Univ Angers
+Inserm CHU Angers, Indiana University, Hofstra/Northwell, USA
+(clinical/content review); Brian Duncan (patient and public
+review); Dr Kerry Dwan, University of York (methods review); Jo
+Platt, Central Editorial information Specialist (search review).
+One additional peer reviewer provided peer review but chose
+not to be publicly acknowledged.
+
+SUPPLEMENTARY MATERIALS
+
+Contributions of authors
+
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD014644.pub2.
+
+PM and PS performed the search.
+
+Supplementary material 1 Search strategies
+
+PM, PS, JT, ST and APV selected studies, extracted data, and
+performed RoB assessment.
+
+Supplementary material 2 Characteristics of included studies
+
+PM and APV performed the heterogeneity analyses.
+
+Supplementary material 3 Characteristics of excluded studies
+
+PM and PS performed the GRADE analyses.
+
+Supplementary material 4 Characteristics of studies awaiting
+classification
+
+PM, PS, JT, ST, SS, BK, and APV collaboratively contributed in
+interpreting the results and in reviewing the final draft of the review.
+
+Supplementary material 5 Characteristics of ongoing studies
+
+Note: PM will be responsible for leading on a future update of this
+review.
+
+Supplementary material 6 Analyses
+Supplementary material 7 Data package
+Supplementary material 8 Criteria for a judgement of 'Yes' for the
+sources of risk of bias
+
+Declarations of interest
+PM: none known.
+PS: none known.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+ST: none known.
+
+External sources
+
+JT: none known.
+
+• The Danish Working Environment Research Fund, Denmark
+
+SBZ: none known.
+SS: none known.
+BK: none known.
+APV: none known.
+
+Sources of support
+Internal sources
+• Discipline of Physiotherapy, School of Human Performance,
+Rehabilitation and Population Health, Faculty of Health,
+University of Technology Sydney, Australia
+
+A Danish Working Environment Research Fund (2022-2023) was
+received for this Cochrane review.
+
+Registration and protocol
+The protocol for this review was registered and published within
+the Cochrane Database of Systematic Reviews in 2022 (DOI:
+10.1002/14651858.CD014644) [42].
+
+Data, code and other materials
+Not applicable
+
+Disclosure of artificial intelligence use
+Not applicable
+
+The first and second authors received institutional support in
+the form of protected research time to undertake the review.
+
+History
+Protocol first published: Issue 9, 2022
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Boocock MG, Collier JM, McNair PJ, Simmonds M, Larmer PJ,
+Armstrong B. A framework for the classification and diagnosis
+of work-related upper extremity conditions: systematic
+review. Seminars in Arthritis & Rheumatism 2009;38(4):296-311.
+[MEDLINE: 18280546]
+2. Huisstede BM, Miedema HS, Verhagen AP, Koes BW,
+Verhaar JA. Multidisciplinary consensus on the terminology and
+classification of complaints of the arm, neck and/or shoulder.
+Occupational and Environmental Medicine 2007;64(5):313-9.
+3. Gerr F, Marcus M, Monteilh C. Epidemiology of
+musculoskeletal disorders among computer users: lesson
+learned from the role of posture and keyboard use. Journal of
+Electromyography and Kinesiology 2004;14:25-31.
+4. Klussmann A, Gebhardt H, Liebers F, Rieger MA.
+Musculoskeletal symptoms of the upper extremities and the
+neck: a cross-sectional study on prevalence and symptompredicting factors at visual display terminal (VDT) workstations.
+BMC Musculoskeletal Disorders 2008;9:96.
+5. Staal JB, De Bie RA, Hendriks EJ. Aetiology and management
+of work-related upper extremity disorders. Best Practice &
+Research Clinical Rheumatology 2007;21(1):123-33. [MEDLINE:
+17350548]
+6. Andersen JH, Fallentin N, Thomsen JF, Mikkelsen S.
+Risk factors for neck and upper extremity disorders among
+computers users and the effect of interventions: an overview of
+systematic reviews. PLOS One 2011;6(5):e19691.
+7. Ma CC, Gu JK, Charles LE, Andrew ME, Dong RG, Burchfiel CM.
+Work-related upper extremity musculoskeletal disorders in the
+United States: 2006, 2009, and 2014 National Health Interview
+Survey. Work 2018;60(2):623-34.
+8. Melhorn JM. Cumulative trauma disorders and repetitive
+strain injuries. The future. Clinical Orthopaedics & Related
+Research 1998;351:107-26. [MEDLINE: 9646754]
+9. Punnett L, Wegman DH. Work-related musculoskeletal
+disorders: the epidemiologic evidence and the debate. Journal
+of Electromyography and Kinesiology 2004;14(1):13-23.
+10. Alghadir A, Anwer S. Prevalence of musculoskeletal pain in
+construction workers in Saudi Arabia. Scientific WorldJournal
+2015;2015:529873.
+11. Inbaraj LR, Haebar OJ, Saj F, Dawson S, Paul P,
+Prabhakar AK, et al. Prevalence of musculoskeletal disorders
+among brick kiln workers in rural Southern India. Indian Journal
+of Occupational and Environmental Medicine 2013;17(2):71-5.
+12. Loghmani A, Golshiri P, Zamani A, Kheirmand M, Jafari N.
+Musculoskeletal symptoms and job satisfaction among
+office-workers: a cross-sectional study from Iran. Acta Medica
+Academica 2013;42:46-54.
+13. Meo SA, Alsaaran ZF, Alshehri MK, Azam Khashougji M,
+Almeterk AA, Almutairi SF, et al. Work-related musculoskeletal
+symptoms among building construction workers in
+
+Riyadh, Saudi Arabia. Pakistan Journal of Medical Sciences
+2013;29(6):1394-9.
+14. Piedrahita H. Costs of work-related musculoskeletal
+disorders (MSDs) in developing countries: Colombia case.
+International Journal of Occupational Safety and Ergonomics
+2006;12:379-86.
+15. Shabbir M, Rashid S, Umar B, Ahmad A, Ehsan S. Frequency
+of neck and shoulder pain and use of adjustable computer
+workstation among bankers. Pakistan Journal of Medical
+Sciences 2016;32(2):423-6.
+16. Vos T, Flaxman AD, Naghavi M, Lozano R, Michaud C,
+Ezzati M, et al. Years lived with disability (YLDs) for 1160
+sequelae of 289 diseases and injuries 1990–2010: a systematic
+analysis for the Global Burden of Disease Study 2010. Lancet
+2012;380:2163-96.
+17. Bongers PM, Ijmker S, Van den Heuvel S, Blatter BM.
+Epidemiology of work related neck and upper limb problems:
+psychosocial and personal risk factors (part I) and effective
+interventions from a bio behavioural perspective (part II).
+Journal of Occupational Rehabilitation 2006;16:279-302.
+18. Eltayeb SM, Staal JB, Hassan AA, Awad SS, De Bie RA.
+Complaints of the arm, neck and shoulder among computer
+office workers in Sudan: a prevalence study with validation
+of an Arabic risk factors questionnaire. Environmental Health
+2008;27(7):33.
+19. Faryza E, Murad MS, Anwar S. A study of work related
+complaints of arm, neck and shoulder (cans) among office
+workers in Selangor and Kuala Lumpur. Malaysian Journal of
+Public Health Medicine 2015;15:8-16.
+20. Mohan V, Inbaraj LR, George CE, Norman G. Prevalence
+of complaints of arm, neck, and shoulders among computer
+professionals in Bangalore: a cross-sectional study. Journal of
+Family Medicine and Primary Care 2019;8(1):171-7.
+21. Ranasinghe P, Perera YS, Lamabadusuriya DA, Kulatunga S,
+Jayawardana N, Rajapakse S, et al. Work related complaints
+of neck, shoulder and arm among computer office workers: a
+cross-sectional evaluation of prevalence and risk factors in a
+developing country. Environmental Health 2011;10:70.
+22. Shanahan EM, Jezukaitis P. Work related upper limb
+disorders. Australian Family Physician 2006;35(12):946-50.
+[MEDLINE: 17149466]
+23. Health and Safety Executive (HSE). Musculoskeletal
+disorders. https://www.hse.gov.uk/statistics/causdis/
+musculoskeletal/uln.htm (accessed 27 July 2010).
+24. Armstrong TJ, Buckle P, Fine LJ, Hagberg M, Jonsson B,
+Kilbom A, et al. A conceptual model for work-related neck and
+upper-limb musculoskeletal disorders. Scandinavian Journal
+of Work, Environment & Health 1993;19(2):73-84. [MEDLINE:
+8316782]
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+25. Feleus A, Bierma-Zeinstra SM, Miedema HS, Verhagen AP,
+Nauta AP, Burdorf A, et al. Prognostic indicators for nonrecovery of non-traumatic complaints at arm, neck
+and shoulder in general practice – 6 months follow-up.
+Rheumatology 2007;46(1):169-76. [MEDLINE: 16799176]
+26. Karels CH, Bierma-Zeinstra SM, Burdorf A, Verhagen AP,
+Nauta AP, Koes BW. Social and psychological factors influenced
+the course of arm, neck and shoulder complaints. Journal of
+Clinical Epidemiology 2007;60(8):839-48. [MEDLINE: 17606181]
+27. Roquelaure Y, Ha C, Rouillon C, Fouquet N, Leclerc A,
+Descatha A, et al. Risk factors for upper-extremity
+musculoskeletal disorders in the working population. Arthritis
+and Rheumatism 2009;61(10):1425-34. [MEDLINE: 19790112]
+28. Swedish Agency for Health Technology Assessment and
+Assessment of Social Services (SBU). Occupational exposures
+and complaints of neck, shoulder, arm, or hand: a systematic
+review. SBU Assessment 2022(349):-.
+29. IJmker S, Huysmans MA, Blatter BM, Van der Beek AJ, Van
+Mechelen W, Bongers PM. Should office workers spend fewer
+hours at their computer? A systematic review of the literature.
+Occupational & Environmental Medicine 2007;64(4):211-22.
+[MEDLINE: 17095550]
+30. Van Tulder M, Malmivaara A, Koes B. Repetitive strain injury.
+Lancet 2007;369(9575):1815-22. [MEDLINE: 17531890]
+31. Hutting N, Engels JA, Staal JB, Heerkens YF, Nijhuis-van der
+Sanden MWG. Development of a self-management intervention
+for employees with complaints of the arm, neck and/or
+shoulder (CANS): a focus group study with experts. Journal of
+Occupational Medicine and Toxicology 2015;10(9):1-16. [DOI:
+10.1186/s12995-015-0051-z]
+32. Bergqvist U, Wolgast E, Nilsson B, Voss M. Musculoskeletal
+disorders among visual display terminal workers: individual,
+ergonomic, and work organizational factors. Ergonomics
+1995;38(4):763-76.
+33. Shariat A, Cleland JA, Danaee M, Kargarfard M, Sangelaji B,
+Tamrin SB. Effects of stretching exercise training and ergonomic
+modifications on musculoskeletal discomforts of office workers:
+a randomized controlled trial. Brazilian Journal of Physical
+Therapy 2018;22(2):144-53.
+34. Scheer SJ, Mital A. Ergonomics. Archives of Physical
+Medicine and Rehabilitation 1997;78(3):36-45. [DOI: 10.1016/
+s0003-9993(97)90406-8]
+35. Waters TR. Introduction to ergonomics for healthcare
+workers. Rehabilitation Nursing 2010;35(5):185-91. [DOI:
+10.1002/j.2048-7940.2010.tb00046.x]
+36. Hoe VC, Urquhart DM, Kelsall HL, Zamri EN, Sim MR.
+Ergonomic interventions for preventing work-related
+musculoskeletal disorders of the upper limb and neck
+among office workers. Cochrane Database of Systematic
+Reviews 2018, Issue 10. Art. No: CD008570. [DOI:
+10.1002/14651858.CD008570.pub3]
+
+Cochrane Database of Systematic Reviews
+
+37. Miedema HS, Feleus A. Guideline ‘Nonspecific
+Complaints of Arm, Neck and/or Shoulder (CANS). Acta
+Scientific Orthopaedics 2022;5(8):56-64. [DOI: 10.31080/
+ASOR.2022.05.0529]
+38. Sundstrup E, Seeberg KGV, Bengtsen E, Andersen LL. A
+systematic review of workplace interventions to rehabilitate
+musculoskeletal disorders among employees with physical
+demanding work. Journal of Occupational Rehabilitation
+2020;30(4):588-612.
+39. Karjalainen KA, Malmivaara A, Van Tulder MW,
+Roine R, Jauhiainen M, Hurri H, et al. Biopsychosocial
+rehabilitation for upper limb repetitive strain injuries in
+working age adults [withdrawn]. Cochrane Database of
+Systematic Reviews 2000, Issue 3. Art. No: CD002269. [DOI:
+10.1002/14651858.CD002269.pub2]
+40. Verhagen AP, Karels C, Bierma-Zeinstra SM, Burdorf L,
+Feleus A, Dahaghin S, et al. Ergonomic and physiotherapeutic
+interventions for treating work-related complaints of the
+arm, neck or shoulder in adults. Cochrane Database of
+Systematic Reviews 2006, Issue 3. Art. No: CD003471. [DOI:
+10.1002/14651858.CD003471.pub3]
+41. Verhagen AP, Bierma-Zeinstra SM, Burdorf A, Stynes SM,
+De Vet HC, Koes BW. Conservative interventions for treating
+work-related complaints of the arm, neck or shoulder in adults.
+Cochrane Database of Systematic Reviews 2013, Issue 12. Art.
+No: CD008742. [DOI: 10.1002/14651858.CD008742.pub2]
+42. Mehta P, Stubbs P, Tamminga SJ, Bierma-Zeinstra SMA,
+Stynes SM, Koes BW, et al. Ergonomic interventions for treating
+work-related complaints of the arm, neck or shoulder in adults.
+Cochrane Database of Systematic Reviews 2022, Issue 9. Art. No:
+CD014644. [DOI: 10.1002/14651858.CD014644]
+43. Stubbs PW, Mehta P, Trøstrup J, Tamminga SJ, Stynes SM,
+Koes BW, et al. Exercise interventions for treating workrelated complaints of the arm, neck or shoulder in adults.
+Cochrane Database of Systematic Reviews 2025, Issue 4. Art. No:
+CD014643. [DOI: 10.1002/14651858.CD014643]
+44. Higgins JPT, Lasserson T, Thomas J, Flemyng E, Churchill R.
+Methodological Expectations of Cochrane Intervention Reviews.
+Cochrane August 2023.
+45. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. BMJ 2021;372:n71.
+[DOI: 10.1136/bmj.n71]
+46. Maxwell LJ, Jones C, Bingham CO, Boers M, Boonen A,
+Choy E, et al. Defining domains: developing consensus-based
+definitions for foundational domains in OMERACT core outcome
+sets. Seminars in Arthritis and Rheumatism 2024;66:152423.
+[DOI: 10.1016/j.semarthrit.2024.152423]
+47. Sriwatanakul K, Kelvie W, Lasagna L, Calimlim JF, Weis OF,
+Mehta G. Studies with different types of visual analog scales for
+measurement of pain. Clinical Pharmacology & Therapeutics
+1983;34(2):234-9. [MEDLINE: 6872418]
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+48. Von Korff M, Jensen MP, Karoly P. Assessing global pain
+severity by self-report in clinical and health services research.
+Spine 2000;25(24):3140-51. [MEDLINE: 11124730]
+49. Vernon H. The Neck Disability Index: state-of-theart, 1991-2008. Journal of Manipulative and Physiological
+Therapeutics 2008;31 (7):491-502. [DOI: 10.1016/
+j.jmpt.2008.08.006]
+50. Fries JF, Spitz PW, Young DY. The dimensions of health
+outcomes: the health assessment questionnaire, disability
+and pain scales. Journal of Rheumatology 1982;9(5):789-93.
+[MEDLINE: 7175852]
+51. Hudak PL, Amadio PC, Bombardier C. Development of an
+upper extremity outcome measure: the DASH (Disabilities of
+the Arm, Shoulder and Hand) [corrected]. The Upper Extremity
+Collaborative Group (UECG). American Journal of Industrial
+Medicine 1996;29(6):602-8. [MEDLINE: 8773720]
+52. Beurskens AJ, De Vet HC, Koke AJ. Responsiveness of
+functional status in low back pain: a comparison of different
+instruments. Pain 1996;65(1):71-6. [MEDLINE: 8826492]
+53. Ware JE Jr, Sherbourne CD. The MOS 36-item short-form
+health survey (SF-36). I. Conceptual framework and item
+selection. Medical Care 1992;30(6):473-83.
+54. Williams A. EuroQol – a new facility for the measurement of
+health-related quality of life. The EuroQol Group. Health Policy
+1990;16(3):199-208. [EMBASE: 1991010271]
+55. De Bruin AF, Diederiks JP, De Witte LP, Stevens FC,
+Philipsen H. The development of a short generic version of
+the Sickness Impact Profile. Journal of Clinical Epidemiology
+1994;47(4):407-18.
+56. Lefebvre C, Glanville J, Briscoe S, Featherstone R,
+Littlewood A, Marshall C, et al. Chapter 4: Searching for
+and selecting studies. In: Higgins JP, Thomas J, Chandler J,
+Cumpston M, Li T, Page MJ, et al, editor(s). Cochrane Handbook
+for Systematic Reviews of Interventions Version 6.3 (updated
+February 2022). Cochrane, 2022. Available from https://
+www.cochrane.org/handbook.
+57. Higgins JP, Altman DG, Gøtzsche PC, Jüni P, Moher D,
+Oxman AD, et al; Cochrane Bias Methods Group; Cochrane
+Statistical Methods Group. The Cochrane Collaboration's
+tool for assessing risk of bias in randomised trials. BMJ
+2011;18(343):d5928. [DOI: 10.1136/bmj.d5928]
+58. Lau J, Ioannidis JP, Schmid CH. Quantitative synthesis
+in systematic reviews. Annals of Internal Medicine
+1997;127(9):820-6. [MEDLINE: 9382404]
+59. Cohen J. Statistical Power Analysis for the Behavioral
+Sciences. 2nd&nbsp; edition. Hillsdale, NJ: Lawrence Erlbaum
+Associates, Publishers, 1988.
+60. Campbell MK, Mollison J, Grimshaw JM. Cluster trials
+in implementation research: estimation of intracluster
+correlation coefficients and sample size. Statistics in Medicine
+2001;20(3):391-9.
+
+Cochrane Database of Systematic Reviews
+
+61. Higgins JP, Savović J, Page MJ, Elbers RG, Sterne JA.
+Chapter 10: Analysing data and undertaking meta-analyses.
+In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, et al, editor(s). Cochrane Handbook for Systematic
+Reviews of Interventions Version 6.3 (updated February 2022).
+The Cochrane Collaboration, 2022. Available from https://
+www.cochrane.org/handbook.
+62. Review Manager (RevMan). Version 11.9.1. The Cochrane
+Collaboration, 2026. Available at https://revman.cochrane.org.
+63. Higgins JP, Thompson SG, Deeks JJ, Altman DG. Measuring
+inconsistency in meta-analyses. BMJ 2003;7414:557-60.
+64. Grade Working Group. Grading quality of evidence and
+strength of recommendations. BMJ 2004;328(7454):1490.
+65. GRADEpro GDT. Hamilton (ON): McMaster University
+(developed by Evidence Prime), 2021. Available at https://
+gradepro.org.
+66. Dijkers M. Introducing GRADE: a systematic approach
+to rating evidence in systematic reviews and to guideline
+development, 2013. https:/ktdrr.org/products/update/v1n5/
+dijkers_ grade_ ktupdatev1n5.pdf (accessed prior to 3 August
+2022).
+67. Bernaards CM, Bosmans JE, Hildebrandt VH, Van
+Tulder MW, Heymans MW. The cost-effectiveness of a lifestyle
+physical activity intervention in addition to a work style
+intervention on recovery from neck and upper limb symptoms
+and pain reduction in computer workers. Occupational and
+Environmental Medicine 2011;68:265-72.
+68. Bernaards CM, Ariëns GAM, Knol DL, Hildebrandt VH.
+The effectiveness of a work style intervention and a life
+style physical activity intervention on the recovery from
+neck and upper limb symptoms in computer workers. Pain
+2007;132:142-53.
+69. Bernaards CM, Ariëns GAM, Hildebrandt VH. The
+(cost-)effectiveness of a lifestyle physical activity intervention in
+addition to a work style intervention on the recovery from neck
+and upper limb symptoms in computer workers; study protocol.
+BMC Musculoskeletal Disorders 2006;7:80.
+70. Bernaards CM, Ariëns GAM, Simons M, Knol DL,
+Hildebrandt VH. Improving work style behavior in computer
+workers with neck and upper limb symptoms. Journal of
+Occupational Rehabilitation 2008;18:87-101.
+71. Cagnie B, De Meulemeester K, Saeys L, Danneels L,
+Vandenbulcke L, Castelein B. The impact of different lenses on
+visual and musculoskeletal complaints in VDU workers with
+work-related neck complaints: a randomized controlled trial.
+Medicine 2017;96(1):e5709.
+72. Dropkin J, Kim H, Punnett L, Wegman DH, Warren N,
+Buchholz B. Effect of an office ergonomic randomised
+controlled trial among workers with neck and upper extremity
+pain. Occupational and Environmental Medicine 2015;72(1):6-14.
+73. Elabd AM, Ibrahim AR, Elhafez HM, Hussien HA, Elabd OM.
+Efficacy of kinesio taping and postural correction exercises on
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+levator scapula electromyographic activities in mechanical
+cervical dysfunction: a randomized blinded clinical trial.
+Journal of Manipulative and Physiological Therapeutics
+2020;43(6):588-96.
+
+84. Sundstrup E, Jakobsen MD, Brandt M, Jay K, Aagaard P,
+Andersen LL. Strength training improves fatigue resistance and
+self-rated health in workers with chronic pain: a randomized
+controlled trial. BioMed Research International 2016;2016:11.
+
+74. Lidegaard M, Jensen RB, Andersen CH, Zebis MK, Colado JC,
+Wang Y, et al. Effect of brief daily resistance training on
+occupational neck/shoulder muscle activity in office workers
+with chronic pain: randomized controlled trial. BioMed Research
+International 2013;2013:262386.
+
+85. Tittiranonda P, Rempel D, Armstrong T, Burastero S. Effect
+of four computer keyboards in computer users with upper
+extremity musculoskeletal disorders. American Journal of
+Industrial Medicine 1999;35:647-61.
+
+75. Andersen LL, Andersen CH, Sundstrup E, Jakobsen MD,
+Mortensen OS, Zebis MK. Central adaptation of pain perception
+in response to rehabilitation of musculoskeletal pain:
+randomized controlled trial. Pain Physician 2012;15(5):385-94.
+[PMID: 22996850]
+
+86. Esmaeilzadeh S, Ozcan E, Capan N. Effects of ergonomic
+intervention on work-related upper extremity musculoskeletal
+disorders among computer workers: a randomized controlled
+trial. International Archives of Occupational and Environmental
+Health 2012;Dec 23:epub.
+
+76. Andersen LL, Saervoll CA, Mortensen OS, Poulsen OM,
+Hannerz H, Zebis MK. Effectiveness of small daily amounts of
+progressive resistance training for frequent neck/shoulder pain:
+randomised controlled trial.. Pain 2011, Issue 152(2), 440-6.
+
+87. Esmaeilzadeh S, Ozcan E, Capan N. Effects of ergonomic
+intervention on work-related upper extremity musculoskeletal
+disorders among computer workers: a randomized controlled
+trial. International Archives of Occupational and Environmental
+Health 2014;87:73–83.
+
+77. Martimo KP, Shiri R, Miranda H, Ketola R, Varonen H, ViikariJuntura E. Effectiveness of an ergonomic intervention on the
+productivity of workers with upper extremity disorders - a
+randomized controlled trial. Scandinavian Journal of Work,
+Environment and Health 2010;36:25-33.
+
+88. Van den Heuvel SG, De Looze MP, Hildebrandt VH, Thé KH.
+Effects of software programs stimulating regular breaks and
+exercises on work-related neck and upper-limb disorders.
+Scandinavian Journal of Work, Environment and Health
+2003;29:106-16.
+
+78. Shiri R, Martimo KP, Miranda H, Ketola R, Kaila-Kangas L,
+Liira H, et al. The effect of workplace intervention on pain and
+sickness absence caused by upper-extremity musculoskeletal
+disorders. Scandinavian Journal of Work, Environment and
+Health 2011;37:120-8.
+
+89. Cheng ASK, Hung LK. Randomized controlled trial of
+workplace-based rehabilitation for work-related rotator
+cuff disorder. Journal of Occupational Rehabilitation
+2007;17:487-503.
+
+79. Martimo KP, Shiri R, Miranda H, Ketola R, Varonen H, ViikariJuntura E. Self-reported productivity loss among workers
+with upper-extremitydisorders. Scandinavian Journal of
+Work Environment, and Health 2009;35:301-8. [DOI: https://
+doi.org/10.5271/sjweh.1333]
+80. Shariat A, Cleland JA, Danaee M, Kargarfard M, Sangelaji B,
+Tamrin SBM. Effects of stretching exercise training and
+ergonomic modifications on musculoskeletal discomforts of
+office workers: a randomized controlled trial. Brazilian Journal
+of Physical Therapy 2018;22(2):144-53.
+81. Sundstrup E, Jakobsen MD, Andersen CH, Jay K, Persson R,
+Aagaard P, et al. Effect of two contrasting interventions on
+upper limb chronic pain and disability: a randomized controlled
+trial. Pain Physician 2014;17(2):145-54.
+82. Sundstrup E, Jakobsen MD, Andersen CH, Jay K, Persson R,
+Aagaard P, et al. Participatory ergonomic intervention versus
+strength training on chronic pain and work disability in
+slaughterhouse workers: study protocol for a single-blind,
+randomized controlled trial. BMC Musculoskeletal Disorders
+2013;14(67):14-67.
+83. Andersen LL, Persson R, Jakobsen MD, Sundstrup E.
+Psychosocial effects of workplace physical exercise among
+workers with chronic pain: randomized controlled trial.
+Medicine (Baltimore) 2017;96(1):e5709.
+
+90. Kamwendo K, Linton SJ. A controlled study of the effect
+of neck school in medical secretaries. Scandinavian Journal of
+Rehabilitation Medicine 1991;23:143-52.
+91. Ketola R, Toivonen R, Häkkänen M, Luukkonen R, Takala EP,
+Viikari-Juntura E. Effects of ergonomic intervention in work with
+video display units. Scandinavian Journal of Work, Environment
+and Health 2002;28:18-24.
+92. Ketola R. Physical workload as a risk factor for symptoms
+in the neck and upper limbs: exposure assessment and
+ergonomic intervention. Journal of Sports Science and Medicine
+2004;3:1-46.
+93. Lee JH, Lee MY, Lim TH, Kim TY, Kim SM, Suh DW, et al.
+Effectiveness of an application-based neck exercise as a pain
+management tool for office workers with chronic neck pain and
+functional disability: a pilot randomized trial. European Journal
+of Integrative Medicine 2017;12:87-92.
+94. Lundblad I, Elert J, Gerdle B. Randomised controlled trial of
+physiotherapy and Feldenkrais interventions in female workers
+with neck-shoulder complaints. Journal of Occupational
+Rehabilitation 1999;9:179-94.
+95. Marangoni AH. Effects of intermittent stretching exercises
+at work on musculoskeletal pain associated with the use of a
+personal computer and the influence of media on outcome.
+Work 2010;36:27-37.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+96. Rempel D, Tittiranonda P, Burastero S, Hudes M, So Y.
+Effect of keyboard keyswitch design on hand pain. Journal of
+Occupational and Environmental Medicine 1999;41:111-9.
+97. Rempel DM, Wang P-C, Janowitz I, Harrison RJ, Yu F, Ritz BR.
+A randomized controlled trial evaluating the effects of a new
+task chair on shoulder and neck pain among sewing machine
+operators. Spine 2007;32:931-8.
+98. Wang PC, Harrison RJ, Yu F, Rempel DM, Ritz BR. Follow-up
+of neck and shoulder pain among sewing machine operators:
+
+Cochrane Database of Systematic Reviews
+
+the Los Angeles garment study. American Journal of Industrial
+Medicine 2010;52:352-60.
+99. Ripat J, Scatliff T, Giesvrecht E, Quanbury A, Friesen M,
+Kelso S. The effect of alternate style keyboards on severity
+of symptoms and functional status of individuals with work
+related upper extremity disorders. Journal of Occupational
+Rehabilitation 2006;16:707-18.
+100. Hoosain M, De Klerk S, Burger M. Workplace-based
+rehabilitation of upper limb conditions: a systematic review.
+Journal of Occupational Rehabilitation 2019;29(1):175-93.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Study,
+country of
+conduct
+
+Study type
+
+Population; type of CANS; sample size
+
+Key details of intervention
+
+Comparator
+
+Outcome domains and
+measures
+
+Time point
+of measurement
+
+Method of
+synthesis
+
+1
+
+Bernaards
+2006,
+Netherlands
+
+RCT
+
+Computer workers (working at
+least 3 days/wk) with frequent (at
+least once a week) or long-term
+(6-month) pain in neck and upper
+limb last 2 weeks; non-specific; n =
+466
+
+Behaviour
+change/interventions with regard
+to posture and/or
+work style
+
+Behaviour
+change/interventions with
+regard to posture and/or
+work style;
+usual care
+
+Pain intensity 11-point NRS;
+functional status - 11-point
+NRS; recovery
+- 7-point scale;
+work-related
+outcomes - sick
+leave; healthcare consumption
+
+6 months;
+
+MA
+
+Cagnie
+2017, Belgium
+
+Parallel RCT
+
+Visual display unit (VDU) workers
+(working at least 4 hr/day and 20
+hr/week) experiencing work-related neck/shoulder pain or discomfort for > 30 days during the last
+year; non-specific; n = 35
+
+Specifically designed equipment - progressive VDU lenses
+
+Active treatment - progressive lenses
+
+Pain - NRS;
+
+3 months;
+
+functional status - Neck Disability Index;
+
+6 months
+
+12 months
+Trusted evidence.
+Informed decisions.
+Better health.
+
+2
+
+Cochrane
+
+Number
+
+Library
+
+MA
+
+work-related
+outcomes - sick
+leave
+
+34
+
+3
+
+Cheng 2007,
+Hong Kong
+
+RCT
+
+Workers recruited from workers'
+compensation insurance companies, with prevalent work-related
+rotator cuff tendinitis; all sick listed
+> 90 days; specific; n = 103
+
+Biomechanical
+and ergonomic
+education
+
+Exercise
+
+Functional status - Shoulder
+Pain and Disability Index
+
+4 weeks
+
+MA
+
+4
+
+Dropkin
+2015, USA
+
+RCT
+
+Computer workers (working at
+least 4h/day) with non-specific
+neck/ upper extremity musculoskeletal pain (1 or greater on a 0
+to 4 pain scale); non-specific; n =
+113
+
+Specifically designed equipment - keyboard
+and mouse tray,
+touch pad for the
+non-dominant
+hand
+
+No treatment
+- usual keyboard and
+mouse
+
+Pain - modified
+5-point verbal
+rating scale
+
+7 months
+
+MA
+
+5
+
+Elabd 2020,
+Egypt
+
+Parallel RCT
+
+Students or office workers ages
+20 to 35 years referred by an orthopaedist with a diagnosis of me-
+
+Behaviour
+change/interventions with regard
+
+Active treatment - advice and kinesio-taping;
+
+Pain - NRS
+
+4 weeks
+
+MA
+
+Cochrane Database of Systematic Reviews
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ADDITIONAL TABLES
+Table 1. Overview of synthesis and included studies
+
+RCT
+
+advice and kinesio-taping
+and postural
+correction exercises
+
+Computer workers (working at
+least 3hrs/day or 15 hrs/ week) experiencing work-related upper extremity musculoskeletal disorders
+(WUEMSDs) within past 12 months;
+non-specific; n = 94
+
+Biomechanical
+and ergonomic
+education
+
+No treatment
+
+Pain - 0 to 10
+VAS;
+
+6 months
+
+MA
+
+Work-related
+outcomes - sick
+leave
+
+8 weeks
+
+MA
+
+Pain - VAS
+
+6 months
+
+Summary
+
+Pain - yes/no
+
+2 months;
+
+MA
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Esmaeilzadeh
+2014, Istanbul, Turkey
+
+to posture, and/
+or work style
+
+Cochrane
+
+6
+
+chanical neck dysfunction (MND);
+non-specific; n = 91
+
+Library
+
+functional status - Upper Extremity Function Scale (UEFS);
+work-related
+outcomes - sick
+leave;
+quality of life;
+healthcare consumption
+
+7
+
+8
+
+Heuvel 2003,
+Netherlands
+
+Kamwendo
+1991, Sweden
+
+Cluster RCT
+
+RCT
+
+Office workers (working 4 days/
+week in the office, 5 hours/day
+working on computers) with workrelated complaints in the
+neck, shoulders, arms, wrists,
+hands or fingers for at least 2
+weeks; non-specific; n = 286
+
+Behaviour
+change/interventions with regard
+to posture, and/
+or work style
+
+Active treatment - exercises;
+
+Working medical secretaries with
+chronic (> 12 months) neck/shoulder complaints; non-specific; n = 79
+
+Biomechanical
+and ergonomic
+education
+
+Biomechanical and ergonomic education and exercise;
+
+control - no
+treatment
+
+control - no
+treatment
+9
+
+Ketola 2002,
+Finland
+
+RCT
+
+Video display units (VDUs) workers
+(who use mouse) with neck/shoulder complaint > 1 month; non-specific; n = 124
+
+Specifically designed equipment
+
+Biomechanical and ergonomic education; con-
+
+10 months
+
+35
+
+Cochrane Database of Systematic Reviews
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of synthesis and included studies (Continued)
+
+trol - education
+RCT
+
+Biomechanical
+and ergonomic
+education
+
+Exercise
+
+11
+
+Lidegaard
+2013, Denmark
+
+Parallel RCT
+
+Office workers with self-reported
+neck/shoulder pain of at least 2/10
+during the previous 3 months; nonspecific; n = 30
+
+Behaviour
+change/interventions with regard
+to posture, and/
+or work style
+
+Exercise
+
+12
+
+Lundblad
+1999, Sweden
+
+RCT
+
+Factory workers (currently working
+female employees) with prevalent
+neck/shoulder complaints; nonspecific; n = 97
+
+Behaviour
+change/interventions with regard
+to posture, and/
+or work style
+
+13
+
+Marangoni
+2010, USA
+
+RCT
+
+University workers working at
+computers for prolonged periods
+of time, with work-related complaints of neck pain at least three
+weeks prior to the intake evaluation; n = 68
+
+14
+
+Martimo
+2010, Finland
+
+RCT
+
+15
+
+Rempel
+1999, USA
+
+16
+
+Rempel
+2007, USA
+
+Pain - VAS;
+
+36
+
+8 weeks
+
+MA
+
+Pain intensity (0
+to 10)
+
+12 months
+
+MA
+
+Exercise; control - no treatment
+
+Pain - VAS;
+
+12 months
+
+MA
+
+Behaviour
+change/interventions with regard
+to posture, and/
+or work style
+
+Exercise; control - no treatment
+
+Pain - VAS
+
+2 weeks
+
+Summary
+
+Workers (18 to 60 years) with symptoms in the upper extremities,
+started < 30 days prior to the consultation; non-specific; n = 177
+
+Specifically designed equipment
+
+Usual care
+
+Pain - VAS;
+
+3 months;
+
+MA
+
+work-related
+outcomes - sick
+leave
+
+12 months
+
+RCT
+
+Full-time laboratory personnel (using a computer for > 2hrs/day) with
+prevalent carpal tunnel syndrome
+(CTS) within 6 months; specific; n =
+24
+
+Specifically designed equipment - Protouch
+keyboard
+
+Specifically designed
+equipment MacPro Plus
+keyboard;
+conventional
+keyboard
+
+Pain - Likert
+scale
+
+3 months
+
+MA
+
+RCT
+
+Sewing machine operators (working > 20 hours/week), with chronic
+neck and shoulder pain; n = 277
+
+Specifically designed equipment - ergonom-
+
+Specifically designed
+equipment -
+
+Pain
+
+Monthly
+
+Summary
+
+Functional status - Neck Disability Index
+
+functional status - disability
+
+Cochrane Database of Systematic Reviews
+
+Office workers (working > 6h work
+on a computer) with complaints of
+neck pain for > 6 months; non-specific; n = 20
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Lee 2017,
+Korea
+
+Cochrane
+
+10
+
+Library
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of synthesis and included studies (Continued)
+
+control: chair
+with flat seat
+and miscellaneous items;
+
+Cochrane
+
+ics: chair with
+curved seat and
+miscellaneous
+items
+
+Library
+
+control: miscellaneous
+items
+17
+
+Ripat 2006,
+Canada
+
+RCT
+
+Office workers with two or more
+symptoms of work-related upper
+extremity disorder (WRUED) for >
+3 months; specific (carpal tunnel
+syndrome) and non-specific; n = 68
+
+Specifically designed equipment - The Microsoft Natural MultiMedia
+Keyboard - light
+touch
+
+Standard keyboard - Microsoft Natural - MN
+
+Symptom
+Severity Scale
+(SSS); Functional Status Scale
+(FSS)
+
+3 months; 6
+months
+
+Summary
+
+18
+
+Shariat 2018,
+Malaysia
+
+Parallel RCT
+
+Office workers (aged 20 to 50 years)
+with reported musculoskeletal disorders (MSDs) in at least one area
+of the body with medium/high
+severity of pain; non-specific; n =
+180
+
+Behaviour
+change/interventions with regard
+to posture, and/
+or work style
+
+Exercise; control - no treatment; both ergonomic and
+exercise
+
+Pain - Cornell
+Musculoskeletal Disorders
+Questionnaire
+(CMDQ)
+
+2 months;
+
+MA
+
+Sundstrup
+2014, Denmark
+
+Parallel RCT
+
+Slaughterhouse workers (working at least 30 hrs/week) that have
+shoulder, elbow/forearm, or hand/
+wrist pain of ≥ 3 (0 to 10) during the
+last 3 months; non-specific; n = 66
+
+Biomechanical
+and ergonomic
+education
+
+Exercise
+
+Pain - modified VAS 0 to 10;
+functional status - Disability of the Arm
+Shoulder and
+Hand (DASH)
+questionnaire;
+
+10 weeks
+
+MA
+
+6 months
+
+MA
+
+19
+
+6 months
+
+Tittiranonda
+1999, USA
+
+Block RCT
+
+Laboratory employees (full time)
+using computer keyboard (4 h/
+day or 20 h/week) with suspected carpal tunnel syndrome (CTS)
+or wrist tendonitis (complaints > 1
+week or occurring at least
+20 times in the last year); specific;
+n = 80
+
+Specifically designed equipment - Apple adjusted keyboard
+
+Specifically designed
+equipment comfort keyboard; Microsoft natural keyboard;
+control group
+- placebo with
+
+Pain (VAS);
+functional status - disability
+
+37
+
+Cochrane Database of Systematic Reviews
+
+quality of life
+20
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of synthesis and included studies (Continued)
+
+no changes in
+keyboard
+
+Cochrane
+
+Abbreviations: CANS: complaints of the arm, neck and shoulder; h: hours; MA: meta-analysis of standardised effect sizes; n: number; NRS: numerical rating scale; RCT: randomised
+controlled trials; VAS: visual analogue scale; wk: weeks
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+38
+
+Cochrane Database of Systematic Reviews
+
+Ergonomic interventions for treating work-related complaints of the arm, neck or shoulder in adults (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of synthesis and included studies (Continued)
+
+

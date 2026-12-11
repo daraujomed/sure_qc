@@ -825,3 +825,25 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - os PDFs foram movidos com `git mv` para `Referencia_PRIVADO/fontes_revisoes/`, somente leitura;
   - foram acrescentadas 33 linhas ao `SHA256SUMS.txt`, que passou a ter 129 linhas; a conferência das 129 deu OK.
 - **Próximo passo:** exame na ordem sorteada (v1.2, procedimento, item 2), começando pelas 33 revisões da janela principal e seguindo para as 77 da ampliação.
+
+### D-058 — 2026-12-11 — Regra operacional do E5 por meta-análise, fixada antes do exame do lote 4
+- **Status:** ✅ regra operacional do assistente (14:04, horário de Brasília). Detalha o E5 da v1.2 sem alterar o texto. Foi fixada antes de examinar a meta-análise de qualquer revisão do lote 4 ou da ampliação restante.
+- **Motivo:** nas revisões no formato novo da Cochrane, todas as análises ficam no material suplementar, mas alguns gráficos de floresta, em geral dos desfechos principais, aparecem no corpo do PDF como figuras com texto legível ("Study or Subgroup").
+  - O E5 da v1.2 exige o acesso aos "gráficos de floresta **da meta-análise-alvo**".
+  - O D-038 tratou "análises no material suplementar" como reprovação no E5. **Isso estava impreciso:** a CD015538 (A45, lote 2) foi excluída com esse motivo, mas o PDF dela traz 4 gráficos de floresta legíveis.
+- **Regra:** o acesso ao gráfico de floresta com dados por ensaio **no PDF** passa a ser o **4º requisito** na escolha da meta-análise-alvo (D-031), ao lado de:
+  - 3 ou mais ECR de grupos paralelos;
+  - desfecho dicotômico ou contínuo;
+  - 3 ou mais ensaios gratuitos.
+- **Aplicação:** percorrem-se os desfechos do SoF na ordem e fica a primeira meta-análise que cumpre os quatro requisitos. É o mesmo tratamento já dado ao E4 (D-031, D-038), que também é um critério de viabilidade, sem relação com os valores dos dados.
+- **Reprovação no E5:** a revisão reprova quando nenhuma meta-análise que cumpra os demais requisitos tem gráfico de floresta legível no PDF.
+- **Gráficos só em imagem:** um gráfico de floresta só em imagem, sem texto, conta como acessível se for legível em alta resolução. Nesse caso, R é lido duas vezes, de forma independente. Na triagem do lote 4 não houve nenhum caso assim: todas as figuras de floresta encontradas têm texto.
+- **Retroatividade:**
+  - a CD015538 (A45) será reexaminada com esta regra antes de seguir a ordem;
+  - as demais exclusões do lote 2 não dependem disso: foram por E2 ou E4, ou por revisões sem nenhum gráfico de floresta no PDF.
+- **Triagem já feita no lote 4** (`Selecao_PRIVADO/17_triagem_e5_lote4.tsv`; script `Referencia_PRIVADO/scripts/triagem_e5_tipo.py`): 14 das 33 revisões não têm **nenhum** gráfico de floresta no PDF. Foi conferido à mão para cada uma:
+  - zero blocos "Study or Subgroup";
+  - nenhuma figura de floresta na lista de figuras;
+  - presença de "Supplementary material … Analyses".
+  - **Reprovam no E5:** P1, P4, P35, P38, P39, P41, P54, P63, P64, P79, P91, P108, P155 e P175.
+  - As outras 19 seguem para o exame completo.

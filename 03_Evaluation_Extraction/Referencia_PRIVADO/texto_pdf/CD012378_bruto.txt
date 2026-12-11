@@ -1,0 +1,5173 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Inositol for infertile women with polycystic ovary syndrome
+(Review)
+Vercoe MA, Rodenburg C, Mackenzie-Proctor R, Jordan VMB, Hodgson R, Farquhar C, Showell
+MG, Supported by the Cochrane Gynaecology and Fertility Review Group
+
+Vercoe MA, Rodenburg C, Mackenzie-Proctor R, Jordan VMB, Hodgson R, Farquhar C, Showell MG, Supported by the Cochrane
+Gynaecology and Fertility Review Group.
+Inositol for infertile women with polycystic ovary syndrome.
+Cochrane Database of Systematic Reviews 2026, Issue 11. Art. No.: CD012378.
+DOI: 10.1002/14651858.CD012378.pub3.
+
+www.cochranelibrary.com
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+Figure 4..................................................................................................................................................................................................
+Figure 5..................................................................................................................................................................................................
+Figure 6..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+DECLARATIONS AND CONTRIBUTIONS.......................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+9
+10
+10
+13
+14
+17
+18
+21
+22
+23
+24
+25
+26
+26
+29
+36
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Inositol for infertile women with polycystic ovary syndrome
+Melissa A Vercoe1, Ciara Rodenburg1, Rebecca Mackenzie-Proctor1, Vanessa MB Jordan1, Ruth Hodgson1, Cindy Farquhar1, Marian G
+Showell1a, Supported by the Cochrane Gynaecology and Fertility Review Group
+1Department of Obstetrics, Gynaecology and Reproductive Sciences, Faculty of Medical and Health Sciences, University of Auckland,
+
+Auckland, New Zealand
+aORCID iD: https://orcid.org/0000-0002-1227-4303
+
+Contact: Marian Showell, m.showell@auckland.ac.nz.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New search for studies and content updated (conclusions changed), published in Issue 11, 2026.
+Citation: Vercoe MA, Rodenburg C, Mackenzie-Proctor R, Jordan VMB, Hodgson R, Farquhar C, Showell MG, Supported by the Cochrane
+Gynaecology and Fertility Review Group. Inositol for infertile women with polycystic ovary syndrome. Cochrane Database of Systematic
+Reviews 2026, Issue 11. Art. No.: CD012378. DOI: 10.1002/14651858.CD012378.pub3.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+This is an update of a previously published review. Women with infertility may use adjunctive therapies to improve reproductive outcomes.
+Myo-inositol and D-chiro-inositol are dietary supplements widely available and commonly used by women with polycystic ovary syndrome
+(PCOS; renamed polyendocrine metabolic ovarian syndrome (PMOS) in May 2026). The use of inositol for women with PCOS and infertility is
+based on proposed effects on insulin sensitivity and ovarian function. In clinical practice, myo-inositol is frequently prescribed for women
+with PCOS undergoing ovulation induction/intrauterine insemination or before in vitro fertilisation (IVF). However, the quality and certainty
+of the evidence supporting this practice remains unclear. This review aimed to assess the benefits and harms of inositol (including myoinositol and D-chiro-inositol) in women with PCOS experiencing infertility.
+Objectives
+To evaluate the benefits and harms of inositol oral supplementation for reproductive outcomes among women with polycystic ovary
+syndrome experiencing infertility.
+Search methods
+We searched CENTRAL (which includes trial registries), the Cochrane Gynaecology and Fertility Group Specialised Register, MEDLINE,
+Embase, PsycINFO, AMED, and Epistemonikos to 10 November 2025. We also checked reference lists and contacted experts in the field for
+any additional trials.
+Eligibility criteria
+We included randomised controlled trials (RCTs) that compared any type, dose, or combination of oral inositol versus placebo, no
+treatment, or another active intervention in women with PCOS and infertility. Trials that compared different types of inositol were also
+eligible.
+Outcomes
+Our critical outcomes were live birth and any adverse event (including miscarriage, multiple pregnancy, and ovarian hyperstimulation
+syndrome (OHSS)), as reported by trial investigators.
+Our important outcomes were clinical pregnancy and gestational diabetes.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Risk of bias
+We assessed risk of bias using the Cochrane RoB 1 tool.
+Synthesis methods
+Two review authors independently selected eligible studies, extracted data, and assessed risk of bias. We pooled studies using a fixed-effect
+model, and calculated odds ratios (ORs) with 95% confidence intervals (CIs). We assessed the overall certainty of evidence by applying
+GRADE. The primary analyses of all review outcomes were restricted to studies at low risk of selection bias. We also conducted sensitivity
+analyses including all studies.
+Included studies
+This review update included 21 studies involving 1634 women with PCOS and infertility who were trying to become pregnant. Sixteen
+studies and 1481 participants are new to this review. Studies took place in Iran, India, Italy, Albania, Germany, and Vietnam. All women
+included in these studies were receiving usual preconception care. All studies that met our eligibility criteria and had data for the outcomes
+of interest investigated myo-inositol.
+Synthesis of results
+We considered the certainty of the evidence to be low and very low, downgraded mainly due to indirectness and imprecision. The primary
+analysis included five studies.
+Myo-inositol compared to placebo or no treatment in women with polycystic ovary syndrome undergoing ovulation induction/
+intrauterine insemination
+One study with 120 women evaluated this comparison. As the certainty of the evidence was very low for all outcomes of interest, we are
+unsure whether myo-inositol, compared with no treatment, has an effect on live birth (OR 3.45, 95% CI 1.63 to 7.32), miscarriage (OR 1.27,
+95% CI 0.32 to 4.99), multiple pregnancy (OR 5.36, 95% CI 0.61 to 47.36), OHSS (OR 11.99, 95% CI 0.65 to 221.86), clinical pregnancy (OR
+3.45, 95% CI 1.63 to 7.32), or gestational diabetes (OR 1.73, 95% CI 0.39 to 7.58).
+Myo-inositol compared to placebo or no treatment in women with polycystic ovary syndrome undergoing in vitro fertilisation
+We are uncertain whether myo-inositol, compared with no treatment, has an effect on live birth (OR 2.42, 95% CI 0.75 to 7.83; 2 studies, 84
+women; very low-certainty evidence) and miscarriage (OR 2.09, 95% CI 0.18 to 24.61; 2 studies, 84 women; very low-certainty evidence). The
+analysis for multiple pregnancy included one trial with no events in either arm (34 women; very low-certainty evidence). Myo-inositol may
+increase clinical pregnancy rates slightly compared with no treatment (OR 2.34, 95% CI 1.07 to 5.11; 3 studies, 164 women; low-certainty
+evidence). No studies reported OHSS or gestational diabetes.
+Myo-inositol compared to another insulin-sensitising agent (metformin) in women with polycystic ovary syndrome undergoing in
+vitro fertilisation
+One study with 102 women evaluated this comparison. As the certainty of the evidence was very low for all reported outcomes of interest,
+we are unsure whether myo-inositol, compared with metformin, has an effect on live birth (OR 3.03, 95% CI 1.12 to 8.17), miscarriage (OR
+2.17, 95% CI 0.38 to 12.43), OHSS (OR 0.37, 95% CI 0.12 to 1.14), or clinical pregnancy (OR 3.19, 95% CI 1.28 to 7.95). The study did not report
+multiple pregnancy or gestational diabetes.
+Authors' conclusions
+In light of the very low-certainty evidence available from one study, we are unsure whether myo-inositol, compared with no treatment,
+has an effect on live birth, miscarriage, multiple pregnancy, OHSS, clinical pregnancy, or gestational diabetes in women with PCOS and
+infertility undergoing ovulation induction/intrauterine insemination.
+In studies comparing myo-inositol with no treatment in women undergoing IVF, the certainty of the evidence was very low for live birth,
+miscarriage, and multiple pregnancy. Low-certainty evidence from three of these studies indicated there may be a slight increase in clinical
+pregnancy rates for women taking myo-inositol compared with those receiving no treatment.
+In light of the very low-certainty evidence available from one study, we are unsure whether myo-inositol, compared with metformin, has
+an effect on live birth, miscarriage, OHSS, or clinical pregnancy in women undergoing IVF.
+Funding
+This Cochrane review had no dedicated funding.
+Registration
+Protocol (2016) available at https://doi.org/10.1002/14651858.CD012378.
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Previous review (2018) available at https://doi.org/10.1002/14651858.CD012378.pub2.
+
+PLAIN LANGUAGE SUMMARY
+Can inositol (a supplement that helps control blood sugar and hormones) help women with polycystic ovary syndrome (a common
+hormone condition that affects fertility) have a baby?
+Key messages
+• In general, we are unsure whether myo-inositol (a supplement that helps control blood sugar and hormones) can help women with
+polycystic ovary syndrome (a common hormone condition that affects fertility) have a baby. We are also unsure of its effect on unwanted
+events like losing a pregnancy.
+• In women having in vitro fertilisation (where eggs are collected from the ovaries and fertilised with sperm in a laboratory), myo-inositol,
+compared to routine treatment (folic acid), may increase slightly the chances of getting pregnant (confirmed by ultrasound), but not
+necessarily the chances of having a baby.
+• We need better studies to find out whether different types of inositol (myo-inositol and D-chiro-inositol) can help women with PCOS get
+pregnant safely. Studies should cover different stages of fertility treatment and also include women trying to get pregnant naturally.
+What is polycystic ovary syndrome?
+Polycystic ovary syndrome (PCOS), which was renamed polyendocrine metabolic ovarian syndrome (PMOS) in 2026, is a common hormone
+condition that affects about one in eight women worldwide. It can cause irregular periods, extra hair growth or hair loss, weight gain,
+difficulty getting pregnant, and mood problems. Although there is no cure for PCOS, treatments and lifestyle changes can help with
+symptoms.
+How could inositol help women with polycystic ovary syndrome get pregnant and have a baby?
+Women with PCOS may not ovulate regularly due to a hormone imbalance. Inositol is a natural substance found in foods like fruit, nuts,
+and beans, and the body also makes it from sugar. It is widely available as a dietary supplement, and early research suggests it may help
+the body use insulin better, which could improve hormone balance and help the ovary develop eggs.
+What did we want to find out?
+We wanted to see if taking inositol could help women with PCOS who are having trouble getting pregnant. Specifically, we wanted to know
+whether inositol:
+• improves women's chances of:
+◦ having a baby; or
+◦ getting pregnant (confirmed by ultrasound).
+• affects the risk of women:
+◦ losing a pregnancy;
+◦ having a multiple pregnancy (carrying two or more babies);
+◦ developing ovarian hyperstimulation syndrome (when the ovaries produce too many eggs at once); or
+◦ developing gestational diabetes (high blood sugar while pregnant).
+What did we do?
+We searched for studies that compared inositol with placebo (dummy treatment) or no treatment, or that compared different types of
+inositol, in women with PCOS who were trying to get pregnant, with or without fertility treatment. Fertility treatment includes:
+• ovulation induction, where medicines help the ovaries release eggs (ovulate);
+• intrauterine insemination, where prepared sperm is placed directly into the womb around the time of ovulation; and
+• in vitro fertilisation (IVF), where eggs are collected from the ovaries and fertilised with sperm in a laboratory.
+What did we find?
+We found 21 studies that included 1634 women with PCOS. Studies took place in Iran, India, Italy, Albania, Germany, and Vietnam. All the
+women were receiving routine pre-pregnancy care. Most studies looked at myo-inositol, which is a form of inositol. A few studies looked
+at another form called D-chiro-inositol, but they didn't report results we could use.
+Main results
+Our main results are based on studies that used an appropriate random method to assign women to treatment groups.
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+In women with PCOS undergoing ovulation induction or intrauterine insemination (1 study, 120 women), we are unsure about the effects
+of myo-inositol, compared to no treatment, on:
+•
+•
+•
+•
+•
+•
+
+having a baby;
+getting pregnant;
+losing a pregnancy;
+having a multiple pregnancy;
+developing ovarian hyperstimulation syndrome; or
+developing gestational diabetes.
+
+In women with PCOS undergoing in vitro fertilisation, we are unsure about the effects of myo-inositol, compared to no treatment, on:
+• having a baby (2 studies, 84 women);
+• losing a pregnancy (2 studies, 84 women); or
+• having a multiple pregnancy (1 study, 34 women).
+In these women, myo-inositol may slightly improve women's chances of getting pregnant (3 studies, 164 women). Compared to an expected
+pregnancy rate of 15% with no treatment, the chance of getting pregnant using myo-inositol may range from 15% to 46%.
+In women with PCOS undergoing in vitro fertilisation (1 study, 102 women), we are unsure about the effect of myo-inositol, compared to
+metformin (a pill that helps to lower blood sugar, commonly used for PCOS), on
+•
+•
+•
+•
+
+having a baby;
+getting pregnant;
+losing a pregnancy; or
+developing ovarian hyperstimulation syndrome.
+
+What are the limitations of evidence?
+We are not confident in the evidence, because some studies included few women, reported few events, or had weaknesses in their design.
+Some studies did not report the outcomes that matter most to women, such as having baby, losing a pregnancy, or unwanted effects of
+treatment.
+How up-to-date is this review?
+This review updates our previous review published in 2018. The evidence is current to 10 November 2025.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Myo-inositol compared to placebo or no treatment in women with polycystic ovary syndrome undergoing ovulation induction/intrauterine insemination
+
+Outcomes
+
+Anticipated absolute effects* (95% CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the evidence
+(GRADE)
+
+Risk with myo-inositol
+
+Live birth
+
+333 per 1000
+
+633 per 1000
+(449 to 785)
+
+OR 3.45
+(1.63 to 7.32)
+
+120
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+Adverse events: miscarriage
+
+67 per 1000
+
+83 per 1000
+(22 to 263)
+
+OR 1.27
+(0.32 to 4.99)
+
+120
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+Adverse events: multiple
+pregnancy
+
+17 per 1000
+
+83 per 1000
+(10 to 445)
+
+OR 5.36
+(0.61 to 47.36)
+
+120
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+Adverse events: ovarian
+hyperstimulation syndrome
+
+0 per 1000
+
+-- per 1000
+(0 to 0)
+
+OR 11.99
+(0.65 to 221.86)
+
+120
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+Clinical pregnancy
+
+333 per 1000
+
+633 per 1000
+(449 to 785)
+
+OR 3.45
+(1.63 to 7.32)
+
+120
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+Gestational diabetes
+
+50 per 1000
+
+83 per 1000
+(20 to 285)
+
+OR 1.73
+(0.39 to 7.58)
+
+120
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; OR: odds ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+5
+
+Cochrane Database of Systematic Reviews
+
+Risk with placebo
+or no treatment
+
+Comments
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: women with polycystic ovary syndrome undergoing ovulation induction/intrauterine insemination
+Setting: healthcare setting
+Intervention: myo-inositol
+Comparison: placebo or no treatment
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary syndrome
+undergoing ovulation induction/intrauterine insemination
+
+Library
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+Cochrane
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_465012082482494346.
+
+Library
+
+a Downgraded two levels for indirectness, as a single trial cannot represent all women with PCOS. Additionally, this trial only investigated one form of inositol.
+b Downgraded two levels due to imprecision (very low event numbers).
+
+Summary of findings 2. Summary of findings table - Myo-inositol compared to placebo or no treatment in women with polycystic ovary syndrome
+undergoing in vitro fertilisation
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+Myo-inositol compared to placebo or no treatment in women with polycystic ovary syndrome undergoing in vitro fertilisation
+Patient or population: women with polycystic ovary syndrome undergoing in vitro fertilisation
+Setting: healthcare setting
+Intervention: myo-inositol
+Comparison: placebo or no treatment
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with myo-inositol
+
+Live birth
+
+116 per 1000
+
+242 per 1000
+(90 to 507)
+
+OR 2.42
+(0.75 to 7.83)
+
+84
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+Adverse events: miscarriage
+
+23 per 1000
+
+47 per 1000
+(4 to 369)
+
+OR 2.09
+(0.18 to 24.61)
+
+84
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+Adverse events: multiple
+pregnancy
+
+Not pooled
+
+Not pooled
+
+Not pooled
+
+34
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowb,c
+
+No multiple pregnancies were recorded
+in either arm of the one study assessing
+this outcome. This implies that the sample size was too small to detect this rare
+adverse event.
+
+Adverse events: ovarian hyperstimulation syndrome not measured
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Not reported in this comparison
+
+6
+
+Cochrane Database of Systematic Reviews
+
+Risk with placebo or no treatment
+
+283 per 1000
+(153 to 463)
+
+OR 2.34
+(1.07 to 5.11)
+
+164
+(3 RCTs)
+
+⊕⊕⊝⊝
+Lowb
+
+Gestational diabetes - not
+measured
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Not reported in this comparison
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+CI: confidence interval; OR: odds ratio
+
+Cochrane
+
+145 per 1000
+
+Library
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Clinical pregnancy
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_465122378290976081.
+a Downgraded one level for indirectness, two trials cannot represent all women with PCOS. Additionally, the trials only investigated one form on inositol.
+b Downgraded two levels for imprecision (very low event numbers).
+c Downgraded two levels for indirectness, as a single trial cannot represent all women with PCOS. Additionally, this trial only investigated one form of inositol.
+
+Summary of findings 3. Summary of findings table - Myo-inositol compared to another insulin-sensitising agent (metformin) in women with
+polycystic ovary syndrome undergoing in vitro fertilisation
+Myo-inositol compared to another insulin-sensitising agent (metformin) in women with polycystic ovary syndrome undergoing in vitro fertilisation
+
+Outcomes
+
+Live birth
+
+Anticipated absolute effects* (95% CI)
+Risk with another
+insulin-sensitising
+agent (metformin)
+
+Risk with myo-inositol
+
+135 per 1000
+
+320 per 1000
+(148 to 560)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+OR 3.03
+(1.12 to 8.17)
+
+102
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b,c
+
+Comments
+
+7
+
+Cochrane Database of Systematic Reviews
+
+Patient or population: women with polycystic ovary syndrome undergoing in vitro fertilisation
+Setting: Healthcare setting
+Intervention: myo-inositol
+Comparison: another insulin-sensitising agent (metformin)
+
+OR 2.17
+(0.38 to 12.43)
+
+102
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b,c
+
+Adverse event: multiple pregnancy not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Adverse events: ovarian hyperstimulation syndrome
+
+231 per 1000
+
+100 per 1000
+(35 to 255)
+
+OR 0.37
+(0.12 to 1.14)
+
+102
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b,c
+
+Clinical pregnancy
+
+173 per 1000
+
+400 per 1000
+(211 to 625)
+
+OR 3.19
+(1.28 to 7.95)
+
+102
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b,c
+
+Gestational diabetes - not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Not reported in
+this comparison
+
+Not reported in
+this comparison
+
+Cochrane
+
+80 per 1000
+(15 to 332)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+38 per 1000
+
+Library
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Adverse events: miscarriage
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; OR: odds ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_465123019887631205.
+a Downgraded one level due to high risk of other bias (imbalance in baseline variables).
+b Downgraded two levels for indirectness, as a single trial cannot represent all women with PCOS. Additionally, this trial only investigated one form of inositol.
+
+8
+
+Cochrane Database of Systematic Reviews
+
+c Downgraded two levels due to imprecision (very low event numbers).
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+In 2026, polycystic ovary syndrome (PCOS) was renamed
+polyendocrine metabolic ovarian syndrome (PMOS) following an
+international multistep global consensus process. PMOS better
+reflects the broad endocrine and metabolic manifestations of the
+condition and moves away from the inaccurate implication that
+ovarian cysts are central to the disorder [1]. However, as the
+evidence included in this review predates this terminology change
+and was published using the term PCOS, we used PCOS throughout
+this review for consistency with the included literature.
+PCOS is a common heterogeneous endocrine disorder
+characterised by reproductive, metabolic, and psychological
+features. In adults, diagnosis requires at least two of the following
+three criteria, after alternative disorders have been excluded [2, 3].
+• Clinical or biochemical hyperandrogenism.
+• Ovulatory dysfunction, clinically reflected by irregular
+menstrual cycles.
+• Polycystic ovarian morphology, identified by ultrasound or by
+elevated serum anti-Müllerian hormone levels.
+PCOS is among the most common endocrine disorders affecting
+women of reproductive age, with a global prevalence of
+approximately 12.1% (95% confidence interval (CI) 9.8% to 14.8%)
+in adult women according to the Rotterdam diagnostic criteria [4].
+Prevalence and phenotype vary according to diagnostic criteria,
+ethnicity, and geographical region [4, 5].
+The aetiology of PCOS is multifactorial and not fully understood.
+Genetic, environmental, and metabolic factors contribute to
+its development [6, 7]. Insulin resistance and compensatory
+hyperinsulinaemia are important pathophysiological features
+contributing to both metabolic and reproductive manifestations [8,
+9]. Insulin resistance may occur across the body mass index (BMI)
+spectrum, although it may be more prevalent and severe in women
+with overweight or obesity [3, 10]. Reduced insulin sensitivity and
+compensatory hyperinsulinaemia can augment ovarian androgen
+production and contribute to hyperandrogenism, abnormal
+follicular development, and ovulatory dysfunction, while also
+reducing sex hormone-binding globulin concentrations [3, 10,
+11]. Metabolic and endocrine disturbances associated with PCOS,
+which may be exacerbated by excess adiposity, have also
+been associated with alterations in the follicular environment,
+oocyte developmental competence, and endometrial function
+[12, 13]. However, routinely available measures of insulin
+resistance have limited clinical utility, and contemporary guidelines
+do not recommend routine clinical measurement of insulin
+concentrations for diagnosis or management [3].
+Infertility is a common reproductive manifestation of PCOS,
+predominantly resulting from oligo-ovulation or anovulation, and
+PCOS is considered the most common cause of anovulatory
+infertility [3]. Population data suggest that approximately
+50% of women with PCOS experience primary infertility, and
+a further 25% experience secondary infertility [14]. During
+pregnancy, PCOS is associated with increased risks of gestational
+diabetes and hypertensive disorders of pregnancy, which may
+influence maternal and perinatal outcomes [3, 15, 16]. Beyond
+its reproductive manifestations, PCOS increases women's risk
+
+Cochrane Database of Systematic Reviews
+
+of impaired glucose tolerance and type 2 diabetes, excess
+adiposity, cardiovascular risk factors, endometrial hyperplasia and
+endometrial cancer, and adverse psychological outcomes [7, 17].
+First-line management of infertility in women with PCOS includes
+optimisation of preconception health and lifestyle factors (e.g.
+dietary modification, physical activity, and weight management
+where appropriate), which may improve ovulatory function and
+reproductive outcomes [18, 19]. In women with PCOS and
+anovulatory infertility without other infertility factors, letrozole
+is recommended as the first-line pharmacological ovulation
+induction agent [3]. Other treatment options include metformin,
+clomiphene citrate, gonadotrophins, and laparoscopic ovarian
+surgery, with gonadotrophins and laparoscopic ovarian surgery
+generally used as second-line therapies [3, 20, 21]. Women with
+PCOS undergoing medically assisted reproduction may have higher
+rates of cycle cancellation and ovarian hyperstimulation syndrome
+(OHSS) [22]. In vitro fertilisation (IVF) may be offered when
+first- or second-line ovulation induction therapies have failed or
+when there are additional indications for IVF [3]. The metabolic
+and reproductive abnormalities associated with insulin resistance
+in PCOS provide a rationale for investigating insulin-sensitising
+interventions, including metformin and inositol, for reproductive
+dysfunction in women with PCOS.
+
+Description of the intervention and how it might work
+Inositols are naturally occurring cyclic polyols with nine
+stereoisomeric forms, of which myo-inositol and D-chiro-inositol
+(DCI) are the most extensively studied in women with PCOS.
+Inositols are involved in intracellular signal transduction, including
+pathways related to insulin signalling and glucose metabolism.
+They are obtained from dietary sources such as fruits, nuts, and
+legumes and can also be synthesised endogenously from glucose
+[23, 24]. Myo-inositol and DCI may exert insulin-sensitising effects
+and influence ovarian steroidogenesis, follicular development, and
+ovulatory function, although their biological functions and tissuespecific actions are complex, and their clinical significance remains
+unclear [23].
+Inositol is widely available as a dietary supplement. Commercial
+preparations vary considerably and may contain myo-inositol or
+DCI alone, combinations of myo-inositol and DCI in differing ratios,
+or inositol co-formulated with other compounds, including folic
+acid, vitamin D, and other vitamins, minerals, or nutraceuticals.
+Many clinical trials investigating inositol have included folic acid
+as a co-intervention or comparator [23]. Co-supplementation
+is important when evaluating the effects of inositol, because
+additional components may independently influence metabolic or
+reproductive outcomes, making it difficult to attribute observed
+effects specifically to inositol. Commercial preparations may
+also vary in dose, quality, and consistency [3]. Absorption and
+metabolism may be influenced by glucose concentrations and
+other metabolic factors [25]. Some researchers have proposed
+that inositol could influence oxidative stress; however, the clinical
+relevance of this and other proposed mechanisms in women with
+PCOS remains uncertain [3, 23, 26].
+Women with PCOS may have alterations in inositol metabolism
+and tissue availability, which has led to the hypothesis
+that impaired inositol signalling may contribute to insulin
+resistance and reproductive dysfunction in this population [8].
+Studies have investigated inositol supplementation both for the
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+9
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+treatment of anovulatory infertility and as a potential adjunct
+to fertility treatments, including ovulation induction and assisted
+reproductive technologies such as IVF. Clinical studies have
+reported potential improvements in insulin sensitivity, endocrine
+parameters, menstrual cyclicity, ovulation, and ovarian stimulation
+characteristics; however, findings have been inconsistent, and
+many of these studies were small and methodologically
+heterogeneous [23, 27, 28]. It is unclear whether changes in
+metabolic, hormonal, or intermediate reproductive outcomes
+translate into improvements in clinically important outcomes,
+particularly live birth [23, 27].
+
+Cochrane Database of Systematic Reviews
+
+METHODS
+We followed the Methodological Expectations of Cochrane
+Intervention Reviews (MECIR) when conducting this review and
+PRISMA 2020 for the reporting [30, 31].
+
+Differences between protocol and review
+
+This is an update of a Cochrane review first published in 2018
+which found very low-certainty evidence on the effect of myoinositol on live birth rate and clinical pregnancy rate in women
+with infertility and PCOS. Since publication of the review, some
+studies contributing to the evidence base have been retracted,
+and concerns have been raised regarding the integrity of other
+studies. Given the widespread use of inositol, the emergence of new
+evidence, continuing uncertainty regarding clinically important
+reproductive outcomes, and evolving concerns regarding the
+trustworthiness of parts of the historical evidence base, an updated
+systematic review is warranted. This review aims to evaluate
+the benefits and harms of myo-inositol or DCI for women with
+PCOS undergoing expectant management, ovulation induction, or
+assisted reproductive treatment.
+
+• Participants: for this review update, we referred to women as
+'having infertility' or 'experiencing infertility' rather than 'being
+subfertile' to reflect current usage.
+• Interventions: we removed the intervention L-chiro inositol from
+this update, as it is not used in the management of PCOS.
+• Comparisons: we added the comparison 'myo-inositol versus
+another insulin-sensitising agent (metformin) in women with
+PCOS undergoing expectant management' in this review
+update. In the initial review protocol, we did not envisage that
+any RCTs would evaluate this comparison. On completion of the
+initial review and reflecting on the evidence base, we decided to
+add this comparison for the update.
+• Outcomes: this update includes outcome definitions according
+to the Core Outcome Measure for Infertility Trials (COMMIT)
+initiative [32].
+• Search methods: for this update, we did not search Latin
+American Caribbean Health Sciences Literature (LILACS),
+PubMed, OpenGrey, or Web of Science. With the expansion of
+the CENTRAL database, it is unlikely that we would have found
+any additional studies in these sources. In addition, we added a
+search of the Epistemonikos database.
+• Data synthesis: we changed the methods for data synthesis in
+line with Cochrane Gynaecology and Fertility Group guidance,
+including only trials at low risk of selection bias (random
+sequence generation and allocation concealment) in the
+primary analysis.
+• Unit of analysis: following guidance from statistical editors,
+we expressed the rates of miscarriage and multiple pregnancy
+per woman randomised rather than per clinical pregnancy. We
+updated the unit of analysis to reflect this change.
+• Subgroup and sensitivity analysis: we performed subgroup and
+sensitivity analyses for adverse events, in addition to live birth
+and clinical pregnancy. We also added a sensitivity analysis,
+including all trials that reported the outcome, rather than only
+those at low risk of selection bias.
+• Summary of findings tables: we added a table for the
+comparison 'myo-inositol versus placebo or no treatment
+for women undergoing ovulation induction/intrauterine
+insemination'. We removed the summary of findings table for
+myo-inositol versus an antioxidant, as the study it included in
+the previous review version has been retracted [33]. We also
+removed the summary of findings table for myo-inositol versus
+DCI, as the only study it included is now listed as awaiting
+classification (Unfer 2011 [34]). After discussions with our clinical
+authors, we decided to add the outcomes OHSS and gestational
+diabetes to the summary of findings tables, as they were
+deemed important clinical outcomes.
+
+OBJECTIVES
+
+Criteria for considering studies for this review
+
+Why it is important to do this review
+Systematic reviews have reached differing conclusions regarding
+the clinical effectiveness of inositol in PCOS. Some metaanalyses have reported potential benefits for metabolic, hormonal,
+and reproductive outcomes [27], whereas a systematic review
+and meta-analysis undertaken to inform the 2023 International
+Evidence-based Guideline, which included 30 randomised trials
+involving 2230 women with PCOS, concluded that the overall
+evidence supporting inositol was limited and inconclusive [23]. The
+latter review incorporated a structured assessment of trial integrity;
+nevertheless, the available evidence was characterised by small
+sample sizes, heterogeneity in interventions and outcomes, risk of
+bias, and limited reporting of adverse effects [23]. More recently,
+an umbrella review of 13 meta-analyses of randomised controlled
+trials (RCTs) reported potential benefits for several metabolic,
+hormonal, and reproductive outcomes; however, none of the 85
+evaluated evidence items was rated as high-certainty evidence,
+with most rated as low or very low certainty [29].
+The 2023 International Evidence-based Guideline concluded that
+inositol may be considered for women with PCOS according to
+individual preferences and values, given potential improvements in
+some metabolic measures and limited reported harms. However,
+its use for infertility specifically, alone or in combination with
+other therapies, should be considered experimental owing to
+the uncertain benefits and risks. Currently, there is insufficient
+evidence to establish its effects on ovulation, clinical pregnancy, or
+live birth, or to recommend a particular formulation, dose, or myoinositol:DCI ratio [3, 23].
+
+To evaluate the benefits and harms of inositol oral
+supplementation for reproductive outcomes among women with
+polycystic ovary syndrome experiencing infertility.
+
+Types of studies
+Published and unpublished RCTs were eligible for inclusion. We
+included data from the first phase of cross-over trials [35]. Cluster-
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+randomised trials were eligible if the analysis was appropriately
+conducted (see Unit of analysis issues). Quasi-randomised trials
+were excluded.
+Types of participants
+We included trials of women with PCOS (as defined by criteria used
+in the Rotterdam consensus workshop or by the primary study [2])
+who had experienced infertility and were trying to conceive through
+expectant management, timed intercourse, ovulation induction,
+intrauterine insemination, IVF, or intracytoplasmic sperm injection
+(ICSI). For the purposes of analysis, we separated participants
+into three population groups: women undergoing expectant
+management, women undergoing ovulation induction, and women
+with inositol as pre-treatment to IVF. We defined infertility as
+failure to achieve a successful pregnancy after 12 months of timed,
+unprotected intercourse [36].
+Types of interventions
+• Oral inositol versus:
+◦ placebo or no treatment; or
+◦ any active intervention (e.g. an antioxidant, another insulinsensitising agent, an ovulation induction agent).
+• One type (stereoisomer) of oral inositol versus another type.
+Where women in the intervention and control arms of a study
+received folic acid or a fertility agent (e.g. metformin, clomiphene
+citrate, or any antioxidant), we analysed the data under the
+comparison inositol versus no treatment (e.g. metformin + inositol
+vs metformin).
+
+Outcome measures
+Critical outcomes
+• Live birth or ongoing pregnancy. If data were available,
+we reported live birth by preference, defined according to
+the infertility core outcome set: "The complete expulsion or
+extraction from a woman of a product of fertilization, after
+20 completed weeks of gestational age; which, after such
+separation, breathes or shows any other evidence of life, such
+as heart beat, umbilical cord pulsation or definite movement of
+voluntary muscles, irrespective of whether the umbilical cord
+has been cut or the placenta is attached. A birth weight of 350
+grams or more can be used if gestational age is unknown" [32].
+• Any adverse event (including miscarriage, multiple pregnancy,
+ectopic pregnancy, major congenital anomaly, drug side effects,
+OHSS) as reported by trial investigators. We subgrouped this
+outcome according to the type of adverse event reported.
+Important outcomes
+• Clinical pregnancy, defined as "A pregnancy diagnosed by
+ultrasonographic examination of at least one fetus with a
+discernible heartbeat" [32].
+• Number of women undergoing ovulation induction who
+achieved ovulation during the study period (as determined by
+ultrasound or mid-luteal phase serum progesterone level > 3 ng/
+mL).
+• Gestational diabetes per woman (as defined by trials).
+
+Cochrane Database of Systematic Reviews
+
+Search methods for identification of studies
+On 10 November 2025, we searched for all published and
+unpublished RCTs on the use of inositol for women with PCOS
+and infertility, without language, publication status, or date
+restrictions, and in consultation with the Gynaecology and Fertility
+Group Information Specialist. Supplementary material 1 presents
+all the search strategies.
+We checked Retraction Watch (https://retractiondatabase.org/
+RetractionSearch.aspx) for retraction notices, errata, or expressions
+of concern relating to each study and documented this in the
+characteristics table.
+Electronic searches
+We searched the following electronic databases, trial registries, and
+websites (Supplementary material 1).
+• Cochrane Central Register of Controlled Trials (CENTRAL;
+Evidence-Based Medicine Reviews, Ovid platform, searched
+from inception to 10 November 2025, issue 10). CENTRAL
+now also includes trials from the US National Institutes
+of Health Ongoing Trials Registry ClinicalTrials.gov (https://
+clinicaltrials.gov/) and the World Health Organization (WHO)
+International Clinical Trials Registry Platform (https://
+trialsearch.who.int/), as well as the Cumulative Index to Nursing
+and Allied Health Literature (CINAHL).
+• The Cochrane Gynaecology and Fertility Group (CGF)
+Specialised Register of Controlled Trials (ProCite platform,
+searched 10 November 2025 for trials from inception to 23
+November 2023, when the register was last updated).
+• MEDLINE (Epub Ahead of Print, In-Process & Other Non-Indexed
+Citations, Ovid platform, searched from 1946 to 10 November
+2025).
+• Embase (Ovid platform, searched from 1980 to 10 November
+2025).
+• PsycINFO (Ovid platform, searched from 1806 to 10 November
+2025).
+• Allied and Complementary Medicine Database (AMED; Ovid
+platform, searched from 1985 to 10 November 2025).
+• Epistemonikos database (https://www.epistemonikos.org/; the
+largest source of systematic reviews and other scientific
+evidence, searched 10 November 2025).
+• Google Scholar (for recent trials not yet indexed in the major
+databases, searched 10 November 2025 with keywords 'inositol',
+'polycystic ovary' and 'PCOS').
+We combined the MEDLINE search with the Cochrane highly
+sensitive search strategy for identifying randomised trials, provided
+in Chapter 4 of the Cochrane Handbook for Systematic Reviews
+of Interventions [37]. We combined the Embase search strategy
+with an RCT filter developed by the Scottish Intercollegiate
+Guidelines Network (SIGN; https://www.sign.ac.uk/using-ourguidelines/methodology/search-filters/).
+Searching other resources
+We hand-searched the reference lists of relevant papers retrieved
+by the search and contacted experts in the field to obtain any
+additional trials.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Data collection and analysis
+
+Measures of treatment effect
+
+Selection of studies
+
+We used numbers of events in the control and intervention
+groups of each study to calculate Mantel-Haenszel odds ratios
+(ORs) with 95% confidence intervals (CIs). All our outcomes were
+dichotomous.
+
+We used Covidence software for study selection, data extraction,
+and risk of bias assessment [38].
+Three review authors (MV, CR, and RMP) conducted an initial screen
+of titles and abstracts retrieved by the search; we then retrieved
+the full texts of all potentially eligible studies. Independently, three
+review authors (MV, CR, and RMP) examined these full-text articles
+for compliance with the eligibility criteria. We recorded reasons
+for excluding studies during full-text review. We corresponded
+with study investigators as required to clarify study eligibility. We
+resolved disagreements regarding study eligibility by discussion
+or by consultation with a fourth review author (MS or VJ). We
+documented the study selection process using a PRISMA flow chart
+[31].
+When studies had multiple publications, review authors collated
+multiple reports of the same study, so that each study (rather than
+each report) was the unit of interest in the review. These studies
+have a single study ID with multiple references.
+Data extraction and management
+Three review authors (MV, CR, and RMP) independently extracted
+data from eligible studies using a data extraction form in Covidence.
+We resolved disagreements by discussion or by consultation with
+a third review author (MS or VJ). Data extracted included study
+characteristics and outcome data.
+We corresponded with study investigators to ask for further
+information about methods and results, as required.
+Risk of bias assessment in included studies
+Three review authors (MV, CR, and RMP) independently assessed
+the included studies for risk of bias using the original Cochrane risk
+of bias tool (RoB 1), which covers the following domains [39].
+• Selection bias (random sequence generation and allocation
+concealment).
+• Performance bias (blinding of participants and personnel).
+• Detection bias (blinding of outcome assessors).
+• Attrition bias (incomplete outcome data).
+• Reporting bias (selective reporting).
+• Other bias.
+Judgements were assigned as recommended in Chapter 8 of the
+Cochrane Handbook for Systematic Reviews of Interventions Version
+5.2 [39]. We resolved disagreements by discussion or by consulting
+a third review author (MS or VJ). We described all judgements fully
+and presented our conclusions in a risk of bias table. Our primary
+analysis only included studies at low risk of selection bias (see
+Synthesis methods).
+We took care to search for within-trial selective reporting (i.e. trials
+failing to report obvious outcomes or reporting them in insufficient
+detail). We searched for published protocols and compared the
+outcomes specified in the protocol versus those reported in the
+final published study.
+
+Unit of analysis issues
+The primary analysis was per woman randomised for all
+outcomes, including miscarriage and ectopic pregnancy. We briefly
+summarised in an additional table data that could not be metaanalysed (e.g. per-cycle data). However, we did analyse per-cycle
+data when the trial provided data for only one cycle per woman.
+We counted multiple live births (e.g. twins, triplets) as one live birth
+event. We included only first-phase data from cross-over trials [35].
+For cluster-randomised trials, if a reliable estimate of the
+intracluster correlation coefficient (ICC) were available, we planned
+to adjust the standard errors accordingly; otherwise, we would
+have applied a summary measures approach, analysing the data
+at cluster level (using the proportion of participants in each cluster
+experiencing the event of interest) [40].
+For trials with multiple interventions or co-interventions in the
+same comparison for the same outcome, we split the comparator
+group between the interventions to avoid double counting of
+participants.
+Dealing with missing data
+We analysed the data on an intention-to-treat basis as far as
+possible and attempted to obtain missing data from the trial
+authors. When data were unobtainable, we imputed individual
+values for live birth and pregnancy, assuming that these events
+did not occur in participants without a reported outcome. For
+other outcomes, we analysed only available data. We planned
+to conduct sensitivity analyses excluding imputed data (see
+Sensitivity analysis).
+Reporting bias assessment
+In view of the difficulty of detecting and correcting for publication
+bias and other reporting biases, we aimed to minimise their
+potential impact by ensuring a comprehensive search for eligible
+studies and staying alert for duplication of data. Had any metaanalysis included 10 or more studies, we would have used a funnel
+plot to explore the possibility of small-study effects (a tendency for
+estimates of the intervention effect to be more beneficial in smaller
+studies) [41].
+Synthesis methods
+The primary analysis included studies that we had rated at low
+risk of selection bias (random sequence generation and allocation
+concealment).
+As the included studies were sufficiently similar, we combined the
+data using a fixed-effect model for the following comparisons while
+stratifying for type of fertility treatment (ovulation induction (with
+or without intrauterine insemination), IVF, or no fertility treatment).
+This review aimed to assess the effectiveness of all inositol
+formulations, including DCI, in improving reproductive outcomes
+among women with PCOS attempting to conceive. We assumed
+that all women were given folic acid as standard treatment. If
+given in addition to inositol and appearing in both intervention and
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+comparator arms, we analysed these trials as inositol versus no
+treatment (e.g. inositol + folic acid vs folic acid).
+•
+•
+•
+•
+•
+
+Inositol versus placebo or no treatment.
+Inositol versus an antioxidant.
+Inositol versus another insulin-sensitising agent.
+Inositol versus an ovulation induction agent.
+One type of inositol (e.g. myo-inositol) versus another (e.g. DCI).
+
+We analysed any fertility agent (i.e. metformin, clomiphene citrate,
+or an antioxidant) given in addition to inositol and appearing
+in both intervention and comparator arms as inositol versus no
+treatment (e.g. metformin + inositol vs metformin).
+We displayed an increase in the odds of a particular outcome to the
+right of the centre line in the forest plots. An increase in the odds of
+an outcome may be beneficial (e.g. live birth) or detrimental (e.g.
+adverse effects).
+We performed statistical analysis using RevMan [42].
+Investigation of heterogeneity and subgroup analysis
+We considered whether clinical and methodological characteristics
+of included studies were sufficiently similar for meta-analysis to
+provide a clinically meaningful summary. We assessed statistical
+heterogeneity using the I2 statistic, taking a value greater than 50%
+as indicative of substantial heterogeneity [43].
+To answer questions of clinical interest, we conducted subgroup
+analyses to examine separate evidence within the following
+subgroups, if data were available for the outcomes of live birth,
+adverse events, and clinical pregnancy.
+
+Cochrane Database of Systematic Reviews
+
+• Restricting the clinical pregnancy analysis to studies that did not
+report live birth/ongoing pregnancy to assess if there was an
+overestimation of effect caused by reporting bias (i.e. whether
+studies with poor live birth outcomes only reported the earlier
+pregnancy outcome).
+Certainty of the evidence assessment
+We prepared a summary of findings table using GRADEpro GDT
+software and Cochrane methods [44, 45]. This table evaluates
+the overall certainty of the body of evidence for the main review
+outcomes of live birth, adverse events (miscarriage, multiple
+pregnancy, and OHSS), clinical pregnancy, and gestational diabetes
+for the following review comparisons.
+• Myo-inositol versus placebo or no treatment in women
+with PCOS undergoing ovulation induction/intrauterine
+insemination.
+• Myo-inositol versus placebo or no treatment in women with
+PCOS undergoing IVF.
+• Myo-inositol versus another insulin-sensitising agent
+(metformin) in women with PCOS undergoing IVF.
+Two review authors (MV and RMP) independently assessed the
+certainty of the evidence based on GRADE criteria (risk of bias,
+inconsistency, imprecision, indirectness, and publication bias).
+They resolved disagreements by discussion or by consulting a third
+review author (MS or VJ). GRADE ratings can be high, moderate,
+low, or very low. We justified, documented, and incorporated these
+judgements into the reporting of results for each outcome.
+
+Equity considerations
+We did not plan to investigate health inequities in this review.
+
+• Type of inositol (myo-inositol or DCI).
+• Type of comparator.
+
+Consumer involvement
+
+For adverse events, we subgrouped data by the type of event.
+
+Consumers were not involved in this review due to limited
+resources. However, the review outcomes were based on core
+outcome sets developed with consumer involvement.
+
+In addition to visually inspecting subgroup differences, we
+performed a significance test to determine the percentage of
+variability in effect estimates from different subgroups that was
+due to genuine subgroup differences rather than to sampling error
+(chance) [43]. We took statistical heterogeneity into account when
+interpreting the results, especially if we noted variation in the
+direction of effect.
+Sensitivity analysis
+We planned to conduct the following sensitivity analyses for live
+birth, adverse events (e.g. miscarriage), and clinical pregnancy
+to determine whether the conclusions were robust to different
+decisions made regarding eligibility and analysis.
+• Including all studies in the analysis (i.e. no restriction to studies
+considered at low risk of selection bias).
+• Restricting the analysis to studies of inositol only versus
+placebo or no treatment only (i.e. excluding studies with a cointervention in both arms).
+• Restricting the analyses to studies without imputed data.
+• Restricting our first critical outcome to live birth only (i.e. not
+ongoing pregnancy).
+
+RESULTS
+Description of studies
+Results of the search
+Our updated database searches returned 722 records, and our
+searches of other sources returned no records. After removing 263
+duplicates, we screened the titles and abstracts of 459 records,
+excluding 363 as irrelevant. During full-text screening of the
+remaining 96 records, we excluded 36 as irrelevant and another
+eight for specific reasons. We included 15 new studies (26 records)
+with 1481 participants (Agrawal 2019 [46, 47, 48]; Akbari Sene 2019
+[49, 50]; Angik 2015 [51]; Chhabra 2018 [52]; Chirania 2017 [53];
+Janati 2022 [54, 55]; Le 2023 [56]; Pourghasem 2019 [57, 58]; Raj
+2024 [59]; Rajasekaran 2022 [60, 61, 62, 63]; Rastegar 2021 [64, 65];
+Schillaci 2012 [66]; Soufizadeh 2021 [67, 68]; Tabatabaie 2022 [69];
+Yazdanpanah 2025 [70, 71]), and we listed 25 studies as ongoing
+without available results. Figure 1 illustrates the study selection
+process in a PRISMA flow diagram.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. PRISMA Flow Diagram
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. (Continued)
+
+The 2018 version of this review listed 13 included studies, two
+studies awaiting classification, and 11 ongoing studies. For this
+update, we excluded five previously included studies (Brusco 2013
+[72]; Pacchiarotti 2015 [33]; Papaleo 2008 [73]; Papaleo 2009 [74,
+75]; Rosalbino 2012 [76, 77]), moved two previously included
+studies to 'awaiting classification' (Raffone 2010 [78]; Unfer 2011),
+merged one study previously awaiting classification (Hoxha 2016
+[79]) with a newly included reference (Demaliaj 2016 [79, 80]), and
+excluded another study previously awaiting classification.
+The total number of included studies (from the previous review
+and this update) was 21 (33 records). The supplementary material
+provides details of included studies (Supplementary material 2),
+excluded studies (Supplementary material 3), studies awaiting
+classification (Supplementary material 4), and ongoing studies
+(Supplementary material 5).
+Included studies
+Study design and setting
+Table 1 provides an overview of the included studies.
+We included 21 parallel-group RCTs involving 1634 women with
+PCOS. Fifteen studies had two arms (Agrawal 2019; Akbari Sene
+2019; Angik 2015; Artini 2013 [81]; Ciotta 2011 [82]; Colazingari 2013
+[83]; Janati 2022; Le 2023 Lesoine 2016 [84]; Raj 2024; Rajasekaran
+2022; Rastegar 2021; Schillaci 2012; Soufizadeh 2021; Yazdanpanah
+2025), five had three arms (Chhabra 2018; Chirania 2017; Piomboni
+2014 [85]; Pourghasem 2019; Tabatabaie 2022), and one had five
+arms (four different doses of DCI versus placebo; Demaliaj 2016).
+The sample size ranged from 17 women in Schillaci 2012 to 171
+women in Le 2023.
+Seven studies were undertaken in Iran (Akbari Sene 2019;
+Janati 2022; Pourghasem 2019; Rastegar 2021; Soufizadeh 2021;
+Tabatabaie 2022; Yazdanpanah 2025), six in India (Agrawal 2019;
+Angik 2015; Chhabra 2018; Chirania 2017; Raj 2024; Rajasekaran
+2022), five at fertility centres in Italy (Artini 2013; Ciotta 2011;
+Colazingari 2013; Piomboni 2014; Schillaci 2012), one in Albania
+(Demaliaj 2016), one in Germany (Lesoine 2016), and one in
+Vietnam (Le 2023).
+We tried to contact the authors of all the included trials to obtain
+further details and clarification of the population analysed in
+the trial, random sequence generation, allocation concealment,
+and review outcomes. We were unable to obtain data for metaanalysis from 10 trials (Akbari Sene 2019; Angik 2015; Chhabra
+2018; Chirania 2017; Colazingari 2013; Demaliaj 2016; Janati 2022;
+Lesoine 2016; Piomboni 2014; Tabatabaie 2022).
+One study reported industry funding (Agrawal 2019); the remaining
+included studies either did not report funding or reported funding
+from academic institutions only.
+
+Participants
+The included trials randomly assigned 1634 women with PCOS and
+infertility who were trying to become pregnant.
+Fourteen studies included women undergoing IVF or ICSI (Akbari
+Sene 2019; Artini 2013; Chhabra 2018; Ciotta 2011; Colazingari
+2013; Demaliaj 2016; Janati 2022; Lesoine 2016; Piomboni 2014;
+Rajasekaran 2022; Rastegar 2021; Schillaci 2012; Tabatabaie 2022;
+Yazdanpanah 2025). The pre-treatment period extended from eight
+to twelve weeks before IVF/ICSI for most trials.
+Three studies enrolled women who were undergoing ovulation
+induction (Agrawal 2019; Pourghasem 2019; Soufizadeh 2021). The
+pre-treatment period was 12 weeks (3 months).
+The conception approach in four studies was expectant
+management, so the women were not undergoing IVF/ICSI or
+protocolised ovulation induction (Angik 2015; Chirania 2017; Le
+2023; Raj 2024). The treatment duration ranged from three to six
+months in these trials.
+The ages of women enrolled in the studies varied. Colazingari 2013
+enrolled two different age groups: younger than 35 years and 35
+years and older; we analysed these two groups separately. The
+remaining studies enrolled women younger than 40 years.
+Most trials enrolled overweight women, with some including obese
+women. In Artini 2013, the mean BMI was 26.5 (standard deviation
+(SD) 6.1) kg/m2 in the treatment group and 26.3 (SD 7) kg/m2 in the
+control group, while Pourghasem 2019 reported a mean BMI in all
+women of 29.79 (SD 3.58) kg/m2.
+Supplementary material 2 provides further details of inclusion and
+exclusion criteria.
+Interventions
+Most trials used myo-inositol as a treatment. Comparisons covered
+inositol (myo-inositol or DCI) versus placebo or no treatment; myoinositol versus an antioxidant (melatonin); myo-inositol or DCI
+versus another insulin-sensitising agent (metformin); myo-inositol
+versus an ovulation induction agent (clomiphene citrate); and one
+type of inositol (myo-inositol) versus another (DCI). All studies that
+met inclusion criteria and had data for the outcomes of interest
+investigated myo-inositol. Consequently, the findings of this review
+cannot be extrapolated to other forms of inositols, including DCI.
+Duration of treatment ranged from approximately six weeks in
+Yazdanpanah 2025 to six months in Agrawal 2019 and Angik 2015.
+Most studies evaluated three months of treatment.
+Inositol versus placebo or no treatment
+
+Three trials compared MI with no treatment before and during
+ovulation induction, with or without intrauterine insemination
+(Agrawal 2019; Pourghasem 2019; Soufizadeh 2021).
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Eight trials compared MI with no treatment before IVF (Akbari
+Sene 2019; Artini 2013; Chhabra 2018; Ciotta 2011; Lesoine 2016;
+Schillaci 2012; Tabatabaie 2022; Yazdanpanah 2025), and two trials
+compared DCI with placebo or no treatment before IVF (Demaliaj
+2016; Piomboni 2014).
+One trial compared MI with no treatment in women with PCOS
+undergoing expectant management (Chirania 2017).
+Inositol versus an antioxidant
+
+No studies evaluated this comparison.
+Inositol versus another insulin-sensitising agent
+
+One three-arm trial compared myo-inositol with metformin before
+and during ovulation induction (Pourghasem 2019).
+Five trials compared myo-inositol with metformin as pre-treatment
+to IVF (Chhabra 2018; Janati 2022; Piomboni 2014; Rajasekaran
+2022; Rastegar 2021).
+Four trials compared myo-inositol with metformin in women with
+PCOS undergoing expectant management (Angik 2015; Chirania
+2017; Le 2023; Raj 2024).
+Inositol versus an ovulation induction agent
+
+No studies evaluated this comparison.
+One type of inositol versus another
+
+One trial compared myo-inositol plus DCI 13.8 mg plus folic acid
+with DCI 500 mg during IVF (Colazingari 2013).
+Outcomes
+Six trials reported live birth (Agrawal 2019; Artini 2013; Ciotta 2011;
+Le 2023; Rajasekaran 2022; Soufizadeh 2021). We sent emails and
+letters to authors of all other included trials to ask whether they had
+collected data on live birth.
+Seven trials reported miscarriage (Agrawal 2019; Artini 2013; Ciotta
+2011; Rajasekaran 2022; Rastegar 2021; Schillaci 2012; Soufizadeh
+2021), two reported multiple pregnancy (Agrawal 2019; Ciotta
+2011), three reported OHSS (Agrawal 2019; Rajasekaran 2022;
+Schillaci 2012), one reported ectopic pregnancy (Rastegar 2021),
+and two reported drug side effects (Le 2023; Rajasekaran 2022).
+Eight trials reported clinical pregnancy (Agrawal 2019; Artini
+2013; Ciotta 2011; Le 2023; Pourghasem 2019; Rajasekaran 2022;
+Soufizadeh 2021; Yazdanpanah 2025). We tried to contact the
+authors of all trials that did not report clinical pregnancy rates.
+The study report of Colazingari 2013 stated that investigators
+measured the effect of myo-inositol plus DCI versus DCI alone
+on rates of clinical pregnancy but provided no data; the authors
+did not respond to our emails. Akbari Sene 2019 only reported
+cumulative pregnancy rate, and the authors did not respond to
+our email requests for clinical pregnancy data. Rastegar 2021
+only reported pregnancy rate, "defined as a positive test at two
+weeks from embryo transfer", and the authors did not respond to
+our email requests for clinical pregnancy data as per the review
+outcome definition. Two studies reported the number of women
+who conceived (Angik 2015; Raj 2024), but we were unable to obtain
+definitions of conception from the authors of either study. Chirania
+2017 reported pregnancy rates, but the authors did not respond to
+our email requests for their definition of pregnancy.
+
+Cochrane Database of Systematic Reviews
+
+No trials reported ovulation rate. Agrawal 2019 reported ovulation
+rate as per-cycle data rather than per woman randomised, and we
+were unable to obtain per-woman data from the authors.
+Agrawal 2019 responded to our email with the unpublished data for
+the outcome of gestational diabetes. No other studies reported this
+outcome.
+Where studies reported review outcomes without sufficient data for
+analyses, we presented the available data in an additional table
+(Table 2).
+Excluded studies
+Of the trials reviewed as full-text articles in this update, we excluded
+eight for specific reasons, rather than for general irrelevance (Figure
+1). Four included a population that did not meet the review criteria
+(no PCOS, no infertility, or no intended pregnancy). Two were not
+randomised; one tested the effect of myo-inositol in combination
+with other active compounds rather than in isolation, and one was
+published in a predatory journal and was inaccessible.
+Of the 13 studies included in the previous version of the review,
+we excluded five after reassessment. Brusco 2013 was rated at high
+risk of bias for random sequence generation, and the study authors
+have provided no explanation for the largely unequal number of
+women randomised to each arm. For Pacchiarotti 2015, we had
+significant concerns about the integrity of the data and results,
+and the authors did not respond to our emails. Papaleo 2008 and
+Papaleo 2009 had statistical inconsistencies, and we were unable to
+obtain original data. Rosalbino 2012 had a published expression of
+concern, and we were unable to contact the authors regarding this.
+Five trials excluded in the previous version of the review remained
+excluded due to inappropriate study design. Thirteen of the studies
+excluded in the 2018 review version had an ineligible population.
+Many of these trials recruited women with PCOS who were not
+attending a subfertility clinic, and whose main concern was not
+pregnancy but rather ways to control symptoms of PCOS. For this
+update, we moved these studies back to the screening stage and
+eliminated them as irrelevant.
+Studies awaiting classification
+There were two studies previously awaiting classification. We
+merged one of them with an included study (Agrawal 2019), and
+excluded the other because it had an inappropriate intervention.
+Two previously included studies have been moved to awaiting
+classification pending data clarification from the authors (Raffone
+2010; Unfer 2011). See Supplementary material 4.
+Ongoing trials
+We identified 25 ongoing studies in this update
+(CTRI/2022/10/046460
+[86];
+CTRI/2023/02/049569
+[87];
+CTRI/2025/03/083033 [88]; IRCT20160523028008N34 [89];
+IRCT20160815029374N3 [90]; IRCT20180417039338N1 [91];
+IRCT20220809055652N1 [92]; IRCT20220921056008N1 [93];
+IRCT20230522058253N6 [94]; IRCT20230712058752N1 [95];
+IRCT20240119060732N2 [96]; IRCT20240303061157N2 [97];
+IRCT20240526061897N1 [98]; NCT03585738 [99]; NCT03598374
+[100]; NCT03767569 [101]; NCT04204044 [102]; NCT04306692
+[103]; NCT04407754 [104]; NCT05767515 [105]; NCT06170463 [106];
+NCT06405243 [107]; NCT07058675 [108]; PACTR202509701842999
+[109]; RBR-557c2cz [110]). Of the 11 trials listed as ongoing in
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+the previous review, six are still ongoing (Cutler 2018 [111, 112]
+(new study ID added as this update supersedes NCT02630485);
+IRCT2017021432525N2 [113]; NCT01540747 [114]; NCT01555190
+[115]; NCT02221154 [116]; NCT03059173 [117]), four were excluded,
+and one was merged with an included study (Pourghasem 2019).
+See Supplementary material 5.
+
+Risk of bias in included studies
+Figure 2 provides a summary of risk of bias in individual trials,
+and Figure 3 provides a summary of each risk of bias item across
+all included trials. Supplementary material 2 provides further
+information.
+
+Two of the ongoing trials were terminated early due to difficulty
+recruiting participants: NCT03767569 (listed in this review update)
+and NCT02221154 (listed in previous version).
+
+Figure 2. Risk of bias graph: review authors' judgements about each risk of bias item presented as percentages
+across all included studies
+Random sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding of participants and personnel (performance bias): All outcomes
+Blinding of outcome assessment (detection bias): All outcomes
+Incomplete outcome data (attrition bias): All outcomes
+Selective reporting (reporting bias)
+Other bias
+0%
+Low risk of bias
+
+Unclear risk of bias
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding of participants and personnel (performance bias): All outcomes
+
+Blinding of outcome assessment (detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 3. Risk of bias summary: review authors' judgements about each risk of bias item for each included study
+
+Agrawal 2019
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Akbari Sene 2019
+
++
+
+?
+
++
+
++
+
+?
+
+?
+
++
+
+Angik 2015
+
++
+
++
+
++
+
++
+
++
+
+?
+
+?
+
+Artini 2013
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Chhabra 2018
+
++
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Chirania 2017
+
++
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Ciotta 2011
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Colazingari 2013
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Demaliaj 2016
+
++
+
+?
+
++
+
++
+
+?
+
+?
+
++
+
+Janati 2022
+
++
+
+−
+
++
+
++
+
++
+
+?
+
++
+
+Le 2023
+
++
+
+?
+
++
+
++
+
+?
+
+?
+
++
+
+Lesoine 2016
+
++
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Piomboni 2014
+
++
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Pourghasem 2019
+
++
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Raj 2024
+
++
+
+?
+
++
+
++
+
+?
+
+?
+
++
+
+Rajasekaran 2022
+
++
+
++
+
++
+
++
+
++
+
++
+
+−
+
+Rastegar 2021
+
+?
+
+?
+
++
+
++
+
++
+
+−
+
++
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 3. (Continued)
+Rastegar 2021
+
+?
+
+?
+
++
+
++
+
++
+
+−
+
++
+
+Schillaci 2012
+
+?
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Soufizadeh 2021
+
++
+
+?
+
++
+
++
+
++
+
+?
+
+−
+
+Tabatabaie 2022
+
+?
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Yazdanpanah 2025
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Random sequence generation (selection bias)
+Eighteen trials explained the randomisation methods so were at
+low risk of bias for this domain. Typically, these methods involved
+computer-generated or random number tables. We rated three
+trials at unclear risk of bias because descriptions of the methods
+were inadequate (Rastegar 2021; Schillaci 2012; Tabatabaie 2022).
+Allocation concealment (selection bias)
+We rated seven trials at low risk of bias for allocation concealment:
+Artini 2013 and Colazingari 2013 used centralisation of the
+randomisation sequence, Angik 2015 and Rajasekaran 2022 used
+sequentially numbered opaque sealed envelopes, Agrawal 2019
+and Ciotta 2011 stated in emails that they used a sequentially
+numbered envelope method, and the participants in Yazdanpanah
+2025 were allocated by drawing numbered beads from a container
+without seeing inside. We considered Janati 2022 at high risk of
+bias because the authors published the block sequence on the
+clinical trial registry, likely during the trial recruitment phase.
+We judged that the remaining 13 trials were at unclear risk for
+this domain, as the study authors provided no explanation or
+inadequate descriptions of allocation concealment in study articles
+or by email correspondence.
+Blinding of participants and personnel (performance bias)
+We rated all trials at low risk of performance bias, as most
+outcomes were objective and would not be influenced by lack of
+blinding. Only Le 2023 (an unblinded study) and Rajasekaran 2022
+(with insufficient description of blinding) reported the subjective
+outcome of drug side effects. We considered them at low risk of
+performance bias because most of their reported outcomes were
+objective.
+Blinding of outcome assessors (detection bias)
+We classified all trials at low risk of detection bias, as most
+outcomes were objective and would not be influenced by lack of
+blinding. Only Le 2023 (an unblinded study) and Rajasekaran 2022
+(with insufficient description of blinding) reported the subjective
+outcome of drug side effects. We rated them at low risk of detection
+bias because most of their reported outcomes were objective.
+Incomplete outcome data (attrition bias)
+We classified 17 trials at low risk of attrition bias, as researchers
+accounted for all dropouts and performed an intention-to-treat
+analysis (or intention-to-treat analysis could be inferred from the
+data). We deemed four trials at unclear risk of attrition bias: Akbari
+Sene 2019 and Raj 2024 reported the number of dropouts but
+provided no explanation for the attrition; Demaliaj 2016 did not
+state the number of women who completed the trial; and Le
+
+2023 only reported adverse effects among women who completed
+treatment, and the impact of missing data from women who
+discontinued or were lost to follow-up on adverse event outcomes
+was uncertain.
+Selective reporting (reporting bias)
+We deemed one trial at low risk of reporting bias because it was
+prospectively registered and reported all prespecified outcomes
+(Rajasekaran 2022). We classified 19 trials at unclear risk: no trial
+registration or published protocol was available for 12 studies
+(Angik 2015; Artini 2013; Chhabra 2018; Chirania 2017; Ciotta 2011;
+Demaliaj 2016; Le 2023; Lesoine 2016; Piomboni 2014; Raj 2024;
+Schillaci 2012; Yazdanpanah 2025); six studies were registered
+during trial recruitment, so it was unclear if outcomes were
+predetermined (Agrawal 2019; Akbari Sene 2019; Janati 2022;
+Pourghasem 2019; Soufizadeh 2021; Tabatabaie 2022); and one
+trial provided the trial registration number, but we could not
+locate it in the trial registries to confirm prespecified outcomes
+and registration date (Colazingari 2013). We rated one trial at high
+risk of reporting bias: OHSS was listed as an outcome in the trial
+registration and methods of the study publication, but no data were
+reported, and the authors did not respond to our emails (Rastegar
+2021).
+Other bias
+We rated two studies at high risk of bias due to imbalance in
+baseline differences that could influence the findings of the review
+outcomes (Rajasekaran 2022; Soufizadeh 2021). Angik 2015 did not
+report baseline characteristics, which meant it was unclear whether
+there were significant differences between groups in clinically
+important characteristics that could influence outcomes (unclear
+risk). We found no other potential sources of bias for the remaining
+18 studies (low risk).
+
+Synthesis of results
+Supplementary material 6 presents all analyses.
+We subgrouped adverse event data according to types of events,
+as reported by the included trials. These included miscarriage,
+multiple pregnancy, OHSS, gastrointestinal side effects, and
+ectopic pregnancy. Subgroup analysis by type of inositol or type of
+comparator was not possible, as each analysis included the same
+type of inositol and the same type of comparator.
+We were only able to conduct two types of sensitivity analysis:
+including all studies regardless of risk of selection bias, and
+restricting the clinical pregnancy analysis to studies that did not
+report live birth/ongoing pregnancy (in one comparison).
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Inositol versus placebo or no treatment
+Myo-inositol versus placebo or no treatment in women with
+polycystic ovary syndrome undergoing ovulation induction/
+intrauterine insemination
+Three trials comparing myo-inositol with no treatment contributed
+data to our quantitative synthesis (Agrawal 2019; Soufizadeh
+2021; Pourghasem 2019). However, the primary analyses for this
+comparison only included Agrawal 2019, because the other two
+were at unclear risk of selection bias. The authors of Agrawal 2019
+responded to our email requests for further details on allocation
+concealment and outcome data.
+Primary outcomes
+Live birth
+
+We are uncertain whether myo-inositol has an effect on live birth
+rates compared to no treatment (OR 3.45, 95% CI 1.63 to 7.32;
+1 study, 120 women; very low-certainty evidence; Analysis 1.1;
+Summary of findings 1).
+When we conducted a sensitivity analysis with all studies regardless
+of risk of selection bias (Agrawal 2019, Soufizadeh 2021), we found
+no meaningful change in the effect estimate (OR 2.88, 95% CI 1.49
+to 5.54; I2 = 0%; 2 studies, 190 women; Analysis 1.2).
+Adverse events
+
+Miscarriage
+We are uncertain whether myo-inositol has an effect on miscarriage
+rates compared to no treatment (OR 1.27, 95% CI 0.32 to 4.99;
+1 study, 120 women; very low-certainty evidence; Analysis 1.3;
+Summary of findings 1).
+When we conducted a sensitivity analysis with all studies regardless
+of risk of selection bias (Agrawal 2019, Soufizadeh 2021), we found
+no meaningful change in the effect estimate (OR 1.00, 95% CI 0.31
+to 3.22; I2 = 0%; 2 studies, 190 women; Analysis 1.4).
+Multiple pregnancy
+We are uncertain whether myo-inositol has an effect on multiple
+pregnancy rates compared to no treatment (OR 5.36, 95% CI 0.61
+to 47.36; 1 study, 120 women; very low-certainty evidence; Analysis
+1.3; Summary of findings 1).
+Ovarian hyperstimulation syndrome
+
+Cochrane Database of Systematic Reviews
+
+We are uncertain whether myo-inositol has an effect on the risk
+of OHSS compared to no treatment (OR 11.99, 95% CI 0.65 to
+221.86; 1 study, 120 women; very low-certainty evidence; Analysis
+1.3; Summary of findings 1).
+Secondary outcomes
+Clinical pregnancy
+
+We are uncertain whether myo-inositol has an effect on clinical
+pregnancy rates compared to no treatment (OR 3.45, 95% CI 1.63 to
+7.32; 1 study, 120 women; very low-certainty evidence; Analysis 1.5;
+Summary of findings 1).
+When we conducted a sensitivity analysis with all studies regardless
+of risk of selection bias (Agrawal 2019; Pourghasem 2019;
+Soufizadeh 2021), we found no meaningful change in the effect
+estimate (OR 1.71, 95% CI 1.04 to 2.81; I2 = 69%; 3 studies, 314
+women; Analysis 1.6).
+Ovulation rate
+
+Agrawal 2019 reported ovulation rate per cycle. We were unable
+to obtain the data per woman randomised from the study authors
+(Table 2).
+Gestational diabetes
+
+We are uncertain whether myo-inositol has an effect on the risk
+of gestational diabetes compared to no treatment (OR 1.73, 95%
+CI 0.39 to 7.58; 1 study, 120 women; very low-certainty evidence;
+Analysis 1.7; Summary of findings 1).
+Myo-inositol versus placebo or no treatment in women with
+polycystic ovary syndrome undergoing in vitro fertilisation
+Four trials comparing myo-inositol with no treatment contributed
+data to our quantitative synthesis (Artini 2013; Ciotta 2011; Schillaci
+2012; Yazdanpanah 2025). However, the primary analyses for
+this comparison included three trials (Artini 2013; Ciotta 2011;
+Yazdanpanah 2025), as Schillaci 2012 was at unclear risk of
+selection bias.
+Primary outcomes
+Live birth
+
+Two trials at low risk of selection bias reported live birth (Artini
+2013; Ciotta 2011). We are uncertain whether myo-inositol has an
+effect on live birth rates compared to no treatment (OR 2.42, 95%
+CI 0.75 to 7.83; 2 studies, 84 women; very low-certainty evidence;
+Analysis 2.1; Figure 4; Summary of findings 2).
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 4. Myo-inositol versus placebo or no treatment as pre-treatment to IVF in women with PCOS, outcome: 2.1
+Live birth.
+Study or Subgroup
+
+Inositol
+Events
+Total
+
+Agrawal 2019a
+Soufizadeh 2021b
+
+38
+6
+
+Placebo or no treatment
+Events
+Total
+60
+35
+
+20
+4
+
+Total
+95
+Total events:
+44
+Test for overall effect: Z = 3.16 (P = 0.002)
+
+24
+
+Weight
+
+Odds Ratio
+M-H, Fixed, 95% CI
+
+60
+35
+
+68.9%
+31.1%
+
+3.45 [1.63 , 7.32]
+1.60 [0.41 , 6.26]
+
+95
+
+100.0%
+
+2.88 [1.49 , 5.54]
+
+Odds Ratio
+M-H, Fixed, 95% CI
+
+0.01
+0.1
+Favours placebo or no tx
+
+Risk of Bias
+A B C D E F G
++
++
+
+1
+
++
+?
+
++
++
+
++
++
+
++
++
+
+?
+?
+
++
+−
+
+10
+100
+Favours myo-inositol
+
+Heterogeneity: Chi² = 0.93, df = 1 (P = 0.33); I² = 0%
+Footnotes
+aMyoinositol 600mg + metformin 500mg, three times a day for 6 months vs metformin 500mg, three times a day for 6 months (first 3 months timed intercourse, last 3 months during IUI-OS)
+bMyoinositol 2g + folic acid 200mcg, were administered daily until the end of each 3 monthly ovulation induction cycles
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Adverse events
+
+Miscarriage
+Two trials at low risk of selection bias reported miscarriage (Artini
+2013; Ciotta 2011). We are uncertain whether myo-inositol has an
+
+effect on miscarriage rates compared to no treatment (OR 2.09, 95%
+CI 0.18 to 24.61; 2 studies, 84 women; very low-certainty evidence;
+Analysis 2.2; Figure 5; Summary of findings 2). Ciotta 2011 did not
+record any miscarriages in either trial arm.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 5. Myo-inositol versus placebo or no treatment as pre-treatment to IVF in women with PCOS, outcome: 2.2
+Adverse event.
+Study or Subgroup
+
+Myo-inositol
+Events
+Total
+
+Placebo or no treatment
+Events
+Total
+
+2.2.1 Miscarriage
+Artini 2013a
+2
+25
+Ciotta 2011b
+0
+16
+Subtotal
+41
+Total events:
+2
+Test for overall effect: Z = 0.58 (P = 0.56)
+Heterogeneity: Not applicable
+2.2.2 Multiple pregnancy
+Ciotta 2011c
+0
+Subtotal
+Total events:
+0
+Test for overall effect: Not applicable
+Heterogeneity: Not applicable
+
+16
+16
+
+1
+0
+
+Weight
+
+25
+18
+43
+
+100.0%
+100.0%
+
+Odds Ratio
+M-H, Fixed, 95% CI
+
+Odds Ratio
+M-H, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
+
+2.09 [0.18 , 24.61]
+Not estimable
+2.09 [0.18 , 24.61]
+
++
++
+
++
++
+
++
++
+
++
++
+
++
++
+
+?
+?
+
++
++
+
+Not estimable
+Not estimable
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+1
+
+0
+
+18
+18
+
+0
+
+Test for subgroup differences: Not applicable
+
+0.01
+0.1
+Favours myo-inositol
+
+1
+
+10
+100
+Favours placebo or no tx
+
+Footnotes
+aMiscarriage rate calculated as the difference between clinical pregnancy rate and live birth. Administered 12 weeks pre IVF
+bTreatment administered 12 weeks prior to IVF
+cIVF
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+When we conducted a sensitivity analysis with all studies regardless
+of risk of selection bias (Artini 2013; Ciotta 2011; Schillaci 2012), we
+found no meaningful change in the effect estimate (OR 0.96, 95% CI
+0.16 to 5.79; I2 = 0%; 3 studies, 101 women; Analysis 2.3).
+Multiple pregnancy
+Only one trial at low risk of selection bias reported multiple
+pregnancy (Ciotta 2011). However, it reported no events in either
+trial arm (34 women; very low-certainty evidence; Summary of
+findings 2).
+
+Secondary outcomes
+Clinical pregnancy
+
+Three trials at low risk of selection bias reported clinical pregnancy
+(Artini 2013, Ciotta 2011; Yazdanpanah 2025). Myo-inositol may
+increase the clinical pregnancy rate slightly compared to no
+treatment (OR 2.34, 95% CI 1.07 to 5.11; I2 = 0%; 3 studies,
+164 women; low-certainty evidence; Analysis 2.4; Figure 6). This
+suggests that among women with PCOS and infertility who are
+undergoing IVF, the rate among women using myo-inositol would
+be between 15% and 46%, compared with 15% for those receiving
+no treatment (Summary of findings 2).
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 6. Myo-inositol versus placebo or no treatment as pre-treatment to IVF in women with PCOS, outcome: 2.4
+Clinical pregnancy.
+Study or Subgroup
+
+Myo-inositol
+Events
+Total
+
+Artini 2013a
+Ciotta 2011b
+Yazdanpanah 2025c
+
+10
+2
+11
+
+Placebo or no treatment
+Events
+Total
+25
+16
+40
+
+4
+2
+6
+
+Total
+81
+Total events:
+23
+Test for overall effect: Z = 2.13 (P = 0.03)
+
+12
+
+Weight
+
+Odds Ratio
+M-H, Fixed, 95% CI
+
+25
+18
+40
+
+28.6%
+19.6%
+51.8%
+
+3.50 [0.92 , 13.31]
+1.14 [0.14 , 9.21]
+2.15 [0.71 , 6.53]
+
+83
+
+100.0%
+
+2.34 [1.07 , 5.11]
+
+Odds Ratio
+M-H, Fixed, 95% CI
+
+0.01
+0.1
+Favours placebo or no tx
+
+Risk of Bias
+A B C D E F G
++
++
++
+
+1
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
+?
+?
+?
+
++
++
++
+
+10
+100
+Favours myo-inositol
+
+Heterogeneity: Chi² = 0.82, df = 2 (P = 0.66); I² = 0%
+Footnotes
+aMyoinositol 2g + folic acid 200mcg, dissolved in a glass of water + an additional folic acid 200mcg (oral) vs folic acid 200mcg. Administered 12 weeks pre IVF.
+bTreatment administered 12 weeks prior to IVF
+cICSI. Intention to treat
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+When we performed a sensitivity analysis by removing the study
+that did not report live birth as well as pregnancy (Yazdanpanah
+2025), the result changed, with myo-inositol no longer showing a
+benefit for clinical pregnancy rates (OR 2.54, 95% CI 0.84 to 7.65; I2
+= 0%; 2 studies, 84 women; Analysis 2.5).
+Gestational diabetes
+
+No studies at low risk of selection bias reported gestational
+diabetes.
+Inositol versus an antioxidant
+
+Pourghasem 2019 reported clinical pregnancy, finding no clear
+difference between myo-inositol compared to metformin (OR 0.66,
+95% CI 0.30 to 1.47; 1 study, 124 women; Analysis 3.1).
+Ovulation rate
+
+No studies at low risk of selection bias reported ovulation rate.
+Gestational diabetes
+
+No studies at low risk of selection bias reported gestational
+diabetes.
+
+We found no studies comparing inositol with an antioxidant.
+
+Myo-inositol versus metformin in women with polycystic ovary
+syndrome undergoing in vitro fertilisation
+
+Inositol versus another insulin-sensitising agent
+
+Two studies comparing myo-inositol with metformin contributed
+data to our quantitative synthesis (Rajasekaran 2022; Rastegar
+2021). However, only Rajasekaran 2022 was at low risk of selection
+bias, so our primary analysis for this comparison included one
+study. The authors of Rajasekaran 2022 responded to email
+requests for further details on selection bias and outcome data.
+
+Myo-inositol versus metformin in women with polycystic ovary
+syndrome undergoing ovulation induction
+One three-arm study evaluated this comparison (Pourghasem
+2019). The women in arm 3 received myo-inositol, and the women
+in arm 2 received metformin. However, we rated Pourghasem 2019
+at unclear risk of bias for allocation concealment, so we were
+unable to conduct the primary analysis.
+Primary outcomes
+Live birth
+
+No studies at low risk of selection bias reported live birth.
+Adverse events
+
+Primary outcomes
+Live birth
+
+Rajasekaran 2022 reported data from spontaneous pregnancies
+that occurred after randomisation but prior to IVF, and fresh
+embryo transfer cycles. We are uncertain whether myo-inositol has
+an effect on live birth rate compared to metformin (OR 3.03, 95%
+CI 1.12 to 8.17; 1 study, 102 women; very low-certainty evidence;
+Analysis 4.1; Summary of findings 3).
+
+No studies at low risk of selection bias reported adverse events.
+Adverse events
+Secondary outcomes
+
+Miscarriage
+
+Clinical pregnancy
+
+No studies at low risk of selection bias reported clinical pregnancy.
+
+Rajasekaran 2022 provided miscarriage data from spontaneous
+pregnancies and fresh embryo transfers. We are uncertain whether
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+myo-inositol has an effect on miscarriage rates compared to
+metformin (OR 2.17, 95% CI 0.38 to 12.43; 1 study, 102 women; very
+low-certainty evidence; Analysis 4.2; Summary of findings 3).
+When we conducted a sensitivity analysis with all studies regardless
+of risk of selection bias (Rajasekaran 2022; Rastegar 2021), we found
+no meaningful change in the effect estimate (OR 1.49, 95% CI 0.55
+to 4.05; I2 = 0%; 2 studies, 242 women; Analysis 4.3).
+Ovarian hyperstimulation syndrome
+We are uncertain whether myo-inositol has an effect on OHSS
+compared to metformin (OR 0.37, 95% CI 0.12 to 1.14; 1 study,
+102 women; very low-certainty evidence; Analysis 4.2; Summary of
+findings 3).
+Gastrointestinal side effects (bloating)
+Rajasekaran 2022 also reported gastrointestinal side effects
+(bloating). The analysis seems to suggest a reduction in bloating
+with myo-inositol versus metformin (OR 0.04, 95% CI 0.01 to 0.13; 1
+study, 102 women; Analysis 4.2). However, the trial authors did not
+explain how this outcome was collected or measured.
+Ectopic pregnancy
+No studies at low risk of selection bias reported ectopic pregnancy.
+Rastegar 2021 reported ectopic pregnancy, finding no clear
+difference in the effect of myo-inositol versus metformin (OR 2.03,
+95% CI 0.18 to 22.91; 1 study, 140 women; Analysis 4.3).
+Secondary outcomes
+Clinical pregnancy rate
+
+We are uncertain whether myo-inositol improves clinical pregnancy
+rates compared to metformin (OR 3.19, 95% CI 1.28 to 7.95; 1 study,
+102 women; very low-certainty evidence; Analysis 4.4; Summary of
+findings 3).
+Gestational diabetes
+
+No studies at low risk of selection bias reported gestational
+diabetes.
+Myo-inositol versus metformin in women with polycystic ovary
+syndrome undergoing expectant management
+Two trials comparing myo-inositol with metformin contributed
+data to our quantitative synthesis (Le 2023; Raj 2024). However,
+neither study was at low risk of selection bias, so we were unable to
+conduct primary analyses for this comparison.
+Primary outcomes
+Live birth
+
+No studies at low risk of selection bias reported live birth.
+Le 2023 reported live birth, finding no clear difference in rates
+among women receiving myo-inositol and women receiving
+metformin (OR 0.97, 95% CI 0.41 to 2.32; 1 study, 171 women;
+Analysis 5.1).
+Adverse events
+
+Miscarriage
+
+Cochrane Database of Systematic Reviews
+
+No studies at low risk of selection bias reported miscarriage.
+Le 2023 reported miscarriage, finding no clear difference in
+rates among women receiving myo-inositol and women receiving
+metformin (OR 0.48, 95% CI 0.05 to 4.38; 1 study 171 women;
+Analysis 5.2).
+Gastrointestinal side effects
+No studies at low risk of selection bias reported gastrointestinal
+side effects.
+Le 2023 reported gastrointestinal side effects, finding a lower rate
+in women receiving myo-inositol compared with women receiving
+metformin (OR 0.07, 95% CI 0.01 to 0.53; 1 study, 159 women;
+Analysis 5.3).
+Secondary outcomes
+Clinical pregnancy
+
+No studies at low risk of selection bias reported clinical pregnancy.
+Le 2023 and Raj 2024 both reported clinical pregnancy. Their
+combined results show no clear difference in rates among women
+receiving myo-inositol and women receiving metformin (OR 0.81,
+95% CI 0.36 to 1.83; I2 = 0%; 2 studies, 185 women; Analysis 5.4).
+Gestational diabetes
+
+No studies at low risk of selection bias reported gestational
+diabetes.
+Inositol versus an ovulation induction agent
+No studies compared inositol with an ovulation induction agent.
+One type of inositol versus another
+One trial compared myo-inositol plus DCI 13.8 mg plus folic acid
+with DCI 500 mg during IVF but reported no outcomes of interest.
+Reporting biases
+We could not conduct our planned formal assessment of
+publication bias because no meta-analysis included 10 or more
+studies. Our risk of bias assessment covered the risk of selective
+reporting in individual studies (Supplementary material 2).
+
+DISCUSSION
+Summary of main results
+This review aimed to assess the effectiveness of all inositol
+formulations, including DCI, in improving reproductive outcomes
+among women with PCOS (renamed PMOS in May 2026) attempting
+to conceive. However, all studies that met inclusion criteria and
+had data for the outcomes of interest investigated myo-inositol.
+Consequently, the findings of this review cannot be extrapolated to
+other forms of inositols, including DCI.
+This review update included 21 RCTs involving 1634 women
+undergoing IVF, ovulation induction, or expectant management.
+We are unsure whether myo-inositol, compared to no treatment,
+has any effect on live birth, adverse events (including miscarriage,
+multiple pregnancy, and OHSS), clinical pregnancy, or gestational
+diabetes for women undergoing ovulation induction/intrauterine
+insemination (1 study, 120 women). Similarly, we are unsure
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+whether myo-inositol, compared to the insulin-sensitising agent
+metformin, has any effect on live birth, adverse events (including
+miscarriage and OHSS), and clinical pregnancy (1 study, 102
+women). The certainty of the evidence for all analysed outcomes in
+both comparisons is very low. (Summary of findings 1; Summary of
+findings 3).
+We are unsure whether myo-inositol, compared to no treatment,
+has any effect on live birth or adverse events (miscarriage) for
+women undergoing IVF, as the certainty of the evidence is very low
+(2 studies, 84 women). Low-certainty evidence suggests that myoinositol may increase clinical pregnancy rates slightly compared to
+no treatment in this population (3 trials, 164 women). This analysis
+suggests that among women with PCOS and infertility who are
+undergoing IVF, the clinical pregnancy rate among those using myoinositol would be between 15% and 46%, compared with 15%
+among those receiving no treatment. One study evaluated multiple
+pregnancies but reported no events. (Summary of findings 2).
+
+Limitations of the evidence included in the review
+Based on Cochrane Gynaecology and Fertility Group
+recommendations for data synthesis, we decided a priori to
+restrict primary analyses to studies at low risk of selection
+bias. Consequently, we assessed the certainty of evidence
+using data from only five of the 11 studies included in
+the quantitative analyses, because sequence generation and
+allocation concealment methods were inadequately reported in
+the remaining studies (Figure 2; Figure 3; Supplementary material
+2).
+The certainty of the evidence was very low for all main outcomes
+except clinical pregnancy in the comparison myo-inositol versus
+no treatment in women with PCOS undergoing IVF (low-certainty
+evidence). Reasons for downgrading included: imprecision (wide
+CIs and small sample sizes); indirectness, as findings based on few
+studies with few events cannot be representative of the review
+population (women with PCOS who attend fertility clinics); and
+risk of bias, as baseline differences may have influenced fertility
+outcomes such as live birth and pregnancy.
+The aim of the review was to report on the effects of inositol.
+However, all the evidence presented was on myo-inositol and may
+not be generalisable to other forms of inositol.
+
+Limitations of the review processes
+We tried to avoid publication bias by conducting a comprehensive
+search, including searches of ongoing trial registers and conference
+proceedings. Using this approach may result in the inclusion of
+trials with poor methodology or insufficient reporting. Because of
+this concern, we followed the Cochrane Gynaecology and Fertility
+Group recommendation to restrict the primary analysis to studies
+at low risk of selection bias, as selection bias is associated with
+an overestimation or underestimation of the true intervention
+effect. However, it is difficult to know to what extent any potential
+selection bias has influenced a study's results.
+
+Agreements and disagreements with other studies or
+reviews
+The findings of this review are broadly consistent with those
+of previously published systematic reviews examining the use
+of myo-inositol in women with PCOS. One systematic review
+
+Cochrane Database of Systematic Reviews
+
+published in 2017 assessed a range of nutritional supplements
+used as pre-treatment for IVF or ovulation induction and reported
+higher pregnancy rates in women receiving myo-inositol [118].
+However, it was unclear whether these represented biochemical
+or clinical pregnancies. Furthermore, the meta-analysis included
+only three trials, two of which were excluded from our review
+because only a small proportion of participants was attempting
+to achieve pregnancy [119; 120]. However, reviews focusing on
+myo-inositol use in IVF pre-treatment and ovulation induction have
+concluded that there is insufficient evidence available to support
+the routine use of myo-inositol for improving clinical pregnancy
+rates in women with PCOS and infertility. These previous systematic
+reviews did not report live births or adverse events as outcomes [28;
+121]. One of them reported an association between myo-inositol
+supplementation and increased ovulation rates [121]; however, the
+trials that contributed evidence to the outcome were ineligible
+for inclusion in our review (participants not actively attempting to
+conceive).
+A previous Cochrane review examined the insulin-sensitising agent
+DCI for ovulation induction in women with PCOS and concluded
+that DCI may improve ovulation rates [122]. However, it included
+women who were not necessarily attempting to conceive.
+More recent evidence is also consistent with the overall findings
+of this review. A systematic review and meta-analysis undertaken
+to inform the 2023 International Evidence-Based PCOS Guideline
+concluded that the evidence for inositol supplementation in
+PCOS remains limited and inconclusive, with uncertain effects on
+reproductive outcomes despite possible improvements in some
+metabolic parameters [23]. Similarly, more recent analyses of
+assisted reproductive outcomes have reported that while myoinositol supplementation may influence metabolic or ovarian
+stimulation parameters, evidence for improvements in pregnancy
+outcomes remains inconsistent [123].
+Importantly, none of the earlier systematic reviews included
+gestational diabetes as an outcome. Across these systematic
+reviews [28, 118, 121, 122], as well as the more recent evidence
+syntheses [23, 123], there is consistent agreement that further welldesigned RCTs with larger sample sizes and reporting of clinically
+important outcomes (including live birth and adverse events) are
+required to determine the benefits and harms of myo-inositol
+supplementation in women with PCOS who are attempting to
+conceive.
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+We are unsure whether myo-inositol, compared with no treatment,
+improves live birth or clinical pregnancy rates; reduces miscarriage,
+multiple pregnancy, or ovarian hyperstimulation syndrome; or
+affects the risk of gestational diabetes in women with polycystic
+ovary syndrome (PCOS) and infertility undergoing ovulation
+induction or intrauterine insemination, as the certainty of the
+available evidence is very low.
+We are unsure whether myo-inositol, compared with no treatment,
+improves live birth or reduces miscarriage in women with PCOS
+and infertility undergoing in vitro fertilisation (IVF), as the certainty
+of the available evidence is very low. Myo-inositol may improve
+clinical pregnancy rates slightly in this population compared with
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+no treatment. The only study to evaluate multiple pregnancy in
+this comparison reported no events. No studies reported ovarian
+hyperstimulation syndrome or gestational diabetes.
+
+DECLARATIONS AND CONTRIBUTIONS
+
+We are unsure whether myo-inositol, compared with metformin,
+affects rates of live birth, clinical pregnancy, miscarriage, or ovarian
+hyperstimulation syndrome in women with PCOS undergoing
+IVF, because the certainty of the available evidence is very low.
+No studies in this comparison reported multiple pregnancy or
+gestational diabetes.
+
+Thank you to the Cochrane Gynaecology and Fertility Group
+(Amsterdam and Auckland editorial bases) for editorial support.
+
+No pooled evidence is available for the use of inositol compared
+with an antioxidant, ovulation induction agents, or another type of
+inositol for women with PCOS and infertility.
+
+Cochrane Gynaecology and Fertility Group supported the authors
+in the development of this review.
+
+Implications for research
+To determine the benefits and harms of inositol in women
+with PCOS who are trying to conceive, we need better-quality
+randomised trials with placebo control, double blinding, and
+adequate power to assess the clinically relevant primary outcomes
+of live birth and adverse events. This review has revealed gaps in
+the evidence, with poor reporting of gestational diabetes, ovarian
+hyperstimulation syndrome, and multiple pregnancy.
+Future studies in women with PCOS should encompass
+diverse fertility settings, including pre-treatment, ovulation
+induction, intrauterine insemination, IVF, and conception attempts
+without assisted reproductive treatment, to ensure findings are
+generalisable across the broader reproductive population. We also
+need large, high-quality randomised controlled trials to compare
+inositol versus an antioxidant, another type of inositol (D-chiroinositol), and ovulation induction agents.
+Equity-related implications for research
+We did not systematically investigate equity-related implications
+for research, as this was outside the predefined scope of the
+review and not supported by the available evidence. Future
+research should include the collection and reporting of equityrelevant information. This would support a more comprehensive
+understanding of how the effects of access to myo‑inositol may
+vary across diverse populations of women with PCOS, particularly
+those experiencing barriers to reproductive healthcare.
+
+SUPPLEMENTARY MATERIALS
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD012378.pub3.
+Supplementary material 1 Search strategies
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+Supplementary material 4 Characteristics of studies awaiting
+classification
+Supplementary material 5 Characteristics of ongoing studies
+Supplementary material 6 Analyses
+Supplementary material 7 Data package
+
+Acknowledgements
+
+Thanks to the authors of trials who replied to our emails for the 2018
+review and 2026 review update.
+Editorial and peer-reviewer contributions
+
+The following people conducted the editorial process for this
+article.
+• Sign-off Editor (final editorial decision): Toby Lasserson,
+Cochrane Central Executive.
+• Managing Editor (selected peer reviewers, provided editorial
+guidance to authors, edited the article): Joanne Duffield,
+Cochrane Editorial Service.
+• Editorial Assistant (conducted editorial policy checks, collated
+peer-reviewer comments and supported editorial team):
+Andrew Savage, Cochrane Central Editorial Service.
+• Copy Editor (copy editing and production): Julia Turner,
+Cochrane Central Production Service.
+• Peer-reviewers (provided comments and recommended an
+editorial decision): Stefano Palomba, University Sapienza of
+Rome & Unit of Obstetrics and Gynecology, GOM of Reggio
+Calabria, Italy (clinical/content review); Prof. Mohans S Kamath,
+Chrstian Medical College, Vellore, India (clinical/content review);
+Lve Cheng, Chongqing Medical University, China (patient and
+public review); Dr Kerry Dwan, University of York (methods
+review); Jo Platt, Central Editorial Information Specialist (search
+review).
+
+Contributions of authors
+MV updated the background and methods, screened studies,
+extracted data, analysed data, conducted the risk of bias and
+GRADE assessments, and co-wrote the 2026 review manuscript.
+CR screened studies, checked all study authors on retraction watch,
+extracted and analysed data for the 2026 review update, and
+conducted the risk of bias assessment.
+RMP provided clinical input, commented on the draft protocol,
+updated the background and methods, screened studies, extracted
+data, analysed data, conducted the risk of bias and GRADE
+assessments, and co-wrote the 2026 review manuscript.
+VJ gave methodological advice and commented on the draft
+protocol; updated the methods for the update; provided advice and
+resolved any conflicts on screening, data extraction, risk of bias, and
+GRADE assessments; and co-wrote the 2026 review manuscript.
+RH gave clinical advice and commented on the draft protocol and
+review.
+CF provided clinical advice and reviewed and commented on the
+draft protocol and 2026 review.
+MS wrote the protocol; designed the search strategies; ran the
+searches; analysed data; resolved any conflicts for screening, data
+extraction, risk of bias, and GRADE assessments; and co-wrote the
+2026 review manuscript.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Declarations of interest
+MV works for Te Toka Tumai Auckland Hospital in Women's Health
+but in a non-clinical role. She has no conflicts of interest to declare.
+CR has no conflicts of interest to declare.
+RMP is a Gynaecologist and Fertility Specialist working in public
+and private health care. She is also a Lecturer at the University of
+New South Wales. RMP declares honoraria from in vitro fertilisation
+drug companies to talk at education events, but not related
+to polyendocrine metabolic ovarian syndrome or inositol, and
+paid travel to conferences for education regarding fertility and
+polyendocrine metabolic ovarian syndrome. She is the Co-director
+of Stellar Fertility, a doctor-owned and operated fertility clinic and
+laboratory.
+VJ is a Sign-off Editor with the Cochrane Central Editorial Service.
+She was not involved in the editorial process for this review. She has
+no conflicts of interest to declare.
+RH works as an Obstetrician and Gynaecologist with Queensland
+Health and as a Fertility Specialist at Queensland Fertility Group.
+She has no conflicts of interest to declare.
+CF is the Co-ordinating Editor of Cochrane Gynaecology and
+Fertility. She was not involved in the editorial process for this
+review. She has no conflicts of interest to declare.
+MS is the Information Specialist for Cochrane Gynaecology and
+Fertility. She was not involved in the editorial process for this
+review. She has no conflicts of interest to declare.
+
+Sources of support
+
+Cochrane Database of Systematic Reviews
+
+The Cochrane Gynaecology and Fertility Group provided advice
+and support for this review.
+External sources
+• None, Other
+The authors received no external support for their work on this
+review.
+
+Registration and protocol
+Protocol (2016) DOI: 10.1002/14651858.CD012378 [124].
+Original review (2018) DOI: 10.1002/14651858.CD012378.pub2
+[125]
+
+Data, code and other materials
+As part of the published Cochrane review, the following is made
+available for download for users of the Cochrane Library: full
+search strategies for each database (Supplementary material
+1); full citations of each unique report for all studies included
+(Supplementary material 2), excluded (Supplementary material 3),
+ongoing (Supplementary material 5), and awaiting classification
+(Supplementary material 4); analysis data (Supplementary
+material 6); and the full data package (Supplementary material
+7). Appropriate permissions have been obtained for such use.
+Analyses and data management were conducted within Cochrane's
+authoring tool, RevMan, using the inbuilt computation methods.
+
+Internal sources
+
+Disclosure of artificial intelligence use
+
+• The Cochrane Gynaecology and Fertility Editorial Team, Other
+
+We did not use artificial intelligence platforms, systems, or tools for
+any review process or in the preparation of the manuscript.
+
+What's new
+Date
+
+Event
+
+Description
+
+18 November 2026
+
+New citation required and conclusions
+have changed
+
+The review update has led to a change in the conclusions.
+
+New search has been performed
+
+The review has been updated. We conducted a new search 10
+November 2025.
+
+18 November 2026
+
+The only conclusion to change in this update was that the outcome of clinical pregnancy in the comparison of myo-inositol
+versus no treatment for women undergoing in vitro fertilisation,
+graded previously as very low certainty and now low certainty,
+indicated that there may be a slight beneficial effect of myo-inositol when compared to no treatment.
+
+We added the comparison myo-inositol versus an insulin-sensitising agent (metformin) in women with PCOS not undergoing OI
+or IVF.
+We included 16 new studies (Agrawal 2019; Akbari Sene 2019;
+Angik 2015; Chhabra 2018; Chirania 2017; Demaliaj 2016; Janati
+2022; Le 2023; Pourghasem 2019; Raj 2024; Rajasekaran 2022;
+Rastegar 2021; Schillaci 2012; Soufizadeh 2021; Tabatabaie 2022;
+Yazdanpanah 2025).
+Five studies included in the previous version of the review have
+been excluded: Brusco 2013 due to high risk of bias for random
+sequence generation; Pacchiarotti 2015, Papaleo 2008 and PaInositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+Date
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Event
+
+Cochrane Database of Systematic Reviews
+
+Description
+paleo 2009 due to retraction; and Rosalbino 2012 due to a published Expression of Concern.
+We added 25 studies as ongoing for this review update.
+The primary analysis has been restricted to including only studies at low risk for selection bias. Five studies were included in the
+primary analysis, and an additional six studies were included in
+the sensitivity analyses for trials not restricted by low risk for selection bias.
+
+History
+Protocol first published: Issue 9, 2016
+Review first published: Issue 12, 2018
+
+Date
+
+Event
+
+Description
+
+21 December 2018
+
+Amended
+
+Author declaration of interest has been updated.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Teede HJ, Bahri Khomami M, Morman R, Laven JS,
+Joham AE, Costello MF, et al. Global Name Change Consortium.
+Polyendocrine metabolic ovarian syndrome, the new name
+for polycystic ovary syndrome: a multistep global consensus
+process. Lancet 2026;407(10545):2329-39. [PMID: 42119588]
+2. Rotterdam EA-SPCWG. Revised 2003 consensus on diagnostic
+criteria and long-term health risks related to polycystic ovary
+syndrome. Fertility and Sterility 2004;81(1):19-25. [0015-0282:
+(Print)]
+3. Teede HJ, Tay CT, Laven JJ, Dokras A, Moran LJ, Piltonen TT,
+et al. Recommendations from the 2023 International Evidencebased Guideline for the Assessment and Management of
+Polycystic Ovary Syndrome. Journal of Clinical Endocrinology &
+Metabolism 2023;108(10):2447-69. [PMID: 37580037]
+4. Neven AC, Forslund M, Ranasinha S, Sethi P, Dhungana RR,
+Mousa A, et al. Prevalence of polycystic ovary syndrome: a
+global and regional systematic review and meta-analysis.
+Human Reproduction Update 2026;32(3):227-312. [PMID:
+41528735]
+5. Salari N, Nankali A, Ghanbari A, Jafarpour S, Ghasemi H,
+Dokaneheifard S, et al. Global prevalence of polycystic ovary
+syndrome in women worldwide: a comprehensive systematic
+review and meta-analysis. Archives of Gynecology & Obstetrics
+2024;310(3):1303-14. [DOI: 10.1007/s00404-024-07607-x]
+6. Boyle JA, Cunningham J, O'Dea K, Dunbar T, Norman RJ.
+Prevalence of polycystic ovary syndrome in a sample of
+Indigenous women in Darwin, Australia. Medical Journal of
+Australia 2012;196(1):62-6.
+7. Dokras A, Stener-Victorin E, Yildiz BO, Li R, Ottey S, Shah D,
+et al. Androgen Excess-Polycystic Ovary Syndrome Society:
+position statement on depression, anxiety, quality of life, and
+eating disorders in polycystic ovary syndrome. Fertility and
+Sterility 2018;109(5):888-99.
+8. Facchinetti F, Bizzarri M, Benvenga S, D'Anna R, Lanzone A,
+Soulage C, et al. Results from the International Consensus
+Conference on Myo-inositol and D-chiro-inositol in Obstetrics
+and Gynecology: the link between metabolic syndrome
+and PCOS. European Journal of Obstetrics, Gynecology, and
+Reproductive Biology 2015;195:72-6.
+
+12. Palomba S, Piltonen TT, Giudice LC. Endometrial function
+in women with polycystic ovary syndrome: a comprehensive
+review. Human Reproduction Update 2021;27(3):584-618.
+13. Palomba S, Daolio J, La Sala GB. Oocyte competence
+in women with polycystic ovary syndrome. Trends in
+Endocrinology and Metabolism 2017;28(3):186-98. [DOI: 10.1016/
+j.tem.2016.11.008]
+14. Legro RS, Arslanian SA, Ehrmann DA, Hoeger KM, Murad MH,
+Pasquali R, et al. Diagnosis and treatment of polycystic ovary
+syndrome: an Endocrine Society clinical practice guideline.
+Journal of Clinical Endocrinology & Metabolism December
+2013;98(12):4565-92. [DOI: 10.1210/jc.2013-2350]
+15. Bahri Khomami M, Shorakae S, Hashemi S, Harrison CL,
+Piltonen TT, Romualdi D, et al. Systematic review and metaanalysis of pregnancy outcomes in women with polycystic ovary
+syndrome. Nature Communications 2024;15(1):5591.
+16. Palomba S, de Wilde MA, Falbo A, Koster MP, La Sala GB,
+Fauser BC. Pregnancy complications in women with
+polycystic ovary syndrome. Human Reproduction Update
+2015;21(5):575-92. [PMID: 26117684]
+17. Fauser BC, Tarlatzis BC, Rebar RW, Legro RS, Balen AH,
+Lobo R, et al. Consensus on women's health aspects of
+polycystic ovary syndrome (PCOS): the Amsterdam ESHRE/
+ASRM-sponsored 3rd PCOS Consensus Workshop Group.
+Fertility and Sterility 2012;97(1):28-38.e25. [DOI: 10.1016/
+j.fertnstert.2011.09.024]
+18. Moran LJ, Pasquali R, Teede HJ, Hoeger KM, Norman RJ.
+Treatment of obesity in polycystic ovary syndrome: a position
+statement of the Androgen Excess and Polycystic Ovary
+Syndrome Society. Fertility and Sterility 2009;92(6):1966-82.
+19. Moran LJ, Hutchison SK, Norman RJ, Teede HJ. Lifestyle
+changes in women with polycystic ovary syndrome. Cochrane
+Database of Systematic Reviews 2011, Issue 7. Art. No:
+CD007506. [DOI: 10.1002/14651858.CD007506.pub3]
+20. Abu Hashim H. Clomiphene citrate alternatives for
+the initial management of polycystic ovary syndrome: an
+evidence-based approach. Archives of Gynecology and Obstetrics
+2012;285(6):1737-45. [DOI: 10.1007/s00404-012-2261-2]
+
+9. Franks S. Polycystic ovary syndrome. New England
+Journal of Medicine 1995;333(13):853-61. [DOI: 10.1056/
+NEJM199509283331307]
+
+21. Tarlatzis BC, Fauser BC, Legro RS, Norman RJ, Hoeger K,
+Pasquali R, et al. Consensus on infertility treatment related
+to polycystic ovary syndrome. Human Reproduction
+2008;23(3):462-77.
+
+10. Cassar S, Misso ML, Hopkins WG, Shaw CS, Teede HJ,
+Stepto NK. Insulin resistance in polycystic ovary syndrome:
+a systematic review and meta-analysis of euglycaemichyperinsulinaemic clamp studies. Human Reproduction
+2016;31(11):2619-31.
+
+22. Fischer D, Reisenbuchler C, Rosner S, Haussmann J,
+Wimberger P, Goeckenjan M. Avoiding OHSS: controlled ovarian
+low-dose stimulation in women with PCOS. Geburtshilfe und
+Frauenheilkunde 2016;76(6):718-26.
+
+11. Burghen GA, Givens JR, Kitabchi AE. Correlation of
+hyperandrogenism with hyperinsulinism in polycystic ovarian
+disease. Journal of Clinical Endocrinology and Metabolism
+1980;50(1):113-6. [DOI: 10.1210/jcem-50-1-113]
+
+23. Fitz V, Graca S, Mahalingaiah S, Liu J, Lai L, Butt A, et
+al. Inositol for polycystic ovary syndrome: a systematic
+review and meta-analysis to inform the 2023 update of the
+International Evidence-Based PCOS Guideline. Journal of
+Clinical Endocrinology and Metabolism 2024;109(6):1630-43.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+24. Unfer V, Porcaro G. Updates on the myo-inositol plus Dchiro-inositol combined therapy in polycystic ovary syndrome.
+Expert Review of Clinical Pharmacology 2014;7(5):623-31.
+
+36. Practice Committee of American Society for Reproductive
+Medicine. Definitions of infertility and recurrent pregnancy loss:
+a committee opinion. Fertility and Sterility 2013;99(1):63.
+
+25. Beemster P, Groenen P, Steegers-Theunissen R.
+Involvement of inositol in reproduction. Nutrition Reviews
+2002;60(3):80-7.
+
+37. Lefebvre C, Glanville J, Briscoe S, Featherstone R,
+Littlewood A, Metzendorf M-I, et al. Technical Supplement
+to Chapter 4: Searching for and selecting studies (chapter
+last updated September 2024). In: Higgins JP, Thomas J,
+Chandler J, Cumpston M, Li T, Page MJ, et al, editor(s). Cochrane
+Handbook for Systematic Reviews of Interventions Version 6.5
+(updated August 2024). Cochrane, 2024. Available from https://
+cochrane.org/handbook.
+
+26. Ruder EH, Hartman TJ, Blumberg J, Goldman MB. Oxidative
+stress and antioxidants: exposure and impact on female fertility.
+Human Reproduction Update 2008;14(4):345-57.
+27. Greff D, Juhász AE, Váncsa S, Váradi A, Sipos Z, Szinte J,
+et al. Inositol is an effective and safe treatment in polycystic
+ovary syndrome: a systematic review and meta-analysis
+of randomized controlled trials. Reproductive Biology and
+Endocrinology 2023;21(1):10.
+28. Mendoza N, Perez L, Simoncini T, Genazzani A. Inositol
+supplementation in women with polycystic ovary syndrome
+undergoing intracytoplasmic sperm injection: a systematic
+review and meta-analysis of randomized controlled trials.
+Reproductive Biomedicine Online 2017;35(5):529-35.
+29. Duan M, Yang M, Li C, Wu X, Yin X, Zhu H. Effects of inositol
+in women with polycystic ovary syndrome: an umbrella review
+of meta-analyses from randomized controlled trials. Frontiers in
+Endocrinology 2026;17:1741509.
+30. Higgins JP, Lasserson T, Thomas J, Flemyng E, Churchill R.
+Methodological Expectations of Cochrane Intervention Reviews.
+Cochrane: London, Version August 2023. Available from https://
+www.cochrane.org/authors/handbooks-and-manuals/mecirmanual.
+31. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. BMJ 2021;372:n71.
+[DOI: 10.1136/bmj.n71]
+32. Duffy J, Bhattacharya S, Bhattacharya S, Bofill M, Collura B,
+Curtis C, et al. Standardizing definitions and reporting
+guidelines for the infertility core outcome set: an international
+consensus development study. Fertility and Sterility
+2021;115(1):201-12. [DOI: 10.1016/j.fertnstert.2020.11.013]
+33. Pacchiarotti A, Carlomagno G, Antonini G, Pacchiarotti A.
+Effect of myo-inositol and melatonin versus myo-inositol,
+in a randomized controlled trial, for improving in vitro
+fertilization of patients with polycystic ovarian syndrome.
+Gynecological Endocrinology 2015;32(1):69-73. [DOI:
+10.3109/09513590.2015.1101444]
+34. Unfer V, Carlomagno G, Rizzo P, Raffone E, Roseff S.
+Myo-inositol rather than D-chiro-inositol is able to improve
+oocyte quality in intracytoplasmic sperm injection cycles. A
+prospective, controlled, randomized trial. European Review for
+Medical and Pharmacological Sciences 2011;15(4):452-7.
+35. Dias S, McNamee R, Vail A. Evidence of improving quality of
+reporting of randomized controlled trials in subfertility. Human
+Reproduction 2006;21(10):2617-27.
+
+38. Covidence. Version accessed 10 November 2025.
+Melbourne, Australia: Veritas Health Innovation, 2025. Available
+at www.covidence.org.
+39. Higgins JP, Altman DG, Sterne JA, editor(s). Chapter
+8: Assessing risk of bias in included studies. In: Higgins JP,
+Churchill R, Chandler J, Cumpston MS, editor(s). Cochrane
+Handbook for Systematic Reviews of Interventions Version
+5.2.0 (updated June 2017). Cochrane, 2017. Available from
+https://www.cochrane.org/authors/handbooks-and-manuals/
+handbook/archive/v5.2.0.
+40. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, et al, editor(s). Cochrane Handbook for Systematic
+Reviews of Interventions Version 6.5 (updated August 2024).
+Cochrane, 2024. Available fromhttps://www.cochrane.org/
+handbook.
+41. Page MJ, Higgins JP, Sterne JA. Chapter 13: Assessing risk of
+bias due to missing results in a synthesis. In: Higgins JP, Thomas
+J, Chandler J, Cumpston M, Li T, Page MJ, et al, editor(s).
+Cochrane Handbook for Systematic Reviews of Interventions
+Version 6.3 (updated February 2022). Cochrane, 2022. Available
+from https://cochrane.org/authors/handbooks-and-manuals/
+handbook/archive/v6.3.
+42. Review Manager (RevMan). Version 11.12.0. The Cochrane
+Collaboration, 2026. Available at https://revman.cochrane.org.
+43. Deeks JJ, Higgins JP, Altman DG, editor(s). Chapter 10:
+Analysing data and undertaking meta-analyses. In: Higgins
+JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et
+al, editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions Version 6.5 (updated August 2024). Cochrane,
+2024. Available from https://www.cochrane.org/handbook.
+44. Schünemann HJ, Higgins JP, Vist GE, Glasziou P, Akl EA,
+Skoetz N, et al. Chapter 14: Completing 'Summary of findings'
+tables and grading the certainty of the evidence. In: Higgins
+JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et
+al, editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions Version 6.3 (updated February 2022). Cochrane,
+2022. Available from https://cochrane.org/authors/handbooksand-manuals/handbook/archive/v6.3.
+45. GRADEpro GDT. Version accessed 15 January 2026.
+Hamilton (ON): McMaster University (developed by Evidence
+Prime), 2026. Available at https://www.gradepro.org.
+46. Agrawal A, Mahey R, Kachhawa G, Khadgawat R,
+Vanamail P, Kriplani A. Comparison of metformin plus
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+myoinositol vs metformin alone in PCOS women undergoing
+ovulation induction cycles: randomized controlled trial.
+Gynecological Endocrinology 2019;35(6):511-4. [DOI:
+10.1080/09513590.2018.1549656]
+47. CTRI/2017/07/009021. To compare the efficacy of
+metformin versus metformin plus myoinositol in infertile PCOS
+women undergoing ovulation induction plus intrauterine
+insemination [To study the metabolic and hormonal effects
+of metformin versus metformin plus myoinositol in PCOS
+women undergoing ovulation induction plus IUI and
+infertility outcomes]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=CTRI/2017/07/009021 (first posted 11 July 2017).
+48. Mahey R, Agarwal A, Kachhawa G, Kriplani I, Kulshrestha V,
+Kumari R, et al. To compare the effect of metformin
+plus myoinositol vs metformin alone in terms of clinical
+pregnancy rate in infertile PCOS women. Human Reproduction
+2018;33(Suppl 1):i433-4.
+49. Akbari Sene A, Tabatabaie A, Nikniaz H, Alizadeh A,
+Sheibani K, Mortezapour Alisaraie M. The myo-inositol effect
+on the oocyte quality and fertilization rate among women with
+polycystic ovary syndrome undergoing assisted reproductive
+technology cycles: a randomized clinical trial. Archives of
+Gynecology and Obstetrics 2019;299(6):1701-7. [DOI: 10.1007/
+s00404-019-05111-1]
+50. Akbari Sene A, Amjadi F, Tabatabaie A, Ashrafi M, Alizadeh A,
+Sheibani K. Myo-inositol may improve oocyte quality and
+fertilization rate in women with polycystic ovary syndrome
+undergoing assisted reproductive technology cycles. Human
+Reproduction 2019;34(Suppl 1):i44.
+51. Angik R, Jajoo SS, Hariharan C, Chimote A. A comparative
+study of metabolic and hormonal effects of myoinositol
+vs. metformin in women with polycystic ovary syndrome:a
+randomised controlled trial. International Journal of
+Reproduction, Contraception, Obstetrics and Gynecology
+2015;4(1):189-94.
+52. Chhabra N, Malik S. Effect of insulin sensitizers on raised
+serum anti-mullerian hormone levels in infertile women with
+polycystic ovarian syndrome. Journal of Human Reproductive
+Sciences 2018;11(4):348-52.
+53. Chirania K, Misra S, Behera S. A randomised clinical trial
+comparing myoinositol and metformin in PCOS. International
+Journal of Reproduction, Contraception, Obstetrics and
+Gynecology 2017;6(5):1814-20.
+54. Janati S, Behmanesh MA, Najafzadehvarzi H, Kasani A,
+Athari N, Poormoosavi SM. Changes of serum level of
+homocysteine and oxidative stress markers by metformin and
+inositol in infertile women with polycystic ovary syndrome:
+a double blind randomized clinical trial study. International
+Journal of Fertility & Sterility 2022;16(2):102-7. [DOI: 10.22074/
+IJFS.2021.530040.1125]
+55. IRCT20190508043516N1. The effects of MYO- Inositol
+and metformin on oxidative stress and homocysteine
+levels in patients with polycystic ovary syndrome. https://
+trialsearch.who.int/Trial2.aspx?TrialID=IRCT20190508043516N1
+(first posted 28 July 2019).
+
+Cochrane Database of Systematic Reviews
+
+56. Le NS, Le MT, Cao TN. Myo-inositol versus metformin
+effects on clinical features, endocrine and metabolic profiles in
+infertile women with polycystic ovary syndrome: a randomized
+controlled trial. Asian Pacific Journal of Reproduction
+2023;12(6):256-65.
+57. Pourghasem S, Bazarganipour F, Taghavi SA, Kutenaee MA.
+The effectiveness of inositol and metformin on infertile
+polycystic ovary syndrome women with resistant to letrozole.
+Archives of Gynecology and Obstetrics 2019;299(4):1193-9. [DOI:
+10.1007/s00404-019-05064-5]
+58. IRCT2017070234845N1. Comparison of effectiveness of
+inositol and metformin in infertile women with polycystic ovary
+syndrome (PCOS) [Comparison of effectiveness of inositol and
+metformin in infertile women with polycystic ovary syndrome
+(PCOS) treated with letrozole and gonadotropin]. https://
+trialsearch.who.int/Trial2.aspx?TrialID=IRCT2017070234845N1
+(first posted 2 October 2017).
+59. Raj P, Samal S, Chandrasekaran S, Prabhu K, Sen M.
+Comparison of metformin and myoinositol on clinical,
+hormonal and metabolic profile of patients with polycystic
+ovarian syndrome: an open-label randomised clinical trial.
+Journal of Clinical and Diagnostic Research 2024;18(1):QC18-22.
+60. Rajasekaran K, Malhotra N, Mahey R, Khadgawat R,
+Kalaivani M. Myoinositol versus metformin pretreatment in
+GnRH-antagonist cycle for women with PCOS undergoing
+IVF: a double-blinded randomized controlled study.
+Gynecological Endocrinology 2022;38(2):140-7. [DOI:
+10.1080/09513590.2021.1981282]
+61. Malhotra N, Mahey R, Agarwal A, Rajasekaran K, Gupta M.
+Short term effects of metformin, myo-inositol or combination
+on metabolic and endocrine profile of infertile women with
+polycystic ovarian syndrome (PCOS). Human Reproduction
+2019;34(Suppl 1):i421-2.
+62. CTRI/2018/05/014196. A study to compare the efficacy
+of two drugs on the success of assisted reproductive therapy
+in women with polycystic ovarian syndrome and undergoing
+treatment with IVF [Randomised control trial comparing the
+effects of metformin to myoinositol on ART outcome in women
+with PCOS undergoing IVF cycles]. https://trialsearch.who.int/
+Trial2.aspx?TrialID=CTRI/2018/05/014196 (first posted 29 May
+2018).
+63. Rajasekaran K, Malhotra N. Randomised control trial
+comparing the effects of myoinositol to metformin on ART
+outcome in women with PCOS undergoing in-vitro fertilisation
+(IVF) cycle. Human Reproduction 2020;35(Suppl 1):i396-7.
+64. Rastegar F, Rezaee Z, Saedi N, Memari R, Tajpour M.
+Comparison of effect of metformin versus combination of
+folic acid/myo-inositol in infertile women with polycystic
+ovary syndrome undergoing in vitro fertilization: a
+randomized clinical trial. Biomedical Research and Therapy
+2021;8(12):4734-9.
+65. IRCT20201219049758N. Comparison effect of metformin
+and combination of acid folic and myo-inositol "in poly cystic
+ovary syndrome" [Comparison of the effect of metformin and
+the combination of acid folic and myo-inositol in infertility
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+patients with polycystic ovary syndrom (PCOS) who undergoing
+IVF for the test time]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20201219049758N1 (first posted 2 January 2021).
+66. Schillaci R, Mangione D, Lo Monte G, Vassiliadis A. Inositol
+supplementation and IVF outcome: preliminary data. Italian
+Journal of Gynaecology & Obstetrics 2012;21(1):38-44.
+67. Soufizadeh N, Farhadifar F, Seyedoshohadaei F,
+Rezaei M, Rasouli MA, Ebrahimpour K. The effect of inofolic
+supplementation on women with polycystic ovarian syndrome
+(PCOS): a randomized clinical trial study. Italian Journal of
+Gynaecology and Obstetrics 2021;33(4):256-62.
+68. IRCT20190825044605N1. The effect of inofolic supplement
+on infertility treatment in women with polycystic ovarian
+syndrome [Evaluating the effect of combination of inofolic
+supplement and klomifen and klomifen alone on infertility
+treatment in women with polycystic ovarian syndrome]. https://
+trialsearch.who.int/Trial2.aspx?TrialID=IRCT20190825044605N1
+(first posted 27 September 2019).
+69. Tabatabaie M, Amiri S, Golestan Jahromi M, Sene AA,
+Zandieh Z, Mehdizadeh M, et al. The effect of myo-inositol
+supplement on molecular regulation of folliculogenesis,
+steroidogenesis, and assisted reproductive technique outcomes
+in patients with polycystic ovarian syndrome. Molecular Biology
+Reports 2022;49(2):875-84.
+70. Yazdanpanah Z, Cheraghi E, Nasrabadi MH, Salehipour M.
+Improvement in biochemical manifestations of the serum
+and follicular fluid and ICSI outcomes in PCOS patients
+with myo-inositol administration: prospective randomized
+research. Naunyn-Schmiedeberg's Archives of Pharmacology
+2025;398(6):7187-98.
+71. Yazdanpanah Z, Nasrabadi MH, Cheraghi E, Salehipour M.
+The ameliorative effect of myo-inositol on apoptosis-related
+genes expression in cumulus cells of women with polycystic
+ovary syndrome undergoing ICSI and its relationship with the
+quality of oocyte and embryo. Naunyn-Schmiedeberg's Archives
+of Pharmacology 2025;398(8):10635-44.
+72. Brusco GF, Mariani M. Inositol: effects on oocyte quality in
+patients undergoing ICSI. An open study. European Review for
+Medical and Pharmacological Sciences 2013;17(22):3095-102.
+73. Papaleo E, De Santis L, Baillargeon JP, Zacch M, Fusi FM,
+Brigante C, et al. Comparison of myo-inositol plus folic acid
+vs clomiphene citrate for first-line treatment in women with
+polycystic ovary syndrome. Human Reproduction 2008;23(Suppl
+1):i101 Abstract No: O-251 Oral.
+74. Papaleo E, Unfer V, Baillargeon JP, Fusi F, Occhi F,
+De Santis L. Myo-inositol may improve oocyte quality in
+intracytoplasmic sperm injection cycles. A prospective,
+controlled, randomized trial. Fertility and Sterility
+2009;91(5):1750-4. [DOI: 10.1016/j.fertnstert.2008.01.088]
+75. Anonymous. Retraction notice to ‘Myo-inositol may
+improve oocyte quality in intracytoplasmic sperm injection
+cycles. A prospective, controlled, randomized trial’ [Fertility and
+Sterility 91 (2009) 1750-4]. Fertility and Sterility 2025;123(3):550.
+[DOI: 10.1016/j.fertnstert.2008.01.088]
+
+Cochrane Database of Systematic Reviews
+
+76. Rosalbino I, Raffone E. Does ovary need D-chiro-inositol?
+Journal of Ovarian Research 2012;5(1):14.
+77. Rosalbino I, Emanuela R. Expression of concern to: does
+ovary need D-chiro-inositol? Journal of Ovarian Research
+2018;11(1):57. [DOI: 10.1186/s13048-018-0431-y]
+78. Raffone E, Rizzo P, Benedetto V. Insulin sensitiser agents
+alone and in co-treatment with r-FSH for ovulation induction in
+PCOS women. Gynecological Endocrinology 2010;26(4):275-80.
+[DOI: 10.3109/09513590903366996]
+79. Hoxha E, Demaliaj E, Cerekja A. D-chiro-inositol and
+PCOS. Gynecological Endocrinology 2016;32:130. [DOI:
+10.3109/09513590.2016.1150635]
+80. Demaliaj E, Bylykbashi E, Cerekja A, Hoxha E. D-chiroinositol and ovary. Giornale Italiano di Ostetricia e Ginecologia
+2016;38(1):73-6.
+81. Artini PG, Di Berardino OM, Papini F, Genazzani AD, Simi G,
+Ruggiero M, et al. Endocrine and clinical effects of myo-inositol
+administration in polycystic ovary syndrome. A randomized
+study. Gynecological Endocrinology 2013;29(4):375-9. [DOI:
+10.3109/09513590.2012.743020]
+82. Ciotta L, Stracquadanio M, Pagano I, Carbonaro A,
+Palumbo M, Gulino F. Effects of myo-inositol supplementation
+on oocytes' quality in PCOS patients: a double blind trial.
+European Review for Medical and Pharmacological Sciences
+2011;15(5):509-14.
+83. Colazingari S, Treglia M, Najjar R, Bevilacqua A. The
+combined therapy myo-inositol plus D-chiro-inositol, rather
+than D-chiro-inositol, is able to improve IVF outcomes:
+results from a randomized controlled trial. Archives of
+Gynecology and Obstetrics 2013;288(6):1405-11. [DOI: 10.1007/
+s00404-013-2855-3]
+84. Lesoine B, Regidor P-A. Prospective randomized
+study on the influence of myoinositol in PCOS women
+undergoing IVF in the improvement of oocyte quality,
+fertilization rate, and embryo quality. International Journal
+of Endocrinology 2016;8(22):Article Number 4378507. [DOI:
+10.1155/2016/4378507]
+85. Piomboni P, Focarelli R, Capaldo A, Stendardi A, Cappelli V,
+Cianci A, et al. Protein modification as oxidative stress marker
+in follicular fluid from women with polycystic ovary syndrome:
+the effect of inositol and metformin. Journal of Assisted
+Reproduction and Genetics 2014;31(10):1269-76.
+86. CTRI/2022/10/046460. The effect of myo-inositol with
+folic acid and metformin with folic acid v/s metformin alone in
+management of PCOS: a three arm randomized trial. https://
+trialsearch.who.int/Trial2.aspx?TrialID=CTRI/2022/10/046460
+(first posted 13 October 2022).
+87. CTRI/2023/02/049569. Effect of resveratrol, melatonin and
+inositols in childless women [Comparative study to evaluate
+the effect of resveratrol, melatonin and Inositols on hormonal
+profile, ovarian morphology and endometrial receptivity in
+PCOS infertile women]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=CTRI/2023/02/049569 (first posted 9 February 2023).
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+88. CTRI/2025/03/083033. A study to compare the effect of
+metformin and myo-inositol with d-chiro-inositol on clinical,
+hormonal, and metabolic profile of infertile women with
+polycystic ovary syndrome [Comparative study of metformin
+versus myo-inositol with D-chiro-inositol on the clinical,
+hormonal and metabolic profiles in infertile women with PCOS:
+an open-label randomized trial]. https://trialsearch.who.int/
+Trial2.aspx?TrialID=CTRI/2025/03/083033 (first posted 21 March
+2025).
+
+Cochrane Database of Systematic Reviews
+
+96. IRCT20240119060732N2. The effect of myoinositol on
+the outcomes of assisted reproductive treatments in patients
+with polycystic ovary syndrome [Comparison of the effect
+of Myoinositol with the control group on the outcomes of
+assisted reproductive treatments in patients with polycystic
+ovary syndrome]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20240119060732N2 (first posted 29 June 2024).
+
+89. IRCT20160523028008N34. Effect of inositol on CRP
+and IVF outcomes in patients with polycystic ovary
+syndrome [Investigation of the effect of inositol on CRP
+and IVF outcomes in patients with polycystic ovary
+syndrome]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20160523028008N34 (first posted 2 March 2025).
+
+97. IRCT20240303061157N2. Comparison of the effect
+of myo-inositol alone and in combination with standard
+treatment on fertility outcomes in women with polycystic
+ovary syndrome undergoing IVF treatment [Comparison effect
+of myoinositol supplement alone and with metformin and
+sitagliptin in infertile women with polycystic ovary syndrome
+treated with IVF]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20240303061157N2 (first posted 9 October 2025).
+
+90. IRCT20160815029374N3. Effects of myo-inositol on
+induction of ovulation [Comparison the effects of myo-inositol
+plus clomiphene citrate with metformin plus clomiphene citrate
+on induction of ovulation among patients with polycystic
+ovarian syndrome]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20160815029374N3 (28 November 2018).
+
+98. IRCT20240526061897N1. Investigating the effect of
+metformin and metformin with myo - inositol on the success of
+ovulation induction cycles in infertile women with polycystic
+ovary syndrome. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20240526061897N1 (first posted 16 September
+2024).
+
+91. IRCT20180417039338N1. Efficacy of myo-inositol on
+microinjection [The effect of Myo-inositoon ovarian response
+changes in microinjection]. https://trialsearch.who.int/
+Trial2.aspx?TrialID=IRCT20180417039338N1 (first posted 5 June
+2018).
+
+99. NCT03585738. Effects of oral inositol supplementation on
+obstetrics outcomes in PCOS women (IPOSI-1) [Effects of oral
+inositol supplementation on obstetrics outcomes in polycystic
+ovary syndrome women after spontaneous conception]. https://
+clinicaltrials.gov/show/NCT03585738 (first posted 13 July 2018).
+
+92. IRCT20220809055652N1. The effect of inositol on
+fertility in frozen embryo transfer cycles in Poly cystic
+ovary syndrome. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20220809055652N1 (first posted 22 September
+2023).
+
+100. NCT03598374. Spontaneous reproductive outcomes
+after oral inositol supplementation in infertile polycystic
+ovarian syndrome women (IROP-1) [Effects of oral inositol
+supplementation on spontaneous reproductive outcomes
+in infertile polycystic ovarian syndrome women]. https://
+clinicaltrials.gov/show/NCT03598374 (first posted 26 July 2018).
+
+93. IRCT20220921056008N1. Effect of myo-inositol on
+PCOS [Effect of myo-inositol on the expression of surviving
+and caspase 3&7 genes in granulosa cells and the level of
+biochemical factors of follicular fluid and its relation on
+oocytes and embryos quality in patients with PCOs undergoing
+ICSI treatment]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20220921056008N1 (first posted 19 October 2022).
+94. IRCT20230522058253N6. The effect of inositol
+administration on CRP levels and the pregnancy rate of
+polycystic ovary syndrom (pcos) pations [Investigating
+the effect of inositol administration on CRP levels and
+the pregnancy rate of polycystic ovary syndrom (pcos)
+pations candidates for freezed embryo transfer]. https://
+trialsearch.who.int/Trial2.aspx?TrialID=IRCT20230522058253N6
+(first posted 18 April 2025).
+95. IRCT20230712058752N1. Investigating the effect of jujube
+hydroalcoholic extract on the pregnancy outcomes of infertile
+polycystic ovary syndrome patients [Investigating the effect
+of jujube hydroalcoholic extract on the pregnancy outcomes
+of infertile polycystic ovary syndrome patients undergoing
+ovulation induction and comparing it with myoinositol
+and metformin]. https://trialsearch.who.int/Trial2.aspx?
+TrialID=IRCT20230712058752N1 (first posted 18 July 2023).
+
+101. NCT03767569. Myo-inositol as pretreatment in
+hyperandrogenic PCOS patients [Pretreatment with myoinositol in hyperandrogenic PCOS patients undergoing ART: a
+randomized controlled trial]. https://clinicaltrials.gov/show/
+NCT03767569 (first posted 6 December 2018).
+102. NCT04204044. Comparison of myoinositol and metformin
+in PCO [A comparative study of myo inositol and metformin
+in Improving biochemical and clinical profile of patients with
+polycystic ovarian syndrome; a randomized clinical trial].
+https://trialsearch.who.int/Trial2.aspx?TrialID=NCT04204044
+(first posted 22 October 2019).
+103. NCT04306692. Myo-inositol versus clomiphene citrate
+in PCOS [Myo-inositol versus clomiphene citrate as first
+line treatment for ovulation induction in PCOS]. https://
+clinicaltrials.gov/show/NCT04306692 (first posted 13 March
+2020).
+104. NCT04407754. Myo-inositol for infertility in PCOS [Myoinositol as an adjuvant to letrozole for infertility in polycystic
+ovary syndrome (MALI-PCOS): a randomized pilot trial]. https://
+clinicaltrials.gov/show/NCT04407754 (first posted 29 May 2020).
+105. NCT05767515. The effects of acetyl-L-carnitine and
+myo/chiro-inositol in patients with PCOS (PCOS) [The effects
+of acetyl l--carnitine and myo/chiro-Inositol on improving
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+ovulation, pregnancy rate, ovarian function and perceived
+stress response in patients with PCOS]. https://clinicaltrials.gov/
+study/NCT05767515?id=NCT05767515&rank=1 (first posted 14
+March 2023).
+106. NCT06170463. Insulin sensitizers role in control of
+PCOS vicious cycle [Combined insulin sensitizers as doubleweapon to detonate PCOS-induced vicious circle]. https://
+clinicaltrials.gov/study/NCT06170463 (first posted 14 December
+2023).
+107. NCT06405243. Myoinositol, l-arginine and chromium with
+letrozole for ovulation induction in polycystic ovarian syndrome
+patients [The combination of myoinositol, l-arginine and
+chromium with letrozole for ovulation Iinduction in polycystic
+ovarian syndrome patients]. https://clinicaltrials.gov/study/
+NCT06405243 (8 May 2024).
+108. NCT07058675. Myoinositol vs metformin for polycystic
+ovarian syndrome (PCOS): impact on metabolic health and
+fertility [Myoinositol therapy may adjust the metabolic
+deregulation in infertile polycystic ovarian syndrome
+(PCOS) women through modulation of the TyG Index-BMI: a
+comparative study versus metformin]. https://clinicaltrials.gov/
+study/NCT07058675 (first posted 10 July 2025).
+109. PACTR202509701842999. Extended letrozole protocol
+versus letrozole-inositol combination for ovulation induction in
+letrozole-resistant polycystic ovary syndrome women. https://
+pactr.samrc.ac.za/TrialDisplay.aspx?TrialID=37084 (first posted
+10 September 2025).
+110. RBR-557c2cz. Use of myoinositol in patients with
+polycystic ovary syndrome who will undergo a procedure
+to try to get pregnant [Myoinositol as adjuvant therapy in
+patients with polycystic ovary syndrome undergoing assisted
+reproduction procedures]. https://trialsearch.who.int/
+Trial2.aspx?TrialID=RBR-557c2cz (first posted 15 July 2024).
+111. Cutler DA, Shaw AK, Pride SM, Bedaiwy MA, Cheung AP.
+A randomized controlled trial comparing lifestyle intervention
+to letrozole for ovulation in women with polycystic ovary
+syndrome: a study protocol. Trials 2018;19(1):632. [DOI:
+10.1186/s13063-018-3009-5]
+112. NCT02630485. Graceful lifestyle changes study for
+PCOS and infertility (GLC) [Graceful lifestyle changes
+intervention study for women with PCOS and infertility]. https://
+clinicaltrials.gov/show/NCT02630485 (first posted 15 December
+2015).
+113. IRCT2017021432525N2. Study the effects of pretreatment
+with myoinositol on oocyte quality in patients with
+polycyctic ovary syndrome [Study the effects of pretreatment
+with myoinositol on oocyte quality in PCOS patients
+undergoing multiple follicular stimulation for IVF/ICSI]. https://
+trialsearch.who.int/Trial2.aspx?TrialID=IRCT2017021432525N2
+(first posted 30 April 2017).
+114. NCT01540747. Role of melatonin supplementation
+in follicular fluid of in vitro fertilization (IVF) patients with
+polycystic ovarian syndrome. http://clinicaltrials.gov/show/
+NCT01540747 (first posted 29 February 2012).
+
+Cochrane Database of Systematic Reviews
+
+115. NCT01555190. Combination therapy with myo-inositol
+and folic acid versus myo-inositol alone [Combination therapy
+with myo-inositol and folic acid versus myo-inositol alone:
+effects of six months treatment on clinical, endocrine and
+metabolic features in obese women with polycystic ovary
+syndrome]. https://clinicaltrials.gov/ct2/show/NCT01555190
+(first received 15 March 2012).
+116. NCT02221154. Use of myo-inositol as adjuvant therapy
+in patients with polycystic ovary syndrome (PCOS) in vitro
+fertilization (IVF) (FIV-INOPK) [Use of myo-inositol as adjuvant
+therapy in patients with polycystic ovary syndrome (PCOS)
+in vitro fertilization (IVF)]. https://ClinicalTrials.gov/show/
+NCT02221154 (first posted 20 August 2014).
+117. NCT03059173. Interest of myo-inositol supplementation
+in women with polycystic ovarian syndrome (MYOPK)
+[Interest of myo-inositol supplementation in women with
+polycystic ovarian syndrome during induction of ovulation
+with clomiphene citrate]. https://www.clinicaltrials.gov/study/
+NCT03059173 (first posted 23 February 2017).
+118. Arentz S, Smith CA, Abbott J, Bensoussan A. Nutritional
+supplements and herbal medicines for women with polycystic
+ovary syndrome: a systematic review and meta-analysis. BMC
+Complementary and Alternative Medicine 2017;17(1):500.
+119. Gerli S, Mignosa M, Di Renzo GC. Effects of myo-inositol
+on ovarian function and metabolic factors in women with
+PCOS: a randomized double-blind placebo-controlled trial.
+European Review for Medical and Pharmacological Sciences
+2003;7(6):151-9.
+120. Gerli S, Papaleo E, Ferrari A, Di Renzo GC. Randomized,
+double blind placebo-controlled trial: effects of myo-inositol on
+ovarian function and metabolic factors in women with PCOS.
+European Review for Medical and Pharmacological Sciences
+2007;11(5):347-54.
+121. Pundir J, Psaroudakis D, Savnur P, Bhide P, Sabatini L,
+Teede H, et al. Inositol treatment of anovulation in women with
+polycystic ovary syndrome: a meta-analysis of randomised
+trials. BJOG 2018;125(3):299-308.
+122. Morley LC, Tang T, Yasmin E, Norman RJ, Balen AH. Insulinsensitising drugs (metformin, rosiglitazone, pioglitazone, Dchiro-inositol) for women with polycystic ovary syndrome,
+oligo amenorrhoea and subfertility. Cochrane Database of
+Systematic Reviews 2017, Issue 11. Art. No: CD003053. [DOI:
+10.1002/14651858.CD003053.pub6]
+123. Lin L, Chen G, Qiao X, Chen Y, Deng H, Xu L. Comparative
+efficacy and safety of metformin, anti-obesity agents and
+inositol in women with polycystic ovary syndrome undergoing
+IVF/ICSI: a systematic review and network meta-analysis.
+Journal of Ovarian Research 2024;15:249.
+124. Showell MG, Mackenzie-Proctor R, Jordan V, Hodgson R,
+Brown J, Farquhar C. Inositol for subfertile women
+with polycystic ovary syndrome. Cochrane Database of
+Systematic Reviews 2016, Issue 9. Art. No: CD012378. [DOI:
+10.1002/14651858.CD012378]
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+125. Showell MG, Mackenzie-Proctor R, Jordan V, Hodgson R,
+Farquhar C. Inositol for subfertile women with polycystic ovary
+
+Cochrane Database of Systematic Reviews
+
+syndrome. Cochrane Database of Systematic Reviews 2018, Issue
+12. Art. No: CD012378. [DOI: 10.1002/14651858.CD012378.pub2]
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+35
+
+Population
+
+Interventions
+
+Mean age
+(years)
+
+Mean BMI (kg/
+m2)
+
+Duration of treatment
+and follow-up
+
+Outcomes
+with available
+data
+
+Agrawal 2019
+
+120
+
+Women aged 20–
+38 years, with BMI <
+30 kg/m2 and bilateral patent tubes,
+having timed intercourse for 3
+months followed
+by IUI-OS (with
+clomiphene citrate
+± gonadotrophins)
+for a further 3
+months
+
+Intervention: metformin 500 mg +
+MI 600 mg 3 times/day (n = 60)
+
+Intervention:
+28.35 (SD
+2.74)
+
+Intervention:
+27.71 (SD
+3.60)
+
+Comparator: 28.12 (SD
+3.34)
+
+Comparator: 27.38 (SD
+3.92)
+
+Treatment: 6 months
+total therapy (3
+months pre-treatment
+with drug alone, then
+adjunct with IUI-OS)
+Follow-up: 1 month,
+3 months; pregnancy
+outcomes followed until delivery (live birth
+primary endpoint)
+
+Live birth, ongoing pregnancy rate,
+clinical pregnancy, ovulation rate, multiple pregnancy, OHSS, miscarriage, gestational diabetes
+
+Women aged 20–
+35 years undergoing IVF (thawedembryo transfer
+cycles). Partner
+with normal semen
+analysis.
+
+Intervention: MI 4 g daily + folic
+acid 400 mg daily from 1 month
+pre-IVF until oocyte retrieval (n =
+30)
+
+Intervention:
+31.3 (SD 4.1)
+
+Intervention:
+25.26 (SD 5.2)
+
+Comparator:
+29.78 (SD 4.5)
+
+Comparator:
+26.2 (SD 4.52)
+
+Treatment: 1 month
+before stimulation and
+continued until day of
+ovum pick-up
+
+Cumulative
+pregnancy
+rate (not defined)
+
+Women aged 15–40
+years, natural conception
+
+Intervention: MI 1 g twice daily (n =
+50)
+
+Akbari Sene
+2019
+
+Artini 2013
+
+100
+
+50
+
+36
+
+Overweight women
+with no hormonal treatment for
+at least 6 months
+before the study,
+
+Comparator: folic acid 400 mg daily
+alone (n = 30)
+
+Comparator: metformin 500 mg
+twice daily (n = 50)
+
+Intervention: MI 2 g + 200 μg folic
+acid dissolved + 200 μg oral daily (n
+= 25)
+
+Follow-up: outcomes
+assessed during the
+single IVF/ART cycle
+(oocyte retrieval, fertilisation, embryo assessment); pregnancy
+assessed cumulatively
+after cycle
+Summary of
+ages in both
+groups provided: "All the
+females of age
+group 15-40
+years" p190
+
+Intervention
+24.10 (SD
+4.13)
+
+Treatment: daily for
+6 months as a standalone treatment
+
+Comparator: 23.23 (SD
+2.65)
+
+Follow-up: 6 months
+
+Intervention:
+34.9 (SD 2.1)
+
+Intervention:
+26.5 (SD 6.1)
+
+Comparator:
+36.2 (SD 2.4)
+
+Comparator:
+26.3 (SD 6.8)
+
+Treatment: 12 weeks,
+starting on first day of
+spontaneous menstrual cycle or, in women
+with amenorrhoea, af-
+
+Conception
+after treatment and
+side effects of
+drugs
+
+Live birth and
+clinical pregnancy
+
+Cochrane Database of Systematic Reviews
+
+Angik 2015
+
+60
+
+Comparator: metformin 500 mg 3
+times/day (n = 60)
+
+Cochrane
+
+n randomised
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Study ID
+
+Library
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ADDITIONAL TABLES
+Table 1. Overview of included studies and syntheses
+
+Comparator: folic acid 400 mg oral
+daily (n = 25)
+
+ter excluding pregnancy by a proper test. After 12 weeks of treatment, each woman underwent an IVF cycle.
+
+Cochrane
+
+undergoing IVF.
+Unclear if fresh
+or frozen embryo
+transfer.
+
+Library
+
+Follow-up: after 12
+weeks of treatment, 15
+days after oocyte retrieval, 6–7 weeks gestation, and birth
+Chhabra 2018
+
+105
+
+All women with
+PCOS irrespective
+of BMI prior to IVF.
+Unclear if fresh
+or frozen embryo
+transfer.
+
+Group A: metformin 850 mg twice
+daily for 3 months (n = 35)
+
+Group A:
+30.03 (SD 3)
+
+Group B: metformin 850 mg twice
+daily + MI 2 g twice daily for 3
+months (n = 35)
+
+Group B:
+28.81 (SD 2.4)
+
+Group C: MI 2 g twice daily for 3
+months (n = 35)
+Chirania 2017
+
+76
+
+Women with PCOS,
+with or without hyperandrogenism
+or obesity, natural
+conception
+
+Group A: MI 1 g/day orally for 4
+months (n = 26)
+Group B: metformin 1000 mg/day
+orally for 4 months (n = 28).
+Group C: MI 1 g/day + metformin
+1000 mg/day orally for 4 months (n
+= 22)
+
+34
+
+Women aged <
+40 years attending a fertility clinic undergoing ICSI.
+Unclear if fresh
+or frozen embryo
+transfer.
+
+Intervention: MI 2 g + folic acid 200
+μg 1 tablet of each twice daily (n =
+16)
+Comparator: folic acid 200 μg, 1
+tablet twice daily (n = 18)
+
+Treatment: 3 months
+prior to starting IVF
+Follow-up: 3 months
+
+No fertility
+outcomes reported
+
+Group C:
+29.45 (SD 2.9)
+
+Group A:
+23.92 (SD
+3.70)
+
+Group A:
+24.63 (SD
+3.32)
+
+Treatment: standalone treatment for 4
+months
+
+Group B:
+23.68 (SD
+4.23)
+
+Group B:
+25.44 (SD
+2.68)
+
+Follow-up: 4 months
+
+Group C: 21.9
+(SD 3.45)
+
+Group C:
+25.02 (SD
+9.14)
+
+Not reported
+
+Not reported
+
+Treatment: 3 months
+before IVF
+Follow-up: 3 months
+
+Pregnancy
+rate in women
+with infertility
+and mid-cycle
+ultrasound for
+spontaneous
+ovulation
+
+Live birth,
+clinical pregnancy, miscarriage, and
+multiple pregnancy data
+received via
+email from
+study author.
+
+37
+
+Cochrane Database of Systematic Reviews
+
+Ciotta 2011
+
+Not reported
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of included studies and syntheses (Continued)
+
+Janati 2022
+
+Le 2023
+
+80
+
+80
+
+171
+
+Women with BMI <
+28 kg/m2. 2 groups
+(< 35 years and ≥ 35
+years) undergoing
+IVF with fresh embryo transfer.
+
+Intervention: MI 550 mg + DCI
+13.8mg + Inofolic twice daily (n =
+47)
+
+Not reported
+
+Women aged < 40
+years undergoing ICSI. Unclear if
+fresh or frozen embryo transfer.
+
+Intervention: DCI, 4 arms (300 mg,
+600 mg, 1200 mg, 2400 mg daily; n
+= 16 for each dose)
+
+Women aged 22–38
+years undergoing
+IVF/ICSI. Unclear if
+fresh or frozen embryo transfer.
+
+Intervention: MI 2000 mg + folic
+acid 200 μg (Inofolic) 2 sachets/day
+(n = 40)
+
+Women aged 18–40
+years, natural conception
+
+Intervention: inositol 500 mg, 4
+tablets/day (n = 58)
+
+Intervention:
+28.5 (SD 3.2)
+
+Intervention:
+20.69 (SD 2.6)
+
+Comparator: metformin 850 mg, 2
+tablets/day (n = 113).
+
+Comparator:
+28.3 (SD 3.5)
+
+Comparator: 21.30 (SD
+2.32)
+
+Not reported
+
+Not reported
+
+Comparator: DCI 500 mg twice daily (n = 53)
+
+68
+
+Pregnancy data not reported
+
+Not reported
+
+Not reported
+
+Treatment: 8 weeks
+before FSH stimulation
+Follow-up: 8 weeks
+
+Pregnancy data not reported
+
+Comparator: placebo (n = 16)
+
+Comparator: metformin 1000 mg/
+day + folic acid 400 μg/day (n = 40)
+
+Intervention:
+34.21 (SD 4.9)
+
+Intervention:
+28.43 (SD2.3)
+
+Comparator:
+35.37 (SD 5.4)
+
+Comparator:
+27.82 (SD 3.4)
+
+38
+
+Women aged < 40
+years undergoing IVF (fresh and
+frozen transfer cycles)
+
+Intervention: MI 4000 mg + folic
+acid 400 μg, 1 tablet/day (n = 14)
+
+Women with female factor of infertility undergoing
+
+Group A: DCI 500 mg twice daily +
+gonadotropin (n = 26)
+
+Treatment: 3 months;
+unclear if pre-treatment or adjunct to IVF/
+ICSI
+
+No fertility
+outcomes reported
+
+Follow-up: 3 months
+
+Comparator: placebo (n = 15)
+
+Treatment: standalone treatment for 3
+months
+Follow-up 3 months
+
+Treatment: 2 months
+before IVF
+Follow-up: not reported
+
+Group A: 32.6
+(SD 4.2)
+
+Group A: 24.2
+(SD 5.1)
+
+Treatment: pre-treatment 3 months before
+
+Live birth
+rates, adverse
+effects, treatment tolerability, clinical
+pregnancy,
+spontaneous
+pregnancy
+rate
+No pregnancy
+outcomes reported
+
+No pregnancy
+outcomes reported
+
+Cochrane Database of Systematic Reviews
+
+Piomboni
+2014
+
+29
+
+Treatment: 12 weeks
+before recFSH administration and throughout pregnancy
+Follow-up: trial
+stopped early due to
+evidence from another trial that DCI negatively impacted number of mature oocytes
+and embryo quality
+
+Randomisation in 2:1 ratio
+
+Lesoine 2016
+
+Not reported
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Demaliaj 2016
+
+100
+
+Cochrane
+
+Colazingari
+2013
+
+Library
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of included studies and syntheses (Continued)
+
+Group B: 25.1
+(SD 4.4)
+
+IVF ovarian stimulation
+protocol
+
+Group C: gonadotropin (n = 22)
+
+Group C: 33.5
+(SD 3.4)
+
+Group C: 25.2
+(SD 4.1)
+
+Follow-up: not reported
+
+Women 15–38
+years undergoing
+OI with letrozole
+
+Group A: folic acid 200 μg (placebo;
+n = 62)
+
+Group A:
+30.42 (SD
+2.58)
+
+Group A:
+27.38 (SD
+4.02)
+
+Group B:
+31.06 (SD
+1.11)
+
+Group B:
+27.84 (SD
+3.68)
+
+Treatment: 3 months
+(3 menstrual cycles) of
+therapy (2 months pretreatment, followed by
+1 month adjunct with
+OI)
+
+Group C:
+31.08 (SD
+3.31)
+
+Group C:
+29.79 (SD
+5.38)
+
+Intervention:
+25.11 (SD
+3.21)
+
+Provided in
+percentages
+for 3 groups.
+No mean given.
+
+Treatment: standalone
+treatment for 12 weeks
+
+Treatment: started 12
+weeks (3 months) prior to starting IVF cycle
+(antagonist protocol)
+and taken up to day of
+egg collection
+
+Group B: metformin 1500 mg daily
++ folic acid 200 μg for 3 months (n =
+62)
+Group C: MI 2000 mg + folic acid
+200 μg twice daily for 3 months (n
+= 62)
+All participants received 7.5 mg
+letrozole daily from the third day of
+menstruation for 5 days.
+
+Raj 2024
+
+Rajasekaran
+2022
+
+80
+
+102
+
+Women aged 18–40
+years, natural conception
+
+Women aged 21–38
+years undergoing
+their first IVF cycle
+(fresh and frozen
+embryo transfer)
+
+Intervention: MI 1 g daily for 12
+weeks (n = 36)
+Comparator: metformin 500 mg
+tablet 3 times daily for 12 weeks (n
+= 35)
+
+Comparator: 24.94 (SD
+3.88)
+
+Intervention: MI 2 g/day for 12
+weeks (n = 50)
+
+Intervention:
+31 (SD 3)
+
+Intervention:
+26 (SD 3.1)
+
+Comparator: metformin 850 mg
+twice daily for 12 weeks (n = 52)
+
+Comparator:
+30 (SD 4)
+
+Comparator:
+27 (SD 4.2)
+
+Clinical pregnancy, ovarian function
+
+Follow-up: not reported
+
+Follow-up: 12 weeks
+
+Follow-up: not reported
+
+Conception
+(pregnancy,
+no definition)
+
+Live birth,
+miscarriage,
+clinical pregnancy rate
+(presented as
+spontaneous
+and cumulative pregnancy rate including after FET),
+OHSS, gastrointestinal
+side effects
+(bloating sensation)
+
+39
+
+Cochrane Database of Systematic Reviews
+
+Group B: 31.9
+(SD 4.6)
+
+Cochrane
+
+186
+
+Group B: metformin 850 mg twice
+daily + gonadotropin (n = 20)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Pourghasem
+2019
+
+IVF/ICSI. Unclear if
+fresh or frozen embryo transfer.
+
+Library
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of included studies and syntheses (Continued)
+
+Rastegar 2021
+
+Intervention: MI 2 g + folic acid 200
+μg twice daily for 3 months (n = 70)
+
+Intervention:
+30.9 (SD 5.53)
+
+Comparator: metformin 500 mg 3
+times daily for 3 months (n = 70)
+
+Comparator: 30.51 (SD
+5.88)
+
+Intervention:
+29.1 (SD 4.2)
+
+17 (a second
+group of 'poor
+responders'
+were recruited into the
+same study; n
+= 12)
+
+Women undergoing IVF/ICSI. Unclear if fresh or
+frozen embryo
+transfer.
+
+Intervention: MI 2 g + folic acid 200
+μg twice daily for 1 month prior to
+GnRH- agonist (n = 9)
+
+70
+
+Women undergoing OI with
+clomiphene citrate
+
+Intervention: MI 2000 mg + folic
+acid 200 μg (Inofolic) once daily +
+clomiphene for 3 months (n = 35)
+
+Comparator: folic acid 400 μg/day
+from 1 month prior to GnRH-agonist (n = 8)
+
+Comparator: clomiphene for 3
+months (n = 35)
+Tabatabaie
+2022
+
+90
+
+Women undergoing IVF/ICSI. Unclear if fresh or
+frozen embryo
+transfer.
+
+Group A: MI 4 g daily combined +
+folic acid 400 µg/day, for 1 month
+prior to IVF until the day of oocyte
+retrieval (n = 30)
+Group B: PCOS control group, folic
+acid 400 µg/day (n = 30)
+
+Intervention:
+23.35 (SD
+4.83)
+
+Treatment: 3 months
+prior to IVF until ovum
+puncture
+
+Comparator: 24.13 (SD
+5.74)
+
+Follow-up: not reported
+
+Intervention:
+4/9 (44%) BMI
+≥ 25 kg/m2
+
+Treatment: from at
+least 1 month before
+GnRH-agonist
+
+Comparator:
+4/8 (50%) BMI
+≥ 25 kg/m2
+
+Follow-up: not reported
+
+Intervention:
+25.9 (SD 4.3)
+
+Intervention:
+26.8 (SD 3.8)
+
+Treatment: 3 months
+adjunct with OI
+
+Comparator:
+31.2 (SD 5.6)
+
+Comparator:
+26.9 (SD 3.9)
+
+Follow-up: not reported
+
+Intervention:
+31.60 (SD
+4.86)
+
+Intervention:
+26.11 (SD
+4.11)
+
+Treatment: 1 month
+prior to IVF until the
+day of oocyte retrieval
+
+Comparator: 29.60 (SD
+3.49)
+
+Comparator: 25.60 (SD
+4.43)
+
+Follow-up: not reported
+
+Intervention:
+27.77(SD 3.3)
+
+Intervention:
+27.32 (SD
+3.48)
+
+Treatment: 6 weeks
+adjunct to ICSI
+
+Comparator:
+32.3 (SD 3.8)
+
+Pregnancy,
+miscarriage,
+ectopic pregnancy
+
+Pregnancy,
+miscarriage,
+OHSS
+
+Cochrane
+
+Soufizadeh
+2021
+
+Women undergoing IVF/ICSI (fresh
+embryo transfer)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Schillaci 2012
+
+140
+
+Library
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of included studies and syntheses (Continued)
+
+Live birth,
+clinical pregnancy, miscarriage
+
+No pregnancy
+outcomes reported
+
+Group C: non-PCOS control group
+(n = 30)
+80
+
+Women aged 25–35
+years, undergoing
+ICSI (fresh embryo
+transfer)
+
+Treatment: MI 2000 mg + folic acid
+1 mg twice daily for 6 weeks (n =
+40)
+Comparator: 1 mg folic acid (placebo) twice daily for 6 weeks (n = 40)
+
+Comparator:
+28.43 (SD3.07)
+
+Comparator:28.13 (SD
+2.99)
+
+Follow-up: not reported
+
+Clinical pregnancy, pregnancy
+
+ART: assisted reproductive technology; BMI: body mass index; DCI: D-chiro-inositol; FET: frozen embryo transfer; FSH: follicle-stimulating hormone; GnRH: gonadotropinreleasing hormone; ICSI: intracytoplasmic sperm injection; ID: identifier; IUI: intrauterine insemination; IVF: In vitro fertilisation; MI: myo-inositol; n: number of women; OHSS:
+40
+
+Cochrane Database of Systematic Reviews
+
+Yazdanpanah
+2025
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ovarian hyperstimulation syndrome; OI: ovulation induction; OS: ovarian stimulation; PCOS: polycystic ovary syndrome; recFSH: recombinant human follicle-stimulating
+hormone; SD: standard deviation.
+
+Cochrane Database of Systematic Reviews
+
+41
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 2. Qualitative data from included studies
+Study ID
+
+Outcome
+
+Description and data (as available)
+
+Agrawal 2019
+
+Ovulation rate
+
+Ovulation rate reported per cycle. Study authors did not respond with ovulation rate per woman randomised (60 women per arm).
+Cycle 1: inositol arm: 16/46; control arm: 7/52
+Cycle 2: inositol arm: 29/37; control arm: 29/48
+Cycle 3: inositol arm: 18/24; control arm: 34/45
+
+Akbari Sene 2019
+
+Cumulative pregnancy
+rate
+
+Clinical pregnancy not reported and no response to email request for clinical pregnancy data. Cumulative pregnancy reported narratively per women
+analysed (25 women per arm): "The cumulative pregnancy rate was 40%
+among women who received MI and 35% in the control group, which did not
+indicate a significant improvement (p = 0.744)."
+When calculated as per woman randomised, the cumulative pregnancy rate
+was 10/30 in the inositol arm and 9/30 in the control arm.
+
+Angik 2015
+
+Conception after treatment
+
+Table 4 reported number of women who conceived after treatment, but the
+study report provided no definition of conception or pregnancy, and we received no response to our email request for a definition.
+Inositol: 7/19; metformin: 7/21
+
+Chirania 2017
+
+Pregnancy
+
+Tables 5 to 7 report rates of pregnancy (number of women experiencing infertility before versus after treatment) amongst women with PCOS who presented with infertility. However, the study report provided no definition of pregnancy, and we received no response to our email request for a definition.
+MI: 8/14; metformin: 9/9; metformin + MI: 8/8
+
+Colazingari 2013
+
+Clinical pregnancy
+
+Reported narratively: investigators measured the effect of MI + DCI versus DCI
+alone for the outcome of clinical pregnancy but provided no data and did not
+respond to emails.
+
+Rastegar 2021
+
+Pregnancy
+
+Only reported pregnancy rate (defined as a positive test at 2 weeks from embryo transfer). Inositol arm: 29/70; Metformin arm: 28/70. Trialists did not respond to email request for clinical pregnancy data.
+
+Schillaci 2012
+
+Pregnancy
+
+Table 3 presented number of pregnancies, but with no definition. Group PCOSA (MI): 1/9 (11.1%); Group PCOS-B: 2/8 (25%)
+
+Tabatabaie 2022
+
+Pregnancy
+
+Study matched appropriate population and interventions, but did not report
+any relevant pregnancy-related outcomes (reported oocyte quality and expression of genes). No response to email request for pregnancy data.
+
+DCI: D-chiro-inositol; ID: identifier; MI: myo-inositol; PCOS: polycystic ovary syndrome.
+
+Inositol for infertile women with polycystic ovary syndrome (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+42
+
+

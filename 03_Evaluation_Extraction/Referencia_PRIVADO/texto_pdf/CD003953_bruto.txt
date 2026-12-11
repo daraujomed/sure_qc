@@ -1,0 +1,4606 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Antifungal therapy for newborn infants with invasive fungal
+infection (Review)
+Prasad R, Sk MH, Saha B, Sahoo J, Kumar A, Fiander M, Cracknell J, McGuire W, supported by the
+Cochrane Neonatal Review Group
+
+Prasad R, Sk MH, Saha B, Sahoo J, Kumar A, Fiander M, Cracknell J, McGuire W, supported by the Cochrane Neonatal Review
+Group.
+Antifungal therapy for newborn infants with invasive fungal infection.
+Cochrane Database of Systematic Reviews 2026, Issue 9. Art. No.: CD003953.
+DOI: 10.1002/14651858.CD003953.pub4.
+
+www.cochranelibrary.com
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+Figure 4..................................................................................................................................................................................................
+Figure 5..................................................................................................................................................................................................
+Figure 6..................................................................................................................................................................................................
+Figure 7..................................................................................................................................................................................................
+Figure 8..................................................................................................................................................................................................
+Figure 9..................................................................................................................................................................................................
+Figure 10................................................................................................................................................................................................
+Figure 11................................................................................................................................................................................................
+Figure 12................................................................................................................................................................................................
+Figure 13................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+ADDITIONAL INFORMATION.........................................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+11
+12
+12
+15
+18
+19
+20
+21
+21
+22
+23
+23
+24
+25
+25
+26
+27
+27
+28
+28
+29
+31
+36
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Antifungal therapy for newborn infants with invasive fungal infection
+Rameshwar Prasad1a, Md Habibullah Sk2, Bijan Saha2, Jagdish Sahoo3, Amit Kumar4, Michelle Fiander5, Jane Cracknell5, William
+McGuire6, supported by the Cochrane Neonatal Review Group
+1Neonatology, All India Institute of Medical Sciences, Patna, India. 2Neonatology, Institute of Post Graduate Medical Education and
+
+Research, Kolkata, West Bengal, India. 3Neonatology, All India Institute of Medical Sciences, Bhubaneswar, Odisha, India. 4Rajendra
+Institute of Medical Sciences, Ranchi, Jharkhand, India. 5Cochrane Neonatal Group, Vermont Oxford Network, Burlington, Vermont, USA.
+6Centre for Reviews and Dissemination, University of York, York, UK
+aORCID iD: https://orcid.org/0000-0003-4659-760X
+
+Contact: Rameshwar Prasad, drrameshwarprasad@hotmail.com.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New search for studies and content updated (no change to conclusions), published in Issue 9, 2026.
+Citation: Prasad R, Sk MH, Saha B, Sahoo J, Kumar A, Fiander M, Cracknell J, McGuire W, supported by the Cochrane Neonatal Review
+Group. Antifungal therapy for newborn infants with invasive fungal infection. Cochrane Database of Systematic Reviews 2026, Issue 9. Art.
+No.: CD003953. DOI: 10.1002/14651858.CD003953.pub4.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+A variety of antifungal drugs, drug preparations and drug combinations are available to treat newborn infants with suspected or confirmed
+invasive fungal infection. There is a need to assess their relative merits.
+Objectives
+To evaluate the benefits and harms of treatment with one antifungal drug or drug combination or preparation versus another on mortality
+and morbidity in newborn infants with suspected or confirmed invasive fungal infection.
+Search methods
+We searched CENTRAL, MEDLINE, Embase, Emcare, and three trial registers up to 14 November 2025; and CINAHL to June 2025. We searched
+reference lists of studies and reviews.
+Eligibility criteria
+We included randomised controlled trials (RCTs) and quasi-RCTs comparing one antifungal agent or combination of agents with another
+in newborn (preterm and term) infants with suspected or confirmed invasive fungal infection. We excluded cross-over studies and studies
+with placebo as a comparator.
+Outcomes
+Our outcomes of interest were death (all-cause) prior to hospital discharge; moderate to severe neurodevelopmental impairment (NDI);
+adverse reactions attributed to the antifungal agent resulting in discontinuation of the therapy; length of hospital stay; and escalation of
+antimicrobial therapy.
+Risk of bias
+We used Cochrane's Risk of Bias 1 (RoB 1) tool.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Synthesis methods
+We synthesised results for each outcome using meta-analysis where possible, calculating risk ratios (RRs) and risk differences (RDs) with
+95% confidence intervals (CIs) for dichotomous outcomes and mean differences (MDs) with 95% CIs for continuous outcomes. We used
+GRADE to assess the certainty of evidence.
+Included studies
+We included six studies (229 infants) comparing one antifungal agent or combination of agents with another in newborns. Studies
+varied in the antifungal prescribed (one study compared amphotericin B with fluconazole, two studies compared amphotericin B with
+micafungin, two studies compared amphotericin B with caspofungin and one study compared micafungin with fluconazole). Studies were
+predominantly conducted in high- and middle-income countries.
+Synthesis of results
+We downgraded the overall certainty of evidence for all outcomes because of limitations in study design (e.g. performance bias due to
+unblinded intervention and detection bias due to unblinded outcome assessment), indirectness and serious imprecision of results, with
+wide confidence intervals and few events.
+Fluconazole compared to amphotericin B
+We are very uncertain about the effect of fluconazole on death (all-cause) prior to hospital discharge (RR 0.73, 95% CI 0.26 to 2.05; I2 not
+applicable; 1 study, 23 participants; very low-certainty evidence), adverse reactions attributed to the antifungal agent that resulted in
+discontinuation (RR Not estimable; 1 study, 23 participants; very low-certainty evidence), or length of hospital stay (MD −2.70, 95% CI −26.50
+to 21.10; I2 not applicable; 1 study, 23 participants; very low-certainty evidence), when compared to amphotericin B (plus 5-fluorocytosine
+if fungal meningitis was present, which was not required by any participant).
+No studies reported on the composite outcome of moderate to severe NDI, or escalation of antifungal therapy.
+Micafungin compared to amphotericin B
+We are very uncertain about the effect of micafungin on death (all-cause) prior to hospital discharge (RR 1.20, 95% CI 0.29 to 4.90; I2 = 0%; 2
+studies, 86 participants; very low-certainty evidence), adverse reactions attributed to the antifungal agent that resulted in discontinuation
+(RR Not estimable; 1 study, 56 participants; very low-certainty evidence), or length of hospital stay (MD −5.33, 95% CI −14.82 to 4.16; I2 not
+applicable; 1 study, 56 participants; very low-certainty evidence).
+No studies reported on the composite outcome of moderate to severe NDI, or escalation of antifungal therapy.
+Caspofungin compared to amphotericin B
+We are very uncertain about the effect of caspofungin on death (all-cause) prior to hospital discharge (RR 0.43, 95% CI 0.13 to 1.48; I2
+= 0%; 2 studies, 82 participants; very low-certainty evidence), or adverse reactions attributed to the antifungal agent that resulted in
+discontinuation (RR 0.10, 95% CI 0.01 to 1.71; I2 not applicable; 2 studies, 81 participants; very low-certainty evidence).
+No studies reported on the composite outcome of moderate to severe NDI, escalation of antifungal therapy, or length of hospital stay.
+Micafungin compared to fluconazole
+We are very uncertain about the effect of micafungin on death (all-cause) prior to hospital discharge (RR 0.67, 95% CI 0.13 to 3.53; I2 not
+applicable; 1 study, 36 participants; very low-certainty evidence), or adverse reactions attributed to the antifungal agent that resulted in
+discontinuation (RR Not estimable; 1 study, 36 participants; very low-certainty evidence).
+No studies reported on moderate to severe NDI, escalation of antifungal therapy, or length of hospital stay.
+Authors' conclusions
+The evidence is very uncertain about the effect of fluconazole or micafungin on death before hospital discharge, adverse reactions
+attributed to the antifungal agent that result in discontinuation, or length of hospital stay, when compared to amphotericin B.
+The evidence is very uncertain about the effect of caspofungin on death before hospital discharge, or adverse reactions attributed to the
+antifungal agent that result in discontinuation, when compared to amphotericin B.
+The evidence is very uncertain about the effect of micafungin on death before hospital discharge or adverse reactions attributed to the
+antifungal agent that result in discontinuation, when compared to fluconazole.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Large RCTs with low risk of bias are required to compare antifungal drugs, drug preparations or drug combinations for treating newborn
+infants with invasive fungal infection. Future RCTs should stratify participants by gestational age and should also measure antifungal
+resistance and long-term neurodevelopmental outcomes.
+Funding
+This Cochrane review had no dedicated funding.
+Registration
+Protocol (2002) DOI: 10.1002/14651858.CD003953
+Original review (2004) DOI: 10.1002/14651858.CD003953.pub2
+Review update (2012) DOI: 10.1002/14651858.CD003953.pub3
+
+PLAIN LANGUAGE SUMMARY
+What are the benefits and harms of different antifungal medicines to treat fungal infections in newborn babies?
+Key messages
+• Newborn babies sometimes get infections caused by fungi entering the baby's bloodstream or deep body tissues (invasive fungal
+infections). It is unclear if one type of medicine that kills the fungi or stops it growing (antifungal treatment) is better than another
+antifungal treatment in reducing the risk of death, having to stop treatment due to unwanted side effects, or how long the baby stays
+in hospital. However, this conclusion is based on a few small studies.
+• Large, well-designed studies are needed to evaluate the benefits and potential harms of antifungal medicines to treat invasive fungal
+infection in newborn babies.
+What is an invasive fungal infection?
+An invasive fungal infection is when fungi enter the baby's bloodstream or deep body tissues. Invasive fungal infections are usually caused
+by Candida, which is a yeast infection. Invasive fungal infections are serious and are the major cause of death and serious illness in babies
+born early (preterm).
+How are invasive fungal infections treated?
+Invasive fungal infections are commonly treated with a variety of medicines that kill fungi or stop fungi growing (antifungal medicines),
+such as:
+•
+•
+•
+•
+
+polyenes (e.g. amphotericin B);
+azoles (e.g. fluconazole);
+echinocandins (e.g. micafungin, caspofungin); and
+antimetabolites (5-fluorocytosine).
+
+What did we want to find out?
+We wanted to find out if any particular antifungal medicine or combination of antifungal medicines was better to improve:
+• the risk of the baby dying (for any reason) before leaving the hospital;
+• development of the baby's nervous system (neurodevelopment) by the time the baby is two years old;
+• the risk of having to give a higher dose of the antifungal medicine, or adding another antifungal medicine, because the infection is not
+getting better or is worsening;
+• how long babies stay in hospital; and
+• unwanted or harmful effects of antifungal medicines (meaning the medicine has to be stopped).
+What did we do?
+We searched for studies that investigated antifungal medicines (or combinations of antifungal medicines) in newborn babies, either born
+early (preterm) or at the usual time (full-term). We compared and summarised the results of the studies and rated our confidence in the
+evidence, based on factors such as study methods and sizes.
+What did we find?
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+We found six studies that involved 229 newborn babies with invasive fungal infections. One study only included preterm babies and
+the others included both preterm and full-term babies. One study compared fluconazole with amphotericin B; two studies compared
+micafungin with amphotericin B; two studies compared caspofungin with amphotericin B; and one study compared micafungin with
+fluconazole.
+Main results
+It is unclear if one antifungal treatment is better than another antifungal treatment at reducing the risk of a baby dying in hospital or having
+to stop the medicine due to its unwanted or harmful side effects.
+It is unclear if fluconazole or micafungin, compared to amphotericin B, may reduce the number of days that newborn babies with invasive
+fungal infections have to stay in hospital.
+What are the limitations of the evidence?
+We are not confident in the evidence. This is because some studies had limitations in the way they were conducted. For example, the
+researchers were aware of the treatment received by the babies, which could have influenced the results. In addition, the evidence does not
+cover all the outcomes we were interested in. There were not enough studies to be certain about the results and the studies were very small.
+How up to date is this evidence?
+This review updates our previous review first published in 2004 and updated in 2012. The evidence is up to date to November 2025.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Fluconazole compared to amphotericin B for newborn infants with invasive fungal infection
+
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with fluconazole
+
+Death (all-cause) prior to
+hospital discharge
+
+455 per 1000
+
+332 per 1000
+(118 to 932)
+
+RR 0.73
+(0.26 to 2.05)
+
+23
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowb,c
+
+The evidence is very uncertain about the effect of Fluconazole compared with amphotericin B on death (all-cause) before hospital
+discharge.
+
+Composite outcome of
+moderate to severe neurodevelopmental impairment (NDI) at 18 to 24
+months - not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+Adverse reactions attributed to the antifungal
+agent that resulted in discontinuation of the therapy
+
+0 per 1000d
+
+0 per 1000
+(0 to 0)d
+
+Not estimable
+
+23
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowe,f
+
+The evidence is very uncertain about the effect of fluconazole compared with amphotericin B on adverse reactions attributed to
+the antifungal agent that resulted in discontinuation of the therapy. There was no discontinuation due to any adverse reaction in
+the single study reporting this comparison.
+
+Length of hospital stay
+
+The mean
+length of hospital stay was
+39.3 days
+
+MD 2.7 days
+lower
+(26.5 lower to
+21.1 higher)
+
+-
+
+23
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowc,e
+
+The evidence is very uncertain about the effect of Fluconazole compared with amphotericn B on length of hospital stay.
+
+Escalation of antifungal
+therapy - not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+5
+
+Cochrane Database of Systematic Reviews
+
+Risk with amphotericin B
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: newborn infants with invasive fungal infection
+Setting: neonatal unit
+Intervention: fluconazole
+Comparison: amphotericin B
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Fluconazole compared to amphotericin B for newborn infants with invasive fungal infection
+
+Library
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_462673072280897365.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+Cochrane
+
+CI: confidence interval; MD: mean difference; RR: risk ratio
+
+Library
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+
+a If fungal meningitis was present, it was planned to add 5-fluorocytosine with amphotericin B. However, In practice, no participant received 5-fluorocytosine.
+b Downgraded one level for high risk of bias due to lack of blinding of participants and personnel.
+c Downgraded two levels for very serious imprecision due to wide CI that includes both appreciable benefit and harm.
+d There was no discontinuation of drug due to any adverse event among 11 participants in amphotericin B group and 12 participants in fluconazole group.
+e Downgraded by two level for high risk of bias due to lack of blinding of participants and personnel and lack of blinding of outcome assessment.
+f Downgraded two levels for very serious imprecision because the sample size was very small.
+
+Summary of findings 2. Summary of findings table - Micafungin compared to amphotericin B for newborn infants with invasive fungal infection
+Micafungin compared to amphotericin B for newborn infants with invasive fungal infection
+Patient or population: newborn infants with invasive fungal infection
+Setting: neonatal unit
+Intervention: micafungin
+Comparison: amphotericin B
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+6
+
+Risk with amphotericin B
+
+Risk with micafungin
+
+Death (all-cause) prior to
+hospital discharge
+
+79 per 1000
+
+95 per 1000
+(23 to 387)
+
+RR 1.20
+(0.29 to 4.90)
+
+86
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowa,b,c
+
+The evidence is very uncertain about the effect of micafungin compared with amphotericin B on death (all-cause) prior to hospital
+discharge.
+
+Composite outcome of
+moderate to severe neu-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+Cochrane Database of Systematic Reviews
+
+Outcomes
+
+0 per 1000
+(0 to 0)d
+
+Not estimable
+
+56
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowe,f,g
+
+The evidence is very uncertain about the effect of Micafungin compared with amphotericin B on adverse reactions attributed to
+the antifungal agent that resulted in discontinuation of the therapy. No adverse event
+was reported in either arm. No infant withdrew due to adverse reaction.
+
+Length of hospital stay
+
+The mean
+length of hospital stay was
+55.33
+
+MD 5.33 lower
+(14.82 lower to
+4.16 higher)
+
+-
+
+56
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowc,e
+
+The evidence is very uncertain about the effect of micafungin compared with amphotericin B on length of hospital stay.
+
+Escalation of antifungal
+therapy - not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+Cochrane
+
+0 per 1000d
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Adverse reactions attributed to the antifungal
+agent that resulted in discontinuation of the therapy
+
+Library
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+rodevelopmental impairment (NDI) at 18 to 24
+months - not reported
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; MD: mean difference; RR: risk ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_462511295434591225.
+
+b Downgraded one level for indirectness: one trial had an unclear definition of whether mortality occurred prior to or after discharge (follow-up 30 days post-treatment).
+c Downgraded two levels for very serious imprecision due to wide CI that includes both appreciable benefit and harm.
+d There was no discontinuation of drug due to any adverse event among 28 participants in the amphotericin B group and 28 participants in the micafungin group.
+e Downgraded two levels due to unclear or high risk of bias in sequence generation, allocation concealment, blinding of participants and personnel, blinding of outcome
+
+assessment and selective reporting,
+f Downgraded two levels for very serious imprecision because the sample size was very small.
+g Downgraded one level due to concerns over potential publication bias.
+
+7
+
+Cochrane Database of Systematic Reviews
+
+a Downgraded one level due to unclear risk of bias in sequence generation, allocation concealment and blinding of participants and personnel.
+
+Cochrane
+
+Caspofungin compared to amphotericin B for newborn infants with invasive fungal infection
+
+Library
+
+Patient or population: newborn infants with invasive fungal infection
+Setting: neonatal unit
+Intervention: caspofungin
+Comparison: amphotericin B
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with
+caspofungin
+
+Death (all-cause) prior to hospital discharge
+
+182 per 1000
+
+78 per 1000
+(24 to 269)
+
+RR 0.43
+(0.13 to 1.48)
+
+82
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowa,b,c
+
+The evidence is very uncertain about the
+effect of caspofungin compared with amphotericin B on death (all-cause) prior to
+hospital discharge.
+
+Composite outcome of moderate to severe neurodevelopmental impairment (NDI) at
+18 to 24 months - not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+Adverse reactions attributed
+to the antifungal agent that
+resulted in discontinuation of
+the therapy
+
+152 per 1000
+
+15 per 1000
+(2 to 259)
+
+RR 0.10
+(0.01 to 1.71)
+
+81
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowc,d
+
+The evidence is very uncertain about the
+effect of caspofungin compared to amphotericin B on adverse reactions attributed to the antifungal agent that resulted in discontinuation of the therapy. One
+of the two studies in this comparison reported zero events in both arms. Only one
+study with 32 participants contributed to
+the effect estimate.
+
+Length of hospital stay (days)
+- not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+-
+
+-
+
+This outcome was not reported.
+
+Escalation of antifungal therapy - not reported
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+8
+
+Cochrane Database of Systematic Reviews
+
+Risk with amphotericin B
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Summary of findings 3. Summary of findings table - Caspofungin compared to amphotericin B for newborn infants with invasive fungal infection
+
+a Not downgraded for risk of bias because it is unlikely that this objective outcome might have been affected by inadequate blinding of outcome assessor.
+b Downgraded one level for indirectness as a follow-up period of 8 weeks post-treatment was reported in both trials. Unclear whether mortality occurred prior to or after discharge.
+c Downgraded two levels for very serious imprecision due to wide CI that includes both appreciable benefit and harm.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_462716336282635952.
+
+Cochrane
+
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+Library
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+CI: confidence interval; RR: risk ratio
+
+d Downgraded one level for risk of bias due to lack of information on blinding of outcome assessor.
+
+Summary of findings 4. Summary of findings table - Micafungin compared to fluconazole for newborn infants with invasive fungal infection
+Micafungin compared to fluconazole for newborn infants with invasive fungal infection
+Patient or population: newborn infants with invasive fungal infection
+Setting: neonatal unit
+Intervention: micafungin
+Comparison: fluconazole
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with micafungin
+
+Death (all-cause) prior to hospital discharge
+
+167 per 1000
+
+112 per 1000
+(22 to 588)
+
+RR 0.67
+(0.13 to 3.53)
+
+36
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowa,b
+
+The evidence is very uncertain about the
+effect of micafungin on death (all-cause)
+prior to hospital discharge compared with
+amphotericin B.
+
+Composite outcome of moderate to severe neurodevelopmental impairment (NDI) at
+18 to 24 months - not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+9
+
+Cochrane Database of Systematic Reviews
+
+Risk with fluconazole
+
+Not estimable
+
+36
+(1 RCT)
+
+⊕⊝⊝⊝
+Very lowd,e,f
+
+The evidence is very uncertain about the
+effect of micafungin on adverse reactions
+attributed to the antifungal agent that resulted in discontinuation compared with
+amphotericin B. One study reported no
+drug related adverse event and no discontinuation due to any adverse event.
+
+Length of hospital stay (days)
+- not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+Escalation of antifungal therapy - not reported
+
+-
+
+-
+
+-
+
+-
+
+-
+
+This outcome was not reported.
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+
+Cochrane
+
+0 per 1000
+(0 to 0)c
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+0 per 1000c
+
+Library
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Adverse reactions attributed
+to the antifungal agent that
+resulted in discontinuation
+
+CI: confidence interval; RR: risk ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_462717458801332996.
+a Downgraded by one level for high risk of bias due to lack of blinding of participants and personnel.
+b Downgraded by two levels for very serious imprecision due to wide CI that includes both appreciable benefit and harm.
+c There was no discontinuation of drug due to any adverse event among 18 participants in the fluconazole group and 18 participants in the micafungin group.
+e Five participants switched from one treatment arm to the other (three participants switched to micafungin and two participants switched to fluconazole) and were part of both
+
+arms.
+f Downgraded by two levels for very serious imprecision because the sample size was very small.
+
+10
+
+Cochrane Database of Systematic Reviews
+
+d Downgraded by two levels for high risk of bias due to lack of blinding of participants and personnel and lack of blinding of outcome assessment.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Invasive fungal infections (IFIs) significantly increase morbidity and
+mortality in preterm and critically ill neonates in the neonatal
+intensive care unit (NICU) [1, 2]. IFIs are predominantly caused
+by Candida species. Preterm birth and low birth weight are the
+most important independent risk factors. The incidence of IFI in
+very preterm or very low birth weight (VLBW) infants ranges from
+0.5% to 5% [3, 4, 5, 6]. Extremely low birth weight (< 1 kg) infants
+are at higher risk, with incidence ranging from 1.8% to 10%, and
+up to 20% in the most extremely preterm infants [5, 7, 8, 9, 10].
+Additional specific risk factors for IFI include fungal colonisation,
+severe illness at birth, multiple antibiotic courses, parenteral
+nutrition, central venous catheter, histamine receptor subtype 2
+antagonists, mechanical ventilation, prolonged intubation, and
+necrotising enterocolitis [11, 12, 13, 14, 15].
+IFI rates have declined in high-income countries, largely due to
+antifungal prophylaxis and preventive measures [4, 6, 7, 16, 17]. In
+contrast, IFI rates remain high in lower-middle-income countries
+(LMICs) and often affect neonates with a birth weight > 1500 g or
+gestational age > 28 weeks [18, 19, 20, 21].
+IFIs account for approximately 5.1% to 10% of late-onset sepsis
+cases in VLBW infants [4, 6, 22, 23].
+IFIs include fungemia and deep-seated infection with or without
+fungemia [24, 25]. The spectrum includes fungal pneumonia,
+meningoencephalitis, renal tract infection, ophthalmitis,
+osteomyelitis, endocarditis, peritonitis and abscesses in the liver,
+brain, skin and other solid organs.
+Both overall and attributed mortality remain high, ranging from
+20% to 50% [2, 6, 7, 10, 11, 12, 26, 27, 28, 29]. IFI is associated
+with significant short- and long-term morbidity. Lower gestational
+age and birth weight are associated with higher rates of mortality
+and neurodevelopmental impairment. The Canadian Neonatal
+Network reported mortality of 50% in infants < 29 weeks' gestation,
+rising to 66.1% at 22 to 23 weeks' gestation, with 44.3% of survivors
+showing significant neurodevelopmental impairment [2].
+
+Description of the intervention and how it might work
+Three groups of antifungal drugs are available for treating IFIs:
+drugs acting on cell membranes (polyenes, azoles) or cell walls
+(echinocandins) and antimetabolites (5-flucytosine) [30]
+Polyenes
+Amphotericin B is one of the most widely used antifungal agents
+[18, 31]. It binds to ergosterol in fungal cell membranes, causing
+lysis. It has broad-spectrum fungicidal activity. Conventional
+amphotericin B deoxycholate (Amp-D) is associated with doselimiting toxicities, especially nephrotoxicity. To reduce toxicity,
+three lipid-based formulations were developed: liposomal
+amphotericin B (L-AmB), amphotericin B lipid complex (ABLC), and
+amphotericin B colloidal dispersion (ABCD). Systematic reviews
+show that lipid-based amphotericin B formulations provide similar
+efficacy to conventional Amp-D with reduced nephrotoxicity [32,
+33, 34, 35, 36]. However, current guidelines recommend Amp-D as
+first-line therapy for neonatal candidiasis, citing higher mortality
+with lipid-based formulations versus Amp-D or fluconazole [24, 37,
+
+Cochrane Database of Systematic Reviews
+
+38]. This may relate to poor renal or central nervous system (CNS)
+penetration, suboptimal dosing in preterm infants, or unidentified
+confounders [37]. This restricts the use of lipid-based formulations
+in fungal meningitis and urinary tract infections [24, 38]. Oral
+nystatin is recommended for prophylaxis in NICUs with high
+invasive candidiasis rates and for treating oral candidiasis [24, 38].
+However, due to systemic toxicity, it is mainly used for superficial
+infections, with limited treatment data for IFIs [39, 40]. Renewed
+interest in systemic nystatin has resulted in the development of new
+drug delivery strategies [41].
+Azoles
+Azoles include triazoles (fluconazole, voriconazole, itraconazole,
+isavuconazole, posaconazole, ravuconazole) and imidazoles
+(miconazole, ketoconazole), which inhibit ergosterol synthesis by
+targeting fungal cytochrome P450. Imidazoles are rarely used
+for treating IFIs in neonates. Triazoles, especially fluconazole,
+are commonly used in neonates for prophylaxis and treatment
+due to excellent oral bioavailability and good CNS and renal
+penetration [24, 38]. In LMICs, fluconazole is the most commonly
+used antifungal drug for the treatment of invasive candidiasis
+in neonates [18]. Itraconazole, voriconazole, and posaconazole
+are rarely used in neonates due to limited data on their safety
+and efficacy, despite their common use in older children and
+adults [42, 43, 44, 45, 46]. Triazoles are generally well tolerated
+in newborns. Concerns remain about potential adverse effects,
+including hepatotoxicity, visual disturbance, neurotoxicity, QT
+prolongation, gastrointestinal symptoms and Stevens-Johnson
+syndrome [47, 48, 49]. Additionally, they may cause adverse effects
+via drug interactions with cisapride, theophylline, and thiazides
+[50]. Currently, only fluconazole is recommended for neonatal use
+[24, 38, 51].
+Echinocandins
+Echinocandins (caspofungin, micafungin, anidulafungin) are
+semisynthetic lipopeptides that inhibit (1→3)-β-D-glucan synthase,
+disrupting fungal cell wall synthesis [52, 53]. They are generally
+well tolerated, with common side effects including transient
+transaminitis and hypokalemia [54, 55]. Micafungin is the only
+echinocandin approved for neonatal use by both the European
+Medicines Agency and the United States Food and Drug
+Administration, based on limited available data [56, 57]. Their
+effectiveness in CNS infections remains uncertain in neonates [ 38,
+58]. Echinocandins are recommended as second-line therapy for
+invasive candidiasis in neonates [24, 38, 51]. In contrast, they are
+first-line agents for the treatment of IFIs in children and adults due
+to their good safety profile, efficacy, and fungicidal activity [24].
+5–Flucytosine
+5-fluorocytosine is a fluorinated pyrimidine antimetabolite that
+inhibits fungal nucleic acid synthesis. It has excellent oral
+bioavailability and penetrates well into tissues, including the
+brain and eyes [59]. Due to the risk of antifungal resistance with
+monotherapy, it is often used in combination with amphotericin B
+or other antifungal agents [24, 38, 51, 60, 61]. Known side effects
+include bone marrow suppression, resulting in leukopenia and
+thrombocytopenia, as well as potential hepatic toxicity [62].
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Why it is important to do this review
+Current treatment guidelines for IFIs in neonates, including those
+from the Infectious Diseases Society of America (IDSA) and the
+European Society of Clinical Microbiology and Infectious Diseases
+(ESCMID), highlight a need for more robust, neonatal-specific
+evidence [38, 63]. These guidelines often rely on limited data
+from uncontrolled studies, expert opinion, or extrapolation from
+adult and paediatric populations, which may not be appropriate
+due to the unique physiology and drug metabolism of neonates.
+Current guidelines lack recommendations on newer antifungals in
+neonates.
+Existing evidence gaps include uncertainty regarding optimal
+antifungal choice, dosing, treatment duration, and efficacy in CNS
+or urinary tract infections. Current literature shows variability in
+the use of fluconazole, amphotericin B, and echinocandins, with
+concerns over resistance patterns and safety profiles.
+This is an update of a Cochrane review first published in 2004
+[64], and updated in 2012 [65]. This updated review incorporates
+recent data, addresses existing gaps, and provides evidence to
+inform national and international guideline developers, healthcare
+providers, and families.
+
+OBJECTIVES
+To evaluate the benefits and harms of treatment with one
+antifungal drug or drug combination or preparation versus another
+on mortality and morbidity in newborn infants with suspected or
+confirmed invasive fungal infection.
+
+METHODS
+For this review, we followed the methodology detailed in
+Chapter three of the Cochrane Handbook for Systematic
+Reviews of Interventions [66]; and reported the review following
+Methodological expectations for Cochrane intervention reviews
+(MECIR) [67] and PRISMA [68].
+If we had identified studies conducted by review authors, two
+other authors would have determined the study's suitability for
+inclusion, and undertaken data extraction, risk of bias assessment,
+and GRADE assessment.
+
+Differences between protocol and review
+We made the following changes to the last published version of the
+review [65].
+• We have updated the Background.
+• Literature search: new strategies written and run without date
+limits; one database added (Emcare).
+• We have more fully detailed the description of the population,
+interventions, comparisons and outcome domains.
+• We expanded the definition of confirmed invasive fungal
+infection: “Histopathologic, cytopathologic or microscopic
+evidence of invasive fungal infection” was added in line with the
+current definition of invasive fungal infection [24].
+• In this update, we assessed risk of bias using Cochrane's original
+risk of bias tool, RoB 1. The previous version of this review
+assessed risk of bias for four domains: method of allocation;
+
+•
+
+•
+•
+
+•
+
+masking of caregivers, masking of outcome assessors and
+completeness of outcome assessment.
+We expanded the methods section to include all subheadings
+under the section on data collection and analysis according to
+the latest Cochrane guidance. This update includes summary
+of findings tables, using GRADE to assess the certainty of the
+evidence.
+We added an Overview of Synthesis and Included Studies table.
+We added more details to the definition of neurodevelopmental
+outcomes and updated its time point of measurement. We
+added escalation of antifungal therapy as an important
+outcome. This is to bring the outcomes of interest in line with
+current core outcomes for neonatal sepsis [69]. We considered
+the length of hospital stay an important outcome.
+We planned an additional subgroup analysis comparing cultureconfirmed and clinically suspected invasive fungal infection.
+
+Criteria for considering studies for this review
+Types of studies
+We included randomised controlled trials (RCTs) or quasi-RCTs (i.e.
+allocation was decided by an approximation of randomisation,
+such as allocation by patient ID number). We included clusterrandomised trials where the unit of randomisation was the
+neonatal nursery/unit/centre.
+We excluded cross-over studies because the interventions have
+physiological carry-over effects that cannot be washed out.
+Types of participants
+We included all newborn (preterm and term) infants (maximum
+postnatal age of 28 days after reaching postmenstrual age (PMA) of
+40 weeks' gestation) with confirmed or suspected invasive fungal
+infection.
+We defined ‘confirmed’ invasive fungal infection as follows.
+1. Culture of fungus from a sterile site, such as cerebrospinal fluid,
+blood, urine, bone or joint, peritoneum, pleural space. Blood
+cultures should have been obtained from peripheral sites, not
+from indwelling catheters. Urine samples should have been
+obtained from sterile urethral catheterisation or suprapubic
+aspiration of the bladder, not from indwelling catheters or from
+urine 'bag' samples (since organisms isolated from these may
+represent perineal contamination).
+2. Findings on ophthalmological examination consistent with
+fungal ophthalmitis or retinitis
+3. Pathognomonic findings on renal ultrasound examination:
+‘renal fungal balls’
+4. Histopathologic, cytopathologic or microscopic evidence of
+invasive fungal infection
+We defined ‘suspected’ invasive fungal infection pragmatically as
+an individual clinician's choice to prescribe a systemic antifungal
+agent based on the clinical suspicion of invasive fungal infection,
+but in the absence of a confirmed diagnosis as described above.
+We excluded studies where only a subset of relevant participants
+were eligible for inclusion, and we were unable to retrieve
+disaggregated data for the eligible participants.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Types of interventions
+We included studies of systemic fungal therapy, administered
+intravenously or enterally, at any dose, frequency or duration.
+Types of antifungal treatments include amphotericin preparations
+(for example, amphotericin B deoxycholate, liposomal
+amphotericin B, amphotericin B colloidal dispersion (ABCD),
+amphotericin B lipid complex), azoles (for example, fluconazole,
+itraconazole, voriconazole, posaconazole, miconazole and
+ravuconazole), and echinocandins, (for example caspofungin,
+micafungin and anidulafungin, nystatin and 5-fluorocytocin).
+We compared one systemic antifungal drug or drug combination
+or preparation versus another systemic antifungal drug or drug
+combination or preparation. Specifically, we planned the following
+comparisons.
+1. Amphotericin B versus lipid preparations of amphotericin B
+2. Azoles versus amphotericin B
+3. Echinocandins versus amphotericin B
+4. Echinocandins versus azoles
+We excluded studies with the following characteristics.
+1. Trials using placebo as a comparator
+2. RCTs with differences in treatment durations between the study
+arms
+3. Trials of antifungal prophylaxis or trials where antifungal
+therapy was given to treat superficial mucosal or skin infection
+
+Outcome measures
+We included studies measuring outcomes of interest, regardless of
+whether they reported data for the outcome or not.
+Critical outcomes
+1. Death (all-cause) prior to hospital discharge.
+2. Composite outcome of moderate to severe neurodevelopmental
+impairment (NDI) at 18 to 24 months. Moderate to severe NDI is
+defined as the presence of any of the following:
+a. developmental delay more than two standard deviations
+(SDs) below the population mean on a standardised test of
+development (including assessment with Bayley or Griffith
+scales [70, 71]);
+b. cerebral palsy or gross motor disability (defined as ≥ level 2
+according to the Gross Motor Function Classification System
+(GMFCS))[72]);
+c. intellectual impairment (intelligence quotient (IQ) > 2 SDs
+below the mean);
+d. visual impairment (vision < 6/60 in both eyes); or
+e. hearing impairment (requiring amplification).
+
+Cochrane Database of Systematic Reviews
+
+transaminases (AST)) or bilirubin greater than normal or
+baseline values;
+b. abnormal renal function (as defined by the trial author(s)):
+a number of definitions were accepted, including a raised
+creatinine as compared with normal values or baseline
+values;
+c. gastrointestinal disturbance such as diarrhoea, feeding
+intolerance, or necrotising enterocolitis that results in
+cessation of enteral feeding;
+d. hypokalaemia (as defined by trial author(s));
+e. cardiac dysrhythmias;
+f. thrombophlebitis;
+g. rash (including Stevens-Johnson reactions); and
+h. seizures (clinical or electroencephalogram (EEG) confirmed).
+2. Emergence of organisms resistant to antifungal agents as
+detected in infants enrolled in the study or, in clusterrandomised studies, on surveillance of other infants in the same
+unit in the study centre (including infants who are admitted to
+the unit following completion of the study).
+3. Length of hospital stay (days)
+4. Escalation of antifungal therapy: increasing the intensity or
+changing the type of antifungal drug used to treat IFI when the
+initial treatment is not effectively controlling the infection or
+when the infection appears to be worsening.
+
+Search methods for identification of studies
+Electronic searches
+Search strategies were written by an Information Specialist (MF).
+Searches were conducted without language or publication type
+limits. Searches for trials were not limited by date; searches for
+systematic reviews were limited to the past three years. The sources
+of methodological filters for systematic reviews and clinical trials
+are provided in the search strategies. Full strategies, preceded by a
+search narrative [73], are available in Supplementary material 1.
+The following sources were searched on 14 November 2025.
+1. Ovid MEDLINE (All), 1946 to 14 November 2025
+2. Ovid Embase, 1974 to 12 November 2025
+3. Cochrane Central Register of Controlled Trials (CENTRAL) via
+Cochrane CRS, (Issue 11, 2025)
+4. Cumulative Index to Nursing and Allied Health Literature
+(CINAHL) Complete (EbscoHOST), 1937 to 4 June 2025
+5. Ovid Emcare 1995 to 2025 Week 45
+Searches were originally run in May 2025. For the November update
+search, CINAHL was not available and was replaced by Ovid Emcare,
+which has similar subject coverage, e.g. nursing and allied health.
+The Emcare search was limited to the year 2025 and was run as a
+multifile search with Embase.
+
+Important outcomes
+Results reported at the latest time point were considered for all
+important outcomes.
+1. Adverse reactions attributed to the antifungal agent that
+resulted in discontinuation, including:
+a. abnormal hepatic function (as defined by trial author(s)):
+a number of definitions were accepted, including raised
+transaminases (alanine transaminases (ALT), aspartate
+
+We searched three trial registries on 14 November 2025.
+1. Clinicaltrials.gov
+2. International Clinical Trials Registry Platform (ICTRP)
+3. ISRCTN (UK Clinical Trial Registry)
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Searching other resources
+We conducted manual searches of either the websites of, or PDF
+publications for, the following conferences.
+1. PAS (Pediatric Academic Societies), 2021 to 2025
+2. PSANZ (Perinatal Society of Australia and New Zealand), 2020 to
+2025
+3. EAP (European Academy of Paediatric Societies) 2020 to 2024
+We checked the reference lists of systematic reviews on the same or
+similar topics as this review and reference lists of studies included
+in this review. We searched for errata or retractions for included
+studies.
+
+Data collection and analysis
+Selection of studies
+References identified by literature searches were managed in
+Endnote and screened in Covidence [74]. The selection process was
+guided by Criteria for considering studies for this review. Screening
+title/abstracts began with the use of the Covidence RCT Classifier
+to eliminate known non-RCT records and to tag potential RCTs.
+
+Cochrane Database of Systematic Reviews
+
+The remaining title abstracts were screened independently by two
+authors (RP, AK, JS). The full-texts of references retained following
+title/abstract assessment were screened independently by two
+authors (RP, HS). At any point in the screening process, we resolved
+disagreements by discussion. We collated multiple reports of the
+same study so that each study, rather than each report, was the
+unit of interest. We documented the reasons for excluding studies
+during the full-text review in the Characteristics of excluded studies
+table (Supplementary material 3).
+We planned to include trials reported only as conference abstracts
+if sufficient information was reported in the abstract, or where
+we were able to obtain data through contact with study authors.
+Had we identified studies in languages not read by review authors,
+we would have used an online translation service such as Google
+Translate. Had that translation been insufficient, we would have
+attempted to identify an individual conversant in the language to
+translate the study. If translation still remained insufficient, we
+would have placed the study in ‘Awaiting classification’.
+The results of the screening and selection process are presented
+narratively in the Results of the search, and graphically in Figure 1
+[68].
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. PRISMA diagram
+
+1988 records
+identified through
+all sources
+
+578 duplicates
+removed
+
+1410 records
+screened
+
+13 full-texts or trial
+registry records
+assessed for
+eligibility
+
+1397 records
+excluded (597
+Covidence RCT
+Classifier; 800
+author screening)
+
+3 studies excluded
+• 2 ineligible design
+• 1 other (no
+disaggregated data
+for our population)
+
+6 studies (10
+references)
+included in
+qualitative
+synthesis
+
+6 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Data extraction and management
+
+Measures of treatment effect
+
+Two review authors (RP, HS) independently extracted data using a
+form designed for this review. We piloted the form within the review
+team using a sample of one of the included studies. We compared
+data extracted by each review author, and resolved disagreements
+either by discussion or by input from another author (JS). We
+extracted the following information.
+
+Dichotomous data
+
+• Administrative details: study author(s), published or
+unpublished, year of publication, language, year in which study
+was conducted, details of other relevant papers cited.
+• Method: study design, number of trial arms, study period/
+duration, study setting (e.g. multicentre), number of study
+centres and location, informed consent, ethics approval,
+completeness of follow-up (e.g. greater than 80%).
+• Participants: number randomised, and the number lost to
+follow-up/withdrawn; reason for withdrawal; the numbers
+analysed; gestational age (mean, standard deviation (SD)/
+median, range); birth weight (mean, SD/median, range);
+chronological age (mean, SD/median, range); sex (male/female)
+treatment group/ control group; total number of participants;
+and the number of participants in each group. Disease: disease
+status (suspected or confirmed invasive fungal infection);
+inclusion and exclusion criteria.
+• Intervention: treatment group; control group; type of
+intervention, according to Types of interventions; dose;
+duration; frequency; route; other relevant information, e.g.
+modification, concomitant treatment.
+• Outcomes: outcomes, as outlined in Outcome measures;
+definition of critical and important outcomes; methods used to
+measure the outcomes; time points reported; any subgroups
+relevant to the review.
+• Notes: funding source for the trial; notable conflicts of interest
+of trial authors.
+Should any queries arise, or where additional data are required,
+we contacted the study investigators/authors for clarification. Two
+review authors (RP, HS) entered data into RevMan [75].
+Risk of bias assessment in included studies
+Two review authors (RP, HS) independently assessed the risk of bias
+of included trials as low, high or unclear, using the Cochrane risk of
+bias tool (RoB 1) [76], for the following domains.
+1. Sequence generation (selection bias)
+2. Allocation concealment (selection bias)
+3. Blinding of participants and personnel (performance bias)
+4. Blinding of outcome assessment (detection bias)
+5. Incomplete outcome data (attrition bias)
+6. Selective reporting (reporting bias)
+7. Any other bias
+We resolved any disagreements by discussion or by consulting
+a third review author (AK). See Supplementary material 6 for a
+detailed description of the risk of bias assessment for each domain.
+
+We presented results using risk ratios (RR) and risk differences
+(RD) with 95% confidence intervals (CI). We planned to calculate
+the number needed to treat for an additional beneficial outcome
+(NNTB) or the number needed to treat for an additional harmful
+outcome (NNTH) for the analysis of outcome results which were
+sufficiently precise (i.e. not downgraded for imprecision) and had
+moderate or high certainty of evidence.
+Continuous data
+For continuous outcome (length of hospital stay), we assessed the
+effects of treatment using the mean difference (MD) with 95% CIs.
+Unit of analysis issues
+The unit of analysis was the participating infant in individually
+randomised trials.
+We did not identify any trial with more than two treatment arms.
+If a single trial had more than two arms, we planned to include
+only the treatment arms relevant to the review, and we would
+have listed all treatment arms in the supplementary materials,
+even if they were not used in the review. However, if there were
+trials with more than two arms, and there were the same groups
+of participants in both comparisons (e.g. antifungal A versus
+antifungal C and antifungal B versus antifungal C), we planned to
+follow the guidance in Section 6.2 of the Cochrane Handbook for
+Systematic Reviews of Interventions to avoid double-counting of
+participants and arbitrary omission of relevant groups [77].
+None of the studies included in the review were randomised at the
+cluster level. For cluster-randomised trials (had we identified any
+for inclusion), we planned to undertake analyses at the level of the
+individual while accounting for clustering of data by using methods
+as described in the Cochrane Handbook for Systematic Reviews of
+Interventions [78].
+If a study reported repeated observations (e.g. adverse events) in
+the same participant, we planned to treat the data as dichotomous,
+counting each participant once.
+If RCTs reported the outcome at different time points, we utilised
+the longest follow-up time point.
+Dealing with missing data
+We carried out the analysis on an intention-to-treat (ITT) approach
+for all included outcomes, whereby participants were analysed
+in the groups to which they were randomised. For continuous
+outcomes, we calculated missing means and SDs from other
+available statistics following the method described in the Cochrane
+Handbook for Systematic Reviews of Interventions [79]. Apart from
+imputations for missing means and standard deviations, we did not
+conduct any other imputations. We extracted and analysed all data
+using the available case analysis method.
+We contacted the authors of included studies when insufficient
+information was available in the publications and to obtain missing
+data. We also contacted the study authors if only a subset of
+participants was eligible for inclusion, and the data were not
+available in the original publication.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Reporting bias assessment
+We (RP, HS) assessed reporting bias by comparing the primary
+and secondary outcomes as stated in the methods section with
+the outcomes actually reported in the study report. We resolved
+any disagreements through discussion or with input from a third
+review author (AK). Where study protocols were available, we
+compared these to the full publications to determine the likelihood
+of reporting bias. We planned to use funnel plots to investigate
+small study effects and publication bias, but were unable to do so
+because we did not include 10 or more eligible trials.
+Synthesis methods
+If we identified multiple studies that we considered to be
+sufficiently similar, we performed a meta-analysis using RevMan
+[75].
+For categorical outcomes, we used the Mantel-Haenszel method
+to calculate the RR and RD, each with its 95% CI; for continuous
+outcomes, we calculated the MD by the inverse variance method.
+We used a fixed-effect model to combine data where it was
+reasonable to assume that studies were estimating the same
+underlying treatment effect. We recorded either the mean change
+from baseline for each group, or mean post-treatment or
+intervention values and the standard deviation for each group.
+We referred to the methodological guidance in Chapter 12 of
+the Cochrane Handbook for Systematic Reviews of Interventions
+[80], and the Synthesis Without Meta-analysis (SWiM) reporting
+guidance [81]. We used forest plots to represent the study data
+graphically, and presented data as text, figures and tables. Where
+data were not available to be analysed using meta-analysis, we
+synthesised the results narratively.
+
+Cochrane Database of Systematic Reviews
+
+We planned to perform the following subgroup analyses for
+outcomes specified in the summary of findings tables.
+• Gestation: very preterm (< 32 weeks) versus ≥ 32 weeks
+• Birth weight: VLBW infants (< 1500 g) vs ≥ 1500 g
+• Clinically suspected sepsis compared with culture-confirmed IFI
+Sensitivity analysis
+We planned to carry out sensitivity analysis of the outcomes
+specified in the Certainty of the evidence assessment by excluding
+studies with high risk of selection bias. However, we did not perform
+sensitivity analysis because of the limited number of included
+studies.
+Certainty of the evidence assessment
+We used the GRADE approach, as outlined in the GRADE Handbook
+[82], to assess the certainty of evidence for the following (clinically
+relevant) outcomes.
+1. Death (all-cause) before hospital discharge
+2. Composite outcome of moderate to severe neurodevelopmental
+impairment (NDI) at 18 to 24 months
+3. Adverse reactions attributed to the antifungal agent that
+resulted in discontinuation of the therapy
+4. Length of hospital stay
+5. Escalation of antimicrobial therapy (latest time point)
+
+Investigation of heterogeneity and subgroup analysis
+
+Two review authors (RP, AK) independently assessed the certainty
+of the evidence for each of the outcomes. We resolved
+disagreements by discussion. We considered evidence from RCTs
+to be of high certainty, and downgraded the evidence by one
+level for serious (or two levels for very serious) limitations based
+upon the following: design (risk of bias), consistency across studies,
+directness of the evidence, precision of estimates, and presence of
+publication bias. We used GRADEpro GDT software to create four
+summary of findings tables to report the certainty of the evidence
+for the following comparisons [83].
+
+We described the clinical diversity and methodological variability
+of the evidence narratively and in tables. We included data on study
+characteristics such as design features, population characteristics
+and intervention details in the Characteristics of included studies
+table (Supplementary material 2).
+
+1. Fluconazole versus amphotericin B (Summary of findings 1)
+2. Micafungin versus amphotericin B (Summary of findings 2)
+3. Caspofungin versus amphotericin B (Summary of findings 3)
+4. Micafungin versus fluconazole (Summary of findings 4)
+
+We visually inspected forest plots and described the direction
+and magnitude of effects and the degree of overlap between
+confidence intervals to assess statistical heterogeneity. We used
+the I2 statistic to quantify inconsistencies amongst the trials in
+each analysis. We also considered the P value from the Chi2 test to
+assess if this heterogeneity was significant (P < 0.1). If we identified
+substantial heterogeneity, we planned to report the finding and
+explore possible explanatory factors using prespecified subgroup
+analysis.
+
+The GRADE approach assigns a certainty rating to a body of
+evidence using one of the four following grades.
+
+In addition to the detailed characteristics of studies tables, we
+created an Overview of Synthesis and Included Studies table (OSIS)
+table with studies ordered by intervention groups (Table 1).
+
+We assessed the degree of heterogeneity as follows.
+1. 0% to 40% might not represent important heterogeneity
+2. 30% to 60% may represent moderate heterogeneity
+3. 50% to 90% may represent substantial heterogeneity
+4. More than 75% may represent considerable heterogeneity
+
+1. High: we are very confident that the true effect lies close to that
+of the estimate of the effect.
+2. Moderate: we are moderately confident in the effect estimate:
+the true effect is likely to be close to the estimate of the effect,
+but there is a possibility that it is substantially different.
+3. Low: our confidence in the effect estimate is limited: the true
+effect may be substantially different from the estimate of the
+effect.
+4. Very low: we have very little confidence in the effect estimate:
+the true effect is likely to be substantially different from the
+estimate of effect.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+We justified all decisions to downgrade the certainty of the
+evidence using footnotes and made comments to aid the reader's
+understanding of the review where necessary.
+
+Equity considerations
+We did not investigate health inequities in this review due to limited
+resources.
+
+Consumer involvement
+Consumers were not involved in this review due to limited
+resources.
+
+RESULTS
+Description of studies
+Results of the search
+Searches identified 1988 references. After removing 578 duplicates,
+1410 were available for screening. We excluded 1397 references
+based on the title and abstract (597 Covidence RCT Classifier; 800 by
+author screening). We reviewed 13 full-text reports or trial registry
+records. We included six studies (10 references) and excluded three
+studies. We identified no ongoing studies and classified no studies
+as awaiting assessment. Details are provided in Figure 1.
+Included studies
+We included six studies (229 infants). Five studies are new
+(Benjamin 2018 [84, 85]; Ibrahim 2025 [86, 87]; Kim 2020 [88, 89];
+Leroux 2018 [90, 91]; Mohamed 2012 [92]); and one was included
+in the original review (Driessen 1996 [93]). All five new studies were
+published between 2012 and 2025.
+Full details are provided in the Characteristics of included studies
+table (Supplementary material 2); and a summary of characteristics
+is provided in an Overview of Synthesis and Included Studies table
+(OSIS) table (Table 1).
+
+Cochrane Database of Systematic Reviews
+
+Interventions and comparisons
+Five of the six included studies compared conventional
+amphotericin B with another antifungal drug (azole or
+echinocandin).
+One study compared azole (fluconazole) with conventional
+amphotericin B (plus 5-fluorocytosine if meningitis was
+suspected) (Driessen 1996). In practice, no participant received
+5-fluorocytosine. Two studies compared an echinocandin
+(micafungin) with conventional amphotericin B (Benjamin
+2018; Ibrahim 2025). Two studies compared an echinocandin
+(caspofungin) with conventional amphotericin B (Kim 2020;
+Mohamed 2012). One study compared an echinocandin
+(micafungin) with an azole (fluconazole) (Leroux 2018).
+All studies used amphotericin B at a dose of 1 mg/kg/d. All studies
+used caspofungin at a dose of 2 mg/kg/d. Doses of micafungin
+ranged from 8 to 10 mg/kg/d in two studies. Leroux 2018 used a
+high loading dose (15 mg/kg/day) followed by a maintenance dose
+(10 mg/kg/d). Doses of fluconazole ranged from 10 to 25 mg/kg
+(loading dose) followed by 5 to 20 mg/kg/d (maintenance dose).
+Outcomes
+All six trials reported all-cause mortality and adverse reactions.
+Benjamin 2018 did not report whether the adverse events that
+led to discontinuation were attributed to the study drug. Most
+trials monitored plasma levels of aspartate aminotransferase,
+alanine aminotransferase, total bilirubin, or serum creatinine or
+serum potassium level. None of the trials reported NDI, escalation
+of antifungal therapy or emergence of organisms resistant to
+antifungal agents.
+Funding
+Three of the six trials were funded by industry (Benjamin 2018;
+Driessen 1996; Kim 2020). One trial was funded by the European
+Union (Leroux 2018).
+
+Setting
+
+Attempts at contacting authors
+
+Two studies were conducted at a single centre (Ibrahim 2025;
+Mohamed 2012); one study was conducted at two centres (Driessen
+1996); and three studies were multicentre trials (Benjamin 2018;
+Kim 2020; Leroux 2018). One study each was conducted in South
+Africa, Saudi Arabia and Egypt. Among multicentre trials, one was
+conducted in Europe (France and Spain) (Leroux 2018); and two
+were conducted in multiple countries across the globe (Benjamin
+2018; Kim 2020).
+
+We contacted the authors of all five new studies, by email, for
+further information (Benjamin 2018; Ibrahim 2025; Kim 2020;
+Leroux 2018; Mohamed 2012). Only one author replied (Kim 2020),
+but no additional data were shared.
+
+Population
+The six included RCTs enrolled 229 participants. Trial size ranged
+from 24 participants (Driessen 1996) to 56 participants (Ibrahim
+2025). One trial exclusively enrolled preterm infants born at <
+36 weeks of gestation (Ibrahim 2025). Other trials included both
+preterm and term newborn infants. Four studies included neonates
+with culture confirmed invasive Candida infection (Benjamin 2018;
+Ibrahim 2025; Kim 2020; Mohamed 2012). One study included
+clinically suspected Candida infection irrespective of positive
+culture (Leroux 2018). One study included both candida and
+non-candida culture-confirmed invasive fungal infection (Driessen
+1996). Ibrahim 2025 enrolled participants who received fluconazole
+for at least seven days.
+
+Excluded studies
+We excluded three studies. Two were of an ineligible study design.
+One study did not report disaggregated outcome data for the
+neonatal population.
+See Supplementary material 3 for more details.
+Studies awaiting classification
+There are no studies awaiting classification.
+Ongoing studies
+We found no ongoing studies.
+
+Risk of bias in included studies
+An overview of the risk of bias in individual studies is provided in
+Figure 2 and Figure 3; support for judgements in individual studies
+is shown in Supplementary material 2.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding of participants and personnel (performance bias): All outcomes
+
+Blinding of outcome assessment (detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 2. Risk of bias summary
+
+Benjamin 2018
+
++
+
+?
+
++
+
++
+
++
+
+−
+
++
+
+Driessen 1996
+
++
+
++
+
+−
+
+−
+
++
+
++
+
++
+
+Ibrahim 2025
+
+?
+
+?
+
+?
+
+−
+
++
+
+−
+
++
+
+Kim 2020
+
++
+
++
+
++
+
++
+
++
+
++
+
+?
+
+Leroux 2018
+
++
+
++
+
+−
+
+−
+
+−
+
++
+
++
+
+Mohamed 2012
+
++
+
++
+
++
+
+?
+
++
+
++
+
++
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 3. Risk of bias graph
+Random sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding of participants and personnel (performance bias): All outcomes
+Blinding of outcome assessment (detection bias): All outcomes
+Incomplete outcome data (attrition bias): All outcomes
+Selective reporting (reporting bias)
+Other bias
+0%
+Low risk of bias
+
+Unclear risk of bias
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+Allocation
+
+Selective reporting
+
+Random sequence
+
+We judged two trials to be at high risk of bias as relevant
+outcome data were insufficiently reported (Benjamin 2018), or the
+study reported outcome measurements that were not predefined
+(Ibrahim 2025). The remaining four trials were judged at low risk of
+bias (Driessen 1996; Kim 2020; Leroux 2018; Mohamed 2012).
+
+We judged five RCTs to be at low risk of selection bias for
+random sequence generation (Benjamin 2018; Driessen 1996; Kim
+2020; Leroux 2018; Mohamed 2012). The publications for the one
+remaining RCT provided no information on the method of sequence
+generation, so we judged this to be at unclear risk (Ibrahim 2025).
+Allocation concealment
+We assessed four studies to be at low risk of bias for allocation
+concealment (Driessen 1996; Kim 2020; Leroux 2018; Mohamed
+2012). We judged two RCTs to be at unclear risk as they provided
+no information on the allocation concealment method (Benjamin
+2018; Ibrahim 2025).
+Blinding
+Blinding of participants and personnel (performance bias)
+We judged two RCTs to be at high risk of performance bias because
+they had an open-label design (Driessen 1996; Leroux 2018). One
+RCT was described as a double-blind trial but provided no further
+details (unclear risk of bias) (Ibrahim 2025). We considered the
+remaining three RCTs to be at low risk of performance bias.
+Blinding of outcome assessor (detection bias)
+For all outcomes, we judged three RCTs to be at high risk of
+detection bias as there was no blinding of the outcome assessor
+(Driessen 1996; Leroux 2018); or outcome ascertainment differed
+between groups (Ibrahim 2025). We judged one study to be at
+unclear risk (Mohamed 2012), and two at low risk (Benjamin 2018;
+Kim 2020).
+Incomplete outcome data
+We judged five of the six included studies to be at low risk of attrition
+bias due to low attrition and the use of an ITT approach. We judged
+the sixth RCT to be at high risk of bias because the study had not
+presented data using the ITT approach (Leroux 2018).
+
+Other potential sources of bias
+The risk of bias was unclear in one study (Kim 2020). We judged the
+remaining five studies to be low risk of bias.
+
+Synthesis of results
+A summary of all the effects of all outcomes analysed is available
+in Supplementary material 4, and the full data package is available
+in Supplementary material 5. The certainty of evidence was only
+assessed for those outcomes that were included in Summary of
+findings 1; Summary of findings 2; Summary of findings 3; and
+Summary of findings 4.
+Fluconazole versus amphotericin B
+One trial (23 participants) was included in this comparison
+(Driessen 1996).
+A summary of key results is in Summary of findings 1.
+Critical outcomes
+Death (all-cause) prior to hospital discharge
+
+One study reported this outcome (Driessen 1996). The evidence
+is very uncertain about the effect of fluconazole compared with
+amphotericin B on death (all-cause) prior to hospital discharge (RR
+0.73, 95% CI 0.26 to 2.05; I2 not applicable; RD −0.12, 95% CI −0.52
+to 0.28; 1 study, 23 participants; very low-certainty evidence; Figure
+4). We downgraded the certainty of evidence once for risk of bias
+and two levels for imprecision due to a wide CI that included both
+appreciable benefit and harm.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 4. Forest plot (1.1 Death (all-cause) prior to hospital discharge)
+Amphotericin B
+Events
+Total
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+12
+
+5
+
+11
+
+100.0%
+
+0.73 [0.26 , 2.05]
+
+Total
+12
+Total events:
+4
+Test for overall effect: Z = 0.59 (P = 0.55)
+
+11
+
+100.0%
+
+0.73 [0.26 , 2.05]
+
+5
+
+Study or Subgroup
+
+Fluconazole
+Events
+Total
+
+Driessen 1996
+
+4
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
++
+
+0.2
+0.5
+Favours fluconazole
+
+1
+
++
+
+−
+
+−
+
++
+
++
+
++
+
+2
+5
+Favours amphotericin B
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Composite outcome of moderate to severe neurodevelopmental
+impairment (NDI) at 18 to 24 months
+
+No studies reported this outcome.
+Important outcomes
+Adverse reactions attributed to the antifungal agent that resulted in
+discontinuation
+
+evidence is very uncertain about the effect of fluconazole compared
+with amphotericin B on adverse reactions attributed to the
+antifungal agent that resulted in discontinuation (RR not estimable;
+RD 0.00, 95% CI −0.15 to 0.15; 1 study, 23 participants; very lowcertainty evidence; Figure 5). We downgraded the certainty of
+evidence by two levels for risk of bias and two levels for the very
+small sample size.
+
+One study reported this outcome (Driessen 1996). There was no
+discontinuation due to any adverse reaction in the study. The
+
+Figure 5. Forest plot (1.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation of
+the therapy)
+Study or Subgroup
+
+Fluconazole
+Events
+Total
+
+Driessen 1996
+
+0
+
+Total
+Total events:
+0
+Test for overall effect: Not applicable
+
+Amphotericin B
+Events
+Total
+12
+
+0
+
+12
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+11
+
+Not estimable
+
+11
+
+Not estimable
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
++
+
++
+
+−
+
+−
+
++
+
++
+
++
+
+0
+0.01
+0.1
+Favours fluconazole
+
+1
+
+10
+100
+Favours amphotericin B
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Abnormal hepatic function
+
+There was no difference in the plasma levels of the liver enzymes
+gamma-glutamyl transpeptidase, aspartate aminotransferase
+and alanine aminotransferase between the fluconazole and
+amphotericin groups at the end of treatment. Two infants in the
+amphotericin B group and one infant in the fluconazole group
+developed hepatotoxicity, defined as a two-fold rise in gammaglutamyl transpeptidase, aspartate aminotransferase and alanine
+
+aminotransferase over baseline values. However, causality was not
+reported.
+Thrombophlebitis
+
+One infant in the fluconazole group and five infants in the
+amphotericin group had evidence of thrombophlebitis resulting in
+skin abscesses (but not in discontinuation of treatment) (RR 0.18,
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+95% CI 0.03 to 1.33; I2 not applicable; RD −0.37, 95% CI −0.70 to
+−0.04; 1 study, 23 participants; Analysis 1.3).
+Gastrointestinal disturbance
+
+One infant in the fluconazole group had severe vomiting. However,
+this infant also had a disorder of branch chain amino acid
+metabolism.
+Emergence of organisms resistant to antifungal agents
+
+Length of hospital stay (days)
+
+One study reported this outcome from enrolment to discharge as
+mean and range (Driessen 1996). The evidence is very uncertain
+about the effect of fluconazole compared with amphotericin B on
+length of hospital stay (MD −2.70, 95% CI −26.50 to 21.10; I2 not
+applicable; 1 study, 23 participants; very low-certainty evidence;
+Figure 6). We downgraded the certainty of evidence by two levels
+for risk of bias and two levels for imprecision due to a wide CI that
+included both appreciable benefit and harm.
+
+No studies reported this outcome.
+
+Figure 6. Forest plot (1.4 Length of hospital stay)
+Study or Subgroup
+
+Mean
+
+Driessen 1996
+
+Fluconazole
+SD
+Total
+
+36.6
+
+23.03
+
+Total
+
+Amphotericin B
+Mean
+SD
+Total
+12
+12
+
+39.3
+
+33.71
+
+Weight
+
+Mean Difference
+IV, Fixed, 95% CI
+
+11
+
+100.0%
+
+-2.70 [-26.50 , 21.10]
+
+11
+
+100.0%
+
+-2.70 [-26.50 , 21.10]
+
+Test for overall effect: Z = 0.22 (P = 0.82)
+
+Mean Difference
+IV, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
++
+
++
+
+−
+
+−
+
++
+
++
+
++
+
+-20 -10 0 10 20
+Favours fluconazole
+Favours amphotericin B
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Escalation of antifungal therapy
+
+Critical outcomes
+
+Driessen 1996 reported progression of fungal infection leading to
+death in one infant in the amphotericin B group and two infants
+in the fluconazole group. However, no escalation of antifungal
+treatment (increase in dose, or change of antifungal agents) was
+reported.
+
+Death (all-cause) prior to hospital discharge
+
+Micafungin versus amphotericin B
+Two trials (86 participants) were included in this comparison
+(Benjamin 2018; Ibrahim 2025).
+See Summary of findings 2.
+
+Both studies reported this outcome. One of the two trials reported
+death during the study, so we could not be sure that this was
+prior to hospital discharge (Benjamin 2018), so we downgraded
+the certainty of evidence by one level for indirectness. We also
+downgraded the certainty of evidence once for risk of bias and two
+levels for imprecision due to wide CI. The evidence is very uncertain
+about the effect of micafungin compared with amphotericin B on
+death (all-cause) prior to hospital discharge (RR 1.20, 95% CI 0.29 to
+4.90; I2 = 0%; RD 0.02, 95% CI −0.10 to 0.14; 2 studies, 86 participants;
+very low-certainty evidence; Figure 7).
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 7. Forest plot (2.1 Death (all-cause) prior to hospital discharge)
+Study or Subgroup
+
+Micafungin
+Events
+Total
+
+Benjamin 2018
+Ibrahim 2025
+
+3
+2
+
+Amphotericin B
+Events
+Total
+20
+28
+
+1
+2
+
+Total
+48
+Total events:
+5
+Test for overall effect: Z = 0.25 (P = 0.80)
+
+3
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+10
+28
+
+40.0%
+60.0%
+
+1.50 [0.18 , 12.65]
+1.00 [0.15 , 6.61]
+
+38
+
+100.0%
+
+1.20 [0.29 , 4.90]
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
++
+?
+
+0.05 0.2
+Favours micafungin
+
+1
+
+?
+?
+
++
+?
+
++
+−
+
++
++
+
+−
+−
+
++
++
+
+5
+20
+Favours amphotericin B
+
+Heterogeneity: Chi² = 0.08, df = 1 (P = 0.78); I² = 0%
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Composite outcome of moderate to severe neurodevelopmental
+impairment (NDI) at 18 to 24 months
+
+No studies reported this outcome.
+Important outcomes
+Adverse reactions attributed to the antifungal agent that resulted in
+discontinuation
+
+Ibrahim 2025 did not observe any adverse reaction attributable to
+the study drug that led to discontinuation in either of the treatment
+
+group at the end of completing 14 days of treatment. The evidence
+is very uncertain about the effect of micafungin compared with
+amphotericin B on adverse reactions attributed to the antifungal
+agent that resulted in discontinuation (RR not estimable; RD 0.00,
+95% CI −0.07 to 0.07; 1 study, 56 participants; very low-certainty
+evidence; Figure 8). We downgraded the certainty of evidence by
+two levels for risk of bias, two levels for imprecision due to a wide
+CI that included both appreciable benefit and harm, and one level
+for publication bias.
+
+Figure 8. Forest plot (2.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation of
+the therapy)
+Study or Subgroup
+
+Micafungin
+Events
+Total
+
+Ibrahim 2025
+
+0
+
+Total
+Total events:
+0
+Test for overall effect: Not applicable
+
+Amphotericin B
+Events
+Total
+28
+
+0
+
+28
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+28
+
+Not estimable
+
+28
+
+Not estimable
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
+?
+
+?
+
+?
+
+−
+
++
+
+−
+
++
+
+0
+0.01
+0.1
+Favours micafungin
+
+1
+
+10
+100
+Favours amphotericin B
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Benjamin 2018 reported pooled adverse events that led to
+discontinuation of antifungal treatment. However, the study
+authors did not report whether these adverse events were
+attributed to study drugs.
+
+Abnormal hepatic function
+
+Benjamin 2018 reported discontinuation because of abnormal
+hepatic function tests (definition unclear) in one participant in the
+micafungin group at the end of study. Attribution to study drug was
+not reported.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Thrombophlebitis
+
+Emergence of organisms resistant to antifungal agents
+
+No infants in the micafungin group and one infant in the
+amphotericin B group had evidence of thrombophlebitis (Benjamin
+2018) (RR 0.17, 95% CI 0.01 to 3.94; I2 not applicable; RD −0.10, 95%
+CI −0.31 to 0.11; 1 study, 30 participants; Analysis 2.3). However,
+Benjamin 2018 did not report whether thrombophlebitis led to
+study drug discontinuation.
+
+Benjamin 2018 reported persistent fungal infection in two infants
+each in the micafungin and amphotericin B groups. There was
+no increase in the minimal inhibitory concentration from baseline
+of micafungin and amphotericin B for fungal isolates from these
+infants in follow-up cultures.
+
+Rash (including Stevens-Johnson reactions)
+
+Benjamin 2018 reported drug eruptions in two infants in the
+amphotericin B group and none in the micafungin group.
+Attribution to the study drug was unclear.
+
+Length of hospital stay (days)
+
+Ibrahim 2025 reported this outcome as the median and
+interquartile range. The evidence is very uncertain about the
+effect of micafungin compared with amphotericin B on length of
+hospital stay (MD −5.33, 95% CI −14.82 to 4.16; I2 not applicable;
+1 study, 56 participants; very low-certainty evidence; Figure 9). We
+downgraded the certainty of evidence by two levels for risk of bias
+and two levels for imprecision due to a wide CI that included both
+appreciable benefit and harm.
+
+Figure 9. Forest plot (2.4 Length of hospital stay)
+Study or Subgroup
+
+Mean
+
+Ibrahim 2025
+
+Micafungin
+SD
+Total
+
+50
+
+15.62
+
+Total
+
+Amphotericin B
+Mean
+SD
+Total
+28
+28
+
+55.33
+
+20.31
+
+Weight
+
+Mean Difference
+IV, Fixed, 95% CI
+
+Mean Difference
+IV, Fixed, 95% CI
+
+28
+
+100.0%
+
+-5.33 [-14.82 , 4.16]
+
+28
+
+100.0%
+
+-5.33 [-14.82 , 4.16]
+
+Test for overall effect: Z = 1.10 (P = 0.27)
+
+-100
+-50
+Favours micafungin
+
+Risk of Bias
+A B C D E F G
+?
+
+0
+
+?
+
+?
+
+−
+
++
+
+−
+
++
+
+50
+100
+Favours amphotericin B
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Escalation of antifungal therapy
+
+This outcome was not reported in sufficient detail in any study.
+In one study, positive fungal culture (including mycologic
+persistence) was observed in 8/28 and 16/28 newborn infants
+receiving micafungin and amphotericin B, respectively, at the end
+of 14 days of completing treatment (Ibrahim 2025). The study did
+not report escalation of therapy. Antifungal drugs administered
+following trial therapy were not reported in Ibrahim 2025.
+In Benjamin 2018, a total of 11 participants received alternative
+antifungal drugs, four in the micafungin group and seven in the
+amphotericin B group. However, it is unclear how many of them
+had received alternative antifungal drugs for ineffective control or
+progression of disease.
+Caspofungin versus amphotericin B
+Two trials (82 participants) were included in this comparison (Kim
+2020; Mohamed 2012).
+
+See Summary of findings 3.
+Critical outcomes
+Death (all-cause) prior to hospital discharge
+
+Two studies reported all-cause mortality through treatment and
+eight weeks of follow-up post-treatment. In Kim 2020, among
+three deaths in the caspofungin group, one participant died before
+receiving any study drug and was included in the analysis. In the
+amphotericin B group, one of 17 randomised participants was
+withdrawn on physician's decision before receiving any study drug;
+therefore, 16 participants remained for analysis. We downgraded
+the certainty of evidence once for indirectness of outcome and
+by two levels due to a wide CI that included both appreciable
+benefit and harm. The evidence is very uncertain about the effect
+of caspofungin compared with amphotericin B on death (all-cause)
+prior to hospital discharge (RR 0.43, 95% CI 0.13 to 1.48; I2 = 0%;
+RD −0.10, 95% CI −0.26 to 0.05; 2 studies, 82 participants; very lowcertainty evidence; Figure 10).
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 10. Forest plot (3.1 Death (all-cause) prior to hospital discharge)
+Study or Subgroup
+
+Caspofungin
+Events
+Total
+
+Kim 2020
+Mohamed 2012
+
+3
+1
+
+Amphotericin B
+Events
+Total
+34
+15
+
+3
+3
+
+Total
+49
+Total events:
+4
+Test for overall effect: Z = 1.33 (P = 0.18)
+
+6
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+16
+17
+
+59.2%
+40.8%
+
+0.47 [0.11 , 2.08]
+0.38 [0.04 , 3.26]
+
+33
+
+100.0%
+
+0.43 [0.13 , 1.48]
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
++
++
+
+0.01
+0.1
+Favours caspofungin
+
+1
+
++
++
+
++
++
+
++
+?
+
++
++
+
++
++
+
+?
++
+
+10
+100
+Favours amphotericin B
+
+Heterogeneity: Chi² = 0.03, df = 1 (P = 0.87); I² = 0%
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Composite outcome of moderate to severe neurodevelopmental
+impairment (NDI) at 18 to 24 months
+
+No studies reported this outcome.
+Important outcomes
+Adverse reactions attributed to the antifungal agent that resulted in
+discontinuation
+
+Two studies reported this outcome. In Kim 2020, two participants
+in each of the caspofungin and amphotericin B groups had study
+drug-related adverse reactions. None led to discontinuation. In
+
+Mohamed 2012, five of 17 newborn infants discontinued due to
+drug-related adverse reactions in the amphotericin B group and
+none in the caspofungin group. The evidence is very uncertain
+about the effect of caspofungin compared to amphotericin B
+on adverse reactions attributed to the antifungal agent that
+resulted in discontinuation of the therapy (RR 0.10, 95% CI 0.01
+to 1.71; I2 not applicable; RD −0.13, 95% CI −0.24 to −0.01; 2
+studies, 81 participants; very low-certainty evidence; Figure 11).
+We downgraded the certainty of evidence once for risk of bias and
+by two levels for imprecision due to a wide CI that included both
+appreciable benefit and harm.
+
+Figure 11. Forest plot (3.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation of
+the therapy)
+Amphotericin B
+Events
+Total
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+33
+15
+
+0
+5
+
+16
+17
+
+100.0%
+
+Not estimable
+0.10 [0.01 , 1.71]
+
+Total
+48
+Total events:
+0
+Test for overall effect: Z = 1.59 (P = 0.11)
+
+33
+
+100.0%
+
+0.10 [0.01 , 1.71]
+
+5
+
+Study or Subgroup
+
+Caspofungin
+Events
+Total
+
+Kim 2020
+Mohamed 2012
+
+0
+0
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+0.01
+0.1
+Favours caspofungin
+
+Risk of Bias
+A B C D E F G
++
++
+
+1
+
++
++
+
++
++
+
++
+?
+
++
++
+
++
++
+
+?
++
+
+10
+100
+Favours amphotericin B
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Abnormal hepatic function
+
+Nephrotoxicity
+
+One study observed drug-related elevation of transaminases
+(ALT, AST, unclear definition) and total serum bilirubin (unclear
+definition). None of them led to study drug discontinuation
+(Mohamed 2012).
+
+Mohamed 2012 observed study drug-related nephrotoxicity
+(defined as doubling in serum creatinine level from baseline)
+that led to discontinuation (RR 0.23, 95% CI 0.01 to 4.35; I2 not
+applicable; RD −0.12, 95% CI−0.30 to 0.06; 1 study, 32 participants;
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Analysis 3.3). Drug-related elevation in serum creatinine level
+(unclear definition) was reported in 1/15 and 3/17 participants in
+the caspofungin and amphotericin B groups, respectively.
+
+Length of hospital stay (days)
+
+No studies reported this outcome.
+Escalation of antifungal therapy
+
+Hypokalemia
+
+Mohamed 2012 observed study drug-related hypokalemia (no
+definition) requiring potassium supplementation that led to
+discontinuation (RR 0.23, 95% CI 0.01 to 4.35; I2 not applicable;
+RD −0.12, 95% CI−0.30 to 0.06; 1 study, 32 participants; Analysis
+3.4). A drug-related reduction in serum potassium level (unclear
+definition) was reported in 2/15 and 3/17 participants in the
+caspofungin and amphotericin B groups, respectively (Mohamed
+2012).
+
+Mohamed 2012 reported that two infants had relapse in the
+amphotericin B group, while none had relapse in the caspofungin
+group at the end of six to eight weeks' follow-up. Antifungal drugs
+administered following relapse were not reported on.
+Micafungin versus fluconazole
+One trial (36 participants) was included in this comparison Leroux
+2018.
+
+Thrombophlebitis
+
+See Summary of findings 4.
+
+Mohamed 2012 observed study drug-related phlebitis (no
+discontinuation of treatment) in one infant in each treatment
+group. The presence of thrombophlebitis was not reported.
+
+Critical outcomes
+
+Rash (including Stevens-Johnson reactions)
+
+Mohamed 2012 reported drug-related skin rash in 1/15 and
+1/17 participants in the caspofungin and amphotericin B groups,
+respectively. None led to discontinuation.
+Emergence of organisms resistant to antifungal agents
+
+Death (all-cause) prior to hospital discharge
+
+The evidence is very uncertain about the effect of micafungin
+on death (all-cause) prior to hospital discharge compared with
+fluconazole (RR 0.67, 95% CI 0.13 to 3.53; I2 not applicable; RD −0.06,
+95% CI −0.28 to 0.17; 1 study, 36 participants; very low-certainty
+evidence; Figure 12). We downgraded the certainty of evidence
+once for risk of bias and by two levels for imprecision due to a wide
+CI that included both appreciable benefit and harm.
+
+No studies reported this outcome.
+
+Figure 12. Forest plot (4.1 Death (all-cause) prior to hospital discharge)
+Study or Subgroup
+
+Micafungin
+Events
+Total
+
+Leroux 2018
+
+2
+
+Fluconazole
+Events
+Total
+18
+
+3
+
+Total
+18
+Total events:
+2
+Test for overall effect: Z = 0.48 (P = 0.63)
+
+3
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+18
+
+100.0%
+
+0.67 [0.13 , 3.53]
+
+18
+
+100.0%
+
+0.67 [0.13 , 3.53]
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+0.05 0.2
+Favours micafungin
+
+Risk of Bias
+A B C D E F G
++
+
+1
+
++
+
+−
+
+−
+
+−
+
++
+
++
+
+5
+20
+Favours fluconazole
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Composite outcome of moderate to severe neurodevelopmental
+impairment (NDI) at 18 to 24 months
+
+No studies reported this outcome.
+Important outcomes
+Adverse reactions attributed to the antifungal agent that resulted in
+discontinuation
+
+No drug-related adverse reactions and no discontinuations due to
+any adverse reactions were observed. Five participants switched
+
+from one treatment arm to the other (three participants switched
+to micafungin and two participants switched to fluconazole). The
+evidence is very uncertain about the effect of micafungin on
+adverse reactions attributed to the antifungal agent that resulted
+in discontinuation compared with fluconazole (RR not estimable;
+RD 0.00, 95% CI −0.10 to 0.10; 1 study, 36 participants; very lowcertainty evidence; Figure 13). We downgraded the certainty of
+evidence by two levels for risk of bias and by two levels for
+imprecision due to a wide CI that included both appreciable benefit
+and harm.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 13. Forest plot (4.2 Adverse reactions attributed to the antifungal agent that resulted in discontinuation)
+Study or Subgroup
+
+Micafungin
+Events
+Total
+
+Leroux 2018
+
+0
+
+Total
+Total events:
+0
+Test for overall effect: Not applicable
+
+Fluconazole
+Events
+Total
+18
+
+0
+
+18
+
+Weight
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+18
+
+Not estimable
+
+18
+
+Not estimable
+
+Risk Ratio
+M-H, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F G
++
+
++
+
+−
+
+−
+
+−
+
++
+
++
+
+0
+0.01
+0.1
+Favours micafungin
+
+1
+
+10
+100
+Favours fluconazole
+
+Heterogeneity: Not applicable
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Emergence of organisms resistant to antifungal agents
+
+Micafungin versus amphotericin B
+
+No studies reported this outcome.
+
+The evidence is very uncertain about the effect of micafungin on
+the risk of death before hospital discharge, the length of hospital
+stay or on the rate of discontinuation due to drug-related adverse
+reactions. There were no instances of discontinuation of therapy
+due to any adverse events.
+
+Length of hospital stay (days)
+
+No studies reported this outcome.
+Escalation of antifungal therapy
+
+No studies reported this outcome.
+Subgroup analysis
+We were unable to undertake any prespecified subgroup analysis
+as there were too few studies.
+Reporting biases
+Funnel plots could not be used to assess reporting bias since we
+included fewer than 10 studies in the updated review.
+
+DISCUSSION
+Summary of main results
+We included six RCTs with a total of 229 participants in this review.
+Five out of the six trials were published since 2012.
+One study compared amphotericin B with fluconazole, two studies
+compared amphotericin B with micafungin, two studies compared
+amphotericin B with caspofungin and one study compared
+micafungin with fluconazole. The studies enrolled infants with a
+wide range of gestational ages and included preterm infants as
+small as 23 weeks’ corrected gestation.
+We categorised the findings into four main comparisons, as follows.
+Fluconazole versus amphotericin B
+The evidence is very uncertain about the effect of fluconazole on
+the risk of death before hospital discharge, the length of hospital
+stay or the rate of discontinuation due to drug-related adverse
+reactions. There were no instances of discontinuation of therapy
+due to any adverse events.
+
+Caspofungin versus amphotericin B
+Compared with amphotericin B, it is very uncertain if caspofungin
+has any effect on the risk of death before hospital discharge or
+discontinuation due to adverse reactions attributed to the drug,
+because the certainty of the evidence is very low. Treatment
+discontinuations attributable to drug-related adverse reactions
+were observed in 5/17 (29.4%) participants in the amphotericin B
+group compared to none in the caspofungin group in one study
+(Mohamed 2012).
+Micafungin versus fluconazole
+Compared with fluconazole, it is very uncertain if micafungin has
+any effect on the incidence of death before hospital discharge or
+discontinuation due to adverse reactions attributed to the drug,
+because the certainty of the evidence is very low. There were no
+instances of discontinuation of therapy due to any adverse events.
+
+Limitations of the evidence included in the review
+The search identified only five additional RCTs for this updated
+review.
+The studies were predominantly conducted in high- and middleincome countries based on the World Bank classification [94].
+Therefore, the results may not be generalisable to low-income
+countries.
+Meta-analysis was only possible for a few outcomes due to the small
+number of studies. There was insufficient information to assess the
+relative effects of the antifungal agents compared. The majority of
+the included trials had a low risk of selection bias and an unclear or
+high risk of outcome assessment bias. An assessment of causality
+for adverse reactions could be influenced in unblinded trials.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+The comparisons of micafungin versus amphotericin B and
+caspofungin versus amphotericin B applied only to cultureconfirmed invasive candidal infections, as all the included studies
+enrolled participants with culture-proven invasive candidiasis. The
+comparison of micafungin versus fluconazole included participants
+with suspected or proven invasive candidiasis. Only the comparison
+of fluconazole versus amphotericin B included participants with
+both candida and non-candida IFIs. Only limited information on the
+proportion of extremely preterm infants included in the studies was
+available.
+No study reported escalation of therapy, long-term NDI, and
+emergence of organisms resistant to antifungal agents. We were
+unable to perform our preplanned subgroup analysis due to lack of
+data.
+We did not find any studies that compared the use of conventional
+amphotericin B with liposomal amphotericin B preparations. We
+also found no trials that assessed the effect of treatment with other
+azoles or echinocandins.
+Certainty of evidence
+Using the GRADE approach, we rated the overall certainty of
+the evidence for clinically relevant outcomes as very low for all
+outcomes in all comparisons. We downgraded the evidence due to
+serious or very serious risk of bias, imprecision of results due to
+wide confidence intervals and small sample sizes, and indirectness.
+We were unable to construct funnel plots to investigate publication
+bias. However, we strongly suspected publication bias in one study
+and downgraded the certainty of evidence by one level as missing
+outcome data (discontinuation attributed to drug-related adverse
+reactions) prevented its inclusion in the meta-analysis.
+The benefits and harms of different antifungal regimens remain
+unclear owing to the lack of well-powered trials. The available
+evidence did not provide a clear answer as to which antifungal
+agent should be used in clinical practice.
+
+Limitations of the review processes
+For this update of the review, we widened our search strategy to
+include newer antifungal drugs.
+Two review authors independently screened studies for inclusion,
+enhancing the reliability of the selection process. Two review
+authors independently conducted data extraction using a
+standardised form, ensuring consistency and reducing bias.
+In the updated review, we added the outcomes ‘length of hospital
+stay’ and ‘escalation of antifungal therapy’, due to their clinical
+relevance. We redefined neurodevelopmental impairment and
+adverse reactions to improve their clarity from that set out
+in the protocol. We aligned our outcomes with core outcome
+sets developed for neonatal sepsis [69]. Escalation of antifungal
+therapy due to lack of efficacy or disease progression was
+not explicitly reported in any trial. Benjamin 2018 reported
+only a composite outcome of discontinuation due to adverse
+reactions and did not report attribution to study drug for these
+discontinuations separately. Data on adverse reactions, other than
+those prespecified, were not sought.
+We contacted authors by email when outcomes of interest
+were incompletely reported. For this updated review, we were
+
+Cochrane Database of Systematic Reviews
+
+unable to obtain additional relevant data from the authors
+and, consequently, it is possible that we missed information
+on escalation of antifungal therapy and drug-related adverse
+reactions. For the length of hospital stay, we used imputed values
+for means and SD.
+We excluded Queiroz-Telles 2008 [95] because separate outcome
+data for the neonatal subgroup were unavailable.
+
+Agreements and disagreements with other studies or
+reviews
+Previous meta-analyses have not analysed neonatal populations
+separately. Our analyses show findings similar to a previous
+Cochrane review in the paediatric population with suspected
+or confirmed IFI [32]. Comparisons of lipid amphotericin B
+formulations with echinocandins (micafungin or caspofingin), and
+fluconazole with itraconazole have not shown any difference in
+mortality or treatment discontinuation, dose reduction or change
+in therapy due to drug-related adverse reactions [32].
+Two other previous meta-analyses included paediatric participants
+and compared echinocandins with amphotericin B formulations,
+without conducting separate analyses for specific echinocandins
+[96, 97]. Both included caspofungin and micafungin in the
+echinocandin group. These reviews found that echinocandins were
+associated with fewer treatment discontinuations due to adverse
+events, regardless of causality [96, 97], and one review reported a
+trend toward reduced mortality [96].
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+The evidence is very uncertain about the effect of antifungal agents
+(amphotericin B, fluconazole, micafungin and caspofungin) on
+death (all-cause) prior to hospital discharge, discontinuation due
+to antifungal related adverse reactions and length of hospital stay.
+The comparative effectiveness and safety profiles of the antifungal
+agents included in this review remain uncertain.
+
+Implications for research
+Large randomised controlled trials with low risk of bias are
+required to assess the effects of different antifungal regimens for
+invasive fungal infections in newborn infants. Future trials should
+report outcome data stratified by participants' gestational age
+and birth weight. Trials should address the effect of increased
+use of particular agents on the emergence of organisms resistant
+to antifungal drugs. This may necessitate the use of a clusterrandomised trial design, with the neonatal centre as the unit
+of randomisation. Such trials should also measure long-term
+neurodevelopmental outcomes and should incorporate other core
+outcomes listed for neonatal sepsis [69].
+
+SUPPLEMENTARY MATERIALS
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD003953.pub4.
+Supplementary material 1 Search strategies
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Supplementary material 4 Analyses
+
+Assessment of the certainty in the body of evidence: RP, AK
+
+Supplementary material 5 Data package
+
+Interpretation of data: RP, HS, JS, BS
+
+Supplementary material 6 RoB 1
+
+Writing the original draft: RP, HS, JS
+
+ADDITIONAL INFORMATION
+
+Writing of the review: all authors
+
+Acknowledgements
+
+Revising it critically for important intellectual content: all authors
+
+We thank Dr M Dreissen, Dr S Wainer and Prof. P Cooper for
+providing unpublished data from their study (Driessen 1996).
+We would like to thank Roger Soll, Co-coordinating editor of
+Cochrane Neonatal, who provided editorial support.
+
+L Clerihew was an author of the previously published versions of
+this review [64, 65]. Some of the content in this update reflects
+her contributions. For this update, the review authors reassessed
+the study included in the previous version of this review and reextracted the relevant data.
+
+Editorial and peer-reviewer contributions
+
+Declarations of interest
+
+Cochrane Neonatal supported the authors in the development of
+this review.
+
+Authors' initials: Rameshwar Prasad (RP); Md Habibullah Sk (HS);
+Bijan Saha (BS); Jagdish Sahoo (JS); Amit Kumar (AK); Michelle
+Fiander (MF); Jane Cracknell (JC); William McGuire (MM).
+
+The following people conducted the editorial process for this
+article.
+•
+•
+
+•
+
+•
+•
+
+Sign-off Editor (final editorial decision): Mohan Pammi MD, PhD,
+Professor, Baylor College of Medicine, Houston, TX, USA
+Managing Editor (provided editorial guidance to authors,
+collated peer-reviewer comments, and edited the article):
+Marwah Anas El-Wegoud, Cochrane Central Editorial Service
+Editorial Assistant (selected peer reviewers, conducted editorial
+policy checks, and supported editorial team): Lisa Wydrzynski,
+Cochrane Central Editorial Service
+Copy Editor (copy editing and production): Andrea Takeda,
+Cochrane Central Production Service
+Peer-reviewers (provided comments and recommended an
+editorial decision): Mustafa Salman, Royal College Of Surgeons
+In Ireland (patient and public review); Tom Patterson, Cochrane
+Evidence Production and Methods Directorate (methods
+review); Jo Platt, Central Editorial Information Specialist (search
+review)
+
+Contributions of authors
+
+RP: none
+HS: none
+BS: none
+JS: none
+AK: none
+MF: is a Managing Editor and Information Specialist for the
+Cochrane Neonatal Review Group, but did not participate in the
+editorial assessment or acceptance of this review. She has no
+commercial or non-commercial conflicts of interest relevant to this
+review.
+JC: is a Managing Editor for the Cochrane Neonatal Review Group,
+but did not participate in the editorial assessment or acceptance of
+this review. She has no commercial or non-commercial conflicts of
+interest relevant to this review.
+
+The protocol was developed by L Clerihew and W McGuire [98]. L
+Clerihew and W McGuire were the authors of the original version
+[64], and the last updated version of this review [65].
+
+WM: is a Senior Editor of the Cochrane Neonatal Review Group,
+but did not participate in the editorial assessment or acceptance of
+this review. He has no commercial or non-commercial conflicts of
+interest relevant to this review.
+
+2026 update
+
+Sources of support
+
+Authors' initials: Rameshwar Prasad (RP); Md Habibullah Sk (HS);
+Bijan Saha (BS); Jagdish Sahoo (JS); Amit Kumar (AK); Michelle
+Fiander (MF); Jane Cracknell (JC); William McGuire (MM).
+
+Internal sources
+
+Updated methodology of the review; RP, HS, JS, BS
+Co-ordination of the review; RP, MF, JC
+Literature search: MF
+Selection of studies for inclusion in the review; RP, AK, JS, HS
+Collection of data for the review: RP, HS
+Assessment of the risk of bias in the included studies: RP, HS
+
+• All India Institute of Medical Sciences, Patna, India
+Infrastructure
+• Institute of Post Graduate Medical Education & Research,
+Kolkata, India
+Infrastructure
+• All India Institute of Medical Sciences, Bhubaneswar, India
+Infrastructure
+External sources
+• Vermont Oxford Network, USA
+
+Analysis of data: RP, AK
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Neonatal Reviews are produced with support from
+Vermont Oxford Network, a worldwide collaboration of health
+professionals dedicated to providing evidence-based care of the
+highest quality for newborn infants and their families.
+
+Registration and protocol
+Protocol (2002) DOI: 10.1002/14651858.CD003953
+Review (2004) DOI: 10.1002/14651858.CD003953.pub2
+Update (2012) DOI: 10.1002/14651858.CD003953.pub3
+
+Data, code and other materials
+
+Cochrane Database of Systematic Reviews
+
+search strategies for each source searched (Supplementary
+material 1); characteristics of, and references for, included studies
+(Supplementary material 2); characteristics of, and references
+for, studies excluded during full-text assessment (Supplementary
+material 3); risk of bias assessments (Supplementary material
+6); and analysis data, including forest plots (Supplementary
+material 4). Analyses and data management were conducted using
+Cochrane's authoring tool, RevMan [75]. The full data package
+is available in Supplementary material 5. The template data
+extraction form is available upon request from the authors.
+
+Disclosure of artificial intelligence use
+We did not use AI systems or tools for any review processes.
+
+As part of the published Cochrane review, the following are
+made available for download for users of the Cochrane Library:
+
+What's new
+Date
+
+Event
+
+Description
+
+23 September 2026
+
+New citation required but conclusions
+have not changed
+
+We included five new studies, Benjamin 2018; Ibrahim 2025;
+Kim 2020; Leroux 2018; Mohamed 2012, but there are no major
+changes to the conclusions.
+
+23 September 2026
+
+New search has been performed
+
+We updated the literature search 14 November 2025. One author,
+L Clerihew, was unable to participate in this update; W McGuire
+remained on the authorship team. New authors included Prasad
+R, Sk MH, Saha B, Sahoo JP, Kumar A, Fiander M, and Cracknell
+JR.
+
+History
+Protocol first published: Issue 1, 2003
+Review first published: Issue 1, 2004
+
+Date
+
+Event
+
+Description
+
+17 April 2012
+
+New citation required but conclusions
+have not changed
+
+The search was revised and updated in April 2012. Expanded
+population to all newborn infants (previously preterm infants).
+No new trials for inclusion were identified.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Robinson JL, Davies HD, Barton M, O'Brien K, Simpson K,
+Asztalos E, et al. Characteristics and outcome of infants
+with candiduria in neonatal intensive care – a Paediatric
+Investigators Collaborative Network on Infections in Canada
+(PICNIC) study. BMC Infectious Diseases 2009;9:183. [DOI:
+10.1186/1471-2334-9-183] [PMID: 19930662]
+2. Zhou Q, Kelly E, Luu TM, Ye XY, Ting J, Shah PS, et al. Fungal
+infection and neurodevelopmental outcomes at 18–30 months
+in preterm infants. Frontiers in Pediatrics 2023;11:1145252. [DOI:
+10.3389/fped.2023.1145252] [PMID: 37152326]
+3. Clerihew L, Lamagni TL, Brocklehurst P, McGuire W. Invasive
+fungal infection in very low birthweight infants: national
+prospective surveillance study. Archives of Disease in Childhood.
+Fetal and Neonatal Edition 2006;91(3):F188-92. [DOI: 10.1136/
+adc.2005.082024] [PMID: 16332924]
+4. Flannery DD, Edwards EM, Coggins SA, Horbar JD,
+Puopolo KM. Late-onset sepsis among very preterm
+infants. Pediatrics 2022;150(6):e2022058813. [DOI: 10.1542/
+peds.2022-058813] [PMID: 36366916]
+5. Jung YJ. Early- and late-onset candidemia in very low birth
+weight infants in the Korean neonatal network, 2013-2017.
+Pediatrics and Neonatology 2025;66(2):110-5. [DOI: 10.1016/
+j.pedneo.2024.01.006] [PMID: 38862350]
+6. Klinger G, Bromiker R, Zaslavsky-Paltiel I, Klinger S,
+Sokolover N, Lerner-Geva L, et al: Israel Neonatal Network.
+Late-onset sepsis in very low birth weight infants. Pediatrics
+2023;152(5):e2023062223. [DOI: 10.1542/peds.2023-062223]
+[PMID: 37786961]
+7. Aliaga S, Clark RH, Laughon M, Walsh TJ, Hope WW,
+Benjamin DK, et al. Changes in the incidence of candidiasis in
+neonatal intensive care units. Pediatrics 2014;133(2):236-42.
+[DOI: 10.1542/peds.2013-0671] [PMID: 24446441]
+8. Benjamin DK Jr, Stoll BJ, Gantz MG, Walsh MC, Sánchez PJ,
+Das A, et al; Kennedy Shriver National Institute of Child Health
+and Human Development Neonatal Research Network.
+Neonatal candidiasis: epidemiology, risk factors, and clinical
+judgment. Pediatrics 2010;126(4):e865-73. [DOI: 10.1542/
+peds.2009-3412] [PMID: 20876174]
+9. Greenberg RG, Kandefer S, Do BT, Smith PB, Stoll BJ, Bell EF,
+et al; Eunice Kennedy Shriver National Institute of Child Health
+and Human Development Neonatal Research Network. Lateonset sepsis in extremely premature infants: 2000-2011.
+Pediatric Infectious Disease Journal 2017;36(8):774-9. [DOI:
+10.1097/INF.0000000000001570] [PMID: 28709162]
+10. Ting JY, Roberts A, Synnes A, Canning R, Bodani J,
+Monterossa L, et al; Canadian Neonatal Network Investigators.
+Invasive fungal infections in neonates in Canada: epidemiology
+and outcomes. Pediatric Infectious Disease Journal
+2018;37(11):1154-9. [DOI: 10.1097/INF.0000000000001968]
+[PMID: 29561508]
+11. Barton M, O'Brien K, Robinson JL, Davies DH, Simpson K,
+Asztalos El, et al. Invasive candidiasis in low birth weight
+
+preterm infants: risk factors, clinical course and outcome in
+a prospective multicenter study of cases and their matched
+controls. BMC Infectious Diseases 2014;14(1):327. [DOI:
+10.1186/1471-2334-14-327] [PMID: 24924877]
+12. Benjamin DK Jr, Stoll BJ, Fanaroff AA, McDonald SA, Oh W,
+Higgins RD, et al, National Institute of Child Health and Human
+Development Neonatal Research Network. Neonatal candidiasis
+among extremely low birth weight infants: risk factors, mortality
+rates, and neurodevelopmental outcomes at 18 to 22 months.
+Pediatrics 2006;117(1):84-92. [DOI: 10.1542/peds.2004-2292]
+[PMID: 16396864]
+13. Blyth CC, Chen SC, Slavin MA, Serena C, Nguyen Q,
+Marriott D, et al, Australian Candidemia Study. Not just little
+adults: candidemia epidemiology, molecular characterization,
+and antifungal susceptibility in neonatal and pediatric patients.
+Pediatrics 2009;123(5):1360-8. [DOI: 10.1542/peds.2008-2055]
+[PMID: 19403503]
+14. Saiman L, Ludington E, Pfaller M, Rangel-Frausto S,
+Wiblin RT, Dawson J, et al. Risk factors for candidemia
+in neonatal intensive care unit patients. The National
+Epidemiology of Mycosis Survey Study Group. Pediatric
+Infectious Diseases Journal 2000;19(4):319-24. [DOI:
+10.1097/00006454-200004000-00011] [PMID: 10783022]
+15. Sousa RA, Oliveira DL, Lapa MF, Rezende LG, Carellos EM,
+Maia de Castro RR. Risk factors for candidemia in neonates:
+systematic review and meta-analysis. Journal of Neonatal
+Nursing 2022;28(2):83-92. [DOI: 10.1016/j.jnn.2021.08.013]
+16. Benedict K, Roy M, Kabbani S, Anderson EJ, Farley MM,
+Harb S, et al. Neonatal and pediatric candidemia: results from
+population-based active laboratory surveillance in four US
+locations, 2009–2015. Journal of the Pediatric Infectious Diseases
+Society 2018;7(3):e78-e85. [DOI: 10.1093/jpids/piy009] [PMID:
+29522195]
+17. Chitnis AS, Magill SS, Edwards JR, Chiller TM, Fridkin SK,
+Lessa FC. Trends in candida central line-associated
+bloodstream infections among NICUs, 1999-2009. Pediatrics
+2012;130(1):e46-52. [DOI: 10.1542/peds.2011-3620] [PMID:
+22711720]
+18. Tsai DH, Wu IC, Chang L, Lu MJ, Debnath B, Govender NP,
+et al. The burden of neonatal invasive candidiasis in low- and
+middle-income countries: a systematic review and metaanalysis. Open Forum Infectious Diseases 2025;12(7):1-11. [DOI:
+10.1093/ofid/ofaf329]
+19. Cook A, Ferreras-Antolin L, Adhisivam B, Ballot D,
+Berkley JA, Bernaschi P, et al. Neonatal invasive candidiasis
+in low- and middle-income countries: data from the NeoOBS
+study. Medical Mycology: official publication of the International
+Society for Human and Animal Mycology 2023;61(3):myad010.
+[DOI: 10.1093/mmy/myad010] [PMID: 36881725]
+20. Jajoo M, Manchanda V, Chaurasia S, Sankar MJ, Gautam H,
+Agarwal R, et al; Investigators of the Delhi Neonatal Infection
+Study (DeNIS) collaboration New Delhi India. Alarming rates of
+antimicrobial resistance and fungal sepsis in outborn neonates
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+in North India. PLOS One 2018;13(6):e0180705. [DOI: 10.1371/
+journal.pone.0180705] [PMID: 29953451]
+21. Parikh TB, Nanavati RN, Patankar CV, Rao S, Bisure K,
+Udani RH, et al. Fluconazole prophylaxis against fungal
+colonization and invasive fungal infection in very low birth
+weight infants. Indian Pediatrics 2007;44(11):830-7. [PMID:
+18057479]
+22. Ferreira IC, Menezes RP, Lopes MS, Araújo LB, Ferreira DM,
+Röder DV. Epidemiology and management of infections in
+critically ill neonates: findings from a cohort study in a Brazilian
+neonatal intensive care unit. Journal of Medical Microbiology
+2025;74(3):001968. [DOI: 10.1099/jmm.0.001968] [PMID:
+40131324]
+
+Cochrane Database of Systematic Reviews
+
+30. Carmo A, Rocha M, Pereirinha P, Tomé R, Costa E.
+Antifungals: from pharmacokinetics to clinical practice.
+Antibiotics 2023;12(5):884. [DOI: 10.3390/antibiotics12050884]
+[PMID: 37237787]
+31. Cahan H, Deville JG. Outcomes of neonatal candidiasis:
+the impact of delayed initiation of antifungal therapy.
+International Journal of Pediatrics 2011;2011:813871. [DOI:
+10.1155/2011/813871] [PMID: 22121380]
+32. Blyth CC, Hale K, Palasanthiran P, O'Brien T, Bennett MH.
+Antifungal therapy in infants and children with proven,
+probable or suspected invasive fungal infections. Cochrane
+Database of Systematic Reviews 2010, Issue 2. Art. No:
+CD006343. [DOI: 10.1002/14651858.CD006343.pub2]
+
+23. Ma L, Peng Q, Wang W, Yang Y, Chen Y, Wang L, et
+al. Late-onset sepsis in very low birth weight preterm
+infants: 7 years' experience at a tertiary hospital in China.
+Pediatrics and Neonatology 2021;62(5):529-35. [DOI: 10.1016/
+j.pedneo.2021.05.011] [PMID: 34147431]
+
+33. Botero Aguirre JP, Restrepo Hamid AM. Amphotericin
+B deoxycholate versus liposomal amphotericin B: effects
+on kidney function. Cochrane Database of Systematic
+Reviews 2015, Issue 11. Art. No: CD010481. [DOI:
+10.1002/14651858.CD010481.pub2]
+
+24. Cornely OA, Sprute R, Bassetti M, Chen SC, Groll AH,
+Kurzai O, et al. Global guideline for the diagnosis and
+management of candidiasis: an initiative of the ECMM in
+cooperation with ISHAM and ASM. Lancet Infectious Diseases
+2025;25(5):e280-93. [DOI: 10.1016/S1473-3099(24)00749-7]
+[PMID: 39956121]
+
+34. Johansen HK, Gøtzsche PC. Amphotericin B lipid
+soluble formulations versus amphotericin B in cancer
+patients with neutropenia. Cochrane Database of
+Systematic Reviews 2014, Issue 9. Art. No: CD000969. [DOI:
+10.1002/14651858.CD000969.pub2]
+
+25. Donnelly JP, Chen SC, Kauffman CA, Steinbach WJ,
+Baddley JW, Verweij PE, et al. Revision and update of the
+consensus definitions of invasive fungal disease from the
+European Organization for Research and Treatment of
+Cancer and the Mycoses Study Group education and research
+consortium. Clinical Infectious Diseases: an official publication
+of the Infectious Diseases Society of America 2020;71(6):1367-76.
+[DOI: 10.1093/cid/ciz1008] [PMID: 31802125]
+26. Ahangarkani F, Shokohi T, Rezai MS, Ilkit M, Mahmoodi
+Nesheli H, Karami H, et al. Epidemiological features of
+nosocomial candidaemia in neonates, infants and children:
+a multicentre study in Iran. Mycoses 2020;63(4):382-94. [DOI:
+10.1111/myc.13053] [PMID: 31985076]
+27. Celebi S, Hacimustafaoglu M, Koksal N, Ozkan H,
+Cetinkaya M, Ener B. Neonatal candidiasis: results of an 8
+year study. Pediatrics International: official publication of
+the Japan Pediatric Society 2012;54(3):341-9. [DOI: 10.1111/
+j.1442-200X.2012.03574.x] [PMID: 22320707]
+28. Shuping L, Mpembe R, Mhlanga M, Naicker SD,
+Maphanga TG, Tsotetsi E, et al; for GERMS-SA. Epidemiology of
+culture-confirmed candidemia among hospitalized children
+in South Africa, 2012-2017. Pediatric Infectious Disease Journal
+2021;40(8):730-7. [DOI: 10.1097/INF.0000000000003151] [PMID:
+33872278]
+29. Spiliopoulou A, Dimitriou G, Jelastopulu E,
+Giannakopoulos I, Anastassiou ED, Christofidou M. Neonatal
+intensive care unit candidemia: epidemiology, risk factors,
+outcome, and critical review of published case series.
+Mycopathologia 2012;173(4):219-28. [DOI: 10.1007/
+s11046-011-9498-3] [PMID: 22076411]
+
+35. Steimbach LM, Tonin FS, Virtuoso S, Borba HH, Sanches AC,
+Wiens A, et al. Efficacy and safety of amphotericin B lipid-based
+formulations – a systematic review and meta-analysis. Mycoses
+2017;60(3):146-54. [DOI: 10.1111/myc.12585] [PMID: 27878878]
+36. Tonin FS, Steimbach LM, Borba HH, Sanches AC, Wiens A,
+Pontarolo R, et al. Efficacy and safety of amphotericin B
+formulations: a network meta-analysis and a multicriteria
+decision analysis. Journal of Pharmacy and Pharmacology
+2017;69(12):1672-83. [DOI: 10.1111/jphp.12802] [PMID:
+28815602]
+37. Ascher SB, Smith PB, Watt K, Benjamin DK, CohenWolkowiez M, Clark RH, et al. Antifungal therapy and
+outcomes in infants with invasive Candida infections. Pediatric
+Infectious Disease Journal 2012;31(5):439-43. [DOI: 10.1097/
+INF.0b013e3182467a72] [PMID: 22189522]
+38. Pappas PG, Kauffman CA, Andes DR, Clancy CJ, Marr KA,
+Ostrosky-Zeichner L, et al. Clinical practice guideline for the
+management of candidiasis: 2016 update by the infectious
+diseases society of America. Clinical Infectious Diseases: an
+official publication of the Infectious Diseases Society of America
+2016;62(4):e1-50. [DOI: 10.1093/cid/civ933] [PMID: 26679628]
+39. Gotzsche PC, Johansen HK. Nystatin prophylaxis and
+treatment in severely immunodepressed patients. Cochrane
+Database of Systematic Reviews 2014, Issue 9. Art. No:
+CD002033. [DOI: 10.1002/14651858.CD002033.pub2]
+40. Offner F, Krcmery V, Boogaerts M, Doyen C, Engelhard D,
+Ribaud P, et al; EORTC Invasive Fungal Infections Group.
+Liposomal nystatin in patients with invasive aspergillosis
+refractory to or intolerant of amphotericin B. Antimicrobial
+Agents and Chemotherapy 2004;48(12):4808-12. [DOI: 10.1128/
+AAC.48.12.4808-4812.2004] [PMID: 15561860]
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+41. Sousa F, Nascimento C, Ferreira D, Reis S, Costa P.
+Reviving the interest in the versatile drug nystatin: a multitude
+of strategies to increase its potential as an effective and
+safe antifungal agent. Advanced Drug Delivery Reviews
+2023;199:114969. [DOI: 10.1016/j.addr.2023.114969] [PMID:
+37348678]
+42. Bhandari V, Narang A, Kumar B, Singh M, Nair PM,
+Bhakoo ON. Itraconazole therapy for disseminated
+candidiasis in a very low birthweight neonate. Journal of
+Paediatrics and Child Health 1992;28(4):323-4. [DOI: 10.1111/
+j.1440-1754.1992.tb02678.x] [PMID: 1323317]
+43. Chen S, Sun KY, Feng XW, Ran X, Lama J, Ran YP. Efficacy
+and safety of itraconazole use in infants. World Journal of
+Pediatrics 2016;12(4):399-407. [DOI: 10.1007/s12519-016-0034-x]
+[PMID: 27286691]
+44. Fatemizadeh R, Rodman E, Demmler-Harrison GJ,
+Dinu D. Rhizopus infection in a preterm infant: a novel
+use of posaconazole. Pediatric Infectious Disease Journal
+2020;39(4):310-2. [DOI: 10.1097/inf.0000000000002554] [PMID:
+32084112]
+45. Kontoyiannis DP, Bodey GP, Mantzoros CS. Fluconazole vs.
+amphotericin B for the management of candidaemia in adults:
+a meta-analysis. Mycoses 2001;44(5):125-35. [DOI: 10.1046/
+j.1439-0507.2001.00649.x] [PMID: 11486448]
+46. Lavigne S, Fisher BT, Ellis D, Zaoutis TE, Downes KJ.
+Posaconazole administration in hospitalized children in the
+United States. Journal of the Pediatric Infectious Diseases Society
+2019;8(5):481-4. [DOI: 10.1093/jpids/piy119] [PMID: 30445549]
+47. Chai S, Zhan JL, Zhao LM, Liu XD. Safety of
+triazole antifungals: a pharmacovigilance study from
+2004 to 2021 based on FAERS. Therapeutic Advances
+in Drug Safety 2022;13:20420986221143266. [DOI:
+10.1177/20420986221143266] [PMID: 36545565]
+48. Huttova M, Hartmanova I, Kralinsky K, Filka J, Uher J,
+Kurak J, et al. Candida fungemia in neonates treated
+with fluconazole: report of forty cases, including eight
+with meningitis. Pediatric Infectious Disease Journal
+1998;17(11):1012-5. [DOI: 10.1097/00006454-199811000-00010]
+[PMID: 9849984]
+49. Gussenhoven MJ, Haak A, Peereboom-Wynia JD, Van't
+Wout JW. Stevens-Johnson syndrome after fluconazole. Lancet
+1991;338(8759):120. [DOI: 10.1016/0140-6736(91)90112-3]
+[PMID: 1676446]
+50. Neely MN, Schreiber JR. Fluconazole prophylaxis in the
+very low birth weight infant: not ready for prime time. Pediatrics
+2001;107(2):404-5. [DOI: 10.1542/peds.107.2.404] [PMID:
+11158475]
+51. Hope WW, Castagnola E, Groll AH, Roilides E, Akova M,
+Arendrup MC, et al; ESCMID Fungal Infection Study Group.
+ESCMID* guideline for the diagnosis and management of
+Candida diseases 2012: prevention and management of
+invasive infections in neonates and children caused by
+Candida spp. Clinical Microbiology and Infection: the official
+publication of the European Society of Clinical Microbiology
+
+Cochrane Database of Systematic Reviews
+
+and Infectious Diseases 2012;18 Suppl 7:38-52. [DOI:
+10.1111/1469-0691.12040] [PMID: 23137136]
+52. Chen SC, Slavin MA, Sorrell TC. Echinocandin
+antifungal drugs in fungal infections: a comparison. Drugs
+2011;71(1):11-41. [DOI: 10.2165/11585270-000000000-00000]
+[PMID: 21175238]
+53. Sucher AJ, Chahine EB, Balcer HE. Echinocandins: the
+newest class of antifungals. Annals of Pharmacotherapy
+2009;43(10):1647-57. [DOI: 10.1345/aph.1M237] [PMID:
+19724014]
+54. King KY, Edwards MS, Word BM. Hepatitis associated with
+micafungin use in a preterm infant. Journal of Perinatology
+2009;29(4):320-2. [DOI: 10.1038/jp.2008.197] [PMID: 19325554]
+55. Heresi GP, Gerstmann DR, Reed MD, van den Anker JN,
+Blumer JL, Kovanda L, et al. The pharmacokinetics and safety
+of micafungin, a novel echinocandin, in premature infants.
+Pediatric Infectious Disease Journal 2006;25(12):1110-5. [DOI:
+10.1097/01.inf.0000245103.07614.e1] [PMID: 17133155]
+56. European Medicines Agency (EMA). Annex 1. Summary
+of product characteristics. https://www.ema.europa.eu/en/
+documents/product-information/mycamine-epar-productinformation_en.pdf (accessed 5 January 2026).
+57. Food and Drug Administration (FDA). Supplement
+approval. https://www.accessdata.fda.gov/drugsatfda_ docs/
+appletter/2019/021506Orig1s023ltr.pdf (accessed 5 January
+2026).
+58. Manzoni P, Wu C, Tweddle L, Roilides E. Micafungin in
+premature and non-premature infants. Pediatric Infectious
+Disease Journal 2014;33(11):e291-8. [DOI: 10.1097/
+inf.0000000000000434] [PMID: 24892849]
+59. Hill HR, Mitchell TG, Matsen JM, Quie PG. Recovery from
+disseminated candidiasis in a premature neonate. Pediatrics
+1974;53(5):748-52. [PMID: 4545261]
+60. Keele DJ, DeLallo VC, Lewis RE, Ernst EJ, Klepser ME.
+Evaluation of amphotericin B and flucytosine in combination
+against Candida albicans and Cryptococcus neoformans using
+time-kill methodology. Diagnostic Microbiology and Infectious
+Disease 2001;41(3):121-6. [DOI: 10.1016/s0732-8893(01)00297-8]
+[PMID: 11750164]
+61. Te Dorsthorst DT, Verweij PE, Meletiadis J, Bergervoet M,
+Punt NC, Meis JF, et al. In vitro interaction of flucytosine
+combined with amphotericin B or fluconazole against thirtyfive yeast isolates determined by both the fractional inhibitory
+concentration index and the response surface approach.
+Antimicrobial Agents and Chemotherapy 2002;46(9):2982-9.
+[DOI: 10.1128/AAC.46.9.2982-2989.2002] [PMID: 12183257]
+62. Vermes A, van Der Sijs H, Guchelaar HJ. Flucytosine:
+correlation between toxicity and pharmacokinetic parameters.
+Chemotherapy 2000;46(2):86-94. [DOI: 10.1159/000007260]
+[PMID: 10671757]
+63. Bassetti M, Giacobbe DR, Agvald-Ohman C, Akova M,
+Alastruey-Izquierdo A, Arikan-Akdagli S, et al; Study Group
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+for Infections in Critically Ill Patients of the European Society
+of Clinical Microbiology and Infectious Diseases (ESGCIP),
+the Fungal Infection Study Group of the European Society
+of Clinical Microbiology and Infectious Diseases (EFISG), the
+European Society of Intensive Care Medicine (ESICM), et al.
+Invasive fungal diseases in adult patients in intensive care
+unit (FUNDICU): 2024 consensus definitions from ESGCIP,
+EFISG, ESICM, ECMM, MSGERC, ISAC, and ISHAM. Intensive Care
+Medicine 2024;50(4):502-15. [DOI: 10.1007/s00134-024-07341-7]
+[PMID: 38512399]
+64. Clerihew L, McGuire W. Systemic antifungal drugs for
+invasive fungal infection in preterm infants. Cochrane Database
+of Systematic Reviews 2004, Issue 1. Art. No: CD003953. [DOI:
+10.1002/14651858.CD003953.pub2]
+65. Clerihew L, McGuire W. Antifungal therapy for newborn
+infants with invasive fungal infection. Cochrane Database of
+Systematic Reviews 2012, Issue 6. Art. No: CD003953. [DOI:
+10.1002/14651858.CD003953.pub3]
+66. Cumpston M, Lasserson T, Flemyng E, Page MJ. Chapter
+III: Reporting the review (chapter last updated August 2023).
+In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page
+MJ, et al, editor(s). Cochrane Handbook for Systematic Reviews
+of Interventions Version 6.5 (updated August 2024). Cochrane,
+2024. Available from https://cochrane.org/handbook.
+67. Higgins JP, Lasserson T, Thomas J, Flemyng E, Churchill R.
+Methodological expectations of Cochrane intervention reviews.
+Cochrane: London, Version August 2023. Available from https://
+community.cochrane.org/mecir-manual.
+68. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. BMJ 2021;372:n71.
+[DOI: 10.1136/bmj.n71] [PMID: 33782057]
+69. Taneri PE, Biesty L, Kirkham JJ, Molloy EJ,
+Polin RA, Branagan A, et al. Proposed core outcomes
+after neonatal sepsis: a consensus statement. JAMA
+Network Open 2025;8(2):e2461554. [DOI: 10.1001/
+jamanetworkopen.2024.61554] [PMID: 39992659]
+70. Bayley N. Bayley Scales of Infant and Toddler
+Development, Third Edition; 2005. Available at https://
+www.pearsonclinical.co.uk/en-gb/Store/ProfessionalAssessments/Behavior/Adaptive/Bayley-Scales-of-Infant-andToddler-DevelopmentC-Third-Edition/p/P100009252. [DOI:
+10.1037/t14978-000]
+71. Griffiths R. The Abilities of Babies: a Study in Mental
+Measurement. New York (NY): McGraw-Hill Book Co. Inc, 1954.
+72. Palisano R, Rosenbaum P, Walter S, Russell D, Wood E,
+Galuppi B. Development and reliability of a system to
+classify gross motor function in children with cerebral palsy.
+Developmental Medicine and Child Neurology 1997;39(4):214-23.
+[DOI: 10.1111/j.1469-8749.1997.tb07414.x] [PMID: 9183258]
+73. Cooper C, Dawson S, Peters J, Varley-Campbell J,
+Cockcroft E, Hendon J, et al. Revisiting the need for a literature
+search narrative: a brief methodological note. Research
+
+Cochrane Database of Systematic Reviews
+
+Synthesis Methods 2018;9(3):361-5. [DOI: 10.1002/jrsm.1315]
+[PMID: 30031371]
+74. Covidence. Version (accessed 07 October 2025). Melbourne,
+Australia: Veritas Health Innovation, 2025. Available at
+covidence.org.
+75. Review Manager (RevMan). Version 9.2.1. The Cochrane
+Collaboration, 2025. Available at https://revman.cochrane.org.
+76. Higgins JP, Altman DG, Sterne, JA. Chapter 8: Assessing risk
+of bias in included studies. In: Higgins JP, Green S, editor(s).
+Cochrane Handbook for Systematic Reviews of Interventions
+Version 5.1.0 (updated March 2011). Cochrane, 2011. Available
+from https://www.cochrane.org/authors/handbooks-andmanuals/handbook/archive/v5.1.0.
+77. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, et al, editor(s). Cochrane Handbook for Systematic
+Reviews of Interventions Version 6.5 (updated August 2024).
+Cochrane, 2024. Available from https://cochrane.org/handbook.
+78. Higgins JP, Eldridge S, Li T. Chapter 23: Including variants
+on randomized trials. In: Higgins JP, Thomas J, Chandler J,
+Cumpston M, Li T, Page MJ, et al, editor(s). Cochrane Handbook
+for Systematic Reviews of Interventions Version 6.3 (updated
+February 2022). Cochrane, 2022. Available from https://
+cochrane.org/handbook.
+79. Deeks JJ, Higgins JP, Altman DG. Chapter 10: Analysing
+data and undertaking meta-analyses. In: Higgins JP, Thomas J,
+Chandler J, Cumpston M, Li T, Page MJ, et al, editor(s). Cochrane
+Handbook for Systematic Reviews of Interventions Version 6.3
+(updated February 2022). Cochrane, 2022. Available from
+https://cochrane.org/handbook.
+80. McKenzie JE, Brennan SE. Chapter 12: Synthesizing
+and presenting findings using other methods (chapter last
+updated October 2019). In: Higgins JP, Thomas J, Chandler J,
+Cumpston M, Li T, Page MJ, et al, editor(s). Cochrane Handbook
+for Systematic Reviews of Interventions Version 6.5. Cochrane,
+2024. Available from https://www.cochrane.org/handbook.
+81. Campbell M, McKenzie JE, Sowden A, Katikireddi SV,
+Brennan SE, Ellis S, et al. Synthesis without meta-analysis
+(SWiM) in systematic reviews: reporting guideline. BMJ
+2020;368:l6890. [DOI: 10.1136/bmj.l6890.] [PMID: 31948937]
+82. Schünemann H, Brożek J, Guyatt G, Oxman A, editor(s).
+Handbook for grading the quality of evidence and the strength of
+recommendations using the GRADE approach (updated October
+2013). GRADE Working Group, 2013. Available from https://
+gdt.guidelinedevelopment.org/app/handbook/handbook.html.
+83. GRADEpro GDT. Version accessed 7 October 2025. Hamilton
+(ON): GRADE Working Group, McMaster University, 2025.
+Available at https://www.gradepro.org.
+84. Benjamin DK Jr, Kaufman DA, Hope WW, Smith PB,
+Arrieta A, Manzoni P, et al. A phase 3 study of micafungin
+versus amphotericin B deoxycholate in infants with
+invasive candidiasis. Pediatric Infectious Disease Journal
+2018;37(10):992-8. Erratum in: Pediatr Infect Dis J. 2018
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Nov;37(11):1198. doi: 10.1097/INF.0000000000002209. [DOI:
+10.1097/INF.0000000000001996] [PMID: 29596222]
+
+Infections in Neonates). https://clinicaltrials.gov/study/
+NCT02145832 (first received 15 May 2014).
+
+85. NCT00815516. A phase 3, randomized, double-blind,
+multi-center study to compare the efficacy and safety of
+micafungin versus amphotericin B deoxycholate for the
+treatment of neonatal candidiasis. https://clinicaltrials.gov/
+study/NCT00815516 (first received 27 December 2008).
+
+92. Mohamed WA, Ismail M. A randomized, double-blind,
+prospective study of caspofungin vs. amphotericin B for the
+treatment of invasive candidiasis in newborn infants. Journal
+of Tropical Pediatrics 2012;58(1):25-30. [DOI: 10.1093/tropej/
+fmr025] [PMID: 21355042]
+
+86. Ibrahim MJ, Mohammed Fathy MS, Ghobrial MA,
+Mohamed MH. Micafungin versus amphotericin B in treatment
+of invasive fungal infection in preterm neonates: a randomized
+control trial. Italian Journal of Pediatrics 2025;51(1):61. [DOI:
+10.1186/s13052-025-01852-9] [PMID: 40016807]
+
+93. Driessen M, Ellis JB, Cooper PA, Wainer S, Muwazi F, Hahn D,
+et al. Fluconazole versus amphotericin B for the treatment of
+neonatal fungal septicemia: a prospective randomized trial.
+Pediatric Infectious Disease Journal 1996;15(12):1107-12. [DOI:
+10.1097/00006454-199612000-00011] [PMID: 8970221 ]
+
+87. NCT06413056. Micafungin versus amphotercine B in
+treatment of invasive fungal infection. https://clinicaltrials.gov/
+study/NCT06413056 (first received 11 March 2024).
+
+94. World Bank Country and Lending Groups. World Bank
+classification by income. https://ddh-openapi.worldbank.org/
+resources/DR0095333/download (accessed 13 March 2026).
+
+88. Kim J, Nakwa FL, Araujo Motta F, Liu H, Dorr MB,
+Anderson LJ, et al. A randomized, double-blind trial
+investigating the efficacy of caspofungin versus amphotericin
+B deoxycholate in the treatment of invasive candidiasis in
+neonates and infants younger than 3 months of age. Journal of
+Antimicrobial Chemotherapy 2020;75(1):215-20. [DOI: 10.1093/
+jac/dkz398] [PMID: 31586424]
+
+95. Queiroz-Telles F, Berezin E, Leverger G, Freire A, van
+der Vyver A, Chotpitayasunondh T, et al; Micafungin Invasive
+Candidiasis Study Group. Micafungin versus liposomal
+amphotericin B for pediatric patients with invasive candidiasis:
+substudy of a randomized double-blind trial. Pediatric
+Infectious Disease Journal 2008;27(9):820-6. [DOI: 10.1097/
+INF.0b013e31817275e6] [PMID: 18679151]
+
+89. NCT01945281. Safety, tolerability, and efficacy of
+caspofungin versus amphotericin B deoxycholate in the
+treatment of invasive candidiasis in neonates and infants
+(MK-0991-064). https://clinicaltrials.gov/show/NCT01945281
+(first received 13 September 2013).
+
+96. Chen YH, Cheng IL, Lai CC, Tang HJ. Echinocandins vs.
+amphotericin B against invasive candidiasis in children and
+neonates: A meta-analysis of randomized controlled trials.
+International Journal of Antimicrobial Agents 2019;53(6):789-94.
+[DOI: 10.1016/j.ijantimicag.2019.02.019] [PMID: 30831231]
+
+90. Leroux S, Jacqz-Aigrain E, Elie V, Legrand F, Barin-Le
+Guellec C, Aurich B, et al; FP7 TINN (Treat Infections in
+NeoNates) consortium. Pharmacokinetics and safety of
+fluconazole and micafungin in neonates with systemic
+candidiasis: a randomized, open-label clinical trial. British
+Journal of Clinical Pharmacology 2018;84(9):1989-99. [DOI:
+10.1111/bcp.13628] [PMID: 29744900]
+
+97. Tsekoura M, Ioannidou M, Pana ZD, Haidich AB,
+Antachopoulos C, Iosifidis E, et al. Efficacy and safety of
+echinocandins for the treatment of invasive candidiasis in
+children: a meta-analysis. Pediatric Infectious Disease Journal
+2019;38(1):42-9. [DOI: 10.1097/inf.0000000000002032] [PMID:
+29596219]
+
+91. NCT02145832. Fluconazole versus micafungin in neonates
+with suspected or culture-proven candidiasis: a randomized
+pharmacokinetic and safety study (TINN Project - Treat
+
+98. Clerihew L, McGuire W. Systemic antifungal drugs for
+invasive fungal infection in preterm infants. Cochrane Database
+of Systematic Reviews 2002, Issue 4. Art. No: CD003953. [DOI:
+10.1002/14651858.CD003953]
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+35
+
+Study design
+
+Setting; countries
+
+Number of
+
+Population
+
+Intervention
+
+Comparator
+
+Outcome domains with available data
+
+Infants < 3
+months, culture-confirmed
+IFI
+
+Fluconazole
+loading: 10
+mg/kg; maintenance: 5
+mg/kg/d orally or iv
+
+Amphotericin
+B: 1 mg/kg/d
+
+1. Death (all-cause) prior to hospital
+discharge
+2. Length of hospital stay
+3. Adverse reactions attributed to the
+antifungal agent that resulted in discontinuation of the therapy
+a. Presence of thrombophlebitis
+
+Infants > 2–120
+days of life, culture-confirmed
+IC
+
+Micafungin:10
+mg/kg/d
+
+Amphotericin
+B: 1 mg/kg/d
+
+Death (all-cause) (follow-up 30 days after end of treatment)
+
+Infants < 36week gestational
+
+Micafungin: 8
+mg/kg/d
+
+Amphotericin
+B: 1 mg /kg/d
+
+1. Death (all-cause) prior to hospital
+discharge
+2. Length of hospital stay
+3. Adverse reactions attributed to the
+antifungal agent that resulted in discontinuation of the therapy
+
+Caspofungin:
+2 mg/kg/day
+
+Amphotericin
+B: 1 mg/kg/
+day
+
+1. Death (all-cause) (follow-up 8 weeks
+after end of treatment)
+2. Adverse reactions attributed to the
+antifungal agent that resulted in discontinuation of the therapy
+
+participants
+randomised
+
+Cochrane
+
+Study ID
+
+Library
+
+Fluconazole versus amphotericin B
+Driessen 1996
+
+Parallel
+group RCT
+
+2 tertiary neonatal
+centres; South Africa
+(upper-middle-income country)
+
+Total sample
+size = 24
+Fluconazole =
+13
+Amphotericin B
+= 11
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ADDITIONAL TABLES
+Table 1. Overview of Synthesis and Included Studies
+
+Micafungin versus amphotericin B
+Benjamin
+2018
+
+Ibrahim 2025
+
+Parallel
+group RCT
+
+Parallel
+
+Total sample
+size = 30
+
+1 neonatal intensive
+care centre; Egypt
+(lower-middle-income country)
+
+Total sample
+size = 56
+
+Micafungin = 20
+Amphotericin B
+= 10
+
+Micafungin = 28
+Amphotericin B
+= 28
+
+age, culture-confirmed
+IC
+
+Caspofungin versus amphotericin B
+Kim 2020
+
+Parallel
+group RCT
+
+36
+
+12 neonatal intensive care centres;
+multicentre; 5 countries: Brazil, Colombia, Mexico, South
+
+Total sample
+size = 51
+
+Infants < 3
+months, culture-confirmed
+IC
+
+Cochrane Database of Systematic Reviews
+
+group RCT
+
+71 centres; 23 countries; Regions: Africa,
+Asia Pacific, Europe,
+Latin America, Middle East, and North
+America (mostly
+high- and upper-middle-income countries)
+
+Parallel
+group RCT
+
+1 neonatal intensive
+care centre; Saudi
+Arabia (high-income
+country)
+
+Total sample
+size = 32
+
+6 neonatal intensive
+care centres; France
+and Spain (high-income countries)
+
+Total Sample
+size = 36
+
+Caspofungin
+=15 Amphotericin B =17
+
+Neonates, culture-confirmed
+IC
+
+Caspofungin:
+2 mg/kg/day
+
+Infants < 3
+months (between 24 and
+42 weeks’ corrected gestational age),
+
+Micafungin
+loading dose:
+15 mg/kg;
+maintenance
+dose: 10 mg/
+kg/day,
+
+Amphotericin
+B: 1 mg kg/d
+
+Death (all-cause) (follow-up 8 weeks
+after end of treatment)
+1. Adverse reactions attributed to the
+antifungal agent that resulted in discontinuation of the therapy
+a. Nephrotoxicity
+b. Hypokalemia (no cut-off value reported) requiring potassium supplementation
+c. Rash (including Stevens-Johnson reactions)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Caspofungin
+= 34 Amphotericin B = 17
+
+Cochrane
+
+Mohamed
+2012
+
+Africa and Turkey
+(all upper-middle-income countries)
+
+Library
+
+Antifungal therapy for newborn infants with invasive fungal infection (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of Synthesis and Included Studies (Continued)
+
+Micafungin versus fluconazole
+Leroux 2018
+
+Parallel
+group RCT
+
+Micafungin =18
+Fluconazole =
+18
+
+1. Death (all-cause) prior to hospital
+discharge
+2. Adverse reactions attributed to the
+antifungal agent that resulted in discontinuation of the therapy
+
+CGA: corrected gestational age; IC: invasive candidiasis; IFI: invasive fungal infections; iv; intravenous; mg/kg: milligrams per kilogram; mg/kg/d: milligrams per kilogram per
+day; RCT: randomised controlled trial
+
+37
+
+Cochrane Database of Systematic Reviews
+
+(Quote:) “Clinically suspected Candida infection independently of
+the availability
+of any positive
+culture for Candida spp”
+
+Fluconazole
+loading dose:
+25 mg/kg;
+maintenance
+dose adjusted according to CGA: 12
+mg/kg/day for
+infants < 30
+weeks’ CGA;
+20 mg/kg/day
+for infants ≥
+30 weeks’ CGA
+
+

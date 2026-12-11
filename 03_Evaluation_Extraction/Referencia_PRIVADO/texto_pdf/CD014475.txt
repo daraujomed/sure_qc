@@ -1,0 +1,1973 @@
+                 Cochrane
+                 Library
+                 Cochrane Database of Systematic Reviews
+
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders
+in children and adolescents (Review)
+
+Velasco I, Rueda-Etxebarria M, Trak-Fellermeier MA, Taylor P, Rabassa Bonet M, Chi Y, Janka H,
+Rueda JR
+
+
+
+
+Velasco I, Rueda-Etxebarria M, Trak-Fellermeier MA, Taylor P, Rabassa Bonet M, Chi Y, Janka H, Rueda JR.
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents.
+Cochrane Database of Systematic Reviews 2026, Issue 9. Art. No.: CD014475.
+DOI: 10.1002/14651858.CD014475.pub2.
+
+
+
+
+www.cochranelibrary.com
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+              Cochrane                       Trusted evidence.
+                                             Informed decisions.
+              Library                        Better health.                                                                                                   Cochrane Database of Systematic Reviews
+
+
+                                                                                  TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................      1
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................                      3
+SUMMARY OF FINDINGS..............................................................................................................................................................................                  5
+BACKGROUND..............................................................................................................................................................................................           8
+OBJECTIVES..................................................................................................................................................................................................       9
+METHODS.....................................................................................................................................................................................................       9
+RESULTS........................................................................................................................................................................................................   13
+   Figure 1..................................................................................................................................................................................................     14
+DISCUSSION..................................................................................................................................................................................................      18
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................                   19
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................                      20
+ADDITIONAL INFORMATION.........................................................................................................................................................................                   20
+REFERENCES................................................................................................................................................................................................        22
+ADDITIONAL TABLES....................................................................................................................................................................................             27
+
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                                                                                             i
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+[Intervention Review]
+
+Iodine supplementation for preventing iodine deficiency disorders in
+children and adolescents
+
+Ines Velasco1a, Mikel Rueda-Etxebarria2b, Maria Angelica Trak-Fellermeier3c, Peter Taylor4d, Montserrat Rabassa Bonet5,6e, Yuan Chi7,8f,
+Heidrun Janka9g, José-Ramón Rueda10h
+
+1Obstetrics and Gynecology, University Hospital Germans Trias i Pujol, Badalona, Spain. 2Free time independent Cochrane reviewer,
+Biobizkaia Health Research Institute, Cruces University Hospital, Bilbao, Spain. 3Department of Dietetics and Nutrition, Florida
+International University / Global Nutrition Professionals, Miami, Florida, USA. 4Thyroid Research Group, Division of Infection and
+Immunity, Cardiff University, Cardiff, UK. 5Iberoamerican Cochrane Centre, Biomedical Research Institute Sant Pau (IIB Sant Pau),
+Hospital de la Santa Creu i Sant Pau, Barcelona, Spain. 6Nutrition and Food Safety Research Institute (INSA-UB), Facultat de Farmàcia i
+Ciències de l'Alimentació, Universitat de Barcelona, Barcelona, Spain. 7Yealth Network, Beijing Yealth Technology Co., Ltd, Beijing, China.
+8Department of Health Research Methods, Evidence, & Impact, McMaster University, Hamilton, Canada. 9Institute of General Practice,
+Medical Faculty of the Heinrich Heine University Düsseldorf, Düsseldorf, Germany. 10Department of Preventive Medicine and Public
+Health, University of the Basque Country, Leioa, Spain
+
+aORCID iD: https://orcid.org/0000-0002-6143-6970. bORCID iD: https://orcid.org/0000-0002-4341-9245. cORCID iD: https://
+orcid.org/0000-0003-2152-2935. dORCID iD: https://orcid.org/0000-0002-3436-422X. eORCID iD: https://orcid.org/0000-0002-0276-6726.
+fORCID iD: https://orcid.org/0009-0000-9745-2019. gORCID iD: https://orcid.org/0000-0002-8677-4036. hORCID iD: https://
+orcid.org/0000-0003-3560-7315
+
+Contact: Ines Velasco, inesvelas@msn.com.
+
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New, published in Issue 9, 2026.
+
+Citation: Velasco I, Rueda-Etxebarria M, Trak-Fellermeier MA, Taylor P, Rabassa Bonet M, Chi Y, Janka H, Rueda JR. Iodine
+supplementation for preventing iodine deficiency disorders in children and adolescents. Cochrane Database of Systematic Reviews 2026,
+Issue 9. Art. No.: CD014475. DOI: 10.1002/14651858.CD014475.pub2.
+
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+
+
+
+                                                               ABSTRACT
+
+Rationale
+Iodine is a micronutrient crucial in the early stages of human development, as it is essential for synthesising thyroid hormones involved
+in somatic growth and neurodevelopment. It is far better to prevent iodine deficiency than to treat it, since children are particularly
+vulnerable to iodine deficiency disorders, which involve a broad spectrum of consequences including endemic goitre, delayed growth
+and development of the central nervous system, intellectual impairment, and infant mortality. The primary dietary sources of iodine are
+iodised salt, seafood (animals and plants concentrate iodine from seawater), and grains from iodine-rich soils.
+
+Reliable evidence is needed on the benefits and harms of direct iodine supplementation in children and adolescents before considering
+its use to prevent the health consequences of iodine deficiency.
+
+Objectives
+To assess the benefits and harms of iodine supplementation for preventing iodine deficiency in children and adolescents.
+
+Search methods
+We searched CENTRAL, MEDLINE, eight other databases, and two trials registries to 8 May 2025. We also searched the reference lists of
+retrieved studies.
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        1
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Eligibility criteria
+We included randomised controlled trials (RCTs) evaluating the benefits and harms of iodine supplementation alone (orally or by injection)
+or in combination with vitamins and minerals (orally or by injection) compared with placebo.
+
+Outcomes
+Our critical outcomes were cognitive function assessed by validated scales, growth, hypothyroidism, and adverse events. Important
+outcomes included health-related quality of life, all-cause mortality, and goitre.
+
+Risk of bias
+We used the Cochrane RoB 2 tool to assess the risk of bias in the included studies.
+
+Synthesis methods
+Two review authors independently selected trials, extracted data, and assessed risk of bias. We used random-effects meta-analysis to
+combine data. We assessed the certainty of the evidence using GRADE.
+
+Included studies
+We included eight RCTs with a total of 2528 participants. The trials were conducted in seven countries between 1982 and 2009. The trials
+compared iodine supplementation (alone or with iron in one study) versus placebo. In one study, iodine supplementation was 150 μg daily
+for 28 weeks, while in the remaining studies, iodine supplementation was done in a single dose: 100 mg in a study on infants younger than
+1 year, and a dose between 400 mg and 490 mg for children 6 to 17 years. Follow-up ranged from 3 to 22 months.
+
+Synthesis of results
+Iodine supplementation versus placebo
+
+Iodine supplementation results in a slight increase in cognitive function compared to placebo (standardised mean difference 0.19, 95%
+confidence interval (CI) 0.04 to 0.34; 1 study, 166 participants; high-certainty evidence).
+
+Iodine supplementation may result in little to no difference in children's weight (kg) compared to placebo (mean difference (MD) −0.20,
+95% CI −1.92 to 1.52; I2 = 44%; 3 studies, 658 participants; low-certainty evidence). We downgraded the certainty of evidence by one level
+for imprecision and one level for heterogeneity.
+
+Iodine supplementation likely results in a large reduction in hypothyroidism compared to placebo (risk ratio (RR) 0.03, 95% CI 0.00 to 0.23;
+1 study, 264 participants; moderate-certainty evidence). We downgraded the certainty of evidence by one level for risk of bias.
+
+No study reported adverse events related to iodine or quality of life.
+
+Iodine supplementation likely reduces all-cause mortality in infants compared to placebo (RR 0.32, 95% CI 0.14 to 0.73; 1 study, 617
+participants; moderate-certainty evidence). We downgraded the certainty of evidence by one level for risk of bias.
+
+The evidence is very uncertain about the effect of iodine supplementation on the reduction of goitre (RR 0.68, 95% CI 0.15 to 3.07; I2 = 97%;
+2 studies, 432 participants; very low-certainty evidence). We downgraded the certainty of evidence by one level for imprecision, one level
+for heterogeneity, and one level for risk of bias. However, a sensitivity analysis removing the study with high risk of bias showed that iodine
+likely results in a large reduction in goitre (RR 0.31, 95% CI 0.22 to 0.45; 1 study, 230 participants; moderate-certainty evidence).
+
+Iodine plus iron supplementation versus placebo
+
+Iodine plus iron supplementation was compared to placebo in a single study. The evidence is very uncertain about the effect of iodine plus
+iron on weight (MD −0.40, 95% CI −1.44 to 0.64; 1 study, 146 participants; very low-certainty evidence). We downgraded the certainty of
+evidence by two levels for imprecision and one level for risk of bias.
+
+No other outcomes were assessed for this comparison.
+
+Authors' conclusions
+Iodine supplementation, in the doses and follow-up periods evaluated in published RCTs, results in a slight increase in cognitive function
+and may result in little to no difference in growth. It likely reduces hypothyroidism and the risk of death in infants, but the evidence is very
+uncertain about its effect on the reduction of goitre.
+
+Future studies should focus on areas or populations in which iodine deficiency could be a problem, and include children of lower
+socioeconomic levels. They should evaluate higher doses of iodine administered during longer periods of treatment and follow-up times.
+
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        2
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+          Cochrane           Trusted evidence.
+                             Informed decisions.
+          Library            Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Funding
+This Cochrane review had no dedicated funding.
+
+Registration
+Protocol (2023). DOI: 10.1002/14651858.CD014475.
+
+PLAIN LANGUAGE SUMMARY
+
+What are the effects of iodine supplementation for preventing iodine deficiency disorders in children and adolescents?
+
+Key messages
+
+• Iodine supplementation improves thinking ability (cognitive function) slightly and may have little to no effect on growth (weight) in
+  children and adolescents. None of the studies reported unwanted effects.
+• Iodine supplementation likely reduces the occurrence of insufficient production of thyroid hormones (hypothyroidism), and risk of
+  infant death (mortality) in places with high infant mortality rates. We are unsure about its effect on reducing enlargement of the thyroid
+  gland (goitre).
+• Future studies should focus on areas or populations in which lack of iodine could be a problem, and include children of lower
+  socioeconomic levels. They should look at higher doses of iodine given during longer periods of treatment and follow-up times.
+
+What is iodine, and why is it important?
+
+Iodine is a mineral used to make thyroid hormones, which are required for the normal development of the body and brain. Given its role in
+human development, it is especially important that children receive enough iodine. Lack of iodine (iodine deficiency) in children can lead
+to delayed growth and development of the central nervous system, intellectual disability, infant death, and enlargement of the thyroid
+gland (goitre).
+
+The primary sources of iodine in the diet are iodised salt, seafood, grains from iodine-rich soils, and dairy products. Iodine supplementation
+can be given as combined iodine and plant-based oil (iodised oil), which is injected into a muscle only once or yearly, or as potassium
+iodide tablets, capsules, or drops, given in a low dose daily or weekly.
+
+What did we want to find out?
+
+We wanted to know whether iodine supplementation results in fewer children and adolescents having iodine deficiency disorders
+compared with placebo (dummy treatment). We also wanted to know if receiving iodine supplementation was associated with any
+unwanted effects.
+
+What did we do?
+
+We searched for studies comparing iodine supplementation to placebo in children and adolescents at risk of iodine deficiency. We
+compared and summarised the results of the studies and rated our confidence in the evidence based on factors such as study methods
+and sizes.
+
+What did we find?
+
+We found eight studies (2528 people) that looked at the effects of preventive iodine supplementation in children and adolescents. The
+studies were conducted between 1982 and 2009 mainly in low-income environs in Albania, Bangladesh, Colombia, Indonesia, Malawi, New
+Zealand, and Tanzania. The studies compared iodine supplementation by mouth (oral) (alone or with iron in one study) versus placebo.
+
+Iodine supplementation versus placebo
+
+• Iodine supplementation results in a slight increase in thinking ability (cognitive function) compared to placebo (1 study, 166 people).
+• Iodine supplementation may result in little to no difference in children's weight compared to placebo (3 studies, 658 people).
+• Iodine supplementation likely results in a large reduction in insufficient production of thyroid hormones (hypothyroidism) compared
+  to placebo (1 study, 264 people).
+• No study reported unwanted effects related to iodine or quality of life.
+• Iodine supplementation likely reduces death due to any cause compared to placebo (1 study, 617 people).
+• The evidence is very uncertain about the effect of iodine supplementation on the reduction of goitre (2 studies, 432 people). One study
+  did not use robust methods. We removed it from our analyses and found that iodine likely results in a large reduction in goitre (1 study,
+  230 people).
+
+Iodine plus iron supplementation versus placebo
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        3
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+• The evidence is very uncertain about the effect of iodine plus iron on weight (1 study, 146 people).
+• No study reported cognitive function, hypothyroidism, unwanted effects, quality of life, death due to any cause, or goitre.
+
+What are the limitations of the evidence?
+
+Our confidence in the evidence ranged from high to very low. In cases where our confidence was limited, this was because:
+
+• it is possible that people in the studies knew which treatment they were getting;
+• the studies were done in different types of people;
+• there are not enough studies to be certain about the results.
+
+How up to date is this evidence?
+
+The evidence is current to May 2025.
+
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        4
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)
+                                                                                                         SUMMARY OF FINDINGS
+
+
+                                                                                                         Summary of findings 1. Summary of findings table - Iodine compared to placebo for preventing iodine deficiency disorders in children and
+
+
+
+
+                                                                                                                                                                                                                                                                                          Library
+                                                                                                                                                                                                                                                                                                                                  Cochrane
+                                                                                                         adolescents
+
+                                                                                                          Iodine compared to placebo for preventing iodine deficiency disorders in children and adolescents
+
+                                                                                                          Patient or population: preventing iodine deficiency disorders in children and adolescents
+                                                                                                          Setting: outpatients
+
+
+
+
+                                                                                                                                                                                                                                                                                             Better health.
+                                                                                                                                                                                                                                                                                             Informed decisions.
+                                                                                                                                                                                                                                                                                             Trusted evidence.
+                                                                                                          Intervention: iodine
+                                                                                                          Comparison: placebo
+
+                                                                                                          Outcomes                         Anticipated absolute effects* (95%    Relative effect   № of partici-   Certainty of the   Comments
+                                                                                                                                           CI)                                   (95% CI)          pants           evidence
+                                                                                                                                                                                                   (studies)       (GRADE)
+                                                                                                                                           Risk with place-   Risk with iodine
+                                                                                                                                           bo
+
+                                                                                                          Cognitive function               SMD 0.19, 95% CI 0.04 to 0.34                           166             ⊕⊕⊕⊕               Iodine results in a slight increase in cogni-
+                                                                                                          assessed with: Wechsler In-                                                              (1 RCT)         High               tive function.
+                                                                                                          telligence Scale (WISC-IV)
+                                                                                                          follow-up: 28 weeks
+
+                                                                                                          Growth (weight)                  The mean           MD 0.2 kg low-     -                 658             ⊕⊕⊝⊝               Iodine may result in little to no difference in
+                                                                                                          follow-up: range 4 months        Growth (weight)    er                                   (3 RCTs)        Lowa,b             growth (weight).
+                                                                                                          to 10 months                     ranged from        (1.92 lower to
+                                                                                                                                           22.2 to 26.1 kg    1.52 higher)
+
+                                                                                                          Hypothyroidism                   231 per 1000       7 per 1000         RR 0.03           264             ⊕⊕⊕⊝               Iodine likely results in a large reduction in
+                                                                                                          assessed with: TSH and TT4                          (0 to 53)          (0.00 to 0.23)    (1 RCT)         Moderatec          hypothyroidism.
+                                                                                                          follow-up: 24 weeks
+
+
+
+
+                                                                                                                                                                                                                                                                                        Cochrane Database of Systematic Reviews
+                                                                                                          Adverse events - not report-                                                             -               -                  None of the studies reported adverse events
+                                                                                                          ed                                                                                                                          related to iodine supplementation.
+
+                                                                                                          Health-related quality of life                                                           -               -                  None of the studies assessed this outcome.
+                                                                                                          - not measured
+
+                                                                                                          All-cause mortality              72 per 1000        23 per 1000        RR 0.32           617             ⊕⊕⊕⊝               Iodine likely reduces all-cause mortality.
+                                                                                                          follow-up: 6 months                                 (10 to 52)         (0.14 to 0.73)    (1 RCT)         Moderatec
+
+                                                                                                          Goitre                           505 per 1000       344 per 1000       RR 0.68           432             ⊕⊝⊝⊝               The evidence is very uncertain about the
+                                                                                                          follow-up: range 3 months                           (76 to 1000)       (0.15 to 3.07)    (2 RCTs)        Very lowa,b,d      effect of iodine on goitre. But removing
+                                                                                                          to 10 months                                                                                                                the study with high risk of bias, the conclu-
+                                                          5
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)
+                                                                                                                                                                                                                                                   sion changes: iodine likely results in a large
+                                                                                                                                                                                                                                                   reduction in goitre (RR 0.31, 95% CI 0.22
+                                                                                                                                                                                                                                                   to 0.45; 1 study, 230 participants; moder-
+                                                                                                                                                                                                                                                   ate-certainty evidence).
+
+
+
+
+                                                                                                                                                                                                                                                                                                      Library
+                                                                                                                                                                                                                                                                                                                                              Cochrane
+                                                                                                          *The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+                                                                                                          its 95% CI).
+
+                                                                                                          CI: confidence interval; MD: mean difference; RR: risk ratio
+
+
+
+
+                                                                                                                                                                                                                                                                                                         Better health.
+                                                                                                                                                                                                                                                                                                         Informed decisions.
+                                                                                                                                                                                                                                                                                                         Trusted evidence.
+                                                                                                          GRADE Working Group grades of evidence
+                                                                                                          High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+                                                                                                          Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+                                                                                                          substantially different.
+                                                                                                          Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+                                                                                                          Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+                                                                                                          See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_455808628416281416.
+
+
+                                                                                                         a Downgraded one level due to heterogeneity among study results (I2: 40% or higher).
+                                                                                                         b Downgraded one level due to imprecision: 95% CI of the estimate of the effect crosses 0 value for MDs or 1 for RRs.
+                                                                                                         c Downgraded one level due to the inclusion of a single study with some concerns in several risk of bias domains.
+                                                                                                         d Downgraded one level due to one of the studies having some concerns in several risk of bias domains.
+
+
+
+                                                                                                         Summary of findings 2. Summary of findings table - Iodine + iron compared to placebo for preventing iodine deficiency disorders in children and
+                                                                                                         adolescents
+
+                                                                                                          Iodine + iron compared to placebo for preventing iodine deficiency disorders in children and adolescents
+
+                                                                                                          Patient or population: preventing iodine deficiency disorders in children and adolescents
+                                                                                                          Setting: outpatients
+                                                                                                          Intervention: iodine + iron
+
+
+
+
+                                                                                                                                                                                                                                                                                                    Cochrane Database of Systematic Reviews
+                                                                                                          Comparison: placebo
+
+                                                                                                          Outcomes                             Anticipated absolute effects* (95%      Relative effect      № of partici-       Certainty of the      Comments
+                                                                                                                                               CI)                                     (95% CI)             pants               evidence
+                                                                                                                                                                                                            (studies)           (GRADE)
+                                                                                                                                               Risk with place-    Risk with iodine
+                                                                                                                                               bo                  + iron
+
+                                                                                                          Cognitive function - not mea-        -                   -                   -                    -                   -                     The study did not assess this outcome.
+                                                                                                          sured
+                                                          6
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)
+                                                                                                          Growth (weight)                      The mean            MD 0.4 kg low-      -                    146                 ⊕⊝⊝⊝                The evidence is very uncertain about
+                                                                                                          follow-up: 10 months                 Growth (weight)     er                                       (1 RCT)             Very lowa,b         the effect of iodine + iron on growth
+                                                                                                                                               was 23.2 kg         (1.44 lower to                                                                   (weight).
+
+
+
+
+                                                                                                                                                                                                                                                                                                 Library
+                                                                                                                                                                                                                                                                                                                                         Cochrane
+                                                                                                                                                                   0.64 higher)
+
+                                                                                                          Hypothyroidism - not measured        -                   -                   -                    -                   -                   The study did not assess this outcome.
+
+                                                                                                          Adverse events - not measured        -                   -                   -                    -                   -                   The study did not assess this outcome.
+
+
+
+
+                                                                                                                                                                                                                                                                                                    Better health.
+                                                                                                                                                                                                                                                                                                    Informed decisions.
+                                                                                                                                                                                                                                                                                                    Trusted evidence.
+                                                                                                          Health-related quality of life -     -                   -                   -                    -                   -                   The study did not assess this outcome.
+                                                                                                          not measured
+
+                                                                                                          All-cause mortality - not mea-       -                   -                   -                    -                   -                   The study did not assess this outcome.
+                                                                                                          sured
+
+                                                                                                          Goitre - not measured                -                   -                   -                    -                   -                   The study did not assess this outcome.
+
+                                                                                                          *The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+                                                                                                          its 95% CI).
+
+                                                                                                          CI: confidence interval; MD: mean difference
+
+                                                                                                          GRADE Working Group grades of evidence
+                                                                                                          High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+                                                                                                          Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+                                                                                                          substantially different.
+                                                                                                          Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+                                                                                                          Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+                                                                                                          See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_455808615746075427.
+
+
+                                                                                                         a Downgraded two levels due to imprecision: 95% CI of the estimate of the effect crosses 0 value for MDs.
+
+
+
+
+                                                                                                                                                                                                                                                                                               Cochrane Database of Systematic Reviews
+                                                                                                         b Downgraded one level due to the inclusion of a single study with some concerns in several risk of bias domains.
+                                                          7
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+BACKGROUND                                                               other conditions, such as kidney disease, stomach cancer, and
+                                                                         osteoporosis [25, 26]. Public health policies therefore face an
+Description of the condition                                             emergent challenge: to synergise USI programmes to eradicate
+                                                                         iodine deficiency disorders, and to reduce population salt intake
+Iodine is an essential micronutrient for thyroid hormone synthesis
+                                                                         to prevent and decrease the burden of cardiovascular disease
+that is primarily obtained from dietary sources. Thyroid hormones,
+                                                                         [27]. The combination of both goals emphasises the importance
+in turn, are needed for normal growth and neurodevelopment [1].
+                                                                         of tailoring iodine programmes, increasing iodine intake through
+The primary dietary sources of iodine are iodised salt, seafood,
+                                                                         fortification or supplementation to ensure optimal iodine nutrition
+grains from iodine-rich soils [2], and dairy products [3, 4].
+                                                                         in relevant groups, such as pregnant women and children [28, 29].
+The iodine nutritional status of the population depends on an
+                                                                         Over the last two decades, USI programmes have been
+adequate micronutrient intake. Recommended daily allowances
+                                                                         implemented in more than 120 countries; the number of iodine-
+(RDA) vary for different age groups of children and adolescents,
+                                                                         deficient countries decreased from 54 to 19; and the number of
+and depending on the source: 90 μg/day for children aged 1 to
+                                                                         countries with adequate iodine intake increased from 67 to 111 [30].
+3 years; 90 to 120 μg/day for children aged 4 to 8 years; and
+                                                                         However, iodine deficiency still affects relevant percentages of the
+120 to 150 μg/day for children aged 9 to 13 years [5]. Adequate
+                                                                         population worldwide [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42,
+intake levels have been set at 110 μg/day for infants aged 0 to 6
+                                                                         43, 44, 45, 46].
+months, and 130 μg/day for infants aged 6 to 12 months [6, 7]. The
+World Health Organization (WHO), United Nations Children's Fund          Description of the intervention and how it might work
+(UNICEF), and the International Council for the Control of Iodine
+Deficiency Disorders (ICCIDD) recommend a daily intake of 150 μg         Iodine supplementation, providing additional amounts of iodine to
+for adolescents [8, 9].                                                  the daily intake, can be done through intramuscular oil injections
+                                                                         [47] or orally, using oral tablets or gelatin capsules [48]. Iodine can
+Iodine is crucial in the early stages of human development,              be administered in either a high dose of iodised oil, administered
+since thyroid hormones are involved in metabolic functions,              only once or annually, or by potassium iodine tablets, capsules, or
+somatic growth, and neurodevelopment [10, 11]. Being particularly        drops, which can be dosed more accurately (low dose administered
+vulnerable to iodine deficiency disorders, children are traditionally    daily or weekly [49]).
+regarded as a reference group to monitor iodine nutrition
+in the population [12]. Iodine deficiency disorders involve a            Intramuscular injections of high doses of iodised oil (from 150 mg
+broad spectrum of consequences, ranging from endemic goitre,             to 600 mg of iodine) have been progressively replaced by orally
+delayed growth and development of the central nervous system,            administered potassium iodide tablets, capsules, or drops that can
+intellectual impairment, neonatal hypothyroidism, pregnancy loss,        be dosed more accurately (low dose of 100 μg to 300 μg of iodine
+and infant mortality [13]. They represent a global health threat         administered daily or weekly) [48, 49].
+to individuals and societies, and significantly burden public
+healthcare systems [14, 15].                                             Adverse effects of the intervention
+                                                                         Optimal iodine intake in children should be kept within a relatively
+Iodine deficiency was traditionally determined by the prevalence of      narrow interval, as both iodine deficiency and excess may lead to
+goitre in the population as a reflection of chronic iodine deficiency    thyroid dysfunction [50, 51]. The WHO’s epidemiological criteria
+[8]. A total goitre rate of 5% or more in school-age children signals    define a median urinary iodine concentration, which is 300 μg/L or
+a public health problem [16]. But the most distressing clinical          higher, as excessive in a population of school-age children (six years
+consequence of iodine deficiency is brain damage in children and         or older [21]).
+its subsequent mental impairment in the population [17]. The
+measurement of urinary iodine concentration (UIC) in casual urine        The spectrum of thyroid disorders concerning iodine intake is U-
+specimens is today recommended for monitoring iodine status              shaped [52]. Iodine excess attributable to iodine supplementation
+[8]. UIC is highly sensitive to recent changes in iodine intake, as      has been described in some vulnerable individuals, particularly
+up to 90% of iodine is absorbed and excreted in the urine [18].          those previously exposed to iodine deficiency, pregnant women,
+The WHO therefore recommends using median UIC as the leading             or infants [53, 54]. The Wolff-Chaikoff effect consists of a transient
+indicator for assessing and monitoring the iodine nutritional status     decrease in thyroid hormone synthesis, as an autoregulatory
+of a population [19], redefining the epidemiology and distribution       mechanism in response to excess iodide intake. However, people
+of iodine deficiency [17, 20].                                           with impaired autoregulation are at risk of developing iodine-
+                                                                         induced hypothyroidism. The Job-Basedow phenomenon is a
+According to recommendations by the WHO, a median urinary                significant increase in the production of thyroid hormones due
+iodine concentration of 100 μg/L to 199 μg/L in samples from             to a failure of the acute autoregulatory mechanisms, which
+school-age children indicates adequate iodine intake and optimal         leads to iodine-induced hyperthyroidism that can be transient or
+iodine nutrition [21].                                                   permanent [55].
+Iodine deficiency prevention is feasible, and should be addressed        Excessive iodine intake in children has been associated with goitre
+throughout life, by providing an adequate iodine supply from             [56] and thyroid dysfunction, especially subclinical hypothyroidism
+the early stages of development and childhood [22, 23]. Iodising         [57]. Goitre begins to appear in children when iodine intake
+all salt for human and animal consumption (known as universal            increases above 400 μg/day to 500 μg/day [51]. Excessive
+salt iodisation (USI)) is the recommended strategy to control            iodine intake may also induce thyroid autoimmunity or worsen
+iodine deficiency [24]. However, a high salt intake is a top dietary     autoimmunity in children genetically predisposed, which may
+risk factor for cardiovascular disease, all-cause mortality, and         contribute to thyroid failure during childhood [58]. In addition, the
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        8
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+          Cochrane            Trusted evidence.
+                              Informed decisions.
+          Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+prevalence of subclinical hypothyroidism is significantly increased         METHODS
+in children with positive thyroid autoantibodies exposed to high
+iodine levels [57].                                                         We followed the Methodological Expectations of Cochrane
+                                                                            Intervention Reviews (MECIR) when conducting the review [74] and
+Ideally, iodine supplementation in children should begin as soon            PRISMA 2020 for the reporting [75]. This review was conducted
+as possible. Maternal iodine supplementation protects against in            according to the protocol [76].
+utero iodine deficiency and provides this essential micronutrient at
+the early stages of development [59].                                       Criteria for considering studies for this review
+It is generally accepted that the period between conception and             Types of studies
+the age of two (1000 days) is sensitive to nutrient effects on child        We only included randomised controlled trials (RCTs) and cluster-
+growth, cognition, and subsequent school attainment [60, 61, 62].           RCTs.
+Infants in these first 1000 days are more vulnerable to iodine
+deficiency than their mothers, and programmes should prioritise             Types of participants
+iodine prophylaxis for this group [63].
+                                                                            Children up to 18 years of age at risk of iodine deficiency (due
+The potential benefits of iodine supplementation in children and            to living in iodine-deficient geographical areas), given that this
+adolescents are closely related to the health consequences of               micronutrient deficiency contributes to poor growth, intellectual
+iodine deficiency at the early stages of development: perinatal             impairments, perinatal complications, and increased morbidity
+and infant mortality, impaired mental function, delayed physical            and mortality.
+development, or hypothyroidism.
+                                                                            We excluded studies on iodine interventions during pregnancy, as
+Adolescence is a stage in life as critical as childhood, and                these were included in a previous Cochrane review [49].
+adequate nutrition is a crucial contributor to the proper growth
+and development of individuals and their offspring. Consequently,           If we identified studies in which only a subset of participants is
+there has been a growing interest in adolescent girls’ nutrition as a       relevant to this review, we included them if data were available
+means to improve the health of women and children [64].                     separately for the relevant subset, or if the majority of participants
+                                                                            (> 80%) met the inclusion criteria.
+Why it is important to do this review
+                                                                            Types of interventions
+Several systematic reviews have assessed the impact of strategies
+                                                                            Intervention
+other than direct iodine supplementation for children to prevent
+iodine deficiency-related problems in children: iodised salt [65,           • Iodine supplementation alone (orally or by injection) or in
+66, 67]; iodine fortification in foods and condiments other than              combination with vitamins and minerals (orally or by injection)
+salt [68]; iodine supplementation for women in the preconception,
+pregnancy, and postpartum period [49]; multiple-micronutrient               Comparisons
+supplementation for women during pregnancy [69]; and iodine                 • Placebo or no intervention
+supplementation in preterm infants [70], a group not covered in our
+review.                                                                     Concomitant interventions had to be identical in both the
+                                                                            intervention and comparator groups to establish fair comparisons.
+We have found few published systematic reviews that addressed
+the population and objectives of this review. One is a Cochrane             If a study included multiple arms, we included any arm that met the
+review published in 2004 that examined the effects of iodine                inclusion criteria for this review.
+supplementation on preventing iodine deficiency disorders in
+children, which included studies published up to spring 2003 [71].          Minimum duration of intervention
+A research group has published several reviews that only partially          We included studies that used single or periodic high-dose therapy,
+covered the objectives of our review, including the evaluation of           or continuous interventions with a minimum duration of eight
+iodine supplements in children on postnatal growth, but they did            weeks. Eight weeks is considered a reasonable lapse of time to
+not assess the impact on other relevant outcomes, such as cognitive         assess substantial changes in neurodevelopmental milestones in
+function, health-related quality of life, or adverse events [66, 72, 73].   children, growth, and adverse events [77].
+In summary, it is important to have an updated evaluation of the            Minimum duration of follow-up
+evidence on the benefits and harms of iodine supplementation in
+children and adolescents in terms of cognitive function, growth,            We included studies with a minimum of three months of follow-up.
+adverse effects, and health-related quality of life in both severe and
+mild-to-moderate iodine deficiency regions and populations.                 Specific exclusion criteria
+                                                                            We excluded studies on:
+OBJECTIVES
+                                                                            • preterm and low-birthweight neonates;
+To assess the benefits and harms of iodine supplementation for
+                                                                            • fortification interventions in water, salt, or food;
+preventing iodine deficiency in children and adolescents.
+                                                                            • iodine interventions during pregnancy.
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                          9
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+We excluded interventions that fortified water, salt, or food.           • Growth: measured at least one year after commencement of
+However, we included studies in which interventions with                   therapy.
+specifically iodine-fortified water or salt were considered as co-       • Adverse events, hypothyroidism, health-related quality of life,
+interventions of the main iodine supplementation in children or            all-cause mortality, thyroid size/goitre: measured at any time.
+adolescents, or both.
+                                                                         If a study reported more than one time point of measurement,
+Outcome measures                                                         we used the longest follow-up results to assess the effect on the
+                                                                         outcomes, and shorter periods for subgroup analyses.
+Failing to report one or more of our critical or important outcome
+measures was not an exclusion criterion. We only excluded studies        Search methods for identification of studies
+if none of the outcomes relevant to this review were measured,
+provided that there was supporting documentation for this (e.g.          Electronic searches
+contact with trial authors, access to the original protocol, etc.).
+                                                                         We searched the following sources from the inception of each
+Critical outcomes                                                        database to the date of search, with no restrictions on language of
+                                                                         publication:
+• Cognitive function: assessed by validated scales, such as
+  Bayley Mental Development Index (MDI), Bayley Psychomotor              • Cochrane Central Register of Controlled Trials (CENTRAL; 2025,
+  Development Index (PDI); Standford-Binet Test; DENVER II                 Issue 5) via the Cochrane Register of Studies Online [78];
+  Developmental Screening Test.                                          • MEDLINE Ovid (Epub Ahead of Print, In-Process & Other Non-
+• Growth: defined as differences in height (centimetres), weight           Indexed Citations, Ovid MEDLINE Daily and Ovid MEDLINE; 1946
+  (kilograms), height for age, weight for age, and weight for height       to 8 May 2025);
+  scores.                                                                • WHO International Clinical Trials Registry Platform (ICTRP)
+• Hypothyroidism: overt, subclinical, or myxoedema: overt                  (trialsearch.who.int/) (2005 to 8 May 2025);
+  primary hypothyroidism is defined as thyroid-stimulating               • ClinicalTrials.gov (clinicaltrials.gov/) (2000 to 8 May 2025);
+  hormone (TSH) concentrations above the reference range                 • Scopus (2004 to 8 May 2025);
+  and free thyroxine concentrations below the reference range.
+                                                                         • WHO Global Index Medicus (2012 to 8 May 2025);
+  Subclinical hypothyroidism is defined by TSH concentrations
+  above the reference range and free thyroxine concentrations            • Trials Register of Promoting Health Interventions (TRoPHI) (2004
+  within the normal range (even as a transient expected effect of          to 8 May 2025);
+  the improvement of iodine status). Myxoedema (skin changes)            • OpenGrey (opengrey.eu/) (1980 to 8 May 2025).
+  includes other clinical manifestations, such as tiredness,
+  lethargy, slowing in mental function, cold intolerance, and            We also searched the following Chinese databases:
+  others.
+                                                                         • China Network Knowledge Infrastructure (CNKI; cnki.net) (1996
+• Adverse events, i.e. iodine-induced hyperthyroidism, thyroid             to 8 May 2025);
+  autoantibodies.
+                                                                         • Chinese Scientific Journals Database (VIP; cqvip.com) (1989 to 8
+Important outcomes                                                         May 2025);
+                                                                         • Wanfang Data (wanfangdata.com.cn/index.html) (1993 to 8 May
+• Health-related quality of life: assessed by validated scales,            2025);
+  such as the 36-item Short Form Health Survey (SF-36), quality-
+                                                                         • SinoMed (sinomed.ac.cn) (1978 to 8 May 2025).
+  adjusted life-years (QALYs), and disability-adjusted life-years
+  (DALYs).                                                               For detailed search strategies, see Supplementary material 1.
+• All-cause mortality: defined as death from any cause.
+• Goitre: defined as enlargement of the thyroid gland by palpation       Searching other resources
+  or by measuring thyroid size. Thyroid palpation, using a grading       We searched the reference lists of publications (including trials,
+  system (grades 0, 1, and 2): WHO classification: grade 0: no goitre    reviews, meta-analyses, and reports) identified through our
+  is palpable or visible; grade 1: palpable goitre, not visible when     searches of the electronic databases, and considered any relevant
+  the neck is held in normal position; grade 2: a clearly swollen        trials included in these reference lists.
+  neck, also visible in the normal position of the neck, which is
+  consistent with a goitre on palpation [16].                            We did not use abstracts or conference proceedings for data
+                                                                         extraction unless full data were available from the study authors,
+Timing of outcome measurement                                            because this information source does not fulfil the CONSORT
+• Short term: three months from the onset of the intervention.           requirements [79, 80]. We have presented information on abstracts
+                                                                         or conference proceedings that appear to meet the inclusion
+• Medium term: from the fourth month to the first year after the
+                                                                         criteria for this systematic review in the 'Characteristics of studies
+  intervention.
+                                                                         awaiting classification' table.
+• Long term: at least one year after the intervention.
+                                                                         We searched for relevant errata or retractions of the included
+Timing for specific outcomes was as follows.                             studies on PubMed (pubmed.ncbi.nlm.nih.gov/; searched 29 March
+                                                                         2026), and checked that none were registered in the Retraction
+• Cognitive function: measured at least three months after the
+                                                                         Watch Database (retractiondatabase.org/RetractionSearch.aspx?;
+  intervention.
+                                                                         searched 29 March 2026).
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       10
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Data collection and analysis                                               These data are reported in the 'Characteristics of included studies'
+                                                                           tables and the Overview of Synthesis and Included Studies (OSIS)
+Selection of studies                                                       table.
+Two review authors (MR and JR) independently screened the
+abstract, title, or both of every record retrieved by the literature       We contacted some authors of included studies to enquire whether
+searches. We obtained the full texts of all potentially relevant           they would be willing to answer questions regarding their studies.
+records. Any disagreements were resolved through consensus, or             We have documented these communications. Thereafter, we
+if a disagreement could not be resolved, we classified the study as        request relevant missing information on the study from the primary
+awaiting classification and contacted the authors for clarification.       study author(s), if required.
+We have presented a PRISMA flow diagram illustrating the study             Dealing with duplicate and companion publications
+selection process [75]. We listed all articles excluded after full-text
+assessment in a 'Characteristics of excluded studies' table along          In the event of duplicate publications, companion documents, or
+with the reasons for their exclusion [81].                                 multiple reports of a primary study, we maximised the information
+                                                                           yield by collating all available data, and using the most complete
+Data extraction and management                                             dataset, aggregated across all known publications. We listed
+For trials that fulfilled our inclusion criteria, two review authors (MR   duplicate publications, companion documents, multiple reports of
+and JR) independently extracted key information on participants,           a primary study, and study documents of included studies (such
+interventions, and comparators. We extracted the following data            as trial registry information) as secondary references under the
+from study reports.                                                        study ID of the included study. We also listed duplicate publications,
+                                                                           companion documents, multiple reports of a study, and trial
+• Methods                                                                  documents of excluded studies (such as trial registry information)
+  ◦ Study design                                                           as secondary references under the study ID of the excluded study.
+• Participants
+                                                                           Data from clinical trials registers
+  ◦ Inclusion and exclusion criteria
+  ◦ Participant details, baseline demographics (sex, age)                  If data from included studies were available as study results in
+  ◦ Number of participants by study and by study arm                       clinical trials registers such as ClinicalTrials.gov or similar sources,
+                                                                           we made full use of this information and extracted the data. If
+• Interventions and comparisons according to the Template for              there was also a full publication of the study, we collated and
+  Intervention Description and Replication (TIDieR) checklist [82]         critically appraised all available data. If an included study was
+  ◦ Name of the intervention                                               marked as a completed study in a clinical trial register, but no
+  ◦ Why: rationale, theory, or goal of the elements essential to           additional information was available, we added this study to the
+     the intervention                                                      'Characteristics of studies awaiting classification' table.
+  ◦ What: physical or informational materials used in the
+     intervention; procedures, activities, or processes used in the        Risk of bias assessment in included studies
+     intervention                                                          Two review authors (MR and JR) independently assessed the risk
+  ◦ Who provided: expertise, background, and specific training             of bias for the results of the main outcomes (those included in
+     given                                                                 the summary of findings tables, listed in Certainty of the evidence
+  ◦ How: describe modes of delivery                                        assessment) in each included study, using the Cochrane RoB 2 tool
+  ◦ Where: describe the location where the intervention                    [83, 84]. We resolved any disagreements by consensus. If adequate
+     occurred, including infrastructure and features                       information was unavailable from the publications, trial protocols,
+  ◦ When/how much: the number of times the intervention was                clinical study reports, or other sources, we contacted the study
+     delivered over a period of time                                       authors for more details and requested missing data on risk of
+                                                                           bias items. We assessed the risk of bias according to the following
+  ◦ Tailoring: describe if personalisation or adaptations were             domains, focusing on the effect of assignment to the intervention
+     planned
+                                                                           at baseline.
+  ◦ Modifications: during the course of the study
+  ◦ How well: measurements of adherence or fidelity; adherence             •   Bias arising from the randomisation process
+     to treatment, measured by urine iodine levels                         •   Bias due to deviations from the intended interventions
+• Outcomes                                                                 •   Bias due to missing outcome data
+  ◦ Definitions of relevant outcomes, method and timing of                 •   Bias in measurement of the outcome
+     outcome measurement, and any relevant subgroups to the                •   Bias in selection of the reported result
+     review
+• Study dates (start date to end date; if dates are not available,         Answers to signalling questions and supporting information
+  then report this as such)                                                collectively lead to a domain-level judgement of low risk of bias,
+• Study settings and country, language of publication, and study           some concerns, or high risk of bias. We used these domain-level
+  identifier                                                               judgements to inform an overall risk of bias judgement for a single
+• Study funding sources                                                    result as (a) low risk, if we judged all domains at low risk; (b)
+                                                                           some concerns, if we judged one or more domains as raising some
+• Declarations of interest by primary investigators
+                                                                           concerns; and (c) high risk, if we judged one or more domains at
+                                                                           high risk, or four domains as raising some concerns. We provided
+                                                                           a quote from the study report, together with a justification for our
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                          11
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+judgement, in the risk of bias table. We summarised the risk of bias     attrition rates (e.g. dropouts, losses to follow-up, withdrawals) and
+judgements across different studies for each of the domains listed.      critically appraised issues concerning missing data and the use of
+We aimed to source trial registries, protocols, and analysis plans       imputation methods (e.g. 'last observation carried forward').
+for the assessment of selective reporting. When information on the
+risk of bias related to unpublished data or correspondence with a        For studies in which the standard deviation (SD) of the outcome was
+trialist, we noted this in the risk of bias table.                       not available at follow-up, or we could not re-create it, we would
+                                                                         standardise by the mean of the pooled baseline SD from studies
+When considering treatment effects, we took into account the             that reported this information.
+risk of bias for the studies that contributed to that outcome. We
+constructed summary assessments of the risk of bias for each             When included studies did not report means and SDs for outcomes,
+outcome (across domains) within and across studies [83].                 and we were unable to obtain the requested information from study
+                                                                         authors, we planned to impute these values by estimating the mean
+For cluster-RCTs, we planned to use the RoB 2 tool and to add            and the variance from the median, the range, and the size of the
+a domain specific to cluster-RCTs from the archived version of           sample [86].
+the tool (Domain 1b. Bias arising from the timing of identification
+and recruitment of participants and its corresponding signalling         We planned to investigate the impact of imputation on meta-
+questions (www.riskofbias.info/)). We planned to follow the              analyses by performing sensitivity analyses, and we would report
+guidance in Section 23.1.2 and Table 23.1.a in the Cochrane              which studies had imputed SDs for every outcome.
+Handbook for Systematic Reviews of Interventions [83].
+                                                                         Reporting bias assessment
+Measures of treatment effect                                             If we included 10 or more studies that investigated a particular
+We expressed dichotomous data as risk ratio (RR) with 95%                outcome, we would use funnel plots to assess small-study effects.
+confidence intervals (CIs), and continuous data as mean difference       Given that several explanations may account for funnel plot
+(MD) or standardised mean difference (SMD) with 95% CIs. When            asymmetry, including true heterogeneity of effect with respect to
+combining data across studies for continuous outcomes measured           study size, poor methodological design (and hence bias of small
+on the same scale, we estimated the intervention effect using            studies), selective non-reporting [87], and publication bias [81], we
+the MD with 95% CIs. When combining data across studies for              planned to interpret the results carefully [88].
+outcomes that measured the same underlying concept (e.g. health-
+                                                                         Synthesis methods
+related quality of life) but used different measurement scales, we
+calculated the SMD with 95% CI. We planned to express time-to-           We undertook a meta-analysis only if we judged the participants,
+event data as hazard ratio (HR) with 95% CIs.                            interventions, comparisons, and outcomes to be sufficiently similar
+                                                                         to ensure a result that was clinically meaningful. Unless good
+Unit of analysis issues                                                  evidence showed homogeneous effects across studies of different
+We considered if there were multiple observations for the same           methodological quality, we summarised data using a random-
+outcome. If more than one comparison from the same study                 effects model [89]. We interpreted random-effects meta-analyses
+was eligible for inclusion in the same meta-analysis, we would           with due consideration for the whole distribution of effects, and
+either combine groups to create a single pair-wise comparison, or        presented a CI. We performed statistical analyses according to
+appropriately reduce the sample size so that the same participants       the statistical guidelines presented in the Cochrane Handbook for
+did not contribute data to the meta-analysis more than once              Systematic Reviews of Interventions [90].
+(splitting the shared group into two or more groups). Although the
+                                                                         In the event of substantial clinical or methodological heterogeneity,
+latter approach offers some solutions for adjusting the precision of
+                                                                         we would not report study results as the pooled effect estimate in
+the comparison, it does not account for correlation arising from the
+                                                                         a meta-analysis.
+inclusion of the same set of participants in multiple comparisons
+[83].                                                                    We took into account a visual examination of the variability in point
+                                                                         estimates and the overlap in CIs. We used the I2 statistic to estimate
+We planned to attempt to re-analyse cluster-RCTs that had not
+                                                                         the degree of heterogeneity present among the trials in each
+appropriately adjusted for the potential clustering of participants
+                                                                         analysis. If we identified substantial or considerable unexplained
+in their analyses. The variance of the intervention effects would
+                                                                         heterogeneity, we would report it and explore possible causes
+be inflated by a design effect. Calculation of a design effect
+                                                                         by prespecified subgroup analysis. We used the rough guide to
+involves the estimation of an intracluster correlation coefficient
+                                                                         interpretation of the I2 value, as outlined in Chapter 10 of the
+(ICC). We planned to obtain estimates of ICCs by contacting the
+                                                                         Cochrane Handbook [83]:
+study authors or by imputing ICC values, using either estimates
+from other included studies that report ICCs, or external estimates      •   0% to 40%: might not be important;
+from empirical research [85]. We planned to examine the impact of
+                                                                         •   30% to 60%: may represent moderate heterogeneity;
+clustering by performing sensitivity analyses.
+                                                                         •   50% to 90%: may represent substantial heterogeneity;
+Dealing with missing data                                                •   75% to 100%: represents considerable heterogeneity.
+If possible, we obtained missing data from study authors. We             We avoided the use of absolute cutoff values, but interpreted I2 in
+carefully evaluated important numerical data, such as screened           relation to (a) the size and direction of effects and (b) the strength
+and randomly assigned participants, as well as intention-to-             of evidence for heterogeneity (e.g. P value from the Chi2 test or CI
+treat, as-treated, and per-protocol populations. We investigated         for I2).
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       12
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Investigation of heterogeneity and subgroup analysis                       for each relevant comparison of alternative management
+                                                                           strategies; the number of participants and studies addressing each
+We expected the following characteristics to introduce clinical
+                                                                           outcome; and a rating of overall confidence in effect estimates
+heterogeneity, and planned to carry out the following subgroup
+                                                                           for each outcome. We created the summary of findings table
+analyses, including an investigation of interactions [91].
+                                                                           using the methods described in the Cochrane Handbook for
+• Gender: some studies have found a greater proportional                   Systematic Reviews of Interventions [97], employing RevMan [98]
+  prevalence of goitre for females than males [92].                        and GRADEpro GDT software [99].
+• Age groups: children under 6 years of age; school-age children           If meta-analysis was not possible, we presented the results in a
+  (6 to 12 years); adolescents (12 to 17 years). Schoolchildren are        narrative format in the summary of findings table. We justified
+  a particularly important group to monitor iodine deficiency and          all decisions to downgrade the certainty of the evidence using
+  the effect of iodine supplementation programmes [93, 94].                informative footnotes, and used GRADE guidelines for informative
+• Iodine dosage: milligrams/micrograms.                                    statements [100, 101].
+• Administration form: oral versus intramuscular [95, 96].
+                                                                           We created summary of findings tables for the following
+• Duration of intervention: single or periodic high-dose therapy,
+                                                                           comparisons and outcomes.
+  and continuous interventions with a minimum duration of eight
+  weeks.                                                                   Comparisons
+• Studies in regions with concomitant active policies on iodine
+  fortification in water, salt, or food, or on preterm fortification,      • Iodine supplementation versus placebo
+  and studies in places without these policies.                            • Iodine plus iron supplementation versus placebo
+
+Equity-related assessment                                                  Outcomes, measured at the longest time of follow-up
+We planned to assess the impact of the intervention on equity in the       •   Cognitive function
+population, to measure both benefits and harms across different
+                                                                           •   Growth (weight)
+socioeconomic, racial, and gender groups.
+                                                                           •   Hypothyroidism
+Sensitivity analysis                                                       •   Adverse events
+We planned to perform sensitivity analyses to explore the influence        •   Health-related quality of life
+of the following factors (when applicable) on effect sizes, by             •   All-cause mortality
+restricting the analysis to the following.                                 •   Goitre (thyroid size)
+• Studies with an overall low risk of bias, as specified in Risk of bias   Consumer involvement
+  assessment in included studies
+• Very long or large studies, to establish the extent to which they        Consumers were not involved in this review due to limited
+  dominate the results                                                     resources, although the review authors did use core outcome sets
+                                                                           for the review's outcomes, which were developed with consumer
+• Cluster-randomised studies                                               involvement.
+• Studies without imputed data
+                                                                           RESULTS
+Certainty of the evidence assessment
+We have presented the overall certainty of the evidence for each           Description of studies
+outcome specified below, according to the GRADE approach, which            For details on included studies, see Table 1; Supplementary
+takes into account issues related to internal validity (overall risk of    material 2.
+bias, inconsistency, imprecision, and publication bias) and external
+validity (such as directness of results). Two review authors (MR           Results of the search
+and JR) independently rated the certainty of the evidence for each
+                                                                           The searches identified 2121 references. We removed 99 duplicates,
+outcome. We resolved any differences in assessment by discussion
+                                                                           and eliminated another 1997 references after title and abstract
+or in consultation with a third review author (IV).
+                                                                           screening. We selected 25 articles for full-text review, of which 17
+We have summarised the evidence in a summary of findings table,            were excluded and 8 were included in the review.
+which provides key information about the best estimate of the
+                                                                           Included studies
+magnitude of effect, in relative terms and as absolute differences,
+                                                                           See Figure 1.
+
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        13
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Figure 1. PRISMA flow diagram.
+
+
+
+                                        2121 records
+                                        identified through
+                                        database searching
+
+
+
+
+                                        2022 records after
+                                        duplicates removed
+
+
+
+
+                                        2022 records                   1997 records
+                                        screened                       discarded
+
+
+
+
+                                                                       17 full-text articles
+                                                                       excluded, with reasons:
+
+                                                                          • 5 no placebo control
+                                                                          group
+                                                                          • 2 not randomised
+                                                                          • 2 follow-up too short
+                                                                          • 2 evaluated
+                                                                          treatment, not
+                                        25 full-text articles             prevention
+                                        assessed for                      • 2 evaluated only
+                                        eligibility                       serum hormonal
+                                                                          levels
+                                                                          • 2 included adults
+                                                                          • 1 population started
+                                                                          consuming iodised
+                                                                          salt during the study
+                                                                          • 1 compared with
+                                                                          supplementation of
+                                                                          breastfeeding
+                                                                          mothers
+
+
+
+
+                                        8 studies included
+                                        in review
+
+
+
+
+                                        5 studies included
+                                        in quantitative
+                                        synthesis
+                                        (meta-analysis)
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       14
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Figure 1. (Continued)
+                                        5 studies included
+                                        in quantitative
+                                        synthesis
+                                        (meta-analysis)
+
+
+
+
+We found eight studies that compared iodine supplementation              • growth (four studies) (Bautista 1982; Furnee 2000; Huda 2001;
+versus placebo. One of them also included a subgroup taking iodine         Shrestha 1994);
+plus iron (Shrestha 1994 [102]).                                         • hypothyroidism (four studies) (Gordon 2009; Huda 2001; Malone
+                                                                           1996; Zimmermann 2006);
+The studies were conducted in seven countries: Albania
+(Zimmermann 2006 [103]), Bangladesh (Huda 2001 [104]),                   • adverse events (five studies) (Bautista 1982; Gordon 2009; Huda
+                                                                           2001; Malone 1996; Zimmermann 2006);
+Colombia (Bautista 1982 [105]), Indonesia (Cobra 1997 [106]),
+Malawi (Furnee 2000 [107]; Shrestha 1994), New Zealand (Gordon           • quality of life (no studies);
+2009 [108]), and Tanzania (Malone 1996 [109]).                           • all-cause mortality (one study) (Cobra 1997);
+                                                                         • goitre (four studies) (Bautista 1982; Furnee 2000; Malone 1996;
+The first RCT study on this topic was published in 1982 (Bautista          Zimmermann 2006).
+1982) and the last in 2009 (Gordon 2009). We did not identify any
+studies conducted after 2009.                                            We attempted to contact the main authors of three of the included
+                                                                         studies, but did not obtain any response.
+The age of participants varied across studies: infants of about 6
+weeks of age (Cobra 1997), 6 to 8 years (Shrestha 1994), 5 to 12         Excluded studies
+years (Bautista 1982), 8 to 10 years (Furnee 2000), 6 to 17 years
+(Malone 1996), in grades 1 or 2 in primary schools (mean age 9.8         We excluded 17 studies after full-text review for a variety of reasons
+years) (Huda 2001), 10 to 13 years (Gordon 2009), and 10 to 12 years     (see Supplementary material 3).
+(Zimmermann 2006).
+                                                                         • In five studies, there was no placebo group; the studies
+Six studies detailed the sex composition of the participants;              assessed different doses and ways of administering iodine
+overall, the studies included 985 males and 927 females (Bautista          supplementation (Abuye 1995 [110]; Benmiloud 1994 [111];
+1982; Cobra 1997; Gordon 2009; Malone 1996; Shrestha 1994;                 Furnee 1995 [112]; Phillips 1988 [113, 114]; Todd 1998 [115]).
+Zimmermann 2006).                                                        • In two studies, treatment allocation was not randomised (Eltom
+                                                                           1985 [116]; Scrimshaw 1953 [117]).
+The eight studies included 1358 participants who received iodine         • In two studies, follow-up time was too short to assess the impact
+supplementation (82 of them with iron) and 1170 who received a             of the interventions on children's growth (Eftekhari 2006 [118];
+placebo.                                                                   Zimmermann 2007a [119]).
+All studies compared oral iodine versus oral placebo. One study          • Two studies evaluated the effect of treatment, not prevention
+evaluated both oral iodine and intramuscular iodine versus placebo         of the problem, in children with severe hypothyroidism or
+(Malone 1996). One study assessed oral iodine alone and oral iodine        congenital hypothyroidism (Kurtoglu 2014 [120]; Vanderpas
+plus iron versus placebo (Shrestha 1994).                                  1986 [121]).
+                                                                         • Two studies evaluated the intervention's effect on serum
+The remaining studies compared only oral iodine versus oral                hormone concentrations and thyroid volume. Still, they only
+placebo. In one study, oral iodine supplementation was done daily,         reported group means and SDs, not the numbers of people with
+150 ug daily for 28 weeks (Gordon 2009). In the remaining studies,         or without hypothyroidism or goitre in each group (Untoro 2006
+iodine supplementation was done in one single dose: 100 mg in the          [122]; Zimmermann 2007b [123]).
+study on infants (Cobra 1997), 400 mg (Huda 2001; Zimmermann             • Two studies included children and adults and did not report
+2006), 475 mg (Bautista 1982), 480 mg (Malone 1996), and 490 mg            separate data and analysis for people under 18 (Prettel 1969
+(Furnee 2000; Shrestha 1994).                                              [124]; Tonglet 1992 [125]).
+Follow-up periods varied across studies: 3 months (Malone 1996),         • One study was originally planned as a randomised, placebo-
+4 months (Huda 2001), 4 to 5 months (Cobra 1997), 24 weeks                 controlled intervention, but the whole population began to have
+(Zimmermann 2006), 28 weeks (Gordon 2009), 40 weeks (Furnee                access to iodised salt during the one-year intervention period
+2000), 10 months (Shrestha 1994), and 22 months (Bautista 1982).           (Van der Briel 2000 [126]).
+                                                                         • One study compared direct supplementation of infants versus
+For the studies that compared iodine supplementation versus                supplementation of their breastfeeding mothers (Bouhouch
+placebo, the following outcomes were evaluated:                            2014 [127]).
+
+• cognitive function (five studies) (Bautista 1982; Gordon 2009;
+  Huda 2001; Shrestha 1994; Zimmermann 2006);
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       15
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Risk of bias in included studies                                         0.19, 95% CI 0.04 to 0.34; 1 study, 166 participants; high-certainty
+                                                                         evidence).
+For the iodine versus placebo comparison, only one study assessed
+cognitive function using a validated scale (Gordon 2009); the overall    Bautista 1982 evaluated intelligence quotient (IQ) and Bender test
+risk of bias was classified as some concerns due to some concerns        scores in 189 children receiving iodine and 100 children receiving
+in deviations from intended interventions and in selection of the        placebo. They did not present the necessary data (only means and
+reported result. Growth was assessed in three studies (Furnee 2000;      P values, without SD or CI) to permit analysis and pooling of their
+Huda 2001; Shrestha 1994); the overall risk of bias of each study        results with other studies. However, they reported that IQ scores
+was classified as some concerns due to some concerns in the              increased in both groups and did not differ at the end of the follow-
+randomisation process, in deviations from intended interventions,        up (69.43 in the iodine group and 70.31 in the control group; P =
+and in selection of the reported result. Hypothyroidism was              0.57). They also reported no evidence of a difference in the rate of
+assessed in one study (Zimmermann 2006); the overall risk of bias        change in the Bender test between the two groups or at the end of
+was classified as some concerns due to some concerns in the              follow-up (3.43 in the iodine group and 3.11 in the control group; P
+randomisation process, in deviations from intended interventions,        = 0.43).
+and in selection of the reported result. All-cause mortality was
+assessed in one study (Cobra 1997); the overall risk of bias was         Huda 2001 evaluated the cognitive function of 287 children but did
+classified as some concerns due to some concerns in deviations           not use a validated scale. They used the following tools: Corsi block,
+from intended interventions and in selection of the reported result.     digit span, French learning, Raven's matrices, verbal fluency, and
+Goitre was assessed in two studies (Furnee 2000; Malone 1996); the       visual search. They reported no evidence of a difference between
+overall risk of bias in one study was classified as some concerns        the iodine and placebo groups in any of the cognitive function
+due to some concerns in the randomisation process, in deviations         measures at follow-up.
+from intended interventions, and in selection of the reported result
+(Furnee 2000). The overall risk of bias of the second study was          Shrestha 1994 evaluated the cognitive function of 144 children
+classified as high risk of bias due to high risk of bias in the          but did not use a validated scale. They used the following
+randomisation process and in the selection of the reported result        tools: fluid intelligence (fluency and reasoning), crystallised
+and some concerns in deviations from intended interventions and          intelligence (concept development and perception), perceptual
+in selection of the reported result (Malone 1996).                       skill (short-term memory and comprehension), and IQ points.
+                                                                         They reported that compared with the placebo group,
+For the iodine plus iron versus placebo comparison, only one             iodine supplementation increased fluid intelligence, crystallised
+study assessed growth (weight) (Shrestha 1994); the overall risk         intelligence, and perceptual skill.
+of bias of the study was classified as some concerns due to some
+concerns in the randomisation process, in deviations from intended       Zimmermann 2006 evaluated the cognitive function of 304 children
+interventions, and in selection of the reported result.                  using the following tools: Raven’s Coloured Progressive Matrices,
+                                                                         three subscales of the Wechsler Intelligence Scale for Children
+See Supplementary material 4.                                            (Coding, Symbol search, Digit span), rapid object naming, bead
+                                                                         threading, and rapid target marking. They reported that compared
+Synthesis of results                                                     with placebo, iodine treatment improved performance on four
+                                                                         of seven tests: rapid target marking, symbol search, rapid object
+Comparison 1. Iodine supplementation alone (orally or by
+                                                                         naming, and Raven’s Coloured Progressive Matrices.
+injection) versus placebo
+All included studies compared oral iodine versus oral placebo.           Growth
+
+                                                                         Four studies evaluated outcomes related to children's growth
+See Supplementary material 5.                                            (Bautista 1982; Furnee 2000; Huda 2001; Shrestha 1994).
+Critical outcomes                                                        Height
+Cognitive function
+                                                                         Three studies assessed participants' height at the end of follow-up
+Five studies evaluated aspects related to cognitive function             (Bautista 1982; Furnee 2000; Shrestha 1994).
+(Bautista 1982; Gordon 2009; Huda 2001; Shrestha 1994;
+Zimmermann 2006). However, only one study used a validated               Bautista 1982 reported the mean of height at the end of follow-up
+scale and reported detailed data (Gordon 2009), so no pooling of         and the P value of the comparison of means (128.6 cm in the iodine
+data could take place.                                                   group and 127.6 cm in the control group; P = 0.49), but did not report
+                                                                         the SD or CI of the means difference to permit inclusion of the data
+Gordon 2009 assessed the effect of iodine and placebo on cognitive       in meta-analysis.
+function, using the Wechsler Intelligence Scale for Children, in 166
+children aged 10 to 13 years, after taking one daily tablet containing   Pooling the results of the other two studies, iodine
+either 150 μg iodine or placebo for 28 weeks. They analysed the          supplementation may result in little to no difference in height
+overall cognitive score after controlling for baseline scores, sex,      compared to placebo (MD −1.78, 95% CI −16.99 to 13.43; 2 studies,
+method of recruitment, cohort, ethnicity, and household income.          371 participants; low-certainty evidence). We downgraded the
+                                                                         certainty of the evidence by one level for heterogeneity and one
+Based on the results of that study, iodine supplementation results       level for imprecision.
+in a slight increase in cognitive function compared to placebo (SMD
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       16
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Weight                                                                   hyperthyroidism in the iodine-treated children. The laboratory
+Four studies assessed the participants' weight at the end of follow-     tests and growth patterns showed no evidence for this complication
+up (Bautista 1982; Furnee 2000; Huda 2001; Shrestha 1994).               at the 22 month follow-up. At the six-month intervals, when we
+                                                                         collected urine samples, there were no obvious clinical features or
+Bautista 1982 reported the mean of weight at the end of follow-up        volunteered symptoms of hyperthyroidism".
+and the P value of the comparison of means (27.8 kg in the iodine
+group and 26.6 kg in the control group; P = 0.17), but did not report    Four other studies evaluated TSH and free thyroxine concentrations
+the SD or CI of the means difference to permit inclusion of the data     in children (Gordon 2009; Huda 2001; Malone 1996; Zimmermann
+in meta-analysis.                                                        2006). However, they did not report data on the number of
+                                                                         children with levels of those markers that could be classified as
+Pooling the results of the other three studies, iodine                   hyperthyroidism.
+supplementation may result in little to no difference in weight
+compared to placebo (MD −0.20, 95% CI −1.92 to 1.52; I2 = 44%; 3         Important outcomes
+studies, 658 participants; low-certainty evidence). We downgraded        Health-related quality of life
+the certainty of the evidence by one level for heterogeneity and one
+                                                                         This outcome was not assessed.
+level for imprecision.
+                                                                         All-cause mortality
+Height for age (Z-score)
+                                                                         Only one study assessed the effect of iodine supplementation
+Only one study assessed this outcome (Furnee 2000). Iodine
+                                                                         on the risk of all-cause mortality in infants of about six weeks
+supplementation probably results in little to no difference in height
+                                                                         of age, followed up to six months of life (Cobra 1997). Iodine
+for age (Z-score) compared to placebo (MD −0.10, 95% CI −0.46
+                                                                         supplementation likely decreases the risk of death compared to
+to 0.26; 1 study, 230 participants; moderate-certainty evidence).
+                                                                         placebo (RR 0.32, 95% CI 0.14 to 0.73; 1 study, 617 participants;
+We downgraded the certainty of the evidence by one level for
+                                                                         moderate-certainty evidence). We downgraded the certainty of the
+imprecision.
+                                                                         evidence by one level due to the inclusion of a single study with
+Weight for height (Z-score)                                              some concerns in several risk of bias domains.
+
+Only one study assessed this outcome (Furnee 2000). Iodine               Goitre
+supplementation probably results in little to no difference in weight
+                                                                         Four studies evaluated goitre status or thyroid volume at study
+for height (Z-score) compared to placebo (MD 0.00, 95% CI −0.36
+                                                                         end (Bautista 1982; Furnee 2000; Malone 1996; Zimmermann 2006).
+to 0.36; 1 study, 230 participants; moderate-certainty evidence).
+                                                                         Two of the studies did not report detailed data on numbers or
+We downgraded the certainty of the evidence by one level for
+                                                                         percentages of children with or without goitre at the end of follow-
+imprecision.
+                                                                         up (Bautista 1982; Zimmermann 2006).
+Hypothyroidism
+                                                                         Bautista 1982 reported that goitre sizes decreased remarkably in
+Four studies evaluated TSH and free thyroxine concentrations in          the iodine group and decreased slightly in the control group (mean
+children (Gordon 2009; Huda 2001; Malone 1996; Zimmermann                sizes 1.68 in the iodine group and 3.26 in the control group (scale
+2006). However, three of them did not report detailed data on            from 0 (no goitre) to 5 (huge goitre)); P = 0.001).
+the number of children in the iodine and placebo groups, with
+levels of those markers that could be classified as overt primary        Zimmermann 2006 reported that 87% of participants in their study
+hypothyroidism (TSH concentrations above the reference range             were goitrous. They reported a decrease of mean thyroid volume in
+and free thyroxine concentrations below the reference range)             the group treated with iodine supplementation (baseline mean: 5.9
+or subclinical hypothyroidism (TSH concentrations above the              mL, 95% CI 2.6 to 12.5; end of follow-up mean: 5.0 mL, 95% CI 2.4 to
+reference range and free thyroxine concentrations within the             9.7; P < 0.001) compared to placebo (baseline mean: 6.2 mL, 95% CI
+normal range) (Gordon 2009; Huda 2001; Malone 1996).                     2.1 to 16.8; end of follow-up mean: 6.3 mL, 95% CI 2.6 to 16.0).
+
+Zimmermann 2006 provided data on participants with low                   Pooling the results of the other two studies (Furnee 2000; Malone
+circulating total thyroxine (TT4) concentrations (defined as TT4 < 65    1996), the evidence is very uncertain about the effect of iodine
+nmol/L) in the iodine supplementation and placebo groups at the          supplementation compared with placebo on the reduction of goitre
+end of the study.                                                        (RR 0.68, 95% CI 0.15 to 3.07; I2 = 97%; 2 studies, 432 participants;
+                                                                         very low-certainty evidence). We downgraded the certainty of the
+Iodine supplementation likely results in a large reduction in            evidence by one level for risk of bias, one level for heterogeneity,
+hypothyroidism compared to placebo (RR 0.03, 95% CI 0.00 to              and one level for imprecision.
+0.23; 1 study, 264 participants; moderate-certainty evidence). We
+downgraded the certainty of the evidence by one level due to the         There was a very high heterogeneity (I2 = 97%) among the results of
+inclusion of a single study with some concerns in several risk of bias   the two studies (Furnee 2000; Malone 1996).
+domains.
+                                                                         Analysis of Malone 1996 end of follow-up goitre status data shows
+Adverse events                                                           that the risk of goitre is higher for participants taking iodine (RR
+                                                                         1.46, 95% CI 1.05 to 2.04). However, that study presented a serious
+Only one of the included studies reported that they did not find
+                                                                         imbalance in baseline percentages with goitre and size category,
+cases of hyperthyroidism in children treated with iodine (Bautista
+                                                                         much lower in the placebo group: placebo group 34 no goitre, 22
+1982). They reported that they "did not do specific testing for
+                                                                         IA goitre size, 2 IB goitre size; oral iodine group: 26 no goitre, 28 IA
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        17
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+          Cochrane               Trusted evidence.
+                                 Informed decisions.
+          Library                Better health.                                                            Cochrane Database of Systematic Reviews
+
+
+goitre size, 15 IB goitre size, 4 size 2 goitre; intramuscular iodine: 34   Goitre
+no goitre, 26 IA goitre size, 6 IB goitre size, 4 size 2 goitre, 1 size 3   This outcome was not assessed.
+goitre.
+                                                                            Equity assessment
+Removing Malone 1996 in sensitivity analysis for being at high
+risk of bias, the conclusion changes. Iodine supplementation likely         Most of the included studies were done in communities of low
+results in a large reduction in goitre compared to placebo (RR 0.31,        economic status, but did not make explicit assessment of equity
+95% CI 0.22 to 0.45; 1 study, 230 participants; moderate-certainty          concerns.
+evidence). We downgraded the certainty of the evidence by one
+level due to the inclusion of a single study with some concerns in          Reporting biases
+several risk of bias domains.                                               The study protocol was available for only one of the included
+                                                                            studies (Gordon 2009), and the authors reported on all relevant
+Comparison 2. Iodine plus iron supplementation versus
+                                                                            outcomes included in the protocol. The remaining studies reported
+placebo
+                                                                            on the outcomes related to the declared objectives of each study.
+Only one study compared iodine plus iron versus placebo (Shrestha           They reported in the results section on all measured outcomes
+1994).                                                                      appearing in the methods section.
+
+Critical outcomes                                                           We cannot discard or confirm the possibility that an RCT with
+                                                                            results not favourable to iodine supplementation has not been
+Cognitive function
+                                                                            published.
+Shrestha 1994 evaluated children's cognitive function but
+did not use a validated scale. They used the following                      Given that we included few studies in meta-analysis, it was not
+tools: fluid intelligence (fluency and reasoning), crystallised             sensible to assess reporting bias using statistical tests or funnel plot
+intelligence (concept development and perception), perceptual               analysis.
+skill (short-term memory and comprehension), and IQ points.
+                                                                            We conducted only three meta-analyses in this review, one with
+They reported that compared with the placebo group, iodine
+                                                                            three studies and two with two studies each. In two meta-analyses
+plus supplementation increased fluid intelligence, crystallised
+                                                                            evaluating the effect of iodine versus placebo on height and weight,
+intelligence, and perceptual skill.
+                                                                            a further study assessed those outcomes but could not be included
+Growth                                                                      in meta-analysis (Bautista 1982), as the authors did not report data
+                                                                            on SDs or CIs. However, they reported no differences in height or
+Height
+                                                                            weight between iodine and placebo groups, which is the same
+Iodine supplementation plus iron may have little to no effect on            conclusion we reached with the meta-analyses.
+growth (height) compared to placebo (MD −1.50, 95% CI −3.71 to
+0.71; 1 study, 146 participants; very low-certainty evidence), but          DISCUSSION
+the evidence is very uncertain. We downgraded the certainty of the
+evidence by two levels for imprecision and one level due to the             Summary of main results
+inclusion of a single study with some concerns in several risk of bias      This review includes eight RCTs comparing iodine supplementation
+domains.                                                                    versus placebo, involving a total of 2528 participants. One of
+                                                                            the studies also included a subgroup taking iodine plus iron.
+Weight
+                                                                            The studies were conducted between 1982 and 2009, mainly in
+Iodine supplementation plus iron may have little to no effect on            low-income settings in seven different countries. The ages of
+growth (weight) compared to placebo (MD −0.40, 95% CI −1.44 to              participants varied across studies, ranging from infants of about 6
+0.64; 1 study, 146 participants; very low-certainty evidence), but          weeks of age to children 17 years old, with similar percentages of
+the evidence is very uncertain. We downgraded the certainty of the          males and females.
+evidence by two levels for imprecision and one level due to the
+inclusion of a single study with some concerns in several risk of bias      The certainty of the evidence ranged from high to very low for the
+domains.                                                                    different outcomes assessed.
+
+Hypothyroidism                                                              Iodine supplementation, in the doses and periods of follow-
+                                                                            up evaluated in the included studies, compared to placebo,
+This outcome was not assessed.
+                                                                            improves cognitive function slightly; may result in little to no
+Adverse events                                                              difference in height or weight; likely results in a large reduction in
+                                                                            hypothyroidism; and likely reduces the risk of death in infants in
+This outcome was not assessed.                                              their first year of life. The evidence is very uncertain about the effect
+                                                                            of iodine supplementation compared to placebo on the reduction
+Important outcomes
+                                                                            of goitre. However, a sensitivity analysis removing the study with
+Health-related quality of life                                              high risk of bias showed that iodine likely results in a large reduction
+                                                                            in goitre. The included studies did not report any adverse event
+This outcome was not assessed.
+                                                                            directly related to iodine. None of the studies assessed quality of
+All-cause mortality                                                         life.
+
+This outcome was not assessed.
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                            18
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Iodine supplementation plus iron may have little to no effect on         and for journal editors to ensure trial manuscripts meet those
+growth compared to placebo, but the evidence is very uncertain.          recommendations.
+Other outcomes were not assessed for this comparison.
+                                                                         Limitations of the review processes
+Details of these findings are available in Summary of findings 1;
+Summary of findings 2.                                                   To minimise bias, two review authors independently screened and
+                                                                         selected the included studies and performed risk of bias and GRADE
+Limitations of the evidence included in the review                       assessments for all comparisons.
+
+The studies included in this review were published between 1982          Although we did a comprehensive search of major electronic
+and 2009 and conducted in communities of low socioeconomic               databases and trial registries without language restrictions, we may
+status (except one study conducted in New Zealand) and low intake        have missed some trials published in journals that were not indexed
+of iodine in foods, which could result in iodine deficiency disorders.   in the databases we searched. Nevertheless, it is quite unlikely that
+In the last decades, iodine intake has increased in many places          we missed studies published after 2009, the year of publication of
+worldwide after the spread of the use of iodised salt in foods and       the last RCT included in this review.
+cooking, and the context of the studies included in this review could
+not reflect the current situation.                                       In case unpublished studies had found results unfavourable to
+                                                                         iodine supplementation, or pointing to no difference with placebo,
+Most studies evaluated the effect and safety of a single dose of oral    we expect this would likely drive estimates of the effect towards
+iodine between 400 mg and 490 mg, which could be insufficient            null.
+to make a difference in the outcomes assessed compared with
+placebo.                                                                 Due to a lack of data or an insufficient number of studies, it
+                                                                         was not possible to carry out planned subgroup analyses by
+There was variation in the included studies in terms of dosage of        gender, age groups, iodine dosage, administration form, duration
+iodine, ages of participants, and length of follow-up, which may         of intervention by studies in regions with concomitant active
+have contributed to the inconsistency in results. This heterogeneity     policies on iodine fortification in water, salt, or food, or on preterm
+likely explains the high I2 statistics we observed in many of our        fortification, and studies in places without these policies.
+meta-analyses.
+                                                                         Agreements and disagreements with other studies or
+Evaluating the effect of iodine supplementation on children's            reviews
+cognitive function was one of the areas of major interest for this
+review, but, unfortunately, even though five studies addressed that      A previous Cochrane review evaluated the effect of iodine
+topic, only one evaluated it using standard accepted tools.              supplementation for the prevention of mortality and adverse
+                                                                         neurodevelopmental outcomes in preterm infants [70]. The
+Also, among the outcomes of interest were hypothyroidism                 evidence found did not show beneficial effects of iodine
+(defined clinically or by TSH concentrations above the reference         supplementation for preterm infants, with high certainty of these
+range and free thyroxine concentrations below the reference              estimates of effect.
+range) or hyperthyroidism that could be detected by clinical signs
+or hormonal measurements (high level of thyroxine (T4) and a             To our knowledge, this is the first published review focused
+low level of TSH). However, even though some of the studies              specifically on assessing the potential preventive effect of iodine
+assessed levels of thyroid hormones in participants, only one            supplementation for preventing iodine deficiency disorders in
+reported numbers or percentages of children with pathological            children and adolescents, excluding preterm infants.
+levels of hypothyroidism after treatment. The remaining studies
+only reported means and SDs, which permits comparisons of                AUTHORS' CONCLUSIONS
+means, but the comparison of mean values could be misleading.
+                                                                         Implications for practice
+None of the studies assessed the quality of life of participants.        We found that iodine supplementation improves cognitive function
+                                                                         slightly (high-certainty evidence). Iodine supplementation may
+We downgraded the certainty of the evidence for some outcome
+                                                                         result in little to no difference in height or weight (low-
+measures: growth and goitre due to imprecision and heterogeneity,
+                                                                         certainty evidence). Iodine supplementation likely results in a
+and hypothyroidism and all-cause mortality due to the inclusion of
+                                                                         large reduction in hypothyroidism and likely reduces the risk
+a single study with some concerns in several risk of bias domains.
+                                                                         of death in infants in their first year of life (moderate-certainty
+Regarding the risk of bias assessment, none of the studies had           evidence). The evidence is very uncertain about the effect of iodine
+an overall low risk of bias; one study had an overall high risk          supplementation on reducing goitre. The included studies did not
+of bias; and the remaining studies did not provide the necessary         report any adverse event directly related to the intervention.
+information to assess several risk of bias domains. Only one of
+                                                                         Equity-related implications for practice
+the studies was registered, and none mentioned an accessible
+statistical analysis plan, information required to evaluate reporting    None of the studies evaluated the impact of the interventions on
+biases.                                                                  equity aspects in the populations studied.
+
+This situation points to the need for authors to report the              Implications for research
+design and conduct of the trials adequately, following the
+recommendations and checklist of the CONSORT statement,                  The available research provides mainly moderate-certainty
+                                                                         evidence on the effects of iodine supplementation for preventing
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       19
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+iodine deficiency disorders. Future trials should evaluate higher           Medicine, University of Southern California, USA (clinical/
+doses of iodine administered during longer periods of treatment             content review); Monica Serrano-Gonzalez, MD, Warren Alpert
+and follow-up times. Future studies should be conducted carefully           Medical School of Brown University (clinical/content review);
+to reduce the risk of bias and report their results and methodology         Zeev Konstantin G Gurevich, professor of RAS academic,
+properly.                                                                   Inter-Parliamentary Union (patient and public review); Nuala
+                                                                            Livingstone, Cochrane Evidence Production and Methods
+Equity-related implications for research                                    Directorate (methods review); Clare Miles, Cochrane Evidence
+New studies should focus on areas or populations where                      Production and Methods Directorate (methods review); Jo Platt,
+epidemiological data show that iodine deficiency could be a                 Central Editorial Information Specialist (search review).
+problem and include children of lower socioeconomic levels,
+who are probably at higher risk of iodine deficiency disorders.
+                                                                         Contributions of authors
+New studies should collect data to allow subgroup analysis for           Ines Velasco (IV): review, analysis, and writing.
+socioeconomic levels and assess whether the intervention could
+diminish previous health inequalities.                                   Mikel Rueda-Etxebarria (MRE): review, analysis, and writing.
+
+SUPPLEMENTARY MATERIALS                                                  Maria Angelica Trak-Fellermeier (MTF): writing and correction.
+
+Supplementary materials are available with the online version of         Peter Taylor (PT): writing and correction.
+this article: 10.1002/14651858.CD014475.pub2.
+                                                                         Montserrat Rabassa Bonet (MRB): writing and correction.
+Supplementary material 1 Search strategies
+                                                                         Yuan Chi (YC): search strategy, analysis of Chinese data.
+Supplementary material 2 Characteristics of included studies
+                                                                         Heidrun Janka (HH): search strategy. HJ is a member of the
+Supplementary material 3 Characteristics of excluded studies             Cochrane Metabolic and Endocrine Disorders Group, but she was
+                                                                         not involved in the editorial process of the review.
+Supplementary material 4 Risk of bias
+                                                                         José-Ramón Rueda (JRR): review, analysis, and writing.
+Supplementary material 5 Analyses
+                                                                         All authors contributed to, read, and approved the final draft.
+Supplementary material 6 Data package
+                                                                         Declarations of interest
+ADDITIONAL INFORMATION
+                                                                         Ines Velasco (IV): none known.
+Acknowledgements                                                         Mikel Rueda-Etxebarria (MRE): none known.
+The protocol for this review was partially developed during the
+World Health Organization/Cochrane/Cornell University Summer             Maria Angelica Trak-Fellermeier (MTF): none known.
+Institute for Systematic Reviews in Nutrition for Global Policy
+                                                                         Peter Taylor (PT): none known.
+Making, hosted by the Division of Nutritional Sciences, Cornell
+University, Ithaca (NY) 2017 July 24 to August 4.                        Montserrat Rabassa Bonet (MRB): none known.
+Editorial and peer-reviewer contributions                                Yuan Chi (YC): none known.
+Cochrane Metabolic and Endocrine Disorders Group supported the
+                                                                         Heidrun Janka (HJ): none known. HJ is a member of the Cochrane
+authors in the development of this Cochrane review.
+                                                                         Metabolic and Endocrine Disorders Group, but she was not involved
+The following people conducted the editorial process for this            in the editorial process of the review.
+article:
+                                                                         José-Ramón Rueda (JRR): none known.
+• Sign-off Editor (final editorial decision): Toby Lasserson, Deputy
+  Editor-in-Chief, Cochrane;                                             Sources of support
+• Managing Editor (selected peer reviewers, provided editorial           Internal sources
+  guidance to authors, edited the article): Luisa Fernandez
+                                                                         • University of Barcelona – RyC contract (RYC2021-034349-I),
+  Mauleffinch, Cochrane Central Editorial Service;
+                                                                           Spain
+• Editorial Assistant (conducted editorial policy checks, collated
+  peer-reviewer comments, and supported the editorial team):               Salary for M Rabassa
+  Lisa Wydrzynski, Cochrane Central Editorial Service;                   • University of the Basque Country, Spain
+• Copy Editor (copy editing and production): Lisa Winer, Cochrane
+  Central Production Service;                                              Salary for JR Rueda
+• Peer reviewers (provided comments and recommended an                   • Bioef, the Basque Foundation for Health Innovation and
+  editorial decision): Sabitha Sasidharan Pillai, Center for               Research, Spain
+  Endocrinology, Diabetes and Metabolism, Children’s Hospital
+  Los Angeles and Department of Pediatrics, Keck School of                  Salary for M Rueda-Etxebarria
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       20
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+          Cochrane           Trusted evidence.
+                             Informed decisions.
+          Library            Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+External sources                                                         Data, code and other materials
+• None to declare, Other                                                 Data package Supplementary material 6.
+
+   None                                                                  Notes
+Registration and protocol                                                We have based parts of the Methods of this Cochrane Protocol on a
+                                                                         standard template established by the CMED Group.
+Protocol (2023). DOI: 10.1002/14651858.CD014475.
+History
+Protocol first published: Issue 4, 2023
+
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       21
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+                                                               REFERENCES
+
+  1. Rohner F, Zimmermann M, Jooste P, Pandav C, Caldwell K,               14. EFSA NDA Panel (EFSA Panel on Dietetic P, Nutrition,
+  Raghavan R, et al. Biomarkers of nutrition for development –             Allergies). Scientific Opinion on the substantiation of a health
+  iodine review. Journal of Nutrition 2014;144(8):1322S-42S. [DOI:         claim related to iodine and contribution to normal cognitive
+  10.3945/jn.113.181974]                                                   development pursuant to Article 14 of Regulation (EC) No
+                                                                           1924/2006. EFSA Journal 2014;12(1):3517-27. [DOI: 10.2903/
+  2. National Institutes of Health (NIH) Office of Dietary                 j.efsa.2014.3517]
+  Supplements. Iodine: fact sheet for health professionals.
+  https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/             15. The Krakow Declaration on Iodine. Tasks and
+  (accessed 28 April 2020).                                                responsabilities for prevention programs targeting iodine
+                                                                           deficiency disorders. European Thyroid Journal 2018;7(4):201-4.
+  3. Eveleigh ER, Coneyworth LJ, Avery A, Welham SJ. Vegans,               [DOI: 10.1159/000490143]
+  vegetarians, and omnivores: how does dietary choice influence
+  iodine intake? A systematic review. Nutrients 2020;12(6):E1606.          16. World Health Organization. Goitre as a determinant of
+                                                                           the prevalence and severity of iodine deficiency disorders in
+  4. Friesen VM, Mbuya MN, Aaron GJ, Pachón H, Adegoke O,                  populations. Vitamin and mineral nutrition information system.
+  Noor RA, et al. Fortified foods are major contributors to                24 September 2014. Technical document. https://www.who.int/
+  apparent intakes of vitamin A and iodine, but not iron, in diets         publications/i/item/WHO-NMH-NHD-EPG-14.5.
+  of women of reproductive age in 4 African countries. Journal of
+  Nutrition 2020;150(6):nxaa167.                                           17. Li M, Eastman CJ. The changing epidemiology of iodine
+                                                                           deficiency. Nature Reviews. Endocrinology 2012;8(7):434-40.
+  5. Institute of Medicine (US) Panel on Micronutrients. Global
+  scorecard of iodine nutrition in 2019 based on median                    18. Xiu L, Zhong G, Ma X. Urinary iodine concentration (UIC)
+  urinary iodine concentration (mUIC) in school-age children               could be a promising biomarker for predicting goiter among
+  (SAC). In: Dietary Reference Intakes for Vitamin A, Vitamin K,           school-age children: a systematic review and meta-analysis.
+  Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese,               PLOS One 2017;12(3):e0174095.
+  Molybdenum, Nickel, Silicon, Vanadium, and Zinc. Washington,
+  DC: National Academies Press (US), 2001.                                 19. Zimmermann MB, Andersson M. Assessment of
+                                                                           iodine nutrition in populations: past, present, and future.
+  6. Krela-Kaźmierczak I, Czarnywojtek A, Skoracka K,                      Nutrition Reviews 2012;70(10):553-70. [DOI: 10.1111/
+  Rychter AM, Ratajczak AE, Szymczak-Tomczak A, et al. Is there            j.1753-4887.2012.00528.x]
+  an ideal diet to protect against iodine deficiency? Nutrients
+  2021;13(2):513. [DOI: 10.3390/nu13020513]                                20. Iodine Global Network (IGN). Global scorecard of iodine
+                                                                           nutrition in 2019 based on median urinary iodine concentration
+  7. Pearce EN. Iodine deficiency in children. Endocrine                   (mUIC) in school-age children (SAC). https://www.ign.org/
+  Development 2014;26:130-8. [DOI: 10.1159/000363160]                      cm_data/Global_Scorecard_MAP_2019_SAC.pdf.
+
+  8. World Health Organization. Assessment of iodine                       21. World Health Organization. Urinary iodine concentrations
+  deficiency disorders and monitoring their elimination,                   for determining iodine status in populations. Vitamin and
+  3rd edition. https://iris.who.int/server/api/core/                       mineral nutrition information system. https://iris.who.int/
+  bitstreams/82b512a6-57b8-45f3-8539-30b2f7f63564/content.                 server/api/core/bitstreams/a3681638-dbee-4470-8d7b-
+                                                                           bdfc9a33cccc/content.
+  9. WHO Secretariat, Andersson M, de Benoist B, Delange F,
+  Zupan J. Prevention and control of iodine deficiency in                  22. Vanderpump MP. Epidemiology of iodine deficiency.
+  pregnant and lactating women and in children less than 2-                Minerva Medica 2017;108(2):116-23.
+  years-old: conclusions and recommendations of the technical
+  consultation. Public Health Nutrition 2007;10:1606-11.                   23. Yakoob MY, Lo CW. Nutrition (micronutrients) in child
+                                                                           growth and development: a systematic review on current
+  10. Zimmermann MB. Iodine deficiency. Endocrine Reviews                  evidence, recommendations and opportunities for further
+  2009;30(4):376-408.                                                      research. Journal of Developmental and Behavioral Pediatrics
+                                                                           2017;38(8):665-79. [DOI: 10.1097/DBP.0000000000000482]
+  11. Sabatino L, Vassalle C. Thyroid hormones and metabolism
+  regulation: which role on brown adipose tissue and browning              24. Untoro J, Timmer A, Schultink W. The challenges of iodine
+  process? Biomolecules 2025;15(3):361. [DOI: 10.3390/                     supplementation: a public health programme perspective.
+  biom15030361] [PMID: 40149897]                                           Best Practice & Research Clinical Endocrinology & Metabolism
+                                                                           2010;24(1):89-99. [DOI: 10.1016/j.beem.2009.08.011]
+  12. Wassie MM, Middleton P, Zhou SJ. Agreement between
+  markers of population iodine status in classifying iodine status         25. He FJ, Tan M, Ma Y, MacGregor GA. Salt reduction to prevent
+  of populations: a systematic review. American Journal of Clinical        hypertension and cardiovascular disease: JACC state-of-the-
+  Nutrition 2019;110(4):949-58. [DOI: 10.1093/ajcn/nqz118]                 art review. Journals of the American College of Cardiology
+                                                                           2020;75(6):632-47. [DOI: 10.1016/j.jacc.2019.11.055]
+  13. Pearce EN, Andersson M, Zimmermann MB. Global iodine
+  nutrition: where do we stand in 2013? Thyroid 2013;23(5):523-8.
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                        22
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+  26. Rutigliano I, de Filippo G, Campanozzi A. The importance             38. Hassen HY, Beyene M, Ali JH. Dietary pattern and its
+  of reducing salt intake in children, while respecting the correct        association with iodine deficiency among school children
+  iodine supplementation. The pediatricians' point of view. High           in southwest Ethiopia: a cross-sectional study. PLOS One
+  Blood Pressure & Cardiovascular Prevention 2020;27(6):601-2.             2019;14(8):e0221106. [DOI: 10.1371/journal.pone]
+  [DOI: 10.1007/s40292-020-00413-x]
+                                                                           39. Ittermann T, Albrecht D, Arohonka P, Bílek R, Dahl L,
+  27. World Health Organization. Guideline: fortification of               Castro JJ, et al. Standardized map of iodine status in Europe.
+  food-grade salt with iodine for the prevention and control               Thyroid 2020;30(9):1346-54. [DOI: 10.1089/thy.2019.0353]
+  of iodine deficiency disorders. https://iris.who.int/items/
+  dd2d77c5-1305-4f00-9f98-a456799b2fe7.                                    40. Ovadia YS, Arbelle JE, Gefel D, Brik H, Wolf T, Nadler V, et
+                                                                           al. First Israeli national iodine survey demonstrates iodine
+  28. Eastman CJ, Jooste P. Current challenges in meeting global           deficiency among school-aged children and pregnant women.
+  iodine requirements. Nestlé Nutrition Institute Workshop Series          Thyroid 2017;27(8):1083-91. [DOI: 10.1089/thy.2017.0251]
+  2012;70:147-60. [DOI: 10.1159/000337679]
+                                                                           41. Randremanana RV, Bastaraud A, Rabarijaona LP, Piola P,
+  29. Ristić-Medić D, Dullemeijer C, Tepsić J, Petrović-Oggiano G,         Rakotonirina D, Razafinimanana JO, et al. First national iodine
+  Popović T, Arsić A, et al. Systematic review using meta-analyses         survey in Madagascar demonstrates iodine deficiency. Maternal
+  to estimate dose-response relationships between iodine intake            & Child Nutrition 2019;15(2):e12717. [DOI: 10.1111/mcn.12717]
+  and biomarkers of iodine status in different population groups.
+  Nutrition Reviews 2014;72(3):143-61. [DOI: 10.1111/nure.12092]           42. Rezaie M, Dolati S, Hariri Far A, Abdollahi Z, Sadeghian S.
+                                                                           Assessment of iodine status in Iranian students aged 8-10 years:
+  30. Gizak M, Rogers L, Gorstein J, Zimmermann M,                         monitoring the national program for the prevention and control
+  Andersson M. Global iodine status in school-age children,                of iodine deficiency disorders in 2016. Iranian Journal of Public
+  women of reproductive age and pregnant women in 2017.                    Health 2020;49(2):377-85.
+  In: Nutrition 2018; the American Society for Nutrition Annual
+  Conference; 2018 June 9-12, 2018; Boston (MA). Available at              43. Shetty A, Rao CR, Kamath A, Sp V, Reddy TS. Goiter
+  https://www.ign.org/cm_data/251_Gizak_poster.pdf. 2018.                  prevalence and interrelated components from coastal
+                                                                           Karnataka. Indian Journal of Pediatrics 2019;86(2):159-64. [DOI:
+  31. Bali S, Singh AR, Nayak PK. Iodine deficiency and toxicity           10.1007/s12098-018-2757-2]
+  among school children in Damoh district, Madhya Pradesh,
+  India. Indian Pediatrics 2018;55(7):579-81.                              44. Wallborn T, Vogel M, Kneuer A, Thamm M, Dittrich K,
+                                                                           Kiess W, et al. Spot urine iodine levels below the WHO
+  32. Bali S, Nayak PK. Iodine nutritional status and prevalence of        recommendation are not related to impaired thyroid function in
+  goitre among school going children: a cross-sectional study to           healthy children and adolescents. European Journal of Nutrition
+  assess progress towards universal salt iodization in Tikamgarh           2020;60(1):493-502. [DOI: 10.1007/s00394-020-02268-3]
+  district of Madhya Pradesh. Asia Pacific Journal of Clinical
+  Nutrition 2019;28(2):356-61. [DOI: 10.6133/apjcn.201906_28(2)]           45. Wassie MM, Abebe Z, Tariku A, Gebeye E, Awoke T, Gete AA,
+                                                                           et al. Iodine status five years after the mandatory salt iodization
+  33. Bhattacharya U, Chandra AK. Assessment of iodine                     legislation indicates above requirement: a cross-sectional study
+  nutritional status of school-age children in Kolkata district of         in northwest Ethiopia. BMC Nutrition 2018;4:52. [DOI: 10.1186/
+  West Bengal State in post-iodation scenario. Journal of Tropical         s40795-018-0261-8]
+  Pediatrics (London, England: 1955) 2019;65(1):55-62. [DOI:
+  10.1093/tropej/fmy011]                                                   46. Yao N, Zhou C, Xie J, Li X, Zhou Q, Chen J, et al. Assessment
+                                                                           of the iodine nutritional status among Chinese school-aged
+  34. Carvalho AC, Machado A, Embalo AR, Bordalo AA. Endemic               children. Endocrine Connections 2020;9(5):379-86. [DOI:
+  goiter and iodine deficiency status among Guinea-Bissau                  10.1530/EC-19-0568]
+  school-age children. European Journal of Clinical Nutrition
+  2018;72(11):1576-82. [DOI: 10.1038/s41430-017-0055-0]                    47. Azizi F. Iodized oil: its role in the management of iodine
+                                                                           deficiency disorders. International Journal of Endocrinology and
+  35. Cesar JA, Santos IS, Black RE, Chrestani MA, Duarte FA,              Metabolism 2007;5(2):91-8.
+  Nilson EA. Iodine status of Brazilian school-age children: a
+  national cross-sectional survey. Nutrients 2020;12(4):1077. [DOI:        48. Untoro J, Mangasaryan N, de Benoist B, Darnton-Hill I.
+  10.3390/nu12041077]                                                      Reaching optimal iodine nutrition in pregnant and lactating
+                                                                           women and young children: programmatic recommendations.
+  36. Gärtner R. Recent data on iodine intake in Germany and               Public Health Nutrition 2007;10(12A):1527-9. [DOI: 10.1017/
+  Europe. Journal of Trace Elements in Medicine and Biology                s1368980007705360]
+  2016;37:85-9.
+                                                                           49. Harding KB, Peña-Rosas JP, Webster AC, Yap CM, Payne BA,
+  37. Gyamfi D, Wiafe YA, Ofori Awuah E, Adu EA, Boadi EK. Goitre          Ota E, et al. Iodine supplementation for women during
+  prevalence and urinary iodine concentration in school-aged               the preconception, pregnancy and postpartum period.
+  children in the Ashanti region of Ghana. International Journal of        Cochrane Database of Systematic Reviews 2017, Issue 3. Art. No:
+  Endocrinology 2020;2020:3759786. [DOI: 10.1155/2020/3759786]             CD011761. [DOI: 10.1002/14651858.CD011761.pub2]
+
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       23
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+  50. Chen W, Zhang Y, Hao Y, Wang W, Tan L, Bian J, et al.                63. Stinca S, Andersson M, Herter-Aeberli I, Chabaa L,
+  Adverse effects on thyroid of Chinese children exposed to long-          Cherkaoui M, El Ansari N, et al. Moderate-to-severe iodine
+  term iodine excess: optimal and safe tolerable upper intake              deficiency in the "first 1000 days" causes more thyroid
+  levels of iodine for 7- to 14-y-old children. American Journal of        hypofunction in infants than in pregnant or lactating women.
+  Clinical Nutrition 2018;107(5):780-8. [DOI: 10.1093/ajcn/nqy011]         Journal of Nutrition 2017;147(4):589-95.
+
+  51. Zimmermann MB. Iodine deficiency and excess in children:             64. Lassi ZS, Moin A, Das JK, Salam RA, Bhutta ZA. Systematic
+  worldwide status in 2013. Endocrine Practice 2013;19(5):839-46.          review on evidence-based adolescent nutrition interventions.
+                                                                           Annals of the New York Academy of Sciences 2017;1393(1):34-50.
+  52. Farebrother J, Zimmermann MB, Andersson M. Excess
+  iodine intake: sources, assessment, and effects on thyroid               65. Aburto N, Abudou M, Candeias V, Wu T. Effect and safety
+  function. Annals of the New York Academy of Sciences                     of salt iodization to prevent iodine deficiency disorders:
+  2019;1446(1):44-65. [DOI: 10.1111/nyas.14041]                            a systematic review with meta-analyses. WHO eLibrary of
+                                                                           Evidence for Nutrition Actions (eLENA). Geneva: World Health
+  53. Katagiri R, Yuan X, Kobayashi S, Sasaki S. Effect of excess          Organization; 2014. [ISBN: 978 92 4 150828 5]
+  iodine intake on thyroid diseases in different populations: a
+  systematic review and meta-analyses including observational              66. Farebrother J, Naude CE, Nicol L, Sang Z, Yang Z, Jooste PL,
+  studies. PLOS One 2017;12(3):e0173722.                                   et al. Effects of iodized salt and iodine supplements on prenatal
+                                                                           and postnatal growth: a systematic review. Advances in Nutrition
+  54. Pearce EN, Lazarus JH, Moreno-Reyes R, Zimmermann MB.                2018;9(3):219-37. [DOI: 10.1093/advances/nmy009]
+  Consequences of iodine deficiency and excess in pregnant
+  women: an overview of current knowns and unknowns.                       67. Wu T, Liu GJ, Li P, Clar C. Iodised salt for preventing
+  American Journal of Clinical Nutrition 2016;104(Suppl                    iodine deficiency disorders. Cochrane Database of
+  3):918S-23S.                                                             Systematic Reviews 2002, Issue 3. Art. No: CD003204. [DOI:
+                                                                           10.1002/14651858.CD003204]
+  55. Leung AM, Braverman LE. Consequences of excess iodine.
+  Nature Reviews. Endocrinology 2014;10(3):136-42.                         68. Santos JA, Christoforou A, Trieu K, McKenzie BL, Downs S,
+                                                                           Billot L, et al. Iodine fortification of foods and condiments,
+  56. Li WH, Dong BS, Li P, Li YF. Benefits and risks from the             other than salt, for preventing iodine deficiency disorders.
+  national strategy for improvement of iodine nutrition:                   Cochrane Database of Systematic Reviews 2019, Issue 2. Art. No:
+  a community-based epidemiologic survey in Chinese                        CD010734. [DOI: 10.1002/14651858.CD010734.pub2]
+  schoolchildren. Nutrition (Burbank, Los Angeles County, Calif)
+  2012;28(11-12):1142-5.                                                   69. Keats EC, Haider BA, Tam E, Bhutta ZA. Multiple-
+                                                                           micronutrient supplementation for women during pregnancy.
+  57. Sang Z, Chen W, Shen J, Tan L, Zhao N, Liu H, et al. Long-           Cochrane Database of Systematic Reviews 2019, Issue 3. Art. No:
+  term exposure to excessive iodine from water is associated               CD004905. [DOI: 10.1002/14651858.CD004905.pub6]
+  with thyroid dysfunction in children. Journal of Nutrition
+  2013;143(12):2038-43.                                                    70. Walsh V, Brown JV, McGuire W. Iodine supplementation for
+                                                                           the prevention of mortality and adverse neurodevelopmental
+  58. Huber G, Staub JJ, Meier C, Mitrache C, Guglielmetti M,              outcomes in preterm infants. Cochrane Database of
+  Huber P, et al. Prospective study of the spontaneous course of           Systematic Reviews 2019, Issue 2. Art. No: CD005253. [DOI:
+  subclinical hypothyroidism: prognostic value of thyrotropin,             10.1002/14651858.CD005253.pub3]
+  thyroid reserve, and thyroid antibodies. Journal of Clinical
+  Endocrinology and Metabolism 2002;87:3221-6. [DOI: 10.1210/              71. Angermayr L, Clar C. Iodine supplementation for preventing
+  jcem.87.7.8678]                                                          iodine deficiency disorders in children. Cochrane Database of
+                                                                           Systematic Reviews 2004, Issue CD003819. Art. No: CD003819.
+  59. Taylor PN, Okosieme OE. Iodine supplementation. In:                  [DOI: 10.1002/14651858.CD003819.pub3]
+  Pearce EN, editor(s). Iodine Deficiency Disorders and Their
+  Elimination. Springer International Publishing AG, 2017.                 72. Farebrother J, Naude CE, Nicol L, Sang Z, Yang Z,
+                                                                           Andersson M, et al. Systematic review of the effects of iodised
+  60. Mattei D, Pietrobelli A. Micronutrients and brain                    salt and iodine supplements on prenatal and postnatal growth:
+  development. Current Nutrition Reports 2019;8(2):99-107. [DOI:           study protocol. BMJ Open 2015;5(4):e007238. [DOI: 10.1136/
+  10.1007/s13668-019-0268-z]                                               bmjopen-2014-007238]
+  61. Black MM, Walker SP, Fernald LC, Andersen CT,                        73. Farebrother J, Naude CE, Nicol L, Andersson M,
+  DiGirolamo AM, Lu C, et al. Early childhood development                  Zimmermann MB. Iodised salt and iodine supplements for
+  coming of age: science through the life course. Lancet                   prenatal and postnatal growth: a rapid scoping of existing
+  2017;389(10064):77-90.                                                   systematic reviews. Nutrition Journal 2015;14:89. [DOI: 10.1186/
+                                                                           s12937-015-0079-z]
+  62. Velasco I, Bath SC, Rayman MP. Iodine as essential nutrient
+  during the first 1000 days of life. Nutrients 2018;10(3):290. [DOI:      74. Higgins JP, Lasserson T, Thomas J, Flemyng E, Churchill R.
+  10.3390/nu10030290]                                                      Methodological Expectations of Cochrane Intervention Reviews.
+                                                                           Cochrane: London, Version August 2023. Available from https://
+                                                                           community.cochrane.org/mecir-manual.
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       24
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+  75. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,            86. Hozo SP, Djulbegovic B, Hozo I. Estimating the mean
+  Mulrow CD, et al. The PRISMA 2020 statement: an updated                  and variance from the median, range, and the size of a
+  guideline for reporting systematic reviews. BMJ (Clinical                sample. BMC Medical Research Methodology 2005;5:13. [DOI:
+  Research Ed) 2021;372:n71. [DOI: 10.1136/bmj.n71]                        10.1186/1471-2288-5-13]
+
+  76. Velasco I, Rueda-Etxebarria M, Trak-Fellermeier MA,                  87. Kirkham JJ, Dwan KM, Altman DG, Gamble C, Dodd S,
+  Taylor P, Rabassa Bonet M, Rueda J-R, et al. Iodine                      Smyth R, et al. The impact of outcome reporting bias in
+  supplementation for preventing iodine deficiency disorders               randomised controlled trials on a cohort of systematic reviews.
+  in children and adolescents. Cochrane Database of                        BMJ (Clinical Research Ed) 2010;340:c365. [DOI: 10.1136/
+  Systematic Reviews 2023, Issue 4. Art. No: CD014475. [DOI:               bmj.c365]
+  10.1002/14651858.CD014475]
+                                                                           88. Sterne JA, Sutton AJ, Ioannidis JP, Terrin N, Jones DR, Lau J,
+  77. Spittle A, Orton J, Anderson PJ, Boyd R, Doyle LW.                   et al. Recommendations for examining and interpreting funnel
+  Early developmental intervention programmes provided                     plot asymmetry in meta-analyses of randomised controlled
+  post hospital discharge to prevent motor and cognitive                   trials. BMJ (Clinical Research Ed.) 2011;343:d4002.
+  impairment in preterm infants. Cochrane Database of
+  Systematic Reviews 2015, Issue 11. Art. No: CD005495. [DOI:              89. Wood L, Egger M, Gluud LL, Schulz KF, Jüni P, Altman DG,
+  10.1002/14651858.CD005495.pub4]                                          et al. Empirical evidence of bias in treatment effect estimates
+                                                                           in controlled trials with different interventions and outcomes:
+  78. Cochrane. How CENTRAL is created. https://                           meta-epidemiological study. BMJ (Clinical Research Ed.)
+  www.cochranelibrary.com/central/central-creation (accessed               2008;336(7644):601-5.
+  16 June 2020).
+                                                                           90. Deeks JJ, Higgins JP, Altman DG, editor(s). Chapter 10:
+  79. Consolidated Standards of Reporting Trials (CONSORT).                Analysing data and undertaking meta-analyses. In: Higgins
+  The CONSORT statement. https://www.consort-statement.org                 JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et
+  (accessed 25 July 2019).                                                 al, editor(s). Cochrane Handbook for Systematic Reviews of
+                                                                           Interventions Version 6.3 (updated February 2022). Cochrane,
+  80. Scherer RW, Meerpohl JJ, Pfeifer N, Schmucker C,                     2022. Available from https://www.cochrane.org/authors/
+  Schwarzer G, von Elm E. Full publication of results                      handbooks-and-manuals/handbook/archive/v6.3.
+  initially presented in abstracts. Cochrane Database of
+  Systematic Reviews 2018, Issue 11. Art. No: MR000005. [DOI:              91. Altman DG, Bland JM. Interaction revisited: the
+  10.1002/14651858.MR000005.pub4]                                          difference between two estimates. BMJ (Clinical Research Ed)
+                                                                           2003;326(7382):219. [PMID: 12543843]
+  81. Page MJ, Higgins JP, Sterne JAC. Chapter 13: Assessing
+  risk of bias due to missing results in a synthesis. In: Higgins          92. Malboosbaf R, Hosseinpanah F, Mojarrad M, Jambarsang S,
+  JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et                  Azizi F. Relationship between goiter and gender: a systematic
+  al, editor(s). Cochrane Handbook for Systematic Reviews of               review and meta-analysis. Endocrine 2013;43(3):539-47. [DOI:
+  Interventions Version 6.3 (updated February 2022). Cochrane,             10.1007/s12020-012-9831-8]
+  2022. Available from https://www.cochrane.org/authors/
+  handbooks-and-manuals/handbook/archive/v6.3.                             93. Lazarus JH. Monitoring iodine nutritional status: adults
+                                                                           or schoolchildren? Journal of Endocrinological Investigation
+  82. Hoffmann TC, Glasziou PP, Boutron I, Milne R, Perera R,              2021;44(2):383-5. [DOI: 10.1007/s40618-020-01313-6]
+  Moher D, et al. Better reporting of interventions: template for
+  intervention description and replication (TIDieR) checklist and          94. Wainwright P, Cook P. The assessment of iodine status
+  guide. BMJ (Clinical Research Ed) 2014;348:g1687.                        – populations, individuals and limitations. Annals of Clinical
+                                                                           Biochemistry 2019;56(1):7-14. [DOI: 10.1177/0004563218774816]
+  83. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+  Page MJ, et al, editor(s). Cochrane Handbook for Systematic              95. Phillips DI, Lusty TD, Osmond C, Church D. Iodine
+  Reviews of Interventions Version 6.3 (updated February 2022).            supplementation: comparison of oral or intramuscular
+  Cochrane, 2022. Available from https://www.cochrane.org/                 iodized oil with oral potassium iodide. International Journal of
+  authors/handbooks-and-manuals/handbook/archive/v6.3.                     Epidemiology 1988;17(1):142-7. [DOI: 10.1093/ije/17.1.142]
+
+  84. Flemyng E, Moore TH, Boutron I, Higgins JP, Hróbjartsson A,          96. Sankar R, Pandav CS, Ahmed FU, Rao P, Dwivedi MP,
+  Nejstgaard CH, et al. Using Risk of Bias 2 to assess results from        Desai V, et al. Review of experiences with iodized oil in national
+  randomised controlled trials: guidance from Cochrane. BMJ                programmes for control of iodine deficiency disorders. Indian
+  Evidence-Based Medicine 2023;28(4):260-6. [DOI: 10.1136/                 Journal of Pediatrics 1995;62(4):381-93.
+  bmjebm-2022-112102]
+                                                                           97. Schünemann HJ, Higgins JP, Vist GE, Glasziou P, Akl EA,
+  85. Bell ML, McKenzie JE. Designing psycho-oncology                      Skoetz N, et al. Chapter 14: Completing ‘Summary of findings’
+  randomised trials and cluster randomised trials: variance                tables and grading the certainty of the evidence. In: Higgins
+  components and intra-cluster correlation of commonly used                JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et
+  psychosocial measures. Psycho-Oncology 2013;22:1738-47.                  al, editor(s). Cochrane Handbook for Systematic Reviews of
+  [DOI: 10.1002/pon.3205]                                                  Interventions Version 6.3 (updated February 2022). Cochrane,
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       25
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+  2022. Available from https://www.cochrane.org/authors/                   109. Malone F, Strain JJ, Gray A, Rollins NC, Metebe K,
+  handbooks-and-manuals/handbook/archive/v6.3.                             Bangu N. Iodine supplementation: a comparison of oral and
+                                                                           intramuscular methods in the improvement of thyroid function
+  98. Review Manager (RevMan). Version 11.3.0. The Cochrane                and prophylaxis of goitre. Trace Elements and Electrolytes
+  Collaboration, 2026. Available at https://revman.cochrane.org.           1996;13(3):133-5.
+  99. GRADEpro GDT. Version Accessed 8 May 2025. Hamilton                  110. Abuye C, Hailemariam B, Tibeb HN, Urga K, Gebru H. The
+  (ON): McMaster University (developed by Evidence Prime), 2025.           effect of varying doses of oral iodized oil in the prophylaxis
+  Available from gradepro.org.                                             of endemic goitre in elementary schools children. Ethiopian
+                                                                           Medical Journal 1995;33(2):115-23. [PMID: 7601080]
+  100. Santesso N, Carrasco-Labra A, Langendam M,
+  Brignardello-Petersen R, Mustafa RA, Heus P, et al. Improving            111. Benmiloud M, Chaouki ML, Gutekunst R, Teichert HM,
+  GRADE evidence tables. Part 3: Detailed guidance for                     Wood WG, Dunn JT. Oral iodized oil for correcting iodine
+  explanatory footnotes supports creating and understanding                deficiency: optimal dosing and outcome indicator
+  GRADE certainty in the evidence judgments. Journal of Clinical           selection. Journal of Clinical Endocrinology and Metabolism
+  Epidemiology 2016;74:28-39. [PMID: 26796947]                             1994;79(1):20-4. [DOI: 10.1210/jcem.79.1.8027227] [PMID:
+                                                                           8027227]
+  101. Santesso N, Glenton C, Dahm P, Garner P, Akl EA,
+  Alper B, et al. GRADE guidelines 26: Informative statements              112. Furnée CA, Pfann GA, West CE, van der Haar F, van
+  to communicate the findings of systematic reviews of                     der Heide D, Hautvast JG. New model for describing urinary
+  interventions. Journal of Clinical Epidemiology 2020;119:126-35.         iodine excretion: its use for comparing different oral
+  [PMID: 31711912]                                                         preparations of iodized oil. American Journal of Clinical Nutrition
+                                                                           1995;61(6):1257-62. [DOI: 10.1093/ajcn/61.6.1257] [PMID:
+  102. Shrestha RM. Effect of iodine and iron supplementation
+                                                                           7762527]
+  on physical, psychomotor and mental development in primary
+  school children in Malawi. Human Nutrition & Health VLAG                 113. Phillips DI, Lusty TD, Osmond C, Church D. Iodine
+  1994. [DOI: 10.18174/202326]                                             supplementation: comparison of oral or intramuscular iodized
+                                                                           oil with oral potassium iodide. A controlled trial in Zaire.
+  103. Zimmermann MB, Connolly K, Bozo M, Bridson J,
+                                                                           International Journal of Epidemiology 1988;17(1):142-7. [DOI:
+  Rohner F, Grimci L. Iodine supplementation improves cognition
+                                                                           10.1093/ije/17.1.142] [PMID: 2838426]
+  in iodine-deficient schoolchildren in Albania: a randomized,
+  controlled, double-blind study. American Journal of Clinical             114. Phillips DI, Osmond C. Iodine supplementation with
+  Nutrition 2006;83(1):108-14. [DOI: 10.1093/ajcn/83.1.108] [PMID:         oral or intramuscular iodized oil. A two-year follow-up of
+  16400058]                                                                a comparative trial. International Journal of Epidemiology
+                                                                           1989;18(4):907-10. [DOI: 10.1093/ije/18.4.907] [PMID: 2559897]
+  104. Huda SN, Grantham-McGregor SM, Tomkins A. Cognitive
+  and motor functions of iodine-deficient but euthyroid children           115. Todd CH, Dunn JT. Intermittent oral administration
+  in Bangladesh do not benefit from iodized poppy seed oil                 of potassium iodide solution for the correction of
+  (Lipiodol). Journal of Nutrition 2001;131(1):72-7. [DOI: 10.1093/        iodine deficiency. American Journal of Clinical Nutrition
+  jn/131.1.72] [PMID: 11208941]                                            1998;67(6):1279-83. [DOI: 10.1093/ajcn/67.6.1279] [PMID:
+                                                                           9625105]
+  105. Bautista A, Barker PA, Dunn JT, Sanchez M, Kaiser DL. The
+  effects of oral iodized oil on intelligence, thyroid status, and         116. Eltom M, Karlsson FA, Kamal AM, Boström H, Dahlberg PA.
+  somatic growth in school-age children from an area of endemic            The effectiveness of oral iodized oil in the treatment
+  goiter. American Journal of Clinical Nutrition 1982;35(1):127-34.        and prophylaxis of endemic goiter. Journal of Clinical
+  [DOI: 10.1093/ajcn/35.1.127] [PMID: 6278919]                             Endocrinology and Metabolism 1985;61(6):1112-7. [DOI: 10.1210/
+                                                                           jcem-61-6-1112] [PMID: 2997259]
+  106. Cobra C, Muhilal, Rusmil K, Rustama D, Djatnika,
+  Suwardi SS, et al. Infant survival is improved by oral iodine            117. Scrimshaw NS, Cabezas A, Castillo F, Méndez J. The effects
+  supplementation. Journal of Nutrition 1997;127(4):574-8. [DOI:           of the administration of potassium iodate, potassium iodide
+  10.1093/jn/127.4.574] [PMID: 9109607]                                    and placebo tablets on endemic goiter and protein bound
+                                                                           iodine levels in school children. Lancet 1953;265 (6778):166-8.
+  107. Furnée CA, West CE, van Der Haar F, Hautvast JG. Efficacy
+                                                                           [DOI: 10.1016/s0140-6736(53)90108-1] [PMID: 13070578]
+  of oral iodised oil is associated with anthropometric status in
+  severely iodine-deficient schoolchildren in rural Malawi. British        118. Eftekhari MH, Simondon KB, Jalali M, Keshavarz SA,
+  Journal of Nutrition 2000;84(3):345-52. [PMID: 10967613]                 Elguero E, et al. Effects of administration of iron, iodine
+                                                                           and simultaneous iron-plus-iodine on the thyroid hormone
+  108. Gordon RC, Rose MC, Skeaff SA, Gray AR, Morgan KM,
+                                                                           profile in iron-deficient adolescent Iranian girls. European
+  Ruffman T. Iodine supplementation improves cognition in
+                                                                           Journal of Clinical Nutrition 2006;60(4):545-52. [DOI: 10.1038/
+  mildly iodine-deficient children. American Journal of Clinical
+                                                                           sj.ejcn.1602349] [PMID: 16340950]
+  Nutrition 2009;90(5):1264-71. [DOI: 10.3945/ajcn.2009.28145]
+  [PMID: 19726593]                                                         119. Zimmermann MB, Jooste PL, Mabapa NS, Mbhenyane X,
+                                                                           Schoeman S, et al. Treatment of iodine deficiency in school-
+                                                                           age children increases insulin-like growth factor (IGF)-I and
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       26
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+           Cochrane          Trusted evidence.
+                             Informed decisions.
+           Library           Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+  IGF binding protein-3 concentrations and improves somatic                 of the thyroid and reduces the goiter rate. American Journal
+  growth. Journal of Clinical Endocrinology and Metabolism                  of Clinical Nutrition 2007;86(4):1040-4. [DOI: 10.1093/
+  2007;92(2):437-42. [DOI: 10.1210/jc.2006-1901] [PMID:                     ajcn/86.4.1040] [PMID: 17921382]
+  17118996]
+                                                                            124. Pretell EA, Moncloa F, Salinas R, Kawano A, Guerra-
+  120. Kurtoğlu S, Köroğlu Ş, Baştuğ O, Daar G, Yıkılmaz A,                 Garcia R, Gutierrez L, et al. Prophylaxis and treatment of
+  Elmalı F. The comparison of thyroxine versus thyroxine plus               endemic goiter in Peru with iodized oil. Journal of Clinical
+  oral iodine in the treatment of congenital hypothyroidism                 Endocrinology and Metabolism 1969;29(12):1586-95. [DOI:
+  due to iodine deficiency. Hormone Research in Paediatrics                 10.1210/jcem-29-12-1586] [PMID: 4310499]
+  2014;81(6):409-15. [DOI: 10.1159/000358878] [PMID: 24776962]
+                                                                            125. Tonglet R, Bourdoux P, Minga T, Ermans AM. Efficacy of
+  121. Vanderpas JB, Rivera-Vanderpas MT, Bourdoux P,                       low oral doses of iodized oil in the control of iodine deficiency
+  Luvivila K, Lagasse R, Perlmutter-Cremer N, et al. Reversibility of       in Zaire. New England Journal of Medicine 1992;326(4):236-41.
+  severe hypothyroidism with supplementary iodine in patients               [DOI: 10.1056/NEJM199201233260405] [PMID: 1309390]
+  with endemic cretinism. New England Journal of Medicine
+  1986;315(13):791-5. [DOI: 10.1056/NEJM198609253151302]                    126. van den Briel T, West CE, Bleichrodt N, van de Vijver FJ,
+  [PMID: 3018564]                                                           Ategbo EA, Hautvast JG. Improved iodine status is associated
+                                                                            with improved mental performance of schoolchildren in Benin.
+  122. Untoro J, Schultink W, West CE, Gross R, Hautvast JG.                American Journal of Clinical Nutrition 2000;72(5):1179-85. [DOI:
+  Efficacy of oral iodized peanut oil is greater than that of iodized       10.1093/ajcn/72.5.1179] [PMID: 11063446]
+  poppy seed oil among Indonesian schoolchildren. American
+  Journal of Clinical Nutrition 2006;84(5):1208-14. [DOI: 10.1093/          127. Bouhouch RR, Bouhouch S, Cherkaoui M, Aboussad A,
+  ajcn/84.5.1208] [PMID: 17093176]                                          Stinca S, et al. Direct iodine supplementation of infants
+                                                                            versus supplementation of their breastfeeding mothers: a
+  123. Zimmermann MB, Jooste PL, Mabapa NS, Schoeman S,                     double-blind, randomised, placebo-controlled trial. Lancet
+  Biebinger R, et al. Vitamin A supplementation in iodine-                  Diabetes & Endocrinology 2014;2(3):197-209. [DOI: 10.1016/
+  deficient African children decreases thyrotropin stimulation              S2213-8587(13)70155-4] [PMID: 24622750]
+
+ADDITIONAL TABLES
+
+Table 1. Overview of Synthesis and Included Studies (OSIS) table, sorted alphabetically
+ Study           Study de-       Key                    Population                Outcome do-            Specific                Time point
+ name (Year)     sign                                                             mains                                          of
+                                 details of             (Sample size:                                    outcome
+ Country of                                                                       with available                                 measure-
+ conduct                         intervention           Intervention/             data                   measure                 ment
+                                 (Control)              Control)                  (Synthesis
+
+                                                                                  method/metric)
+
+ Bautista        RCT             • 1 mL oral dose       Children between 5.5      • Cognitive            IQ (Stanford-Binet      6, 12, 18,
+ 1982                              of iodised pop-      and 12 years, all with      function             test)                   and 22
+                                   py seed oil con-     some degree of thy-       • Weight                                       months
+ Bolivia                           taining 475 mg       roid enlargement          • Height
+                                   iodine
+                                                        (100/100)                 • Goitre
+                                 • (Placebo)
+
+ Cobra 1997      RCT             • Oral iodised oil     Infants 6 to 10 weeks     • Infant survival      -                       1, 2, 4, and
+                                   (100 mg) at          old, clinically euthy-                                                   6 months
+ Indonesia                         about 6 weeks        roid
+                                   of age
+                                 • (Placebo)            (307/310)
+
+
+ Furnee          RCT             • 1 mL Lipiodol        Children 8 to 10          • Weight               -                       40 weeks
+ 2000                              Ultraflude oral-     years old, apparently     • Height
+                                   ly (490 g I/L)       healthy,                  • Weight for age
+ Malawi                          • (Placebo)                                        (Z-score)
+                                                        from a severely io-
+                                                        dine deficient district   • Height for age
+                                                                                    (Z-score)
+                                                        (202/35)
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                          27
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+          Cochrane           Trusted evidence.
+                             Informed decisions.
+          Library            Better health.                                                              Cochrane Database of Systematic Reviews
+
+
+Table 1. Overview of Synthesis and Included Studies (OSIS) table, sorted alphabetically (Continued)
+                                                                                 • Goitre
+
+ Gordon          RCT             • A daily tablet of   Healthy children          • Cognitive             Components of           28 weeks
+ 2009                              150 μg of potas-    aged 10 to 13 years         function              Wechsler Intelligence
+                                   sium iodate for                                                       Scale: picture con-
+ New                               28 weeks            (93/91)                                           cepts, letter-number
+ Zealand                         • (Placebo)                                                             sequencing, matrix
+                                                                                                         reasoning and sym-
+                                                                                                         bol search
+
+ Huda 2001       RCT             • Iodine 400 mg       Children in prima-        • Cognitive             • Verbal fluency        4 months
+                                   of oral Lipiodol    ry schools with T4          function              • Digit span
+ Bangladesh                      • (Placebo)           levels lower than 51      • Weight                • French learning
+                                                       nmol/L (mean age          • Serum thyrox-           test
+                                                       9.8 years)                  ine (T4)              • Corsi blocks
+                                                       (156/149)                 • Thyroid-stim-         • Raven's Coloured
+                                                                                   ulating hor-            Progressive Matri-
+                                                                                   mone (TSH)              ces
+                                                                                                         • Symbol modali-
+                                                                                                           ties test
+                                                                                                         • Modified Stroop
+
+ Malone          RCT             • Iodine 480 mg       Children aged 6 to 17     • Goitre                -                       3 months
+ 1996                              of oral Lipiodol    years in a region with    • Serum thyrox-
+                                 • Iodine 480 mg       a high rate of endem-       ine (T4)
+ Tanzania                          of intramuscu-      ic goitre                 • Thyroid-stim-
+                                   lar Lipiodol        (mean age 9.8 years)        ulating hor-
+                                 • (Placebo)           (90/90/90)
+                                                                                   mone (TSH)
+
+
+ Shrestha        RCT             • Single dose of      Children aged 6 to 8      • Cognitive             Mental performance      10 months
+ 1994                              iodised oil (490    years                       function              tests: fluency in
+                                   mg I/mL)                                      • Weight                animal and peo-
+ Malawi                          • Iron     tablets    (79/81/82/82)                                     ple's names, exclu-
+                                                                                 • Height
+                                   (ferrous     sul-                                                     sion, quantity, ver-
+                                   phate, 60 mg                                                          bal meaning, visual
+                                   Fe)                                                                   memory, closure
+                                 • Iodine plus iron
+                                 • (Placebo)
+
+ Zimmer-         RCT             • 1 oral dose of      10- to 12-year-old        • Cognitive             • Raven’s Coloured      24 weeks
+ mann 2006                         400 mg iodine       children                    function                Progressive Matri-
+                                 • (Placebo)                                     • Weight for age          ces
+ Albania                                               (159/151)                   (Z-score)             • 3 subscales of
+                                                                                 • Height for age          the Wechsler Intel-
+                                                                                   (Z-score)               ligence Scale for
+                                                                                 • Thyroid vol-            Children: Coding,
+                                                                                   ume                     Symbol     search,
+                                                                                                           Digit span
+                                                                                 • Whole-blood
+                                                                                   thyrotropin           • Rapid object nam-
+                                                                                   (TSH)                   ing
+                                                                                 • Serum       to-       • Bead threading
+                                                                                   tal thyroxine         • Rapid       target
+                                                                                   (TT4)                   marking
+
+
+I: iodine; IQ: intelligence quotient; RCT: randomised controlled trial
+
+
+Iodine supplementation for preventing iodine deficiency disorders in children and adolescents (Review)                                       28
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+

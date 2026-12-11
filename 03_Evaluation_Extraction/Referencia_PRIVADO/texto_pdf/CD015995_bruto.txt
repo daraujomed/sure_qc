@@ -1,0 +1,3812 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Continuation versus discontinuation of intravenous oxytocin in the
+active phase of labour (Review)
+Boie S, Uldbjerg N, Bor P, Thornton JG, Le Ray C, Glavind J, Goffinet F, Girault A
+
+Boie S, Uldbjerg N, Bor P, Thornton JG, Le Ray C, Glavind J, Goffinet F, Girault A.
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour.
+Cochrane Database of Systematic Reviews 2026, Issue 8. Art. No.: CD015995.
+DOI: 10.1002/14651858.CD015995.pub2.
+
+www.cochranelibrary.com
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+ADDITIONAL INFORMATION.........................................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+7
+8
+8
+13
+14
+17
+18
+22
+23
+24
+24
+26
+30
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Continuation versus discontinuation of intravenous oxytocin in the
+active phase of labour
+Sidsel Boie1,2a, Niels Uldbjerg2,3b, Pinar Bor2,3c, Jim G Thornton4d, Camille Le Ray5,6e, Julie Glavind2,3f, François Goffinet5,6g, Aude
+Girault5,6h
+1Department of Obstetrics and Gynecology, Regional Hospital of Randers, Randers, Denmark. 2Department of Clinical Medicine, Aarhus
+
+University, Aarhus, Denmark. 3Department of Obstetrics and Gynecology, Aarhus University Hospital, Aarhus N, Denmark. 4Division
+of Child Health, Obstetrics and Gynaecology, School of Medicine, University of Nottingham, Nottingham, UK. 5Port Royal Maternity
+Hospital, Assistance Publique des Hôpitaux de Paris – Université Paris Cité, Paris, France. 6Obstetrical, Perinatal, Pediatric Life Course
+Epidemiology Research Team (OPPaLE), Centre for Research in Epidemiology and Statistics (CRESS), Inserm, Université Paris Cité, Paris,
+France
+aORCID iD: https://orcid.org/0000-0002-8725-2117. bORCID iD: https://orcid.org/0000-0002-6449-6426. cORCID iD: https://
+
+orcid.org/0000-0001-5841-5418. dORCID iD: https://orcid.org/0000-0001-9764-6876. eORCID iD: https://orcid.org/0000-0003-3653-4795.
+fORCID iD: https://orcid.org/0000-0002-9856-6621. gORCID iD: https://orcid.org/0000-0001-9643-0299. hORCID iD: https://
+orcid.org/0000-0002-6101-1200
+Contact: Sidsel Boie, sidselboie@clin.au.dk.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New, published in Issue 8, 2026.
+Citation: Boie S, Uldbjerg N, Bor P, Thornton JG, Le Ray C, Glavind J, Goffinet F, Girault A. Continuation versus discontinuation of
+intravenous oxytocin in the active phase of labour. Cochrane Database of Systematic Reviews 2026, Issue 8. Art. No.: CD015995. DOI:
+10.1002/14651858.CD015995.pub2.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Intravenous oxytocin is widely used to induce labour or to augment labour (i.e. enhance contractions to promote progression), with
+approximately one-quarter of pregnant women at term receiving the medication. While continuous administration of intravenous oxytocin
+stimulation from induction until birth is recommended by most clinical guidelines, this may increase the risk of uterine hyperstimulation,
+foetal distress, and adverse maternal and neonatal outcomes. Discontinuation of oxytocin in the active phase of labour could reduce these
+risks without compromising labour progression. However, evidence from randomised trials is conflicting, and optimal management is
+unclear.
+Objectives
+To assess the effects of the discontinuation of intravenous oxytocin stimulation in pregnant women during the active phase of induced
+or augmented labour.
+Search methods
+We searched the Cochrane Central Register of Controlled Trials (CENTRAL), PubMed, Embase, Scopus, and Web of Science Core Collection,
+as well as ClinicalTrials.gov and the WHO International Clinical Trials Registry Platform. We also screened reference lists of included studies
+and relevant reviews, and contacted trial authors for additional data. No language or date restrictions were applied. The last search was
+conducted on 17 November 2025.
+Eligibility criteria
+We included randomised controlled trials comparing continuation versus discontinuation (or placebo) of intravenous oxytocin in the active
+phase of labour (≥ 4 cm cervical dilation) in term singleton pregnant women undergoing labour induction or augmentation. No restrictions
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+to inclusion were applied regarding parity, maternal age, comorbidities, labour setting, or presence or absence of previous caesarean
+section.
+Outcomes
+The critical outcome was caesarean section. Important maternal outcomes included instrumental vaginal birth (vacuum extraction or
+forceps delivery), postpartum haemorrhage, maternal infection, maternal satisfaction, duration of the active phase of labour, uterine
+hyperstimulation (tachysystole with abnormal CTG (cardiotocography)), and uterine tachysystole with normal CTG. Important neonatal
+outcomes included admission to neonatal unit, hypoxic ischaemic encephalopathy or therapeutic hypothermia, neonatal infection,
+perinatal death, acidotic cord blood gases (arterial pH < 7.10), and Apgar score < 7 at five minutes.
+Risk of bias
+Two review authors independently assessed the risk of bias for each trial using Cochrane’s risk of bias tool RoB 1, following the
+criteria outlined in the Cochrane Handbook for Systematic Reviews of Interventions. We assessed random sequence generation, allocation
+concealment, blinding, incomplete outcome data, selective reporting, and other potential sources of bias. We resolved disagreements
+through discussion or by involving a third review author. We assessed potentially eligible and included trials using the Cochrane Pregnancy
+and Childbirth Trustworthiness Screening Tool.
+Synthesis methods
+For dichotomous outcomes, we calculated risk ratios (RR) with 95% confidence intervals (CIs). For continuous outcomes, we calculated
+mean differences (MDs) with 95% CIs. For our primary analysis, we used the fixed-effect model, implemented using the Mantel-Haenszel
+method for dichotomous outcomes and inverse variance for continuous outcomes. We prespecified random-effects meta-analysis as a
+secondary analysis to explore the robustness of the findings in the presence of between-study heterogeneity. We conducted sensitivity
+and subgroup analyses for the critical outcome only. We assessed statistical heterogeneity using Tau2, I2 and Chi2 statistics. We evaluated
+the certainty of evidence using the GRADE approach for the prespecified outcomes included in our summary of findings table.
+Included studies
+During the study selection process, we placed 10 studies in the 'awaiting classification' category because we needed additional information
+to assess eligibility or trial trustworthiness. These studies could potentially change the review’s conclusions once verified and incorporated.
+This review includes a total of nine trials evaluating nine comparisons and involving 4814 women. The overall risk of bias of included trials
+varied. Several studies were open label, and allocation concealment was unclear in some. The certainty of evidence ranged from high to
+low, mainly due to risk of bias, inconsistency, and imprecision across studies.
+Synthesis of results
+Discontinuation of oxytocin at the onset of the active phase of induced or augmented labour may make little or no difference to the risk of
+caesarean section compared with continuation (RR 0.98, 95% CI 0.85 to 1.13; I2 = 5%; 8 studies, 4710 participants; low-certainty evidence).
+In a sensitivity analysis for the critical outcome excluding trials with high risk of bias in one or more domains, only one trial remained (RR
+1.17, 95% CI 0.90 to 1.53; 1198 women).
+Discontinuation makes little or no difference to the risk of instrumental vaginal birth (RR 1.05, 95% CI 0.90 to 1.21; I2 = 0%; 5 studies,
+3776 participants; high-certainty evidence). The duration of the active phase of labour may be longer after discontinuation, with a mean
+difference of 34.72 minutes compared to continued stimulation, but the certainty of this evidence is very low (MD 34.72, 95% CI 26.34 to
+43.11; I2 = 82%; 8 studies, 4141 participants; very low-certainty evidence). Discontinuation may reduce uterine hyperstimulation (RR 0.65,
+95% CI 0.55 to 0.77; I2 = 56%; 3 studies, 1371 participants; low-certainty evidence).
+Discontinuation makes little or no difference to admission to a neonatal unit (RR 0.98, 95% CI 0.76 to 1.27; I2 = 0%; 7 studies, 4606
+participants; high-certainty evidence) or acidotic cord gasses at birth (arterial pH < 7.10) (RR 1.01, 95% CI 0.75 to 1.35; I2 = 0%; 6 studies,
+4086 participants; high-certainty evidence).
+Discontinuation probably makes little or no difference to the risk of having an Apgar score less than seven at five minutes (RR 0.92, 95% CI
+0.40 to 2.11; I2 = 0%; 5 studies, 2096 participants; moderate-certainty evidence).
+Authors' conclusions
+Discontinuation of oxytocin in the active phase of induced or augmented labour may have little or no effect on caesarean birth and has
+little or no effect on instrumental birth. It may reduce uterine hyperstimulation at the expense of a longer duration of the active phase
+of labour, but this evidence is of very low certainty. The discontinuation strategy appears safe for both mother and baby, provided that
+adequate monitoring of uterine activity and foetal heart rate is maintained.
+Funding
+None
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Registration
+The protocol for this Cochrane review was published in November 2024.
+
+PLAIN LANGUAGE SUMMARY
+When oxytocin into a vein is used to help a pregnant woman have her baby, is it better to stop it or continue it once active labour
+has started?
+Key messages
+• When a pregnant woman has been given the medicine oxytocin into a vein to start or progress labour, stopping the oxytocin once she
+is in active labour, rather than continuing oxytocin until the baby is delivered, may make little or no difference to whether a caesarean
+section (delivery through cut in the tummy) is needed, and it seems to be safe for both mother and baby.
+• Stopping the oxytocin when active labour begins may help avoid excessive contractions and reduce unnecessary exposure to
+medication, but it may mean that labour lasts longer, although the result for duration of labour was very uncertain.
+• Decisions about whether to continue or stop oxytocin should be discussed with healthcare professionals and take into account the
+clinical situation (including labour progress, contractions, current condition of woman and baby), the monitoring that is available, and
+the woman’s preferences.
+What is oxytocin?
+In pregnant women, when near the time to deliver their baby ('term', which is after 37 weeks of pregnancy), artificial oxytocin is a medicine
+that is used to start the womb (uterus) contractions needed for labour or to make them stronger. It is often given through a drip into a vein.
+Once active labour is established (which is when the cervix has opened (dilated) at least 4 cm and contractions are happening regularly), it
+is thought that the body produces enough natural oxytocin to keep labour progressing. Continuing to give artificial oxytocin once a woman
+is in active labour may make contractions too frequent or too strong, which may cause stress to the baby and potentially increase the
+likelihood of a woman needing to have a caesarean section (cut across the tummy to get the baby out).
+What did we want to find out?
+We wanted to know whether stopping oxytocin once labour is active decreases the risk of caesarean, and whether it has any benefits or
+harms for mothers or babies.
+What did we do?
+We looked for studies that compared the two approaches in women with a term singleton pregnancy (that is, one baby, not having twins
+or triplets) who were receiving oxytocin for induction or to speed up labour, so that we could find out whether it is better to:
+• stop oxytocin once the active phase of labour begins, or
+• continue oxytocin until birth?
+We searched for evidence up to 17 November 2025. We combined study results where possible to give us the maximum information. We
+assessed how trustworthy each study is and how confident we can be in the results, based on factors such as the size of the studies, whether
+they were well designed and carried out, and how precise their results were.
+What did we find?
+We included nine studies involving 4814 women. The studies took place in hospitals in Denmark, France, India, Iran, Israel, Thailand, Turkey,
+and the USA. The studies used several different definitions of active labour.
+Main results
+Stopping oxytocin during the active phase of labour:
+• may make little or no difference to the number of caesarean births (8 studies, 4710 women);
+• makes little or no difference to the number of instrumental births (5 studies, 3776 women); and
+• may reduce the risk of contractions that are too frequent or too strong (called uterine tachysystole or hyperstimulation) (3 studies, 1371
+women); but
+• labour was about 35 minutes longer on average when oxytocin was stopped, though this result was very uncertain (8 studies, 4141
+women).
+In addition, during the active phase of labour, there is:
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+• no clear difference between continuation and discontinuation of oxytocin for Apgar scores (a quick assessment of how well a baby is
+doing after birth) (5 studies, 2096 women);
+• no clear difference between continuation and discontinuation of oxytocin for signs of reduced oxygen supply to the baby before birth,
+measured by testing the blood from the umbilical cord after birth (6 studies 4086 women); and
+• probably little to no difference between continuation and discontinuation of oxytocin in admission to the neonatal unit (7 studies, 4606
+women).
+What are the limitations of the evidence?
+The reliability of the evidence varied a lot. We were sure about the results for instrumental births, Agpar scores, and reduced oxygen supply
+to the baby before birth, and quite sure about the results for neonatal unit admission. We were a little unsure about the results for caesarean
+section and uterine hyperstimulation, and very unsure about the results for the duration of the active phase of labour. Some reasons for
+uncertainty were that:
+• study participants knew which group they were in, that is, whether oxytocin was continued or stopped, and this may have affected the
+results;
+• studies used different definitions for the measures they reported, such as the active phase of labour, uterine tacysystole, and uterine
+hyperstimulation; and
+• how long the pregnant women were in labour varied across the studies.
+How up to date is this evidence?
+The evidence is up to date to 17 November 2025.
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Discontinuation versus continuation of intravenous oxytocin stimulation in the active phase of labour
+
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with discontinuation of
+oxytocin
+
+Caesarean section
+
+135 per 1000
+
+132 per 1000
+(115 to 153)
+
+RR 0.98
+(0.85 to 1.13)
+
+4710
+(8 RCTs)
+
+⊕⊕⊝⊝
+Lowa,b
+
+Discontinuation of oxytocin stimulation in the active
+phase of labour may make little to no difference to the
+risk of caesarean section compared with continuous
+stimulation.
+
+Instrumental
+vaginal birth
+
+156 per 1000
+
+164 per 1000
+(140 to 189)
+
+RR 1.05
+(0.90 to 1.21)
+
+3776
+(5 RCTs)
+
+⊕⊕⊕⊕
+High
+
+Discontinuation of oxytocin in the active phase of labour
+makes little to no difference on the risk of instrumental
+vaginal birth compared to continuous stimulation.
+
+Duration of the
+active phase of
+labour
+
+The mean duration of the active phase of
+labour ranged
+from 95 to
+336.57 minutes
+
+MD 34.72 minutes more
+(26.34 more to
+43.11 more)
+
+-
+
+4141
+(8 RCTs)
+
+⊕⊝⊝⊝
+Very lowb,c,d
+
+Discontinuation of oxytocin may increase the duration
+of the active phase of labour by a mean of 34.72 minutes
+compared with continued stimulation, however the certainty of evidence is very low.
+
+Uterine hyperstimulation
+
+346 per 1000
+
+225 per 1000
+(190 to 266)
+
+RR 0.65
+(0.55 to 0.77)
+
+1371
+(3 RCTs)
+
+⊕⊕⊝⊝
+Lowb,e
+
+Discontinuation may reduce the risk of uterine hyperstimulation during labour compared to continuous stimulation, but this result should be interpreted
+with caution due to substantial heterogeneity. Uterine
+tachysystole and uterine hyperstimulation were reported differently across trials, perhaps because they represent a continuum of the same condition. We did not
+modify the prespecified outcomes, but this limitation
+should be acknowledged.
+
+5
+
+Cochrane Database of Systematic Reviews
+
+Risk with continuation of
+oxytocin
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: term singleton women receiving intravenous oxytocin stimulation in the active phase of induced or augmented labour
+Setting: hospital settings across Denmark, France, India, Iran, Israel, Thailand, Turkey, and the USA
+Intervention: discontinuation of oxytocin
+Comparison: continuation of oxytocin
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Discontinuation versus continuation of intravenous oxytocin stimulation in the active phase of
+labour
+
+Library
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+RR 0.98
+(0.76 to 1.27)
+
+4606
+(7 RCTs)
+
+⊕⊕⊕⊕
+High
+
+Discontinuation of oxytocin in the active phase of labour
+makes little or no difference to the risk of admission to
+neonatal unit
+
+Neonatal: acidotic cord
+gasses at birth
+(arterial umbilical pH < 7.10)
+
+42 per 1000
+
+42 per 1000
+(32 to 57)
+
+RR 1.01
+(0.75 to 1.35)
+
+4086
+(6 RCTs)
+
+⊕⊕⊕⊕
+High
+
+Discontinuation of oxytocin in the active phase of labour
+makes little to no difference to the risk of acidotic cord
+gasses at birth compared to continuous stimulation.
+
+Neonatal: Apgar
+less than seven
+at five minutes
+
+11 per 1000
+
+10 per 1000
+(4 to 22)
+
+RR 0.92
+(0.40 to 2.11)
+
+2096
+(5 RCTs)
+
+⊕⊕⊕⊝
+Moderatef
+
+Discontinuation of oxytocin in the active phase of labour
+probably makes little to no difference to the risk of apgar score less than seven at five minutes compared to
+continuous stimulation.
+
+Cochrane
+
+48 per 1000
+(37 to 62)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+49 per 1000
+
+Library
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Neonatal: admission to the
+neonatal unit
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; MD: mean difference; RR: risk ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_459312428568632051.
+a The outcome was downgraded one level due to imbalanced post randomisation dropout (risk of bias). An imbalance between groups was observed, as some women underwent
+
+6
+
+Cochrane Database of Systematic Reviews
+
+caesarean section before reaching the active phase of labour and therefore did not receive the allocated intervention.
+b The included studies varied in size. The smaller studies consistently showed a positive effect of discontinuation, whereas the larger studies did not demonstrate a clear or
+statistically certain effect. However, small studies showing no effect or potential harm may have remained unpublished, suggesting a risk of publication bias. Furthermore, seven
+studies remained in the “awaiting classification” category because they did not meet the trustworthiness criteria. It is possible that data from these studies could influence the
+results. The certainty of the evidence was therefore downgraded by one level due to concerns regarding publication bias.
+c The proportion of information from results at high risk of bias is sufficient to affect the interpretation of results. The level of evidence was therefore downgraded one level.
+d Substantial heterogeneity may be present, and care should be taken when interpreting the result, I2=82%. The level of evidence was therefore downgraded one level due to
+inconsistency.
+e Substantial heterogeneity may be present, and care should therefore be taken when interpreting the result, I2=56%. The level of evidence was therefore downgraded one level
+due to inconsistency.
+f The studies included report only few events and thus have wide confidence intervals. The level of evidence was therefore downgraded one level due to imprecision.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Oxytocin use in labour
+Intravenous oxytocin administration enhances uterine
+contractions, and this synthetic hormone is commonly used for
+pregnant women during labour [1, 2]. The indications are either
+labour augmentation (due to labour dystocia, which is slow or
+absent progress during labour) or labour induction. Oxytocin
+administration is associated with a risk of uterine hyperstimulation
+(uterine tachysystole defined as ≥ 6 contractions per 10 minutes for
+a 30-minute period, combined with pathological foetal heart rate),
+which jeopardises the oxygen supply to the foetus [3]. This may lead
+to the need for immediate birth (caesarean section or instrumental
+vaginal birth (i.e. use of vacuum or ventouse)) [4].
+Indication for labour induction
+Indications for labour induction can be foetal (such as postterm pregnancy and growth restriction), maternal (such as
+hypertensive disorders and previous foetal death), or both (such
+as preeclampsia, spontaneous rupture of membranes, large
+for gestational age, or diabetes). The overall consideration is
+the potential benefit of ending pregnancy versus the potential
+drawbacks associated with labour induction. These weighing
+considerations may vary across different populations, including
+vulnerable and disadvantaged groups. For instance, women with
+limited access to health care or those from socioeconomically
+disadvantaged backgrounds may face higher risks and different
+outcomes from oxytocin use due to disparities in prenatal care and
+monitoring during labour [5].
+Technical aspects of labour induction and augmentation
+In addition to acceptance by the pregnant woman and
+a consideration of indications and contraindications, labour
+induction includes two technical elements: 1) cervical priming (in
+the case of an unripe cervix) and 2) stimulation of contractions
+(under the presumption of a ripe cervix). Cervical priming can
+be achieved either by prostaglandins (including misoprostol) or
+by mechanical methods (including balloons and laminaria sticks).
+Labour contractions may be induced by artificial rupture of
+membranes or by oxytocin administration or both [6, 7, 8].
+When using oxytocin, most guidelines recommend a low-dose
+protocol including a stepwise increase to a maximum of 20 to 30
+mU/min. Furthermore, they recommend continued assessment of
+foetal wellbeing and continued oxytocin stimulation until birth [9].
+In the case of uterine tachysystole, the infusion should be reduced
+or discontinued. Approaches for oxytocin stimulation other than
+continuous stimulation are pulsatile administration, an automatic
+feedback controlled oxytocin infusion system, high dose, and
+discontinuation when the active phase of labour is reached [10,
+11, 12, 13]. These alternative approaches aim to reduce the risk
+of adverse outcomes, such as caesarean section, postpartum
+haemorrhage, and instrumental vaginal births, by minimising the
+incidence of uterine hyperstimulation and improving overall foetal
+and maternal outcomes.
+Labour is divided into three stages: from labour onset to complete
+cervical dilatation; from complete dilatation to birth of the neonate;
+and from neonatal birth to placental delivery [14]. The first stage
+
+Cochrane Database of Systematic Reviews
+
+of labour is divided into the latent and active phases. The latent
+phase begins with labour contractions and ends when the active
+phase is reached, but no clear consensus on the definition of the
+active phase exists [15]. One definition of the active phase of labour
+is a combination of regular contractions with a cervical examination
+that confirms complete effacement and dilation of at least 6 cm
+[16]. Another definition of the active phase of labour is regular
+painful contractions combined with progressive cervical dilation of
+at least 4 cm [17].
+Adverse effects of oxytocin
+Since 2018, the Institute for Safe Medication Practice has listed
+oxytocin as one of the most dangerous medications used in an
+acute care setting [18]. The primary reason for this is the risk of
+uterine tachysystole causing a risk of foetal asphyxia, long-term
+disability, and even perinatal death [3, 4]. Continuous oxytocin
+administration, particularly at high doses or over prolonged
+periods, can potentially increase these risks.
+Furthermore, oxytocin stimulation may increase the risk of
+postpartum haemorrhage [19], and may hypothetically have an
+adverse effect on the establishment and duration of breastfeeding
+[20]. Postpartum haemorrhage is a critical concern, as it can lead
+to severe maternal morbidity and mortality, particularly in settings
+with limited resources. Maternal infections and satisfaction during
+the birthing process are also significant considerations, as they
+impact both the immediate and long-term health and wellbeing
+of the mother. Instrumental vaginal births, another potential
+outcome, reflect complications that require assisted birth, which
+can be stressful and risky for both the mother and the newborn.
+Neonatal outcomes are critical for understanding the impact of
+oxytocin on the newborn. Complications such as admission to the
+neonatal intensive care unit, hypoxic-ischaemic encephalopathy
+or the need for therapeutic hypothermia, the need for respiratory
+support, and neonatal infections are serious conditions that may
+increase from the adverse effects of oxytocin-stimulated labour [3,
+4, 21]. These conditions necessitate careful monitoring and timely
+intervention to ensure the health and safety of the newborn.
+Adverse effects such as uterine tachysystole during labour directly
+relate to the safety of oxytocin use, highlighting the importance of
+managing these risks to prevent severe outcomes like maternal or
+neonatal death.
+
+Description of the intervention and how it might work
+The intervention is discontinuation of oxytocin stimulation when
+the active phase of labour is established.
+The hypothesis is that discontinuation decreases the risk of uterine
+tachysystole and the concomitant risk of reduced foetal oxygen
+supply causing foetal distress and the need for immediate birth,
+without significantly increasing the risk of caesarean caused by
+labour dystocia. Thus, the intervention is relevant for women with
+oxytocin stimulation indicated by labour induction or by dystocia
+in the latent phase of labour, that is, oxytocin initiated before the
+establishment of the active phase of labour.
+The rationale for discontinuation of oxytocin stimulation is
+that once uterine contractions are established and labour is
+progressing, the endogenous production of hormone is sufficient
+to maintain labour progression. Studies demonstrating a reduced
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+7
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+myometrial oxytocin receptor mRNA concentration after oxytocin
+stimulation support this hypothesis [22, 23].
+
+Why it is important to do this review
+Given the extent of oxytocin use and the potential risk of both
+maternal and neonatal adverse effects, it is important to determine
+the optimal oxytocin regimen for the induction and augmentation
+of labour. The potential adverse effects of oxytocin correlate
+with huge social costs, both economic and human [21]. Reducing
+the duration of oxytocin stimulation and the total oxytocin dose
+during labour may lower the number of neonates with neurologic
+sequelae and the number of adverse events during labour and
+childbirth, and this may in turn reduce the risk of expensive
+litigation.
+This review overcomes some of the limitations of the 2018 review
+[13], as it includes a broader population of both women who
+receive oxytocin stimulation for induction of labour and women
+who receive oxytocin for labour augmentation. The original review
+from 2018 only included trials on labour induction; the literature
+search for this review is therefore broader.
+
+OBJECTIVES
+To assess the effects of the discontinuation of intravenous oxytocin
+stimulation in pregnant women during the active phase of induced
+or augmented labour.
+
+METHODS
+Differences between protocol and review
+The protocol for this review was published in November 2024 [24].
+Uterine hyperstimulation (uterine tachysystole combined with
+abnormal CTG (abnormal or pathological CTG pattern), as defined
+by authors) was classified as a neonatal outcome in the protocol. In
+the review, we reclassified this outcome as a maternal outcome, as
+it reflects a uterine response to oxytocin stimulation rather than a
+direct neonatal condition.
+In addition to the methods prespecified in the protocol, we used
+the Cochrane Pregnancy and Childbirth Trustworthiness Screening
+Tool (TST) to assess potentially untrustworthy trials before
+inclusion in the review [25]. We also added equity considerations,
+using the PROGRESS-Plus framework, and a brief statement on
+consumer involvement [26]. These additions were made to align
+the review with current Cochrane methodological expectations and
+did not alter the review question or the predefined comparison.
+
+Criteria for considering studies for this review
+Types of studies
+Randomised controlled trials (RCTs, both open-label and
+blinded) comparing continuous intravenous oxytocin infusion
+with discontinued administration of oxytocin or placebo/saline
+infusion in the active phase of labour. Abstracts without a full-text
+publication were excluded if the corresponding author could not
+provide us with the necessary data.
+
+Cochrane Database of Systematic Reviews
+
+Types of participants
+Women with a singleton pregnancy at term who received oxytocin
+stimulation for labour induction or labour augmentation during the
+latent phase of labour.
+We applied no exclusion criteria in terms of parity, definition of
+the active phase of labour, maternal age, ethnicity, comorbidities,
+labour setting, or previous caesarean section.
+Types of interventions
+Intervention
+Intravenous oxytocin infusion discontinued or replaced by placebo/
+saline infusion when the active phase of labour was reached, as
+defined by the trial authors, provided that this corresponded to at
+least 4 cm cervical dilation. We used 4 cm as the minimum eligibility
+threshold in order to avoid excluding older trials, while recognising
+that more recent definitions of active labour often use 5 to 6 cm
+cervical dilation.
+Comparison
+Intravenous oxytocin infusion continued until delivery unless
+tachysystole indicates reduced administration or discontinuation
+(as defined by trial authors).
+We applied no exclusion criteria in terms of the oxytocin regimen
+used, co-interventions, or combined interventions. However, no
+studies with co-interventions or combined interventions were
+identified.
+Studies evaluating different dose regimens (high versus low dose)
+or pulsatile oxytocin dosage regimens, or studies evaluating
+discontinuation of oxytocin stimulation in the second stage of
+labour, were not included in this review.
+
+Outcome measures
+We used the core outcome set for induction of labour and the
+prespecified outcomes defined by the review authors [27].
+Critical outcomes
+• Caesarean section
+Important outcomes
+Maternal outcomes
+• Instrumental vaginal birth
+• Postpartum haemorrhage (as defined by study authors;
+timeframe - postpartum as defined by authors)
+• Maternal infection (as defined by study authors; timeframe intrapartum and postpartum during admission)
+• Maternal satisfaction (as defined by study authors; timeframe defined by authors)
+◦ Pre-defined prioritised list of measurement tools
+▪ Childbirth Experience Questionnaire [28]
+▪ Labour Agentry Scale [29]
+▪ Edinburgh Postnatal Depression Scale [30]
+▪ Other tools
+• Duration of the active phase of labour (as defined by study
+authors)
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+8
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+• Uterine tachysystole with normal CTG (cardiotocography)
+during labour (as defined by study authors)
+• Uterine hyperstimulation (uterine tachysystole combined with
+abnormal CTG (pathological CTG pattern)) (as defined by
+authors; timeframe - in relation to labour and birth)
+Neonatal outcomes
+• Admission to neonatal unit (as defined by authors; timeframe during admission related to labour, birth, and postnatal period)
+• Hypoxic ischaemic encephalopathy or need for therapeutic
+hypothermia (as defined by authors; timeframe - during
+admission related to labour, birth, and postnatal period)
+• Neonatal infection (as defined by authors; timeframe - during
+admission related to labour, birth, and postnatal period)
+• Death of the baby (intrapartum, neonatal or perinatal)
+(timeframe - during admission related to labour, birth, and
+postnatal period)
+• Acidotic cord gasses at birth (arterial umbilical pH < 7.10; if trials
+only report pH < 7.0, we will extract these data and include them
+in the analysis) (timeframe in relation to birth)
+• Apgar score less than seven at five minutes
+We did not exclude studies on the basis of reported outcomes.
+In addition, we ascertained whether pre-defined outcomes were
+available by contacting the individual trial investigators.
+
+Search methods for identification of studies
+We constructed and executed the literature search in collaboration
+with the medical librarians who supported us in the development
+of the search methods described in the protocol.
+The bibliographic database search strategies exactly as run,
+together with the search set numbers and the total number
+of records retrieved by each search strategy, are presented in
+Supplementary material 1.
+Electronic searches
+We developed the search strategy in collaboration with
+two medical librarians using the PICO (Population/Patient,
+Intervention, Comparison, Outcome) search model. We conducted
+a comprehensive literature search of the following sources.
+1. CENTRAL – searched via Cochrane Library – inception to 17
+November 2025
+2. MEDLINE
+–
+searched
+via
+PubMed
+(https://
+pubmed.ncbi.nim.nih.gov) – inception to 17 November 2025
+3. Embase searched via Embase.com– inception to 17 November
+2025
+4. Scopus searched via Scopus – inception to 17 November 2025
+5. Web of Science Core Collection, editions A&HCI, ESCI, CPCISSH, CPCI-S, SCI-EXPANDED, SSCI searched via Web of science –
+inception to 17 November 2025
+6. ClinicalTrials.gov (US National Institutes of Health ongoing
+trials registry) searched via clinicaltrials.gov – inception to 17
+November 2025 (https://clinical trials.gov)
+7. World Health Organization International Clinical Trials
+Registry Platform (ICTRP) searched via ICTRP portal (https://
+trialsearch.who.int/) – inception to 17 November 2025
+
+Cochrane Database of Systematic Reviews
+
+Full search strategies for each database can be found in
+Supplementary material 1. No language or date restrictions were
+applied.
+The search period was from the inception of each database until
+the search date (17 November 2025). We customised the search
+for each database using both controlled thesaurus terms and
+natural language terms for synonyms. Following Chapter 4 in the
+Cochrane Handbook for Systematic Reviews of Interventions [31],
+we used validated search filters for identifying randomised trials
+when available and relevant, and we subsequently adapted these
+to Scopus and Web of Science. In PubMed, we used the Cochrane
+highly sensitive search strategy for identifying randomised trials in
+MEDLINE: sensitivity-maximising version (2008 revision), PubMed
+format. In Embase.com, we used the Cochrane highly sensitive
+search strategy for identifying randomised trials in Embase (2023
+revision) [32], Embase.com format [33]. We conducted a followup search of references cited in the included studies prior to final
+publication.
+Searching other resources
+We searched the reference lists of the retrieved studies and any
+systematic reviews revealed by the search.
+We contacted the corresponding investigator for information
+if we identified any relevant unpublished trial. We considered
+unpublished studies or studies published only as an abstract as
+eligible for inclusion in the review if the study author could confirm
+the methods and data.
+We looked up each eligible study in the journal of publication
+in order to capture any published post-publication amendments
+including expressions of concern, errata, corrigenda, and
+retractions.
+
+Data collection and analysis
+Selection of studies
+We identified and removed duplicate reports of individual trials
+by integrating the search results using Covidence [34]. Review
+authors S Boie and A Girault independently assessed all identified
+studies for inclusion. We assessed the titles and abstracts of
+potentially relevant studies and made exclusions. We then obtained
+the full text of potentially applicable studies, linked multiple
+communications related to the same study, and assessed the full
+text against the eligibility criteria for inclusion in the review. We
+resolved any disagreement at each stage through discussion. The
+review authors were not blinded to study details such as the
+trial authors’ names, institutions and journals of publication, or
+results during the study selection process. Where necessary, we
+tried to contact the investigators of potentially eligible studies
+to provide supplementary information to assist with the final
+decision regarding the study’s inclusion in the review. No studies
+published as abstracts had adequate information available in
+order to be included. We contacted study authors as necessary to
+supplement the published data. Following this, we moved studies
+to awaiting classification until we had sufficient information to
+make a judgement about whether to include them.
+We listed our excluded studies and our reasons for exclusion.
+No eligible studies had been retracted since their publication.
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+9
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+In cases where review authors were investigators on trials that
+could potentially be included in the review, these authors were
+not involved in assessing their eligibility for inclusion. Eligibility for
+these trials was assessed by J Thornton together with another (nonconflicted) review author, in line with the procedures we applied for
+data extraction, risk of bias assessment, and GRADE evaluation.
+To identify and handle potentially untrustworthy trials, we
+used theTrustworthiness Screening Tool (TST) developed by
+the Cochrane Pregnancy and Childbirth Group to assess the
+trustworthiness in randomised controlled trials [35], which
+includes several items categorised into three domains: research
+governance, baseline characteristics, and feasibility.
+Domain 1: research governance
+• Are there any retraction notices or expressions of concern listed
+on the Retraction Watch Database relating to this study?
+• Was the study prospectively registered (for those studies
+published after 2010)? If not, have the authors provided a
+plausible reason?
+• When requested, did the trial authors provide/share the protocol
+and/or ethics approval letter?
+• Did the trial authors engage in communication with Cochrane
+Pregnancy and Childbirth within the agreed timelines?
+• Did the trial authors provide individual patient data upon
+request? If not, was there a plausible reason?
+Domain 2: baseline characteristics
+• Was the study free from characteristics of the study participants
+that appear too similar (e.g. distribution of the mean and
+standard deviation excessively narrow or excessively wide)?
+Domain 3: feasibility
+• Was the study free from characteristics that could be implausible
+(e.g. large numbers of women with a rare condition recruited
+from a single centre within 12 months)?
+• In cases with (close to) zero losses to follow-up, was there a
+plausible explanation?
+Two review authors (S Boie and A Girault) applied the checklist
+to each eligible trial independently and in duplicate. Answers
+for each item were either 'no concerns', 'some concerns' or 'no
+information', or 'major concerns'. All review authors then reviewed
+these decisions. Where review authors deemed trials to have
+'some concerns' or 'major concerns' in trustworthiness, we made
+reasonable efforts to contact trial authors via email to clarify these
+specific concerns. When we did not have any response after several
+attempts to contact the authors, we contacted the journal editor
+by e-mail to clarify the specific concerns. Any such trials were
+placed in ‘awaiting classification’ until we received a response
+with sufficient information to determine inclusion or exclusion. We
+considered lack of prospective trial registration a trustworthiness
+concern but not in itself sufficient for exclusion. When information
+on ethics approval or other governance items was missing from
+the publication, we sought clarification from the study authors. We
+retained studies when our concerns could be sufficiently clarified;
+otherwise, we placed them in 'awaiting classification'. We have
+clearly documented this process and any concerns we had in the
+table of trials awaiting classification in Supplementary material 4.
+
+Cochrane Database of Systematic Reviews
+
+We discussed any disagreements in trustworthiness assessments
+amongst the author team until consensus was reached.
+Data extraction and management
+We created a pilot data extraction form in Covidence [34]. For
+eligible studies, S Boie and A Girault extracted data using this
+form and checked them for accuracy. We resolved discrepancies
+through discussion. When any information was unclear, we
+attempted to contact the authors of the original reports to provide
+further details. For each study, we extracted, when available, the
+following data: setting, dates, ethical approval, trial registration,
+participant characteristics, sample size, exclusion criteria, inclusion
+criteria, cervical dilation at the time of discontinuation, oxytocin
+dosage, recruited proportion, study completion rates, and outcome
+variables.
+In cases where review authors were investigators on trials included
+in the review, these authors were not involved in data extraction for
+their trials. Instead, J Thornton extracted data, together with S Boie
+or A Girault.
+Risk of bias assessment in included studies
+S Boie and A Girault independently assessed the risk of bias
+for each study using Cochrane’s assessment tool RoB 1 and the
+criteria outlined in the Cochrane Handbook for Systematic Reviews
+of Interventions [36]. Where review authors were also investigators
+of trials included in this review, those authors did not participate in
+assessing the risk of bias in their own studies. Instead, J Thornton
+led the assessment, in collaboration with either S Boie or A
+Girault, to maintain objectivity and transparency. We resolved any
+disagreement by discussion.
+• Random sequence generation (checking for possible selection
+bias): we described for each included study the method used to
+generate the allocation sequence in sufficient detail to allow an
+assessment of whether it should produce comparable groups.
+We assessed the method as:
+◦ low risk of bias (any truly random process, e.g. random
+number table; computer random number generator);
+◦ high risk of bias (any non-random process, e.g. odd or even
+date of birth; hospital or clinic record number); or
+◦ unclear risk of bias.
+• Allocation concealment (checking for possible selection bias):
+we described for each included study the method used
+to conceal allocation to interventions prior to assignment
+and assess whether intervention allocation could have been
+foreseen in advance of, or during recruitment, or changed after
+assignment. We assessed the methods as:
+◦ low risk of bias (e.g. web or telephone randomisation;
+consecutively numbered, sealed, opaque envelopes);
+◦ high risk of bias (open list of random allocation; unsealed or
+non-opaque envelopes, alternation; date of birth); or
+◦ unclear risk of bias.
+• Blinding of participants and personnel (checking for possible
+performance bias): we described for each included study the
+methods used, if any, to blind study participants and personnel
+from knowledge of which intervention a participant received.
+We considered studies of low risk of bias if they were performed
+blinded, or if we judged that the lack of blinding would be
+unlikely to affect results. We assessed blinding separately for
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10
+
+Cochrane
+
+Library
+
+•
+
+•
+
+•
+
+•
+
+•
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+the different outcomes or classes of outcomes. We assessed the
+methods as:
+◦ low, high, or unclear risk of bias for participants; and
+◦ low, high, or unclear risk of bias for personnel.
+Blinding of outcome assessment (checking for possible
+detection bias): we described for each included study the
+methods used, if any, to blind outcome assessors from
+knowledge of which intervention a participant received. We
+assessed blinding separately for different outcomes or classes
+of outcomes. We assessed the methods used to blind outcome
+assessment as:
+◦ low, high, or unclear risk of bias. For neonatal outcomes, we
+assumed that they were not influenced by the lack of blinding
+and assessed them accordingly.
+Incomplete outcome data (checking for possible attrition
+bias due to the amount, nature and handling of incomplete
+outcome data): we described for each included study, and
+for each outcome or class of outcomes, the completeness of
+data including attrition and exclusions from the analysis. We
+stated whether attrition and exclusions were reported and the
+numbers included in the analysis at each stage (compared
+with the total number of randomised participants), reasons for
+attrition or exclusion where reported, and whether missing data
+were balanced across groups or were related to outcomes. We
+assessed methods as:
+◦ low risk of bias (no more than 10% of missing outcome data;
+missing outcome data balanced across groups);
+◦ high risk of bias (e.g. numbers or reasons for missing data;
+imbalanced across groups; ‘as treated’ analysis done with
+substantial departure of intervention received from that
+assigned at randomisation); or
+◦ unclear risk of bias.
+Selective reporting (checking for reporting bias): we described
+for each included study how we investigated the possibility
+of selective outcome reporting bias and what we found. We
+assessed the methods as:
+◦ low risk of bias (where it was clear that all of the study’s
+prespecified outcomes and all expected outcomes of interest
+to the review were reported);
+◦ high risk of bias (where not all of the study’s prespecified
+outcomes were reported; one or more reported primary
+outcomes were not prespecified; outcomes of interest were
+reported incompletely and so could not be used; the study
+failed to include results of a key outcome that would have
+been expected to have been reported); or
+◦ unclear risk of bias.
+Other bias (checking for bias due to problems not covered by
+(1) to (5) above): we described for each included study any
+important concerns we had about other possible sources of bias.
+Overall risk of bias: we made explicit judgements about whether
+studies were at high risk of bias, according to the criteria given in
+the Cochrane Handbook for Systematic Reviews of Interventions
+[36]. With reference to (1) to (6) above, we assessed the likely
+magnitude and direction of the bias and whether we considered
+it likely to impact on the findings. We explored the impact of
+the overall level of bias through undertaking sensitivity analyses
+(see Sensitivity analysis).
+
+Cochrane Database of Systematic Reviews
+
+Differentiation of subjective and objective outcomes
+We considered the nature of the outcomes when assessing the
+risk of bias. Subjective outcomes (e.g. maternal satisfaction) may
+have been susceptible to performance and detection bias, whereas
+objective outcomes (e.g. caesarean section rates, acidotic cord
+gasses at birth (arterial umbilical pH < 7.10)) were less likely
+to be influenced by lack of blinding. We applied stricter criteria
+for assessing blinding and outcome assessment for subjective
+outcomes.
+Measures of treatment effect
+Dichotomous data
+For dichotomous data, we presented results as a summary risk ratio
+with 95% confidence intervals.
+Continuous data
+For continuous data, we used the mean difference and standard
+deviation if outcomes were measured in the same way between
+trials. We used the standardised mean difference to combine trials
+that measured the same outcome but used different methods.
+Unit of analysis issues
+Cluster-randomised trials
+No cluster-randomised trials were identified. In future updates, we
+will include any cluster-randomised trials in the analyses along with
+individual randomised trials.
+Cross-over trials
+None of the included studies were cross-over trials. It is unlikely
+that cross-over designs would be a valid study design for Pregnancy
+and Childbirth reviews.
+Other unit of analysis issues
+None of the included studies had more than two intervention
+groups.
+In future updates, if we identify trials with more than two treatment
+groups, we will combine all the results from relevant intervention
+groups in each individual study into one of two groups for analysis,
+according to the administration of oxytocin (i.e. continuation or
+discontinuation).
+Dealing with missing data
+We did not perform sensitivity analyses for missing data because
+the available information was insufficient.
+For all outcomes, we carried out analyses, as far as possible, on
+an intention-to-treat basis; that is, we included all participants
+randomised to each group in the analyses, and all participants
+were analysed in the group to which they were originally allocated,
+regardless of whether they received the allocated intervention.
+The denominator for each outcome in each trial was the number
+of participants randomised, minus any participants with missing
+outcome data.
+Reporting bias assessment
+In future updates, if there are 10 or more studies in a meta-analysis,
+we will investigate reporting biases (such as publication bias) using
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+funnel plots. We will assess funnel plot asymmetry visually. If
+asymmetry is suggested by a visual assessment, we will perform
+exploratory analyses to investigate it [37].
+Synthesis methods
+As we judged that pooling data from different studies would
+provide meaningful results, we performed meta-analysis for all
+prespecified outcomes other than maternal satisfaction. We carried
+out statistical analysis using the Review Manager software [38].
+For the primary analyses, we used fixed-effect meta-analysis. For
+dichotomous outcomes, we applied the Mantel–Haenszel method;
+for continuous outcomes, we applied the inverse-variance method.
+We used this approach because most outcomes had only a
+small number of trials contributing data, and several analyses
+were dominated by one or two large studies. In this context,
+we considered the fixed-effect model appropriate for estimating
+the common effect amongst the included studies. To explore the
+impact of between-study heterogeneity and the robustness of
+the findings, we also prespecified secondary analyses using the
+random-effects model, which estimates the average treatment
+effect across trials when the true effect may vary between studies.
+We presented the results as the average treatment effect with
+95% confidence intervals, along with estimates of Tau2 and I2. This
+dual approach allowed us to account for potential heterogeneity
+while ensuring that the primary analysis minimised the influence of
+smaller studies.
+Where we considered that pooling data from different studies
+would not provide a meaningful result, we did not carry out metaanalysis. When meta-analysis was not possible, we conducted
+alternative forms of synthesis, including the summary of effect
+estimates and the combination of P values, as described in
+Chapter 12 of the Cochrane Handbook for Systematic Reviews of
+Interventions [37] and the SWiM guidance [39].
+We assessed statistical heterogeneity in each meta-analysis using
+the Tau2, I2, and Chi2 statistics. We regarded heterogeneity as
+substantial when I2 was greater than 30%, and either Tau2 was
+greater than zero or there was a low P value (less than 0.10) in the
+Chi2 test for heterogeneity.
+Investigation of heterogeneity and subgroup analysis
+We carried out the following subgroup analyses to explore potential
+sources of heterogeneity for the review's critical outcome.
+1. Parity: nulliparous women versus parous women
+2. Previous caesarean section: women who have not previously
+had a caesarean section versus women who have had a previous
+caesarean section
+3. Indication for oxytocin stimulation: induction of labour versus
+augmentation of labour
+Parity is a significant factor in labour outcomes. Nulliparous women
+often experience longer and more complicated labours compared
+to parous women [40]. This difference could affect the response
+to oxytocin stimulation and the likelihood of interventions such as
+caesarean section [41]. We hypothesised that nulliparous women
+may have a higher risk of requiring a caesarean section due to
+longer labour duration and potential for dystocia compared to
+parous women, who may respond more effectively to oxytocin
+stimulation.
+
+Cochrane Database of Systematic Reviews
+
+A previous caesarean section can influence the management of
+subsequent labours due to concerns about uterine rupture and
+other complications. The response to oxytocin may differ in women
+with a history of caesarean delivery. We hypothesised that women
+with a previous caesarean section might have different outcomes,
+including a higher likelihood of repeat caesarean sections, due
+to the altered uterine environment and scar tissue compared to
+women without such history [42].
+The indication for oxytocin use can impact its effectiveness and the
+overall labour process. Induction of labour is initiated in women
+who have not yet begun labour, while augmentation is used to
+enhance contractions in women already in labour. We hypothesised
+that the outcomes of oxytocin stimulation may vary between these
+two groups, with induction possibly leading to higher intervention
+rates, such as caesarean section, due to the initial lack of labour
+progression compared to augmentation, which supports already
+initiated labour. Where included studies involved both participants
+with induced labour and participants with augmented labour, and
+the two groups were not separated in the original report, we
+requested disaggregated data from the authors; trials for which
+such data could not be obtained were retained in the review but
+excluded from this subgroup analysis.
+We assessed subgroup differences by interaction tests available
+within Review Manager (RevMan) [38]. We reported the results of
+subgroup analyses, quoting the Chi2 statistic and P value, and the
+interaction test I2 value.
+Sensitivity analysis
+We performed sensitivity analyses to explore the robustness of the
+primary outcome to potential sources of bias in the included trials.
+Specifically, we repeated the meta-analysis after excluding studies
+that we rated as having a high risk of bias in one or more domains
+(random sequence generation, allocation concealment, blinding,
+or incomplete outcome data).
+Certainty of the evidence assessment
+We assessed the certainty of the evidence in this review using the
+GRADE approach, as outlined in the GRADE Handbook [43], for the
+main comparison (continuation versus discontinuation of oxytocin
+stimulation) and the following key outcomes.
+Maternal outcomes
+1. Caesarean section
+2. Instrumental vaginal birth
+3. Duration of the active phase of labour
+4. Uterine hyperstimulation (uterine tachysystole combined with
+abnormal/pathological CTG)
+Neonatal outcomes
+1. Admission to the neonatal unit
+2. Acidotic cord gasses at birth (arterial umbilical pH < 7.10)
+3. Apgar less than seven at five minutes
+Three review authors (S Boie, A Girault, J Thornton) used the
+GRADEpro Guideline Development Tool to import data from
+RevMan in order to create a summary of findings table [44].
+We produced a summary of the intervention effect and a
+judgement of certainty for each of the above outcomes using
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+the GRADE approach's five considerations: study limitations,
+consistency of effect, imprecision, indirectness, and publication
+bias. We downgraded the evidence from 'high certainty' by one
+level for serious (or by two levels for very serious) limitations,
+depending on assessments for risk of bias, indirectness of
+evidence, serious inconsistency, imprecision of effect estimates
+or potential publication bias. S Boie and A Girault resolved
+any disagreement at each stage through discussion. If review
+authors were also investigators of trials included in this review,
+they did not participate in the GRADE assessment where their
+studies contributed data to an analysis. Instead, J Thornton, in
+collaboration with either S Boie or A Girault, performed these
+assessments to maintain objectivity and transparency. J Thornton,
+who had no conflicts of interest, also re-checked all GRADE
+judgements to ensure consistency and objectivity across outcomes.
+
+Equity considerations
+We had planned to consider equity-related factors using the
+PROGRESS-Plus framework (place of residence, race/ethnicity,
+occupation, gender, religion, education, socioeconomic status,
+and social capital, plus other context-specific factors such as
+health system characteristics) [26]. For each included trial, we
+intended to record whether any of these characteristics were
+reported and whether subgroup analyses by these factors were
+performed or possible. However, none of the included trials
+reported results stratified by equity-related characteristics beyond
+basic demographic data such as parity. Therefore, we did not
+perform subgroup analyses according to equity variables, and
+we were unable to assess differential effects of discontinuation
+versus continuation of oxytocin across different sociodemographic
+or healthcare contexts.
+
+Consumer involvement
+There was no direct consumer or patient involvement in the
+design, conduct, or interpretation of this review. However, the
+question addressed—whether oxytocin can be safely discontinued
+once active labour is established—is directly relevant to women
+in labour and healthcare professionals and aligns with broader
+efforts to promote more physiological and respectful intrapartum
+care. We will seek consumer input for future updates, particularly
+for interpreting outcomes related to women’s experience and
+satisfaction with birth.
+
+RESULTS
+Description of studies
+Results of the search
+The electronic database search performed on 17 November 2025
+identified a total of 2798 records, with an additional 5 studies
+
+Cochrane Database of Systematic Reviews
+
+identified through searching other resources. After the removal of
+duplicates, 1665 records remained. We excluded 1623 records after
+review of titles and abstracts. After gathering study records relating
+to the same study (e.g. trial registrations, protocols, publications
+reporting final results), we identified a total of 33 studies reported
+in 42 full-text articles.
+Of these 33 studies, we excluded 14 as ineligible: in five, the
+intervention did not involve discontinuation of oxytocin; the design
+of three was not randomised; and six were systematic reviews/
+meta-analyses. Detailed characteristics of excluded studies are
+provided in Supplementary material 3.
+No ongoing eligible studies were identified.
+Ten studies are "awaiting classification". The main reasons for this
+are unresolved trustworthiness concerns, insufficient information
+on study methods or status, abstract-only reporting, and lack of
+response from corresponding authors or journal editors. Detailed
+information about studies awaiting classification is provided
+in Supplementary material 4. Seven studies did not meet the
+trustworthiness criteria (Begum 2013 [45]; Chakraborty 2024 [46];
+Eissaa 2019 [47]; Mitra 2019 [48]; MoradAbdEl-Hakem 2021 [49];
+Öztürk 2015 [50]; Rashwan 2011 [51]) [35]. Attempts to contact both
+the authors and the journal editors were made, without success.
+Three of these studies had been included in the 2018 Cochrane
+review but were not retained in the current analyses because we do
+not consider them trustworthy (Begum 2013; Öztürk 2015; Rashwan
+2011). For one study (Abdelhamid 2010 [52]), only the abstract was
+available. The author has been contacted, but no response has
+been received. For two studies (Beck 2019 [53]; Rahmanian 2013
+[54]), we identified trial registrations, but no further information
+on study progress was available. We made attempts to contact the
+authors.
+This review therefore includes nine studies (Bahadoran 2011 [55];
+Boie 2021 [56, 57, 58, 59, 60, 61]; Bor 2016 [62, 63]; Chookijkul 2016
+[64]; Chopra 2015 [65, 66, 67, 68]; Daniel-Spiegel 2004 [69]; Diven
+2012 [70, 71, 72]; Girault 2023 [73, 74, 75, 76]; Ustunyurt 2007 [77]).
+A flow chart of study retrieval and selection of these final nine
+included studies is provided in Figure 1. We obtained additional
+data through author correspondence for five included studies (Boie
+2021; Bor 2016; Chopra 2015; Diven 2012; Girault 2023). Boie 2021
+and Girault 2023 provided additional data for duration outcomes.
+Bor 2016 provided additional data on neonatal outcomes. Diven
+2012 provided additional data for duration outcomes and neonatal
+outcomes. Chopra 2015 provided additional data on both maternal
+and neonatal outcomes, but not information on trial registration,
+study protocol, or a CONSORT flowchart. The corresponding author
+confirmed that institutional ethics committee approval had been
+obtained before the study commenced, although this was not
+clearly reported in the publication.
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. Ten studies remain in the "awaiting classification" category for various reasons:
+seven studies did not meet the trustworthiness criteria (Begum 2013; Chakraborty 2024; Eissaa 2019; Mitra 2019;
+MoradAbdEl-Hakem 2021; Öztürk 2015; Rashwan 2011); attempts to contact both the authors and the journal editors
+have been made. For one study (Abdelhamid 2010), only the abstract was available; the author has been contacted.
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+For two studies (Beck 2019; Rahmanian 2013), trial registrations were identified, but no further information on trial
+progress was available. Attempts to contact the authors have also been made.
+
+2789 identified
+through database
+searching
+
+5 identified
+through other
+sources
+
+1665 after
+duplicates removed
+
+1665 screened
+
+1623 excluded
+
+14 full-text articles
+excluded with
+reasons:
+42 articles
+assessed for
+eligibility (including
+10 associated
+references)
+
+3 ineligible study
+design
+5 ineligible
+intervention
+6 systematic
+reviews
+10 articles await
+classification
+
+9 studies included
+in qualitative
+synthesis
+
+9 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Included studies
+Nine RCTs including 4814 women met our inclusion criteria.
+Table 1 presents an overview of study design, population,
+intervention, comparator, and synthesis contribution. The detailed
+characteristics of the nine included studies are provided in
+Supplementary material 2. The studies were conducted in hospital
+settings in Denmark, France, India, Iran, Israel, Thailand, Turkey,
+and the USA. Definitions of active labour varied across studies,
+ranging from 4 cm cervical dilation to 5 to 6 cm with or without
+regular contractions. The included studies contributed data to the
+following main outcomes: caesarean section, instrumental vaginal
+birth, postpartum haemorrhage, maternal infection, maternal
+satisfaction, duration of the active phase of labour, uterine
+tachysystole, uterine hyperstimulation, neonatal unit admission,
+acidotic umbilical cord gases, Apgar score at five minutes, neonatal
+infection, therapeutic hypothermia, and perinatal death.
+Study design
+Three of the included RCTs were multicentre studies (Bahadoran
+2011, 2 centres; Boie 2021, 9 centres; Girault 2023, 21 centres). The
+remaining six were individual randomised parallel-design, singlecentre studies (Bor 2016; Chookijkul 2016; Chopra 2015; DanielSpiegel 2004; Diven 2012; Ustunyurt 2007).
+Four studies were reported as double-blinded, placebo controlled
+studies (Bahadoran 2011; Boie 2021; Chookijkul 2016; Ustunyurt
+2007), and one study reported blinding of the participants, but not
+of the medical staff (Chopra 2015).
+Setting
+Three studies were conducted in Europe: two in Denmark (Boie
+2021; Bor 2016) and one in France (Girault 2023). The other
+studies originated from India (Chopra 2015), Iran (Bahadoran 2011),
+Israel (Daniel-Spiegel 2004), Thailand (Chookijkul 2016), Turkey
+(Ustunyurt 2007), and the USA (Diven 2012).
+Study dates
+Recruitment for the included studies took place between February
+1998 and January 2022.
+Sample sizes
+The number of included participants ranged from 104 (Bahadoran
+2011; Chopra 2015; Daniel-Spiegel 2004), 200 (Bor 2016), 252 (Diven
+2012), 340 (Chookijkul 2016), 342 (Ustunyurt 2007), 1198 (Boie
+2021), up to 2170 (Girault 2023), resulting in a total of 4814 women
+and 4814 live full-term births
+Participants
+All studies included term singleton pregnant women stimulated
+with oxytocin for either induction or augmentation of labour.
+Four studies included only women with induced labour (Chopra
+2015; Daniel-Spiegel 2004; Diven 2012; Ustunyurt 2007), and five
+studies included women with induced or augmented labour
+(Bahadoran 2011; Boie 2021; Bor 2016; Chookijkul 2016; Girault
+2023). We requested disaggregated data by indication from
+the authors of these five studies. Two studies provided data
+separated by indication and were included in the induction-versusaugmentation subgroup analysis (Boie 2021; Girault 2023); the
+remaining three studies could not provide disaggregated data and
+
+Cochrane Database of Systematic Reviews
+
+were therefore excluded from this subgroup analysis (Bahadoran
+2011; Bor 2016; Chookijkul 2016).
+Five of the studies excluded women with a history of prior
+caesarean delivery (Chookijkul 2016; Chopra 2015; Diven 2012;
+Girault 2023; Ustunyurt 2007), and one study excluded women
+receiving cervical ripening with, for example, prostaglandin or
+cervical ripening catheter (Bahadoran 2011).
+In the nine studies (4814 women), the mean maternal age ranged
+from 25 to 31 years. The proportion of nulliparous women
+ranged from 45% to 68% (seven studies, 4606 women). Mean prepregnancy body mass index (BMI) ranged from 22 kg/m2 to 32 kg/
+m2 (eight studies, 4710 women). Mean birthweight ranged from
+2850 g to 3650 g (eight studies, 2644 women).
+Outcomes
+The included studies contributed data on caesarean section
+(the critical outcome), instrumental vaginal birth, postpartum
+haemorrhage, maternal infection, maternal satisfaction, duration
+of the active phase of labour, uterine tachysystole, uterine
+hyperstimulation, neonatal unit admission, acidotic umbilical cord
+gases, Apgar score at five minutes, neonatal infection, therapeutic
+hypothermia, and perinatal death.
+Outcome definitions varied across studies. Postpartum
+haemorrhage was defined as blood loss over 500 mL in three
+studies (Bor 2016; Chopra 2015; Girault 2023) and over 1000 mL in
+one study (Boie 2021), while two studies did not provide a definition
+(Chookijkul 2016; Diven 2012).
+Maternal intrapartal infection was defined variably, based on
+maternal temperature thresholds with or without additional
+criteria such as tachycardia (Boie 2021; Diven 2012; Girault 2023).
+One study defined postpartum infection as two confirmed maternal
+temperatures of ≥ 38°C at least 4 hours apart (Boie 2021), and one
+study reported postpartum endometritis with no further definition
+(Diven 2012).
+Uterine tachysystole and uterine hyperstimulation were reported
+with particularly heterogeneous definitions and terminology
+across studies, and the two concepts likely represent a continuum
+of the same underlying phenomenon rather than two distinct
+entities. Five studies reported uterine tachysystole: two defined
+it as more than five contractions in 10 minutes in at least
+two consecutive intervals, or averaged over a 30-minute period
+(Boie 2021; Bor 2016); one defined it as periods of more than
+five contractions in 10 minutes, or hypertonus requiring medical
+treatment (Girault 2023); and two studies reported "uterine
+hyperstimulation" using a definition that, for the purposes of this
+review, corresponded to our definition of uterine tachysystole,
+namely more than five contractions in 10 minutes (Daniel-Spiegel
+2004; Ustunyurt 2007)—we therefore analysed the data from these
+two studies under the tachysystole outcome.
+For uterine hyperstimulation as prespecified in this review
+(uterine tachysystole combined with abnormal/pathological
+cardiotocography (CTG)), two studies used this combined definition
+directly (Boie 2021; Bor 2016), and one study author provided the
+relevant data upon request (Chopra 2015).
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Intervention
+The interventions were initiated at the active phase of labour
+in all studies. The review eligibility criterion was discontinuation
+of intravenous oxytocin in the active phase of labour, either by
+stopping the infusion completely or by replacing it with placebo/
+isotonic saline infusion.
+Women were randomised when admitted for labour induction
+(Diven 2012), when the oxytocin stimulation was initiated
+(Bahadoran 2011; Bor 2016; Daniel-Spiegel 2004), during the latent
+phase of labour (Girault 2023), or at the active phase of labour
+(Boie 2021; Chopra 2015). Two studies did not report the time for
+randomisation (Chookijkul 2016; Ustunyurt 2007). This leaves some
+studies with imbalanced dropout after randomisation between
+the intervention groups of women who had a caesarean section
+before reaching the active phase and therefore did not receive
+the allocated intervention (Bor 2016; Chookijkul 2016; Diven 2012;
+Girault 2023).
+The definition of the active phase was based on cervical dilatation
+(4 cm to 6 cm) with or without frequency of contractions (three to
+five per 10 minutes or regular) for all nine included studies.
+In all studies reporting the initial dose, the concentration of the
+oxytocin infusion was 5 IU diluted in 500 mL of isotonic saline,
+
+or an equivalent dosage. The initial dose, the incremental dose,
+and the time for adjusting the dose varied; however, the procedure
+corresponded to a low-dose regimen in all studies [12]. See Table 2.
+Compliance with allocation, whether or not provided for in the
+trial protocol
+Oxytocin infusion was discontinued prior to birth in 4.6% to 37%
+of the women with continuation of oxytocin stimulation, primarily
+due to non-reassuring foetal heart rate (FHR). The drip was restarted in 3.8% to 57% of the women with discontinuation of
+oxytocin stimulation, primarily due to lack of progression. See
+Table 3.
+Excluded studies
+We excluded 14 studies: five since the intervention did not
+involve discontinuation of oxytocin; three because the design
+of the study was not randomised; and six because they were
+systematic reviews/meta-analyses. Detailed characteristics of
+excluded studies are provided in Supplementary material 3.
+
+Risk of bias in included studies
+Figure 2 presents an overall summary of the risk of bias for
+all included studies, and Figure 3 presents separate risk of bias
+judgments for each study.
+
+Figure 2.
+Random sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding of participants and personnel (performance bias): All outcomes
+Blinding of outcome assessment (detection bias): All outcomes
+Incomplete outcome data (attrition bias): All outcomes
+Selective reporting (reporting bias)
+Other bias
+0%
+Low risk of bias
+
+Unclear risk of bias
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding of participants and personnel (performance bias): All outcomes
+
+Blinding of outcome assessment (detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 3.
+
+Bahadoran 2011
+
++
+
+−
+
+?
+
+−
+
+−
+
+−
+
+−
+
+Boie 2021
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+Bor 2016
+
++
+
+?
+
+−
+
+−
+
+−
+
++
+
+?
+
+Chookijkul 2016
+
++
+
++
+
++
+
+?
+
+−
+
+−
+
+−
+
+Chopra 2015
+
++
+
+−
+
+?
+
+−
+
+−
+
+−
+
+−
+
+Daniel-Spiegel 2004
+
++
+
+?
+
+−
+
+−
+
+−
+
+−
+
+?
+
+Diven 2012
+
+?
+
++
+
+−
+
+−
+
++
+
++
+
+−
+
+Girault 2023
+
++
+
++
+
+−
+
+−
+
++
+
++
+
++
+
+Ustunyurt 2007
+
++
+
+?
+
++
+
++
+
+−
+
+−
+
+−
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Selection bias
+
+Selective reporting
+
+Random sequence generation
+
+Four studies had a low risk of reporting bias based on the
+information provided in the registries and the publications (Boie
+2021; Bor 2016; Diven 2012; Girault 2023).
+
+We found a low risk of selection bias with regard to the random
+sequence generation in eight studies (Bahadoran 2011; Boie
+2021; Bor 2016; Chookijkul 2016; Chopra 2015; Daniel-Spiegel
+2004; Girault 2023; Ustunyurt 2007). One study did not provide
+information on how the random sequences were generated, and we
+therefore classified it as having an unclear risk of bias (Diven 2012).
+
+Five studies were at high risk of reporting bias because no trial
+registration was made (Bahadoran 2011; Chopra 2015; DanielSpiegel 2004; Ustunyurt 2007) or no timely trial registration was
+made (Chookijkul 2016).
+
+Allocation concealment
+
+Other potential sources of bias
+
+Four studies were at low risk of selection bias for allocation
+concealment (Boie 2021; Chookijkul 2016; Diven 2012; Girault
+2023). Three studies did not adequately report the methods used
+to conceal allocation, thus we considered the risk to be unclear
+(Bor 2016; Daniel-Spiegel 2004; Ustunyurt 2007). Two studies used
+sealed opaque envelopes (Bahadoran 2011; Chopra 2015), but they
+did not report if the envelopes were numbered, if there were any
+envelope losses, or if the envelopes remained unopened at return
+if unused. We therefore judged these as at high risk of selection bias
+for allocation concealment.
+
+Two studies were at low risk of other potential sources of bias (Boie
+2021; Girault 2023).
+
+Blinding
+Performance bias and detection bias
+
+Two studies were at low risk of both performance and detection
+bias (Boie 2021; Ustunyurt 2007). The studies were doubleblinded in terms of staff, participants, and outcome assessors. The
+intervention in both arms included an intravenous (IV) infusion
+(oxytocin or placebo). The infusion was prepared by a third person
+(Ustunyurt 2007) or identical ampoules were used (Boie 2021).
+One study was at low risk of performance bias (Chookijkul 2016),
+since the infusion was prepared by the pharmacy, but had an
+unclear risk of detection bias because no information on outcome
+assessment was provided.
+Two studies were at unclear risk of performance bias: one study
+reported possible blinding of the participants, but no blinding of
+staff was described (Chopra 2015), and one study described that
+only the supervisor was aware of the assigned treatment and that
+this person was not monitoring the participant (Bahadoran 2011).
+Both studies were at high risk of detection bias.
+Four studies were reported as open label and therefore at high risk
+of both performance and detection bias (Bor 2016; Daniel-Spiegel
+2004; Diven 2012; Girault 2023).
+Incomplete outcome data
+Incomplete outcome data were generally uncommon for the
+primary outcome (caesarean section), and were reported for
+almost all women in each trial.
+Three studies were at low risk of attrition bias (Boie 2021; Diven
+2012; Girault 2023).
+Six studies were at high risk of attrition bias because of exclusions
+after randomisation (Bahadoran 2011; Bor 2016; Chopra 2015),
+no reporting of missing values (Bahadoran 2011; Chookijkul 2016;
+Chopra 2015; Daniel-Spiegel 2004), or no flowchart presented
+(Bahadoran 2011; Chopra 2015; Ustunyurt 2007).
+
+Two studies did not perform concomitant randomisation and
+intervention (Bor 2016; Daniel-Spiegel 2004). Although dropout
+rates were reported and no imbalance between the groups was
+observed, we judged the risk of bias as unclear because we could
+not rule out the possibility that bias had affected the outcome,
+as participants who underwent caesarean section before reaching
+the active phase may have differed systematically from those who
+received the allocated intervention.
+We judged four studies to be at high risk of other sources of bias:
+two because randomisation occurred several hours or even days
+before the intervention, and there was an imbalance in dropouts
+(i.e. participants who underwent caesarean section before reaching
+the active phase) (Bahadoran 2011; Ustunyurt 2007); two due to a
+general lack of detailed reporting (Chookijkul 2016; Chopra 2015);
+and one due to early termination (Diven 2012).
+
+Synthesis of results
+See Summary of findings 1.
+We conducted one comparison, 12 meta-analyses, and 5 subgroup
+analyses for the primary outcome (see Supplementary material 5
+for further information).
+Critical outcome
+Caesarean section
+Discontinuation of oxytocin stimulation in the active phase of
+labour may make little or no difference in the risk of caesarean
+section compared with continuous stimulation (RR 0.98, 95%
+CI 0.85 to 1.13; I2 = 5%; 8 studies, 4710 participants; lowcertainty evidence; Analysis 1.1). We downgraded the certainty of
+evidence to low, one level due to imbalanced post-randomisation
+dropouts and one level for the potential for publication bias,
+as the smaller studies consistently showed a positive effect of
+discontinuation, whereas the larger studies did not demonstrate a
+clear or statistically certain effect. However, small studies showing
+no effect or potential harm may have remained unpublished,
+suggesting a risk of publication bias. Furthermore, seven studies
+await classification because they did not meet the trustworthiness
+criteria. It is possible that data from these studies could influence
+the results.
+Sensitivity analyses
+
+In a sensitivity analysis excluding studies with high risk of bias
+in one or more domains, the result was based on a single large,
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+low-risk study (Boie 2021) and remained consistent with the main
+analysis (RR 1.17, 95% CI 0.90 to 1.53, 1198 women).
+The prespecified secondary analysis using the random-effects
+model did not change the result (RR 0.95, 95% CI 0.79 to 1.13; I2 =
+20%), confirming the robustness of the findings.
+
+Cochrane Database of Systematic Reviews
+
+disaggregated data for labour augmentation and induction of
+labour. The test for subgroup differences between induction and
+augmentation of labour was not statistically significant (Chi2 = 2.11,
+df = 1, P = 0.15, I2 = 52.6%; Analysis 1.17).
+Important outcomes
+
+Subgroup analyses
+
+Maternal outcomes
+
+Parity: nulliparous women versus parous women
+
+Instrumental vaginal birth
+
+Discontinuation of oxytocin stimulation in the active phase of
+labour in nulliparous women may make little or no difference to
+the risk of caesarean section compared to continuous stimulation
+(RR 1.03, 95% CI 0.85 to 1.25; I2 = 0%; 2 studies, 1930 participants;
+Analysis 1.15); however, the result is based on subgroup data
+from two studies. Discontinuation of oxytocin stimulation in the
+active phase of labour in parous women may increase the risk
+of caesarean section compared to continuous stimulation (RR
+2.17, 95% CI 1.16 to 4.05; I2 = 74%; 2 studies, 1344 participants;
+Analysis 1.15); however, the result is based on subgroup data from
+two studies and the result should be interpreted with caution
+due to heterogeneity. The test for subgroup differences between
+nulliparous and parous women was statistically significant (Chi2 =
+5.00, df = 1, P = 0.03, I2 = 80.0%; Analysis 1.15), suggesting that the
+effect of discontinuation on caesarean section risk may differ by
+parity; however, this finding should be interpreted cautiously given
+the small number of studies and participants contributing to the
+parous subgroup.
+
+Discontinuation of oxytocin in the active phase of labour makes
+little or no difference to the risk of instrumental vaginal birth
+compared to continuous stimulation (RR 1.05, 95% CI 0.90 to 1.21; I2
+= 0%; 5 studies, 3776 participants; high-certainty evidence; Analysis
+1.2). We did not downgrade the certainty of the evidence because
+the analysis was dominated by the two largest studies, which we
+assessed as high quality.
+
+Previous caesarean section: women who have not previously had a
+caesarean section versus women who have had a previous caesarean
+section
+
+It is uncertain whether discontinuation of oxytocin stimulation
+in the active phase of labour in parous women with previous
+caesarean section increases the risk of caesarean section compared
+to continuous stimulation (RR 1.19, 95% CI 0.55 to 2.55; 1 study,
+94 participants; Analysis 1.16), because the evidence comes from
+a single small study with wide confidence intervals. In parous
+women with no previous caesarean section, discontinuation of
+oxytocin stimulation in the active phase of labour may increase
+the risk of caesarean section compared to continuous stimulation
+(RR 11.60, 95% CI 1.52 to 88.72; 1 study, 302 participants; Analysis
+1.16), however, the result is based on subgroup data from only one
+study. The test for subgroup differences between women with and
+without a previous caesarean section was statistically significant
+(Chi2 = 4.22, df = 1, P = 0.04, I2 = 76.3%; Analysis 1.16); however, this
+result is based on a single study in each subgroup and should be
+interpreted with considerable caution.
+Indication for oxytocin stimulation: induction of labour versus
+augmentation of labour
+
+In women stimulated with oxytocin for labour induction,
+discontinuation of stimulation in the active phase of labour
+probably makes no or little difference to the risk of caesarean
+section compared to continuous stimulation (RR 0.97, 95% CI
+0.81 to 1.16; I2 = 0%; 6 studies, 3362 participants; Analysis 1.17).
+In women stimulated with oxytocin for labour augmentation,
+discontinuation of stimulation in the active phase of labour
+probably makes little or no difference to the risk for caesarean
+section compared to continuous stimulation (RR 1.32, 95% CI 0.91
+to 1.91; I2 = 0%; 2 studies, 808 participants; Analysis 1.17; however,
+the result is based on subgroup data from two studies that provided
+
+Postpartum haemorrhage
+
+Discontinuation of oxytocin in the active phase of labour probably
+makes little or no difference to the risk of postpartum haemorrhage
+compared to continuous stimulation (RR 0.86, 95% CI 0.70 to 1.06;
+I2 = 0%; 6 studies, 4261 participants; Analysis 1.3).
+Maternal intrapartum infection
+
+This outcome was defined as a maternal temperature of ≥ 38.2 °C
+with epidural, or ≥ 38 °C without epidural (Boie 2021), maternal
+fever during labour (temperature > 38 °C) (Girault 2023), or maternal
+temperature of 100.4°F (38 °C) and maternal tachycardia, foetal
+tachycardia, or both (Diven 2012).
+Discontinuation of oxytocin in the active phase of labour may make
+little or no difference to the risk of intrapartum maternal infection
+(RR 1.04, 95% CI 0.84 to 1.29; I2 = 46%; 3 studies, 3470 participants;
+Analysis 1.4). However, this result should be interpreted with
+caution due to substantial heterogeneity.
+Maternal postpartum infection
+
+One study defined this outcome as two confirmed maternal
+temperatures of ≥ 38°C at least 4 hours apart (Boie 2021), and one
+study reported postpartum endometritis with no further definition
+(Diven 2012).
+Discontinuation of oxytocin in the active phase of labour may make
+little or no difference to the risk of postpartum maternal infection
+(RR 1.29, 95% CI 0.56 to 2.97; I2 = 0%; 2 studies, 1450 participants;
+Analysis 1.5).
+Maternal satisfaction (as defined by authors; timeframe as defined by
+authors)
+
+We were unable to perform a meta-analysis for this outcome
+because few studies reported the outcome and several different
+measures were used.
+One study reported this outcome using the Childbirth experience
+questionnaire at four weeks postpartum (Boie 2021) [28, 78]. With a
+response rate of 72% (858 responses to 1198 questionnaires), there
+was no difference in the level of satisfaction with childbirth.
+One study reported this outcome using two different
+questionnaires in the postpartum period (Girault 2023). There was
+no difference on the second day postpartum using the Labor
+Agentry Scale [29] with a response rate of 85% (1845 responses
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+to 2170 questionnaires). The same study found no difference in
+the Edinburgh Postnatal Depression Scale [30] at two months'
+postpartum with a response rate of 61.7% (1339 responses to 2170
+questionnaires).
+Duration of the active phase of labour
+
+The mean duration of the active phase of labour for women
+randomised to continuous oxytocin stimulation in the included
+studies ranged from 95 minutes (Bor 2016) to 336.57 minutes
+(Chopra 2015). Discontinuation of oxytocin may increase the
+duration of the active phase of labour by a mean of 34.72 minutes
+compared with continued stimulation; however, we judged the
+certainty of the evidence as very low (MD 34.72, 95% CI 26.34 to
+43.11; I2 = 82%; 8 studies, 4141 participants; very low-certainty
+evidence; Analysis 1.6).
+Duration was reported in all nine included studies; however, one
+study presented only the mean, minimum, and maximum values,
+without a standard deviation, and therefore this study was not
+included in the analysis (Chookijkul 2016).
+The included small studies primarily showed a positive effect of
+discontinuation, but small studies that showed no effect or harm
+may have been unpublished. Furthermore, seven studies remained
+in the "awaiting classification" category because they did not meet
+the trustworthiness criteria. It is possible that data from these
+studies could affect the results. We downgraded the certainty of
+the evidence by one level due to the risk of publication bias.
+The proportion of information from results at high risk of bias
+is sufficient to affect the interpretation of results. This endpoint
+is also particularly susceptible to bias in open studies of this
+intervention because identifying the onset of the active phase
+of labour requires a vaginal examination. The timing of such
+examinations is likely influenced by knowledge of the oxytocin
+regime. For all these reasons, we downgraded the certainty level of
+the evidence by a further level. Substantial heterogeneity may be
+present, and care should be taken when interpreting the result. We
+therefore downgraded the level of evidence by a third level due to
+inconsistency.
+Uterine tachysystole with normal CTG (cardiotocography) during
+labour
+
+Discontinuation may reduce the risk of uterine tachysystole with
+normal CTG during labour compared to continuous stimulation (RR
+0.50, 95% CI 0.40 to 0.61; I2 = 53%; 5 studies, 3712 participants;
+Analysis 1.7); however, this result should be interpreted with
+caution due to substantial heterogeneity.
+As mentioned above, uterine tachysystole and uterine
+hyperstimulation were reported differently across studies. This
+may be because these two conditions represent a continuum of the
+same phenomenon, the readers should be aware of this limitation.
+Uterine hyperstimulation (uterine tachysystole combined with
+abnormal CTG (pathological CTG pattern))
+
+Discontinuation may reduce the risk of uterine hyperstimulation
+during labour compared to continuous stimulation (RR 0.65, 95%
+CI 0.55 to 0.77; I2 = 56%; 3 studies, 1371 participants; low-certainty
+evidence; Analysis 1.8); however, this result should be interpreted
+with caution due to substantial heterogeneity.
+
+Cochrane Database of Systematic Reviews
+
+Neonatal outcomes
+Admission to neonatal unit
+
+Discontinuation of oxytocin in the active phase of labour makes
+little or no difference to the risk of admission to a neonatal unit
+(RR 0.98, 95% CI 0.76 to 1.27; I2 = 0%; 7 studies, 4606 participants;
+high-certainty evidence; Analysis 1.9). We did not downgrade the
+certainty of the evidence, since the analysis was dominated by the
+two largest studies, which we assessed as high quality.
+Hypoxic ischaemic encephalopathy or need for therapeutic
+hypothermia
+
+Only one study reported neonatal need for therapeutic
+hypothermia (Girault 2023). It is therefore uncertain if
+discontinuation increases the risk of hypoxic ischaemic
+encephalopathy or the need for therapeutic hypothermia (RR 5.80,
+95% CI 0.28 to 120.57; 1 study, 2170 participants; Analysis 1.10).
+Neonatal infection
+
+It is uncertain if discontinuation of oxytocin stimulation in the active
+phase of labour increases the risk of neonatal infection compared
+to continuous stimulation (RR 1.81, 95% CI 0.83 to 3.93; 1 study,
+252 participants; Analysis 1.11), since only one study reported this
+outcome (Diven 2012).
+Death of the baby
+
+It is uncertain if discontinuation increases the risk of death of the
+baby, since the result is based on only four studies (Boie 2021; Bor
+2016; Diven 2012; Girault 2023) and the confidence interval is wide
+as a consequence of the rarity of the event (RR 3.19, 95% CI 0.33 to
+30.54; I2 = 0%; 4 studies, 3820 participants, Analysis 1.12).
+Acidotic cord gasses at birth
+
+Four studies reported acidotic cord gasses as an arterial umbilical
+cord pH < 7.10 (Boie 2021; Bor 2016; Girault 2023; Ustunyurt 2007).
+Two studies provided data for this outcome upon request (Chopra
+2015; Diven 2012).
+Discontinuation of oxytocin in the active phase of labour makes
+little or no difference to the risk of acidotic cord gasses at birth
+compared to continuous stimulation (RR 1.01, 95% CI 0.75 to 1.35; I2
+= 0%; 6 studies, 4086 participants; high-certainty evidence; Analysis
+1.13). We did not downgrade the certainty of evidence, since the
+analysis was dominated by the two largest studies, which we
+assessed as high quality.
+Apgar score less than seven at five minutes
+
+Discontinuation of oxytocin in the active phase of labour probably
+makes little or no difference to the risk of having an Apgar
+score less than seven at five minutes compared to continuous
+stimulation (RR 0.92, 95% CI 0.40 to 2.11; I2 = 0%; 5 studies,
+2096 participants; moderate-certainty evidence; Analysis 1.14). The
+studies report few events and thus have wide confidence intervals.
+We therefore downgraded the certainty of the evidence one level
+due to impression.
+Equity assessment
+The nine included studies were conducted across a range of
+countries and income settings: Denmark (Boie 2021; Bor 2016),
+France (Girault 2023), India (Chopra 2015), Iran (Bahadoran
+2011), Israel (Daniel-Spiegel 2004), Thailand (Chookijkul 2016),
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Turkey (Ustunyurt 2007), and the USA (Diven 2012). The studies
+were conducted in settings with a very high standard of foetal
+surveillance. It is likely that the difference in foetal risks between
+continued and discontinued oxytocin stimulation is greater in
+settings with less intensive foetal surveillance.
+None of the studies explicitly assessed equity-related factors such
+as socioeconomic status, ethnicity, education, or health system
+capacity. Therefore, the ability to assess whether the effects of
+discontinuing oxytocin differ across social or healthcare contexts
+remains limited.
+Reporting biases
+We planned to assess reporting bias through visual inspection of
+funnel plots and statistical tests for asymmetry if at least 10 studies
+were available for a given outcome. However, fewer than 10 studies
+contributed data to each main outcome, so formal assessment of
+publication bias was not possible.
+We judged selective outcome reporting within individual studies
+as unclear or high risk in several studies because study protocols
+were unavailable and key outcomes (e.g. maternal satisfaction,
+infection, uterine rupture) were inconsistently reported.
+Given the limited number of studies per outcome and variation in
+reporting quality, publication bias and selective reporting cannot
+be ruled out. Future studies should ensure prospective registration,
+complete reporting of prespecified outcomes, and adherence to
+CONSORT and SPIRIT guidelines to improve transparency and
+reproducibility.
+
+DISCUSSION
+Summary of main results
+This updated review included nine randomised controlled trials
+involving 4814 women receiving intravenous oxytocin for either
+induction or augmentation of labour. Unlike the 2018 Cochrane
+review, which was restricted to induction of labour, the present
+review includes women whose labour was augmented with
+oxytocin.
+Overall, discontinuing oxytocin once active labour is established
+may make little or no difference to the risk of caesarean birth.
+However, subgroup analyses suggested that this effect may differ
+by parity (test for subgroup differences: P = 0.03) and according
+to previous caesarean section (test for subgroup differences:
+P = 0.04), with a possible increased risk of caesarean section
+following discontinuation amongst parous women, particularly
+those without a previous caesarean section. These subgroup
+findings should be interpreted with considerable caution, as they
+are based on very few studies and small numbers of participants,
+have wide confidence intervals, and may reflect chance findings
+given the number of subgroup comparisons we performed.
+Discontinuation makes little or no difference to the risk of
+instrumental vaginal birth, neonatal admission, or acidotic cord
+gasses at birth, and probably makes little or no difference to the
+risk of having an Apgar score of less than seven at five minutes.
+It may reduce the risk of excessive uterine activity, including
+uterine tachysystole and hyperstimulation, compared to continued
+stimulation. The duration of the active phase of labour appeared to
+
+Cochrane Database of Systematic Reviews
+
+be longer on average after discontinuation, although confidence in
+this estimate is very limited.
+The available evidence suggests that discontinuation of oxytocin in
+the active phase appears safe for both mother and newborn and
+may reduce uterine hyperstimulation without increasing operative
+delivery rates (caesarean section and instrumental vaginal birth).
+
+Limitations of the evidence included in the review
+The overall certainty of evidence ranged from very low to high.
+Several trials were small, single-centre studies, often open-label,
+and many lacked detailed reporting of allocation concealment and
+blinding. High or unclear risk of bias in one or more domains was
+common.
+Heterogeneity across the included studies in the definition of active
+labour may also have influenced the findings. Definitions varied
+from 4 cm to 6 cm cervical dilation and were sometimes combined
+with additional criteria, such as contraction pattern, effacement,
+or ruptured membranes; this limited direct comparability across
+studies. Variation in oxytocin dose regimens, and co-interventions
+further limited the comparability. Some outcomes—maternal
+satisfaction, infection, neonatal encephalopathy—were reported in
+only a few studies, preventing us from reaching firm conclusions
+about them. Finally, outcome definitions, such as for postpartum
+haemorrhage or infection, varied between the studies.
+In several studies, oxytocin was restarted in the discontinuation
+group, most often in cases of slow progress or labour arrest.
+The proportion of women requiring oxytocin re-initiation varied
+between trials (3.8% to 57%). This planned re-administration, while
+clinically appropriate, reduced the contrast in oxytocin exposure
+between groups and may have attenuated potential differences in
+maternal and neonatal outcomes. For outcomes with substantial
+heterogeneity, our interpretation relied not only on the fixedeffect estimates but also on prespecified random-effects sensitivity
+analyses, which showed similar directions and sizes of effect.
+External validity is also limited by marked variation in caesarean
+section rates across trials (from 1% to 30%), reflecting differences in
+obstetric populations, local policies for induction and acceleration
+of labour, and thresholds for operative delivery. Only a few
+studies explicitly reported on augmentation of labour, involving
+approximately 800 women out of the total 4700 included, which
+restricts the generalisability of the findings to settings with different
+labour management protocols.
+The subgroup analyses exploring parity and previous caesarean
+section as potential effect modifiers were based on very limited
+data—in several instances, only one or two studies contributed
+to a given subgroup—and should be regarded as exploratory
+and hypothesis-generating rather than conclusive. The possible
+increase in caesarean section risk with discontinuation in parous
+women, and particularly in parous women without a previous
+caesarean section, was largely based on a single study (Boie 2021)
+with a wide confidence interval, and could reflect chance given the
+number of subgroup comparisons we undertook.
+Finally, there was an imbalance in post-randomisation exclusions
+in some trials, where women had a caesarean section before
+reaching the active phase and therefore never received the
+allocated intervention, sometimes disproportionately in favour of
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+the discontinuation group. This affected our judgement of the
+certainty of evidence.
+
+Limitations of the review processes
+
+Cochrane Database of Systematic Reviews
+
+classification or were not retained owing to unresolved concerns
+about trial trustworthiness. By contrast, the findings across reviews
+consistently indicated a reduction in uterine tachysystole and a
+longer active phase of labour.
+
+Although a comprehensive search was performed without
+language or date restrictions, and study authors were contacted
+for missing data, publication bias cannot be fully excluded. Some
+potentially eligible studies remain in the “awaiting classification”
+category because of unresolved trustworthiness concerns or
+unavailable data.
+
+In summary, the available evidence suggests that discontinuation
+of oxytocin in the active phase of labour likely has little or no effect
+on caesarean risk, while reducing uterine hyperstimulation at the
+possible expense of a longer active phase.
+
+The absence of individual participant data limited the subgroup
+analyses we could conduct and the exploration of interaction
+effects; where subgroup differences were statistically significant
+(parity, previous caesarean section), the small number of
+contributing studies limits confidence in these findings. Sensitivity
+analyses were restricted to the primary outcome. Furthermore,
+only published data were synthesised; unpublished negative trials
+may exist.
+
+Implications for practice
+
+Agreements and disagreements with other studies or
+reviews
+Our findings are consistent with those of the 2018 Cochrane review
+[13], and with the most recent published systematic review (Jafar
+2025 [79]), which pooled 15 RCTs and found no reduction in
+caesarean delivery when oxytocin was discontinued after the onset
+of active labour (RR 0.91, 95% CI 0.77 to 1.07), while reporting
+lower rates of uterine tachysystole and a longer active phase
+in the discontinuation group. Neonatal outcomes were similar
+between strategies. The present update extends these conclusions
+by including trials on both induction and augmentation of
+labour and by applying stricter criteria for assessing the studies'
+trustworthiness.
+In contrast, a recent published meta-analysis reported a
+statistically significant reduction in caesarean section rates with
+discontinuation of oxytocin (Whitley 2025 [80]) [81]. However,
+concerns were raised about data reliability and methodological
+transparency in several contributing trials. These trials did not
+meet the trustworthiness criteria applied in the present review and
+were therefore not included in our meta-analyses. When analyses
+were restricted to studies meeting contemporary standards of
+methodological and ethical integrity, the apparent benefit on the
+outcome of caesarean section was no longer observed.
+An earlier review based on nine RCTs (1538 participants)
+suggested lower caesarean rates and less hyperstimulation with
+discontinuation (Hernández-Martínez 2019 [82]). Yet, that review
+also detected small-study and publication bias for the caesarean
+outcome and relied on a smaller, older evidence base with
+heterogeneous reporting and limited bias assessment.
+Taken together, discrepancies between reviews are largely
+explained by differences in study inclusion and the handling
+of trials with questionable reliability or cross-over designs. In
+particular, the shift from an earlier conclusion suggesting a possible
+reduction in caesarean section to the current conclusion of little
+or no effect being likely is explained, at least in part, by our
+use of more stringent trustworthiness criteria in the present
+review. Several small, older trials that previously contributed to
+the apparent benefit no longer contribute to the meta-analyses
+in this review; this is because they were placed in awaiting
+
+AUTHORS' CONCLUSIONS
+
+Discontinuation of oxytocin once the active phase of labour
+is established may have little or no effect on the risk of
+caesarean section and has little or no effect on instrumental birth,
+while it may reduce the occurrence of uterine tachysystole and
+hyperstimulation. It is uncertain how discontinuation affects the
+duration of the active phase of labour, although the available
+evidence tends to suggest it leads to an increase.
+From a clinical perspective, the strategy of discontinuing oxytocin
+when active labour commences appears to be reasonable and
+physiologically sound, reflecting the endogenous oxytocin release
+that typically maintains effective contractions during established
+labour. However, for safety reasons, discontinuation should be
+implemented only in settings where adequate monitoring of
+uterine activity and foetal well-being can be ensured.
+Discontinuation of oxytocin may promote a more physiological
+and woman-centred approach to labour management at the
+expense of a possible increase in labour duration. Clear
+communication with women about the purpose of oxytocin and the
+rationale for discontinuation can support shared decision-making
+and contribute to a more informed birth experience. Routine
+continuation of oxytocin infusion until birth does not appear
+necessary when contractions remain adequate after the onset of
+the active phase and labour is progressing.
+Equity-related implications for practice
+None of the included trials reported outcomes according to equityrelated factors, such as socioeconomic status, ethnicity, education,
+or health system capacity. Therefore, this review cannot determine
+whether the effects of discontinuing oxytocin differ across social
+groups or healthcare settings. Any implementation of this strategy
+should take into account local resources, monitoring capacity, and
+access to intrapartum care.
+
+Implications for research
+Further well-conducted randomised trials could still change the
+conclusions of this review, particularly for outcomes supported
+by low- or very low-certainty evidence, such as uterine
+hyperstimulation and duration of the active phase of labour.
+Additional studies may also be informative for outcomes that
+were sparsely reported, including maternal satisfaction, infection,
+neonatal morbidity, and rare but important adverse events.
+Future research should also explore whether the effects of
+discontinuing oxytocin differ according to parity, previous
+caesarean section, or indication for oxytocin (induction versus
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+augmentation), ideally using individual participant data metaanalysis or adequately powered trials.
+Beyond efficacy, future studies should explore how best to
+tailor and implement discontinuation protocols across diverse
+healthcare systems, considering staff training, monitoring capacity,
+and women’s preferences. Research should also examine how to
+safely reinitiate oxytocin if uterine activity becomes insufficient
+after discontinuation and evaluate different restart protocols.
+Core outcome sets that include maternal satisfaction, birth
+experience, and breastfeeding outcomes should be incorporated to
+ensure that future evidence reflects what matters most to women.
+Overall, future research should address both remaining
+uncertainties about efficacy and the practical implementation of
+oxytocin discontinuation within individualised, physiological, and
+respectful models of intrapartum care.
+Equity-related implications for research
+Future studies should report equity-related characteristics
+more consistently, including socioeconomic, educational, and
+healthcare context variables, in order to assess whether the effects
+of oxytocin discontinuation differ across populations and settings.
+Research from a broader range of healthcare systems would also
+improve the generalisability of the evidence.
+
+SUPPLEMENTARY MATERIALS
+
+Cochrane Database of Systematic Reviews
+
+• Editorial Assistant (selected peer reviewers, conducted editorial
+policy checks, collated peer-reviewer comments, and supported
+the editorial team): Andrew Savage, Cochrane Editorial Service
+• Copy Editor (copy editing and production): Laura MacDonald,
+Cochrane Central Production Service
+• Peer reviewers (provided comments and recommended an
+editorial decision): Julia Whitley, MD, Washington University
+School of Medicine (clinical/content review); (clinical/content
+review); Anellita Chambel-Moreira (patient and public review);
+Katharina da Silva Lopes, Cochrane Evidence Production
+and Methods Directorate (methods review); Jo Platt, Central
+Editorial Information Specialist (search review). One additional
+peer reviewer provided clinical peer review but chose not to be
+publicly acknowledged.
+
+Contributions of authors
+Literature search: SB
+Selection of studies: SB, AG, JT
+Trustworthiness assessment: SB, AG, JT, PB, JG
+Risk of bias assessment: SB, AG, JT
+Data extraction: SB, AG, JT
+GRADE assessment: SB, AG, JT
+Meta-analyses: SB, AG
+
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD015995.pub2.
+
+Writing original draft: SB, AG
+
+Supplementary material 1 Search strategies
+
+Writing and editing review: PB, AG, FG, JG, CLR, JT, NU
+
+Supplementary material 2 Characteristics of included studies
+
+Declarations of interest
+
+Supplementary material 3 Characteristics of excluded studies
+
+Sidsel Boie is an author/co-author on two of the included trials [83,
+84].
+
+Supplementary material 4 Characteristics of studies awaiting
+classification
+Supplementary material 5 Analyses
+Supplementary material 6 Data package
+
+ADDITIONAL INFORMATION
+Acknowledgements
+The medical librarians, Louise Stenholt and Henrik Laursen,
+Medical Library, Regional Hospital Central Jutland, Denmark
+supported the authors in the development of the search methods
+and conducted searches for this review.
+Editorial and peer reviewer contribution
+The following people conducted the editorial process for this
+article.
+• Sign-off Editor (final editorial decision): Philippa Middleton,
+South Australian Health and Medical Research Institute
+• Managing Editor (selected peer reviewers, provided editorial
+guidance to authors, edited the article): Anne-Marie Stephani,
+Cochrane Editorial Service
+
+Pinar Bor is an author/co-author on two of the included trials [83,
+84].
+Aude Girault is an author on one of the included trials [85].
+Julie Glavind is a co-author on one of the included trials [83].
+Francois Goffinet was involved in one of the included trials [85].
+Camille Ray is a co-author on one of the included trials [85].
+Jim Thornton has no potential conflicts of interest to declare.
+Niels Ulbjerg is a co-author on one of the included trials [83].
+Where an author of this review is author of an included trial, that
+author was not involved in any decisions relating to that trial.
+Eligibility assessment, risk of bias assessment, data extraction and
+GRADE assessment were carried out by other members of the team
+who were not directly involved in the trials.
+
+Sources of support
+Internal sources
+• Health Research Foundation of Central Denmark Region,
+Denmark
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Support for Sidsel Boie's salary
+External sources
+• No sources of support provided
+
+Registration and protocol
+Protocol (2024) DOI 10.1002/14651858.CD015995
+
+Data, code and other materials
+As part of the published Cochrane review, the following are
+made available for download for users of the Cochrane Library in
+Supplementary material 6: full search strategies for each database;
+full citations of each unique report for all studies included, awaiting
+
+Cochrane Database of Systematic Reviews
+
+classification, or excluded at the full-text screen, in the final review;
+study data, including study information, study arms, and study
+results or test data; consensus risk of bias assessments; and
+analysis data, including overall estimates and settings, subgroup
+estimates, and individual data rows. Appropriate permissions have
+been obtained for such use. Analyses and data management were
+conducted within Cochrane’s authoring tool, RevMan [38], using
+the inbuilt computation methods. Template data extraction forms
+from Covidence [34] are available from the authors on reasonable
+request.
+
+Disclosure of artificial intelligence use
+Artificial intelligence was used by the review authors to check
+for grammatical errors, spelling mistakes, and punctuation
+inaccuracies.
+
+History
+Protocol first published: Issue 11, 2024
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Bliddal M, Broe A, Pottegård A, Olsen J, Langhoff-Roos J. The
+Danish medical birth register. European Journal of Epidemiology
+2018;33(1):27-36. [DOI: 10.1007/s10654-018-0356-1]
+2. Seijmonsbergen-Schermers AE, Van den Akker T,
+Rydahl E, Beeckman K, Bogaerts A, Binfa L, et al. Variations
+in use of childbirth interventions in 13 high-income
+countries: multinational cross-sectional study. PLOS Medicine
+2020;17(5):e1003103. [DOI: 10.1371/journal.pmed.1003103]
+3. Simpson KR, Knox GE. Oxytocin as a high alert medication:
+implications for perinatal patient safety. American
+Journal of Maternal/Child Nursing 2009;34(1):8-15. [DOI:
+10.1097/01.NMC.0000343859.62828.ee]
+4. Oláh KS, Steer PJ. The use and abuse of oxytocin.
+Obstetrician & Gynaecologist 2015;4:265-71. [DOI: 10.1111/
+tog.12222]
+5. Kujabi ML, Mikkelsen E, Housseine N, Obel J, D'Mello BS,
+Meyrowitsch DW, et al. Labor augmentation with oxytocin in
+low- and lower-middle-income countries: a systematic review
+and meta-analysis. AJOG Global Reports 2022;2(4):100123. [DOI:
+10.1016/j.xagr.2022.100123.]
+6. Alfirevic Z, Keeney E, Dowswell T, Welton NJ, Medley N,
+Dias S, et al. Which method is best for the induction of
+labour? A systematic review, network meta-analysis and
+cost-effectiveness analysis. Health Technology Assessment
+(Winchester, England) 2016;20(65):1-584. [DOI: 10.3310/
+hta20650]
+7. National Institute for Health and Care Excellence (NICE).
+Inducing labour. Available at https://www.nice.org.uk/
+guidance/ng207 2021 (accessed 12 June 2024). [ISBN:
+978-1-4731-4327-2]
+8. World Health Organization. WHO recommendations on
+induction of labour, at or beyond term. Available at https://
+www.who.int/publications/i/item/9789241501156 (accessed 12
+June 2024). [LICENCE: CC BY-NC-SA 3.0 IGO ]
+9. Daly D, Minnie KCS, Blignaut A, Blix E, Vika Nilsen AB,
+Dencker A, et al. How much synthetic oxytocin is infused during
+labour? A review and analysis of regimens used in 12 countries.
+PLOS One 2020;15(7):1-24. [DOI: 10.1371/journal.pone.0227941]
+10. Tribe RM, Crawshaw SE, Seed P, Shennan AH, Baker PN.
+Pulsatile versus continuous administration of oxytocin for
+induction and augmentation of labor: two randomized
+controlled trials. American Journal of Obstetrics and Gynecology
+2012;206(3):230.e1-e8. [DOI: 10.1016/j.ajog.2011.11.001]
+
+Cochrane Database of Systematic Reviews 2014, Issue 10. Art.
+No: CD009701. [DOI: 10.1002/14651858.CD009701.pub2]
+13. Boie S, Glavind J, Velu AV, Mol BWJ, Uldbjerg N,
+de Graaf I, et al. Discontinuation of intravenous oxytocin in
+the active phase of induced labour. Cochrane Database of
+Systematic Reviews 2018, Issue 8. Art. No: CD012274. [DOI:
+10.1002/14651858.CD012274.pub2]
+14. The ACOG Committee on Clinical Practice Guidelines–
+Obstetrics. First and second stage labor management - ACOG
+clinical practice guideline no. 8. Obstetrics & Gynecology
+2024;143(1):144-62. [DOI: 10.1097/AOG.0000000000005447]
+15. Hanley GE, Munro S, Greyson D, Gross MM, Hundley V,
+Spiby H, et al. Diagnosing onset of labor: a systematic review
+of definitions in the research literature. BMC Pregnancy and
+Childbirth 2016;16(1):71. [DOI: 10.1186/s12884-016-0857-4]
+16. Caughey AB, Cahill AG, Guise JM, Rouse DJ. Safe prevention
+of the primary cesarean delivery. Obstetrics and Gynecology
+2014;123:693-711. [DOI: 10.1097/01.AOG.0000444441.04111.1d]
+17. National Institute for Health and Care Excellence (NICE).
+Intrapartum care. Available at https://www.nice.org.uk/
+guidance/ng235 2023 (accessed 12 June 2024). [ISBN:
+978-1-4731-5384-4]
+18. ISMP Medication Safety Alert. https://www.ismp.org/sites/
+default/files/attachments/2024-01/20240111.pdf (accessed
+prior to 7 August 2026).
+19. Grotegut CA, Paglia MJ, Johnson LN, Thames B, James AH.
+Oxytocin exposure during labor among women with
+postpartum hemorrhage secondary to uterine atony. American
+Journal of Obstetrics and Gynecology 2011;204(1):56.e1-e6. [DOI:
+10.1016/j.ajog.2010.08.023]
+20. Olza Fernández I, Marín Gabriel M, Malalana Martínez A,
+Fernández-Cañadas Morillo A, López Sánchez F, Costarelli V.
+Newborn feeding behaviour depressed by intrapartum
+oxytocin: a pilot study. Acta Paediatrica 2012;101:749-54. [DOI:
+10.1111/j.1651-2227.2012.02668.x]
+21. Clark SL, Simpson KR, Knox GE, Garite TJ. Oxytocin:
+new perspectives on an old drug. American Journal of
+Obstetrics and Gynecology 2009;200(1):35.e1-e6. [DOI: 10.1016/
+j.ajog.2008.06.010]
+22. Phaneuf S, Asbóth G, Carrasco MP, Liñares Rodríguez B,
+Kimura T, Harris A, et al. Desensitization of oxytocin receptors
+in human myometrium. Human Reproduction Update
+1998;4(5):625-33. [DOI: 10.1093/humupd/4.5.625]
+
+11. Steer PJ, Carter MC, Choong K, Hanson M, Gordon AJ,
+Pradhan P. A multicentre prospective randomized controlled
+trial of induction of labour with an automatic closed-loop
+feedback controlled oxytocin infusion system. British Journal of
+Obstetrics and Gynaecology 1985;92(11):1127-33.
+
+23. Phaneuf S, Rodriguez Linares B, TambyRaja RL,
+MacKenzie IZ, Lopez Bernal A. Loss of myometrial oxytocin
+receptors during oxytocin-induced and oxytocin-augmented
+labour. Journal of Reproduction and Fertility 2000;120(1):91-7.
+
+12. Budden A, Chen LJY, Henry A. High-dose versus low-dose
+oxytocin infusion regimens for induction of labour at term.
+
+24. Boie S, Uldbjerg N, Bor P, Thornton JG, De Graaf IM, Le
+Ray C, et al. Continuation versus discontinuation of intravenous
+oxytocin in the active phase of labour. Cochrane Database of
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Systematic Reviews 2024, Issue 11. Art. No: CD123456. [DOI:
+10.1002/14651858.CD123456] [PMID: 39611412]
+25. Cochrane Pregnancy and Childbirth Group. Identifying
+and handling potentially untrustworthy trials. https://
+www.cochranelibrary.com/cdsr/editorial-policies/problematicstudies-implementation-guidance#7-2 (accessed 12 August
+2026).
+26. O’Neill J, Tabish H, Welch V, Petticrew M, Pottie K, Clarke M,
+et al. Applying an equity lens to interventions: using PROGRESS
+ensures consideration of socially stratifying factors to
+illuminate inequities in health. Journal of Clinical Epidemiology
+2014;67(1):56-64. [DOI: 10.1016/j.jclinepi.2013.08.005]
+27. Dos Santos F, Drymiotou S, Antequera Martin A, Mol BW,
+Gale C, Devane D, et al. Development of a core outcome set for
+trials on induction of labour: an international multistakeholder
+Delphi study. British Journal of Obstetrics and Gynaecology
+2018;125(13):1673-80. [DOI: 10.1111/1471-0528.15397]
+28. Dencker A, Taft C, Bergqvist L, Lilja H, Berg M. Childbirth
+experience questionnaire (CEQ): development and evaluation
+of a multidimensional instrument. BMC Pregnancy Childbirth
+2010;10:1-8. [DOI: 10.1186/1471-2393-10-81]
+29. Hodnett ED, Simmons-Tropea DA. The Labour Agentry
+Scale: psychometric properties of an instrument measuring
+control during childbirth. Research in Nursing and Health
+1987;10(5):301-10. [DOI: 10.1002/nur.4770100503]
+30. Cox JL, Holden JM, Sagovsky R. Detection of postnatal
+depression. Development of the 10-item Edinburgh Postnatal
+Depression Scale. British Journal of Psychiatry 1987;150:782-6.
+[DOI: 10.1192/bjp.150.6.782]
+31. Lefebvre C, Glanville J, Briscoe S, Littlewood A, Marshall C,
+Metzendorf M-I, et al. Chapter 4: Searching for and selecting
+studies. In: Higgins JP, Thomas J, Chandler J, Cumpston M, Li
+T, Page MJ, et al, editor(s). Cochrane Handbook for Systematic
+Reviews of Interventions Version 6.5 (updated September 2024).
+Cochrane, 2024. Available from https://www.cochrane.org/
+handbook.
+32. Glanville J, Kotas E, Featherstone R, Dooley G. Which are the
+most sensitive search filters to identify randomized controlled
+trials in MEDLINE? Journal of the Medical Library Association
+2020;108(1):556-63. [DOI: 10.5195/jmla.2020.912]
+33. Glanville J, Foxlee R, Wisniewski S, Noel-Storr A, Edwards M,
+Dooley G. Translating the Cochrane EMBASE RCT filter from the
+Ovid interface to Embase.com: a case study. Health Information
+and Libraries Journal 2019;36:264-77. [DOI: 10.1111/hir.12269]
+34. Covidence. Version accessed 12 June 2024. Melbourne,
+Australia: Veritas Health Innovation, 2015. Available at https://
+covidence.org.
+35. Weeks J, Cuthbert A, Alfirevic Z. Trustworthiness
+assessment as an inclusion criterion for systematic reviewswhat is the impact on results? Cochrane Evidence Synthesis and
+Methods 2023;1(10):e12037. [DOI: 10.1002/cesm.12037] [PMID:
+40476011]
+
+Cochrane Database of Systematic Reviews
+
+36. Higgins JPT, Altman DG, Sterne JAC (editors). Cochrane
+Handbook for Systematic Reviews of Interventions Version 5.1.0
+(updated March 2011). The Cochrane Collaboration, 2011.
+Available from https://www.cochrane.org/authors/handbooksand-manuals/handbook/archive/v5.1.0.
+37. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, et al, editor(s). Cochrane Handbook for Systematic
+Reviews of Interventions Version 6.4 (updated August 2023).
+Cochrane, 2023. Available from https://www.cochrane.org/
+authors/handbooks-and-manuals/handbook/archive/v6.4.
+38. Review Manager. Version 7.12.0. The Cochrane
+Collaboration, 2024. Available at https://revman.cochrane.org.
+39. Synthesis Without Meta-Analysis - SWiM guidelines.
+Available at https://swim.sphsu.gla.ac.uk/ (accessed 13 June
+2024).
+40. Tilden EL, Caughey AB, Ahlberg M, Lundborg L, Wikström A,
+Liu X, et al. Latent phase duration and associated outcomes: a
+contemporary, population-based observational study. American
+Journal of Obstetrics and Gynecology 2023;228(5):S1025S1036.e9. [DOI: 10.1016/j.ajog.2022.10.003]
+41. Ryan GA, Crankshaw DJ, Morrison JJ. Effects of maternal
+parity on response of human myometrium to oxytocin
+and ergometrine in vitro. European Journal of Obstetrics &
+Gynecology and Reproductive Biology 2019;242:99-102. [DOI:
+10.1016/j.ejogrb.2019.09.006]
+42. Grantz KL, Gonzalez-Quintero V, Troendle J, Reddy UM,
+Hinkle SN, Kominiarek MA, et al. Labor patterns in women
+attempting vaginal birth after cesarean with normal neonatal
+outcomes. American Journal of Obstetrics and Gynecology
+2015;213(2):226.e1-226.e6. [DOI: 10.1016/j.ajog.2015.04.033]
+43. Schünemann H, Brożek J, Guyatt G, Oxman A, editors.
+Handbook for grading the quality of evidence and the strength
+of recommendations using the GRADE approach (updated
+October 2013). GRADE Working Group, 2013. Available from
+https://gdt.guidelinedevelopment.org/app/handbook/
+handbook.html.
+44. GRADEpro GDT. Version accessed 12 June 2024. Hamilton
+(ON): McMaster University (developed by Evidence Prime), 2021.
+Available at https://gradepro.org.
+45. Begum Lutfun Naher, Sultana Munawar, Nahar Shamsun,
+Begum Rokeya, Barua Shaibal. A randomized clinical trial on the
+need of continuing oxytocin infusion in active phase of induced
+labour. Chattagram Maa-O-Shishu Hospital Medical College
+Journal 2013;12(2):23-30.
+46. Chakraborty B, Basu M, Debangshi M, Mondal PK. Routine
+Oxytocin Infusion versus Discontinuation during Active Phase of
+Labour: Does it Make a Difference in Outcome — A Prospective
+Longitudinal Study. Journal of the Indian Medical Association
+2024;122(5):46-49.
+47. Eissaa Ahmed N, Sayyeda Tarek M, El-Halabya Alaa El-Din,
+Tahoonb Rania A. The outcome of induced labor after oxytocin
+infusion discontinuation in the active phase. Menoufia Medical
+Journal 2019;32(1):441-447. [DOI: 10.4103/mmj.mmj_652_17]
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+48. Mitra M, Sengupta M, Ghosal R, Saha C, Bandhya D,
+Ghosh D. Continuation versus Discontinuation of Oxytocin
+in Active Phase of Labour- A Randomised Trial. JOURNAL
+OF EVOLUTION OF MEDICAL AND DENTAL SCIENCES-JEMDS
+2019;8(44):3342-3346. [DOI: 10.14260/jemds/2019/725]
+49. Morad Abd El-Hakem Mohamed, Ibrahim Hassan Farid,
+Soliman Taha Wael. CONTINUATION VERSUS DISCONTINUATION
+OF OXYTOCIN INFUSION THROUGHOUT THE ACTIVE PHASE OF
+LABOR AND ITS EFFECT ON THE COURSE OF INDUCED LABOR.
+Al-Azhar Medical Journal 2021;50(1):299-310. [DOI: 10.21608/
+amj.2021.139723]
+
+Cochrane Database of Systematic Reviews
+
+59. NCT02553226. Continued versus discontinued oxytocin
+stimulation of labour. https://clinicaltrials.gov/study/
+NCT02553226 (first posted 17 September 2015). [REGISTRY
+NUMBER: NCT02553226]
+60. EUCTR2015-002942-30-DK. CONDISOX: continued
+versus discontinued oxytocin stimulation of labour in
+a double-blind randomised controlled trial. https://
+www.clinicaltrialsregister.eu/ctr-search/search?
+query=2015-002942-30 (14 October 2015). [EUDRACT NUMBER:
+EUCTR2015-002942-30-DK]
+
+50. Öztürk FH, Yilmaz SS, Yalvac S, Kandemir Ö. Effect
+of oxytocin discontinuation during the active phase of
+labor. Journal of Maternal-Fetal and Neonatal Medicine
+2015;28(2):196-198. [DOI: 10.3109/14767058.2014.906573]
+
+61. Boie S. Additional data on duration of the active phase of
+labour, duration from oxytocin administration to delivery, and
+duration of the second stage (mean and SD) for the Boie 2021
+trial [personal communication]. Email to A Girault 11 August
+2026.
+
+51. Rashwan Ahmad SSA, Gaafar Hassan Mostafa, Mohamed
+Ahmed M. Comparative Study between Continuous Use of
+Oxytocin Infusion Throughout the Active Phase of Labor Versus
+its Discontinuation and its Effect on the Course of Labor. Med. J.
+Cairo Univ. 2011;79(2):121-125.
+
+62. Bor P, Ledertoug S, Boie S, Knoblauch NO, Stornes I.
+Continuation versus discontinuation of oxytocin infusion during
+the active phase of labour: a randomised controlled trial.
+BJOG: an International Journal of Obstetrics and Gynaecology
+2016;123(1):129-35. [DOI: 10.1111/1471-0528.13589]
+
+52. Abdelhamid E. For how long should oxytocin be continued
+during induction of labour? Jamahiriya Medical Journal
+December 2010;10(4):251-253.
+
+63. Bor P. Additional data on maternal and neonatal
+infection, death of the baby, and subgroup data by parity,
+previous caesarean section, and indication (induction versus
+augmentation) for the Bor 2016 trial [personal communication].
+Email to S Boie 8 November 2025.
+
+53. Manisha Madhai Beck. Study to see if discontinuation of
+oxytocin in active phase of induced labours has an effect on the
+maternal and fetal outcomes. ICTRP 09-08-2019.
+54. Mojgan Rahmanian and Maryam Sina. Comparison the
+effect of interrupted and continuous Oxytocin during active
+phase on duration of labor, maternal and neonatal outcomes
+in normalvaginal delivery labor [Comparison the effect of
+interrupted and continuous Oxytocin during active phase
+on duration of labor, maternal and neonatal outcomes in
+normalvaginal delivery labor]. ICTRP 2013-12-20. [REGISTRY
+NUMBER: IRCT2013102211019N2]
+55. Bahadoran P, Falahati J, Shahshahan Z, Kianpour M.
+The comparative examination of the effect of two oxytocin
+administration methods of labor induction on labor duration
+stages. Iranian Journal of Nursing and Midwifery Research
+2011;16(1):100-5.
+56. Boie S, Glavind J, Uldbjerg N, Steer PJ, Bor P. Continued
+versus discontinued oxytocin stimulation in the active phase of
+labour (CONDISOX): double blind randomised controlled trial.
+BMJ 2021;373:1-9. [DOI: 10.1136/bmj.n716]
+57. Boie S, Glavind J, Uldbjerg N, Steer PJ, Bor P. Erratum:
+Continued versus discontinued oxytocin stimulation in the
+active phase of labour (CONDISOX): double blind randomised
+controlled trial (The BMJ (2021) 373 (n716) DOI: 10.1136/
+bmj.n716). BMJ 2021;373:1. [DOI: 10.1136/bmj.n1242]
+58. Boie S, Glavind J, Uldbjerg N, Bakker JJ, Van der Post JA,
+Steer PJ, et al. CONDISOX-continued versus discontinued
+oxytocin stimulation of induced labour in a double-blind
+randomised controlled trial. BMC Pregnancy and Childbirth
+2019;19:1. [DOI: 10.1186/s12884-019-2461-x]
+
+64. Chookijkul L, Prommas S, Pariyawateekul P, Orungrote N,
+Smanchat B, Suwannarurk K. Cesarean section rate in oxytocin
+infusion between continuous until delivery and discontinuation
+at active phase of labor: a randomized controlled study. Thai
+Journal of Obstetrics and Gynaecology 2016;24(2):73-80. [DOI:
+10.14456/tjog.2016.17]
+65. Chopra S, SenGupta SK, Jain V, Kumar P. Stopping oxytocin
+in active labor rather than continuing it until delivery: a viable
+option for the induction of labor. Oman Medical Journal
+2015;30(5):320-5. [DOI: 10.5001/omj.2015.66]
+66. TCTR20150503001. Cesarean section rate in oxytocin
+infusion between continuous until delivery and discontinuation
+at active phase of labor: a randomized controlled study. https://
+www.thaiclinicaltrials.org/show/TCTR20150503001# (first
+posted 3 May 2015). [TRIAL REGISTRY: TCTR20150503001]
+67. Chopra S. Additional data on outcomes including caesarean
+delivery, uterine hyperstimulation, uterine tachysystole,
+postpartum haemorrhage, and neonatal outcomes for the
+Chopra 2015 trial [personal communication]. Email to S Boie 6
+October 2016.
+68. Sengupta SK, Jain V, Chopra S, Kumar P. Oxytocin
+discontinuation in active phase: the effects. BJOG: an
+International Journal of Obstetrics and Gynaecology
+2014;121:88. [DOI: 10.1111/1471-0528.12785]
+69. Daniel-Spiegel E, Weiner Z, Ben-Shlomo I, Shalev E. For how
+long should oxytocin be continued during induction of labour?
+BJOG: an International Journal of Obstetrics and Gynaecology
+2004;111(4):331-4. [DOI: 10.1111/j.1471-0528.2004.00096.x]
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+70. Diven LC, Rochon ML, Gogle J, Eid S, Smulian JC,
+Quiñones JN. Oxytocin discontinuation during active labor
+in women who undergo labor induction. American Journal of
+Obstetrics and Gynecology 2012;207(6):471.e1-471.e8. [DOI:
+10.1016/j.ajog.2012.08.035]
+71. Quinones JN. Additional data on duration of active labour
+and second stage, and Apgar score < 7 at 5 minutes, for the
+Diven 2012 trial [personal communication]. Email to S Boie 21
+May 2017.
+72. Diven L, Gogle J, Eid S, Smulian J, Quinones J. Induction of
+labor with oxytocin: should oxytocin be held? American Journal
+of Obstetrics and Gynecology 2012;206(1):S144. [DOI: 10.1016/
+j.ajog.2011.10.319]
+73. Girault A, Sentilhes L, Desbrière R, Berveiller P, Korb D,
+Bertholdt C, et al. Impact of discontinuing oxytocin in active
+labour on neonatal morbidity: an open-label, multicentre,
+randomised trial. Lancet 2023;402(10417):2091-100. [DOI:
+10.1016/S0140-6736(23)01803-2]
+74. Rousseau J. Mean and standard deviation for duration of
+first stage, active phase, and second stage of labour for the
+Girault 2023 trial [personal communication]. Email to S Boie 24
+June 2025.
+75. NCT03991091. Reducing neonatal morbidity by
+discontinuing oxytocin during the active phase of 1st stage of
+labor. https://clinicaltrials.gov/study/NCT03991091 (first posted
+19 June 2019). [REGISTRY NUMBER: NCT03991091]
+76. Girault A, Goffinet F, Le Ray C, Azria E, Barjat T, Bertholdt C,
+et al. Reducing neonatal morbidity by discontinuing oxytocin
+during the active phase of first stage of labor: a multicenter
+randomized controlled trial STOPOXY. BMC Pregnancy and
+Childbirth 2020;20(1):1-7. [DOI: 10.1186/s12884-020-03331-x]
+77. Ustunyurt E, Ugur M, Ustunyurt BO, Iskender TC, Ozkan O,
+Mollamahmutoglu L. Prospective randomized study of
+oxytocin discontinuation after the active stage of labor is
+established. Journal of Obstetrics and Gynaecology Research
+2007;33(6):799-803. [DOI: 10.1111/j.1447-0756.2007.00659.x]
+78. Boie S, Lauridsen H, Glavind J, Smed M, Uldbjerg N, Bor P.
+The Childbirth Experience Questionnaire (CEQ)-validation of its
+use in a Danish-speaking population of new mothers stimulated
+
+Cochrane Database of Systematic Reviews
+
+with oxytocin during labour. PLOS One 2020;5:e0233122. [DOI:
+10.1371/journal.pone.0233122] [PMID: 32407376]
+79. Jafar, U; Hassan, U; Usama, F; Habib, H; Kamran, SAH;
+Khan, MU; Raza, M; Arshad, MU; Javed, MM; Etrusco, A; Mikuš,
+M; Laganà, AS. Continued versus Discontinued Oxytocin in
+the Active Phase of Induced Labor in Term Pregnancies: An
+Updated Systematic Review and Meta-Analysis of Randomized
+Controlled Trials. Gynecologic and Obstetric Investigation May 15
+2025;e:e. [DOI: 10.1159/000546438]
+80. Whitley, J; Burd, J; Doering, M; Kelly, J; Frolova, A;
+Raghuraman, N. Reduced risk of cesarean delivery with oxytocin
+discontinuation in active labor: a systematic review and metaanalysis. American Journal of Obstetrics and Gynecology March
+18, 2025;233(1):25-39.e11. [DOI: 10.1016/j.ajog.2025.03.015]
+81. Whitley J, Burd J, Doering M, Kelly J, Frolova A,
+Raghuraman N. Reduced risk of cesarean delivery with oxytocin
+discontinuation in active labor: a systematic review and
+meta-analysis. American Journal of Obstetrics and Gynecology
+2025;233(1):25-39.e11. [DOI: 10.1016/j.ajog.2025.03.015]
+82. Hernández-Martínez A; Arias-Arias A; Morandeira-Rivas
+A; Pascual-Pedreño AI; Ortiz-Molina EJ; Rodriguez-Almagro J.
+Oxytocin discontinuation after the active phase of induced
+labor: A systematic review [Oxytocin discontinuation after
+the active phase of induced labor: A systematic review].
+Women Birth April 2019;32(2):112-118. [DOI: 10.1016/
+j.wombi.2018.07.003]
+83. Boie S, Glavind J, Uldbjerg N, Steer PJ, Bor P; CONDISOX
+trial group. Continued versus discontinued oxytocin stimulation
+in the active phase of labour (CONDISOX): double blind
+randomised controlled trial. BMJ 2021;373:n716. [DOI: 10.1136/
+bmj.n716]
+84. Bor P, Ledertoug S, Boie S, Knoblauch NO, Stornes I.
+Continuation versus discontinuation of oxytocin infusion during
+the active phase of labour: a randomised controlled trial. British
+Journal of Obstetrics and Gynaecology 2016;123(1):129-35. [DOI:
+10.1111/1471-0528.13589]
+85. Girault A, Sentilhes L, Desbrière R, Berveiller P, Korb D,
+Bertholdt C, et al. Impact of discontinuing oxytocin in active
+labour on neonatal morbidity: an open-label, multicentre,
+randomised trial. Lancet 2023;402(10417):2091-100. [DOI:
+10.1016/S0140-6736(23)01803-2]
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Study design and
+setting
+
+Sample size and
+population
+
+Definition of
+active phase
+
+Time of
+randomisation
+
+Key notes
+relevant to
+synthesis
+
+Critical outcome
+
+Important outcomes
+
+Method of
+synthesis
+
+Bahadoran
+2011
+
+RCT, multicentre
+(2 centres), double-blind
+placebo-controlled
+
+n = 104
+Term singleton
+pregnancies receiving oxytocin for induction of labour
+
+4 cm and 80%
+effacement,
+or 5 cm without effacement
+
+When oxytocin stimulation was
+initiated
+
+Prior caesarean not
+explicitly excluded in review text;
+cervical
+ripening
+methods excluded
+
+NA
+
+1. Duration of active labour
+
+1. MA
+
+RCT, multicentre
+(9 centres), double-blind
+placebo-controlled
+
+n = 1198
+Term singleton
+pregnancies receiving oxytocin
+for induction or
+augmentation of
+labour
+
+Cervical dilation ≥ 6 cm,
+≥ 3 contractions/10 min,
+and ruptured
+membranes
+
+At active
+phase of
+labour
+
+Largest
+blinded
+induction/augmentation
+trial before
+Girault 2023
+
+1. Caesarean section
+
+2. Instrumental birth; 3. Postpartum
+haemorrhage: 4. Maternal infection
+intrapartum; 5. Maternal infection
+postpartum; 6. Maternal satisfaction;
+7. Duration of active labour; 8. Uterine tachysystole; 9. Hyperstimulation; 10. NICU; 11. Neonatal death;
+12. Acidotic cord gasses; 13. Apgar
+score < 7 at 5 min
+
+1. MA
+
+Iran
+
+Boie 2021
+Denmark/The
+Netherlands
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Study name
+and
+country
+
+Cochrane
+
+Comparison in all studies: discontinuation (either with no further infusion or with replacement by placebo/isotonic saline) versus continuation of intravenous oxytocin once active labour had been reached
+
+Library
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ADDITIONAL TABLES
+Table 1. Overview of syntheses and included studies (OSIS) table
+
+2.MA
+3. MA
+4. MA
+5. MA
+6. DS
+7. MA
+8. MA
+
+10. MA
+11. MA
+12. MA
+13. MA
+Bor 2016
+30
+
+Denmark
+
+RCT, single-cen-
+
+n = 200
+Term singleton
+pregnancies re-
+
+Cervical dilation ≥ 5 cm
+
+When oxytocin stim-
+
+Some postrandomisation exclu-
+
+1. Caesarean section
+
+2. Instrumental birth; 3. Postpartum
+haemorrhage: 4. Duration of active
+labour; 5. Uterine tachysystole; 6.
+
+1. MA
+2. MA
+
+Cochrane Database of Systematic Reviews
+
+9. MA
+
+tre, parallel-group
+
+and 3 to 5
+contractions/10 min
+
+ulation was
+initiated
+
+sions before
+active phase
+
+Hyperstimulation; 7. NICU; 8. Neonatal death; 9. Acidotic cord gasses; 10.
+Apgar score < 7 at 5 min
+
+3. MA
+4. MA
+5. MA
+6. MA
+
+Cochrane
+
+ceiving oxytocin
+for induction or
+augmentation of
+labour
+
+Library
+
+7. MA
+8. MA
+9. MA
+10. MA
+Chookijkul
+2016
+Thailand
+
+Chopra 2015
+India
+
+RCT, single-centre, parallel-group;
+placebo-controlled
+
+n=340
+Term singleton
+pregnancies receiving oxytocin for induction of labour
+
+Cervical dilation ≥ 4 cm
+and good contractions
+
+Not reported
+
+RCT, single-centre, parallel-group;
+participant
+blinding only
+
+n = 104
+Term singleton
+pregnancies receiving oxytocin
+for induction or
+augmentation of
+labour
+
+Cervical dilation ≥ 4 cm
+and 3 to 5
+contractions/10 min
+
+At active
+phase of
+labour
+
+Previous
+caesarean
+excluded
+
+1. Caesarean section
+
+2. Postpartum haemorrhage; 3. NICU
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of syntheses and included studies (OSIS) table (Continued)
+
+1. MA
+2. MA
+3. MA
+
+Previous
+caesarean
+excluded
+
+1. Caesarean section
+
+2. Instrumental birth; 3. Postpartum haemorrhage; 4. Duration of active labour; 5. Hyperstimulation; 6.
+NICU; 7. Acidotic cord gasses; 8. Apgar score < 7 at 5 min
+
+1. MA
+2. MA
+3. MA
+4. MA
+5. MA
+
+7. MA
+8. MA
+DanielSpiegel 2004
+Israel
+
+RCT, single-centre, parallel-group
+
+n = 104
+Term singleton
+pregnancies receiving oxytocin
+for induction or
+augmentation of
+labour
+
+Cervical dilation ≥ 5 cm
+and 3 to 5
+contractions/10 min
+
+When oxytocin stimulation was
+initiated
+
+Prior caesarean status not
+specified in
+review text
+
+1. Caesarean section
+
+2. Instrumental vaginal birth; 3. Duration of active labour; 4. Uterine
+tachysystole
+
+1. MA
+2. MA
+3. MA
+4. MA
+
+31
+
+Cochrane Database of Systematic Reviews
+
+6. MA
+
+Diven 2012
+
+n = 252
+Term singleton
+pregnancies receiving oxytocin for induction of labour
+
+Cervical dilation ≥ 4 cm
+and 3 to 5
+contractions/10 min
+
+When admitted for
+labour induction
+
+Previous
+caesarean
+excluded;
+some postrandomisation exclusions before
+active phase
+
+1. Caesarean section
+
+2. Postpartum haemorrhage; 3. Maternal infection intrapartum: 4. Maternal infection postpartum; 5. Duration of active labour; 6. NICU;
+7. Neonatal infection; 8. Neonatal
+death; 9. Acidotic cord gasses; 10.
+Apgar score < 7 at 5 min
+
+1. MA
+2. MA
+3. MA
+4. MA
+
+Cochrane
+
+USA
+
+RCT, single-centre, parallel-group
+
+Library
+
+5. MA
+6. MA
+7. MA
+8. MA
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of syntheses and included studies (OSIS) table (Continued)
+
+9. MA
+10. MA
+Girault 2023
+France
+
+RCT, multicentre
+(21 centres), parallel-group
+
+n = 2170
+Term singleton
+pregnancies receiving oxytocin for induction of labour
+
+Cervical dilation ≥ 6 cm
+with active
+labour established
+
+During latent phase
+of labour
+
+Largest trial
+in review;
+previous
+caesarean
+excluded
+
+1. Caesarean section
+
+2. Instrumental birth; 3. Postpartum
+haemorrhage; 4. Maternal infection
+intrapartum; 5. Maternal infection
+postpartum; 6. Maternal satisfaction;
+7. Duration of active labour; 8. Uterine tachysystole; 9. Hyperstimulation; 10. NICU; 11. Hypoxic ischaemic
+encephalopathy; 12 Neonatal death;
+12. Acidotic cord gasses
+
+1. MA
+2. MA
+3. MA
+4. MA
+5. MA
+6. DS
+7. MA
+8. MA
+
+10. MA
+11. MA
+12. MA
+13. MA
+Ustunyurt
+2007
+32
+
+Turkey
+
+RCT, single-centre, dou-
+
+n = 342
+Term singleton
+pregnancies receiv-
+
+Cervical dilation ≥ 5 cm
+
+Not reported
+
+Previous
+caesarean
+excluded
+
+1. Caesarean section
+
+2. Duration of active labour; 3. Uterine tachysystole; 4. NICU; 5. Acidot-
+
+1. MA
+2. MA
+
+Cochrane Database of Systematic Reviews
+
+9. MA
+
+ing oxytocin for induction of labour
+
+and 3 to 4
+contractions/10 min
+
+ic cord gasses; 6. Apgar score < 7 at 5
+min
+
+3. MA
+4. MA
+5. MA
+6.MA
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Abbreviations: DS: descriptive summary; MA: meta-analysis; min: minutes; NA: not available; NICU: neonatal intensive care unit; OSIS: overview of syntheses and included studies;
+RCT: randomised controlled trial; SoF: summary of findings
+
+Cochrane
+
+ble-blind
+placebo-controlled
+
+Library
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Table 1. Overview of syntheses and included studies (OSIS) table (Continued)
+
+Cochrane Database of Systematic Reviews
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 2. Oxytocin protocol across included studies
+Study ID
+
+Concentration
+
+Initial dose
+
+Increasing dose
+
+Maximum dose
+
+Bahadoran 2011
+
+5 IU in 500 ml Ringer
+
+6 mIU/min
+
+6 mIU/ min every 30 minutes until regular
+contractions
+
+-
+
+Boie 2021
+
+10 IU in 1000 ml isotonic NaCl
+
+3.33 mIU/min
+
+3.33 mIU/min every 20 minutes until regular
+contractions
+
+30-33 mIU/min
+
+Bor 2016
+
+5 IU in 500 ml isotonic
+NaCl
+
+3.33 mIU/min
+
+3.33 mIU/min every 20 minutes until regular
+contractions
+
+30 mIU/min
+
+Chookijkul 2016
+
+-
+
+-
+
+-
+
+-
+
+Chopra 2015
+
+-
+
+3 mIU/min
+
+3 mIU/min every 30 minutes until regular contractions
+
+42 mIU/min
+
+Daniel-Spiegel
+2004
+
+5 IU in 500 ml isotonic
+NaCl
+
+1 mIU/min
+
+1 mIU/min every 20 minutes until regular contractions
+
+20 mIU/min
+
+Diven 2012
+
+30 IU in 500 ml isotonic NaCl
+
+-
+
+-
+
+-
+
+Girault 2023
+
+-
+
+4 mIU/min
+
+4 mIU/min every 30 minutes
+
+20 mIU/min
+
+Ustunyurt 2007
+
+5 IU in 500 ml isotonic
+NaCl
+
+2 mIU/min
+
+2 mIU/min every 15 minutes until regular contractions
+
+-
+
+Abbreviations: ID: identifier; IU: international unit; min: minute; NaCl: sodium chloride
+
+Table 3. Compliance with allocated intervention
+Study ID
+
+Discontinuation (had oxytocin restarted)
+
+Continuation (had oxytocin discontinued)
+
+Bahadoran 2011
+
+Not reported
+
+Not reported
+
+Boie 2021
+
+57% (n = 311)
+
+37% (n = 197)
+
+Bor 2016
+
+36% (n = 36)
+
+Not reported
+
+Chookijkul 2016
+
+9.4% (n = 16)
+
+8.8% (n = 15)
+
+Chopra 2015
+
+3.8% (n = 2)
+
+Not reported
+
+Daniel-Spiegel 2004
+
+7.6% (n = 4)
+
+7.6% (n = 4)
+
+Diven 2012
+
+46.4% (n = 58)
+
+Not reported
+
+Girault 2023
+
+40.5% (n = 432)
+
+5.3% (n = 58)
+
+Ustunyurt 2007
+
+6.5% (n = 11)
+
+4.6% (n = 8)
+
+Abbreviations: ID: identifier; n: number
+
+Continuation versus discontinuation of intravenous oxytocin in the active phase of labour (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+

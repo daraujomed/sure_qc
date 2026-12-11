@@ -1,0 +1,4220 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Lyons S, Kearney M, Fahey MC, Janjal P, Pandolfo M, Patton P
+
+Lyons S, Kearney M, Fahey MC, Janjal P, Pandolfo M, Patton P.
+Pharmacological treatments for Friedreich ataxia.
+Cochrane Database of Systematic Reviews 2026, Issue 5. Art. No.: CD007791.
+DOI: 10.1002/14651858.CD007791.pub5.
+
+www.cochranelibrary.com
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+Figure 4..................................................................................................................................................................................................
+Figure 5..................................................................................................................................................................................................
+Figure 6..................................................................................................................................................................................................
+Figure 7..................................................................................................................................................................................................
+Figure 8..................................................................................................................................................................................................
+Figure 9..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+ADDITIONAL INFORMATION.........................................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+8
+9
+9
+11
+13
+16
+16
+17
+18
+18
+19
+20
+21
+21
+23
+23
+24
+26
+31
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Pharmacological treatments for Friedreich ataxia
+Shane Lyons1, Mary Kearney2,3a, Michael C Fahey4, Prashant Janjal5, Massimo Pandolfo6, Patricia Patton7
+1Department of Neurology, University Hospital Waterford, Waterford, Ireland. 2Department of Neurology, National Ataxia Centre,
+
+Tallaght University Hospital, Dublin, Ireland. 3General Practitioner, Irish College of General Practitioners, Dublin, Ireland. 4Department
+of Paediatrics, Monash University, Clayton, Australia. 5Adjunct Professor, Department of Conservative Dentistry and Endodontics,
+Saveetha Institute of Medical and Technical Sciences, Chennai, India. 6Department of Neurology and Neurosurgery, Lakeshore Hospital,
+Co-Director, Clinical Research Unit (CRU) The Neuro (Montreal Neurological Institute/Hospital), McGill University, Montreal, Canada.
+7Research, Policy & Information Department, Irish College of General Practitioners, Dublin, Ireland
+aORCID iD: https://orcid.org/0009-0002-4915-285X
+
+Contact: Mary Kearney, marykearney@gmail.com.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New search for studies and content updated (conclusions changed), published in Issue 5, 2026.
+Citation: Lyons S, Kearney M, Fahey MC, Janjal P, Pandolfo M, Patton P. Pharmacological treatments for Friedreich ataxia. Cochrane
+Database of Systematic Reviews 2026, Issue 5. Art. No.: CD007791. DOI: 10.1002/14651858.CD007791.pub5.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Friedreich ataxia (FRDA) is a rare inherited autosomal recessive neurological disorder, characterised initially by unsteadiness in standing
+and walking, and slowly progressing to wheelchair dependency, usually in the late teens or early twenties. Scoliosis, pes cavus and
+cardiomyopathy are often present at diagnosis. As the disease progresses, individuals usually develop slurred speech, auditory impairment
+(especially in a noisy environment), urinary tract morbidity, diabetes, anxiety, depression, muscle spasticity and visual disturbances.
+Cardiac abnormalities cause premature death in 60% of people with FRDA. There is no easily defined clinical or biochemical marker to
+assess progression and no known curative treatment. This is the third update of a review published in 2009 and updated in 2012 and 2016.
+Objectives
+To assess the effects of pharmacological treatments for people with Friedreich ataxia (FRDA) after 12 months of treatment.
+Search methods
+To identify studies for inclusion in this review, we searched CENTRAL, MEDLINE, Embase, CINAHL Plus, TRIP, Orphanet, WHO International
+Clinical Trials Registry Platform (ICTRP) and ClinicalTrials.gov. We also checked reference lists of relevant studies and contacted study
+authors. The most recent search was on 4 February 2025.
+Eligibility criteria
+We were interested in randomised controlled trials (RCTs) and quasi-RCTs of pharmacological treatments (including vitamins) in people
+with genetically-confirmed FRDA. To be included in the review, studies had to last at least 12 months.
+Outcomes
+We assessed the following outcomes after 12 months of treatment: change in score on a validated ataxia rating scale; change in
+interventricular septal thickness in diastole (IVSTd) by cardiac magnetic resonance imaging or echocardiogram; change in activities of daily
+living (ADL) using a validated questionnaire; change in upper limb dexterity; and change in cardiopulmonary exercise testing (CPET). We
+also assessed treatment-related adverse events with medication continued for the study period, and treatment-emergent adverse events
+leading to cessation of medication or death during the study period.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Risk of bias
+Using the Cochrane risk of bias tool RoB 2, we assessed the risk of bias in the seven outcomes reported in our summary of findings tables.
+Synthesis methods
+We synthesised the results of the studies for each outcome using meta-analysis, where possible. We calculated the mean difference (MD) or
+standardised mean difference (SMD) for continuous outcomes, and the risk ratio (RR) for dichotomous outcomes, all with 95% confidence
+intervals (CIs). We used GRADE to assess the certainty of evidence for our prespecified outcomes as high, moderate, low or very low.
+Included studies
+We included eight RCTs in this updated review. We included seven of them in meta-analysis, and these studies enroled a total of 574
+participants, with sample sizes ranging from 29 to 232 participants per study. One study was international, with centres in North America,
+Europe and Australia. There were four other multicentre studies (three in Europe and one in North America). Single-centre studies were
+conducted in the UK, Italy and France.
+Participants in the studies ranged from eight to 70 years of age at enrolment, with the mean age in each study being between 18 years and
+35 years (with an unweighted pooled mean age across studies of 25.9 years). All of the studies enroled both males and females, with the
+proportion of female participants ranging from 21% to 58%. Sixty-eight per cent of participants had severe ataxia, while the other 32%
+had moderate ataxia.
+The studies tested epoetin alpha, CoQ10 and vitamin E, idebenone, leriglitazone, omaveloxolone, and RT001. One study tested pioglitazone
+but has not published any results. Four of the studies were pharmaceutical-industry-controlled.
+Synthesis of results
+Meta-analysis of seven studies demonstrated that pharmacological treatment probably makes little or no difference to scores on the ataxia
+rating scale after 12 months of treatment (SMD 0.02, 95% CI −0.23 to 0.26; I2 = 42%; 7 studies, 513 participants; moderate-certainty evidence).
+The evidence was very uncertain about the effects of treatment on IVSTd (MD −0.51, 95% CI −1.10 to 0.09; I2 = 80%; 2 studies, 72 participants;
+very low-certainty evidence) and on ADL (MD −0.59, 95% CI −1.39 to 0.21; I2 = 24%; 3 studies, 167 participants; very low-certainty evidence).
+Meta-analysis of three studies showed that treatment probably improves upper limb dexterity (SMD −0.42, 95% CI −0.73 to −0.11; I2 = 0%;
+3 studies, 166 participants; moderate-certainty evidence). We are very uncertain about the effect of pharmacological treatment on CPET
+(SMD −0.16, 95% CI −0.46 to 0.13; I2 = 0%; 3 studies, 181 participants; very low-certainty evidence).
+We are very uncertain whether pharmacological treatment has any effect on treatment-related adverse events (RR 0.88, 95% CI 0.63 to
+1.22; I2 = 0%; 2 studies, 104 participants; very low-certainty evidence). There were only 104 participants in this analysis out of a total of 545
+participants, so the result may have little relevance. Meta-analysis of six studies found that there may be little to no difference between
+pharmacological treatment and placebo in treatment-emergent adverse events leading to cessation of medication or death (RR 1.24, 95%
+CI 0.44 to 3.48; I2 = 0%; 6 studies, 313 participants; low-certainty evidence).
+Our certainty in the evidence ranged from very low to moderate. We downgraded all outcomes by one or two levels for imprecision, with
+further downgrades for inconsistency (for the outcomes of IVSTd, ADL, CPET) and suspected publication bias (for the outcomes of IVSTd,
+ADL, CPET and adverse events).
+Authors' conclusions
+In this updated Cochrane systematic review, meta-analysis of results on the ataxia rating scale showed that pharmacological treatments
+probably make little or no difference compared with placebo after 12 months of treatment. Given this result, the probable improvement
+that we found in upper limb dexterity was unexpected. Treatment-emergent adverse events leading to cessation of medication or death
+may be no more common in treatment groups than placebo groups as there were few adverse events detected in the treated groups.
+However, the studies may not have detected all rare and serious adverse events.
+Funding
+The authors in this review received no funding.
+Registration
+Protocol (2009) DOI: 10.1002/14651858.CD007791
+Original review (2009) DOI: 10.1002/14651858.CD99791.pub2
+Update (2012) DOI: 10.1002/14651858.CD007791.pub3
+Update (2016) DOI: 10.1002/14651858.CD007791.pub4
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+PLAIN LANGUAGE SUMMARY
+Does taking medicine help people with Friedreich ataxia?
+Key messages
+• For people with a progressive genetic condition called Friedreich ataxia, which affects nerves and muscles, taking medicine for a year
+probably has little to no effect on measures of ataxia (problems with co-ordination and balance) or speech, although it probably
+improves upper limb dexterity (the ability to co-ordinate the action of the arms, hands and fingers).
+• We are uncertain whether taking medicine has any effect on heart health, the ability to perform daily tasks, or the body's response to
+exercise in people with Friedreich ataxia.
+• From the available evidence, it is very uncertain whether the medicines cause any unwanted effects.
+What is Friedreich ataxia?
+Friedreich ataxia is a rare inherited condition affecting the nerves and muscles, which usually appears in childhood, at between 5 and
+15 years of age. It causes clumsiness of movement, which progresses to unsteadiness in standing and walking, and to being dependent
+on a wheelchair by the late teens or early twenties. It can be associated with a curved spine (scoliosis), foot deformity (a high arch) and
+heart problems. As the disease progresses, slurred speech, hearing difficulties, problems going to the toilet, muscle spasticity, depression,
+anxiety and visual disturbances are common. Heart problems are a cause of early death in nearly two-thirds of people with Friedreich
+ataxia.
+Clinical examination and laboratory tests are not very useful for judging the progression of the disease, which makes it difficult to
+understand the results of studies with Friedreich ataxia patients.
+What are the possible options for treating Friedreich ataxia?
+There is currently no cure for Friedreich ataxia. Various medicines have been tried. A new medicine, omaveloxolone, was recently approved
+in the USA and Europe for people over 16 years of age with Friedreich ataxia.
+What did we want to find out?
+We wanted to know if any of the medicines tested in randomised clinical trials help improve the lives of people with Friedreich ataxia.
+Randomised clinical trials are studies where some people take medicine and others take placebo, which is a substance that has no medical
+benefit but looks the same as the active medicine. No-one involved with the study knows who is taking medicine and who is taking placebo.
+This is the third update of a Cochrane review that was first published in 2009.
+What did we do?
+We searched for randomised clinical trials that compared medicine to placebo in people with Friedreich ataxia and lasted at least 12
+months. We combined the results of the studies and rated our confidence in this evidence, based on factors such as study methods and
+the number of people involved.
+What did we find?
+We found eight studies, seven of which reported results after taking medicine or placebo for 12 months. The studies included a total of
+574 people, whose average ages were between 18 and 35 years. Most of the participants (68%) had severe ataxia, while 32% had moderate
+ataxia.
+The studies took place in Europe, North America and Australia. Four of them were carried out by the pharmaceutical industry (i.e. by
+companies who make the medicines).
+Two studies used a medicine called idebenone, and each of the others used a different medicine: co-Q10 with vitamin E, epoetin alpha,
+omaveloxolone, leriglitazone, pioglitazone, and RT001.
+We found that, after one year, there was probably little to no difference in the level of ataxia that people experienced, regardless of whether
+they took medicine or placebo (7 studies, 513 people).
+We are very uncertain whether medicine has any effect on heart health (based on measuring the thickness of the heart muscle) or the
+ability to do daily tasks or how people score on special tests designed to measure the body's response to exercise.
+We found that medicine probably improves upper limb dexterity after one year (3 studies (testing leriglitazone, epoetin alpha and
+omaveloxolone), 166 people).
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+With regard to safety, we are very uncertain whether the medicines cause any more unwanted effects than placebo. We found that there
+may be little to no difference between people taking medicine and people taking placebo in terms of the number of who either stopped
+taking the medicine or placebo, or the number of who died during the study years (6 studies, 313 people).
+What are the limitations of the evidence?
+Our confidence in the effect of medicine on ataxia is only moderate. This is because the results were not very precise. We are only
+moderately confident about the effect of medicine on upper limb dexterity because this was only reported in small studies. We had very
+little confidence in the other outcomes because of the small numbers of people in the studies. The studies reported varied results, and
+some studies did not publish the results for all the assessments that were carried out.
+It is difficult to measure an individual's perceptions of the positive effects of any new medicine, which may vary depending on their
+expectations prior to starting the medicine and whether their illness is early or advanced.
+How up to date is this evidence?
+The evidence is current to 4 February 2025.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Pharmacological treatment compared to placebo for people with Friedreich ataxia
+
+Outcomes
+
+Anticipated absolute effects* (95%
+CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+Risk with pharmacological
+treatment
+
+Change in score on ataxia rating scale (smaller or negative
+change preferable)
+follow-up: mean 48 weeks
+
+-
+
+SMD 0.02 SD
+higher
+(0.23 lower to
+0.26 higher)
+
+-
+
+513
+(7 RCTs)
+
+⊕⊕⊕⊝
+Moderatea
+
+Pharmacological treatment probably
+makes little or no difference to the ataxia rating scale. We interpreted the SMD
+as follows: 0.2 represents a small effect,
+0.5 a moderate effect and 0.8 a large effect.
+
+Change in interventricular septal thickness in diastole (smaller or negative change preferable)
+follow-up: mean 52 weeks
+
+The mean
+change in interventricular septal thickness
+in diastole was
+0.50 mm
+
+MD 0.51 mm
+lower
+(1.1 lower to
+0.09 lower)
+
+-
+
+72
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowb,c,d
+
+We are very uncertain about the effect of
+pharmacological treatment on interventricular septal thickness in diastole.
+
+Change in activities of daily living (smaller or negative change
+preferable)
+Scale from: 0 to 36
+follow-up: mean 48 weeks
+
+The mean
+change in activities of daily
+living was 0.41
+points
+
+MD 0.59 points
+lower
+(1.39 lower to
+0.21 higher)
+
+-
+
+167
+(3 RCTs)
+
+⊕⊝⊝⊝
+Very lowe,f,g
+
+We are very uncertain about the effect of
+pharmacological treatment on activities
+of daily living.
+
+Change in upper limb dexterity (smaller or negative change
+preferable)
+follow-up: 48 weeks
+
+-
+
+SMD 0.42 SD
+lower
+(0.73 lower to
+0.11 lower)
+
+-
+
+166
+(3 RCTs)
+
+⊕⊕⊕⊝
+Moderateh
+
+Pharmacological treatmentprobably
+improves upper limb dexterity. We interpreted the SMD as follows: 0.2 represents a small effect, 0.5 a moderate effect and 0.8 a large effect.
+
+5
+
+Cochrane Database of Systematic Reviews
+
+Risk with placebo
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: people with Friedreich ataxia
+Setting: clinical centres across North America, Europe and Australia
+Intervention: pharmacological treatment
+Comparison: placebo
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Pharmacological treatment compared to placebo for people with Friedreich ataxia
+
+Library
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+-
+
+181
+(3 RCTs)
+
+⊕⊝⊝⊝
+Very lowi,j,k
+
+We are very uncertain whether pharmacological treatment has any effect on
+cardiopulmonary exercise testing. We
+interpreted the SMD as follows: 0.2 represents a small effect, 0.5 a moderate effect and 0.8 a large effect.
+
+Treatment-related adverse
+events (TRAE) with medication
+continued for the study period
+(lower proportion preferable)
+follow-up: 48 weeks
+
+622 per 1000
+
+548 per 1000
+(392 to 759)
+
+RR 0.88
+(0.63 to 1.22)
+
+104
+(2 RCTs)
+
+⊕⊝⊝⊝
+Very lowl,m
+
+We are very uncertain whether pharmacological treatment has any effect on
+TRAE.
+
+Treatment-emergent adverse
+events (TEAE) leading to cessation of medication or death
+during the study period (lower
+proportion preferable)
+
+33 per 1000
+
+41 per 1000
+(15 to 116)
+
+RR 1.24
+(0.44 to 3.48)
+
+313
+(6 RCTs)
+
+⊕⊕⊝⊝
+Lown,o
+
+There may be little to no difference in
+TEAE between pharmacological treatment and placebo.
+
+Cochrane
+
+SMD 0.06 SD
+lower
+(0.15 lower to
+0.03 higher)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+-
+
+Library
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Change in cardiopulmonary exercise testing (higher number
+indicates improvement)
+assessed with: leg ergometer
+follow-up: 48 weeks
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; MD: mean difference; RR: risk ratio; SMD: standardised mean difference
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_455324461316420880.
+
+b Downgraded one level for inconsistency: there was a high degree of heterogeneity in the analysis (I squared = 80%).
+c Downgraded one level for imprecision: there were small numbers in both clinical trials.
+d Downgraded one level for publication bias: two other studies (Sacca 2016, MICONOS) measured interventricular septal thickness in diastole but did not supply us with sufficient
+
+6
+
+information to include their studies in the analysis.
+e Downgraded one level for inconsistency: there was visual inconsistency in ADL forest plot.
+f Downgraded two levels for imprecision: there was a small number of participants and the wide confidence interval includes both a treatment effect and no effect.
+g Downgraded one level for publication bias: one RCT (Cooper 2008) did not publish results on ADL or supply them on request.
+h Downgraded one level for imprecision: small numbers in both clinical trials.
+i Downgraded one level for inconsistency: visual inconsistency in the forest plot.
+j Downgraded one level for imprecision: small number of participants.
+
+Cochrane Database of Systematic Reviews
+
+a Downgraded one level for imprecision: wide confidence interval includes both an effect and no effect.
+
+l Downgraded two levels for imprecision: small numbers in both RCTs. Wide confidence interval includes both a substantial treatment effect and the possibility of no effect.
+
+been expected that all RCTs clearly define TRAEs with respect to their frequency and timing, so that it is possible to assess whether AEs were related to the study drug. However,
+only 2 of the included RCTs reported this outcome.
+n Downgraded one level for imprecision: the wide confidence interval includes the possibility of more TEAE with either treatment or placebo.
+o Downgraded one level for publication bias. All RCTs except MICONOS reported on this important outcome. MICONOS had 253 participants. The other trials in the analysis had
+313 participants in total. MICONOS did report there were no deaths during the study period but did not publish if any one had a serious AE which led to cessation of medication.
+
+Cochrane
+
+m Downgraded one level for suspected publication bias. Not having any TRAE for 5 of the 7 RCTs, one could not be certain that there was no publication bias. Since 2018, it has
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+k Downgraded one level for publication bias: data from MICONOS was not made available to us.
+
+Cochrane Database of Systematic Reviews
+
+7
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Friedreich ataxia (FRDA) is a rare, inherited disorder first described
+in 1863 by the German neurologist and pathologist Nicholas
+Friedreich. It is the most common of the recessive inherited
+ataxias worldwide. FRDA is a slowly progressive neurological
+disability that typically presents around puberty, but it can present
+from early infancy, in early adulthood or in later adulthood.
+Approximately one third of people with FRDA are diagnosed after
+the age of 20 years [1]. FRDA usually presents with unsteadiness
+in standing or walking, is followed by progressive limb and gait
+ataxia, and results in wheelchair dependency by the late teens
+or early twenties [2]. In 73% of cases, FRDA is associated with
+scoliosis, and in 58% of cases, it is associated with pes cavus
+[3]. Almost all individuals with FRDA have some degree of cardiac
+abnormality based on electrocardiogram or echocardiography.
+Cardiac complications cause 60% of deaths in individuals with
+FRDA, and it is the main reason for premature mortality [4]. As the
+disease progresses, diabetes presents in 12% to 30% of people with
+FRDA [5, 6], and slurred speech, difficulties with hearing in a noisy
+environment, urinary problems, spasticity, depression, anxiety and
+visual disturbances commonly occur.
+It is not uncommon, even for classical presentations of FRDA,
+that people are misdiagnosed initially as having other diseases
+like Charot-Marie-Tooth disease or multiple sclerosis. With FRDA
+so often misdiagnosed, it is now recommended that any patient
+presenting with symptoms of FRDA, regardless of age, receive
+genetic testing for FRDA [1]. Therefore, it is difficult to estimate
+how many people have FRDA, but it has been reported that there
+are likely about 22,000 individuals worldwide [7]. There are large
+regional differences in the prevalence of FRDA in Europe, varying
+from 0.4 cases per 100,000 in the Northeast to five cases per 100,000
+in the Southwest [8]. The prevalence in the USA is 1 to 2 people per
+100,000 [7]. In 2022, a study undertaken in the state of Sao Paulo,
+Brazil found a prevalence of 0.367 per 100,000 [9], which was higher
+than the prevalence of 0.20 per 100,000 documented in South Brazil
+three years earlier [10].
+Mutations in the frataxin (FXN) gene on chromosome 9q13 were
+found to cause FRDA in 1996 [11]. Ninety-six per cent of people
+with FRDA are homozygous for expansions of the codon guanineadenine-adenine (GAA) [12]. Normal alleles have 40 or fewer GAA
+repeats, while disease alleles have from 120 to more than 1700
+repeats [6]. These repeat expansions induce form an inaccessible
+heterochromatin structure in the genomic regions, leading to gene
+silencing. In rare cases, point mutations are found in heterozygosity
+with a GAA repeat expansion. The FXN gene encodes a small
+mitochondrial protein called frataxin, whose expression is reduced
+in FRDA [13]. There is no biomarker or easily defined clinical marker
+to assess progression for this patient population [14].
+
+Description of the intervention and how it might work
+Common pharmacological treatments used in FRDA are drugs
+that reduce the complex and not yet fully understood pathogenic
+mechanisms that occur as a result of reduced frataxin. Human
+frataxin is expressed in the cytoplasm, then transported into the
+mitochondria where it is transformed into a mature form. Mature
+frataxin lies within the mitochondrial matrix. The exact biological
+function of frataxin is still unclear, but frataxin-deficient cells
+
+Cochrane Database of Systematic Reviews
+
+lead to an accumulation of mitochondrial iron, which results in
+reduced energy production in the mitochondria. Secondly, low
+frataxin causes impairment of the nuclear factor erythroid 2related factor (Nrf2) to translocate into the nucleus to activate
+the cellular antioxidant response. These factors cause an increase
+in reactive oxygen species (ROS) due to a leakage of electrons
+during transport. ROS are also known as free radicals. Both the
+accumulation of mitochondrial iron and free radicals enhance
+the sensitivity of the cells in FRDA to oxidative stress [15]. This
+promotes lipid peroxidation, which causes damage to the cell wall
+and initiates the ferroptosis process. Ferroptosis is an intracellular,
+iron-dependent form of cell death that is distinct from apoptosis
+(cell death, which occurs as a normal and controlled part of an
+organism's growth and development) or necrosis, which is cell
+death due to some external factor or autophagy (cell death due to
+a metabolic process like lack of water) [16].
+There are at least 11 pharmacological treatments that reduce
+oxidative stress that have been used in clinical trials in FRDA.
+• Coenzyme Q10 is a naturally occurring compound found in every
+cell in the body. It is fat-soluble. It has an effect as an antioxidant
+and a promoter of mitochondrial metabolism.
+• Deferiprone, an iron chelator, is a small molecule that
+preferentially binds iron, a toxic metal, over other metals and
+prevents the build-up of ROS, thereby reducing oxidative stress
+[15]. Deferiprone can cross the blood-brain barrier and has been
+used in iron accumulation disorders like thalassaemia major.
+• Idebenone is a short-chain quinone analogue that acts as a freeradical scavenger. It is a synthetic analogue of coenzyme Q10,
+a potent antioxidant, and may act as an electron carrier in the
+respiratory chain to promote mitochondrial metabolism [15].
+• Lerglitazone is a novel, selective peroxisome proliferatoractivated receptor gamma (PPARγ) agonist. Dysregulation of
+the PPARγ co-activator is seen in frataxin deficiency [17].
+Lerglitazone works to restore mitochondrial function and
+bioenergetics [15]. It crosses the blood-brain barrier [17] and is
+one of the active metabolites of pioglitazone, which has been
+used in a clinical trial in FRDA (NCT00811681 [18, 19]).
+• Nicotinamide is also known as vitamin B3 and is an endogenous
+metabolite. It shows significant inhibition of oxidative damage
+induced by ROS [15]. It crosses the blood-brain barrier and has
+been shown to protect cellular membranes in the brain and to
+be well tolerated [20].
+• Omaveloxolone (RTA 408) is a second-generation member of the
+synthetic oleanane triterpenoid compounds. It has antioxidative
+and anti-inflammatory properties. Its mechanism of action is
+through activation of the nuclear factor erythroid-derived 2related factor (Nrf2) signalling [15], which is grossly impaired in
+people with FRDA.
+• Pioglitazone is a peroxisome proliferator-activated receptor
+gamma (PPARγ) molecule that is currently licensed for the
+treatment of diabetes mellitus. It induces the expression
+of enzymes involved in mitochondrial metabolism, including
+superoxide dismutase, which is an important antioxidant
+defence in nearly all cells exposed to oxygen [15].
+• Resveratrol is a plant-derived compound known as a
+polyphenol. It activates antioxidant defences and has antiapoptotic, neuroprotective and anti-inflammatory properties
+[21]. Polyphenols are in red wine, dark chocolate, tea and
+berries.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+8
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+• RT001 is a site-specific, deuterated form of linoleic acid, in
+which substitution of hydrogen with deuterium strengthens
+the structure. This increases the resistance of the cell to
+lipid peroxidation, reduces ROS production and endoplasmic
+reticulum stress [15]. RT001 also has anti-inflammatory
+properties.
+• Vatiquinone (EPI-743) is an alpha-tocotrienol quinone and
+a metabolite of alpha-tocotrienol that has antioxidant and
+ferroptosis inhibitory activity through a specific target-based
+action. This results in the regulation of energy metabolism and
+augmentation of the native sulphur-hydride antioxidant system
+[22].
+• Vitamin E is a naturally occurring lipid-soluble antioxidant that
+protects cells from ROS. Its deficiency causes a spinocerebellar
+phenotype with peripheral neuropathy that clinically resembles
+FRDA.
+Interventions that increase frataxin levels in FRDA are the following.
+• Erythropoietin, in the form of recombinant human
+erythropoietin (rhuEPO). It has several therapeutic uses, and
+illicit uses also exist. It increases significantly frataxin expression
+in many cells, including lymphocytes from people with FRDA in
+vitro [23, 24]. It has been shown in open-label studies to be safe
+in FRDA [25].
+• Nomolabofusp, previously known as CTI-1601, is a novel protein
+designed to deliver human frataxin into mitochondria and
+increase frataxin levels [26].
+
+Why it is important to do this review
+It is important to update this review to assess the results of
+all eligible randomised clinical trials (RCTs) in FRDA published
+since the last update of this review in 2016 [27]. In addition, in
+February 2023, the Food and Drug Authority (FDA) in the USA
+approved omaveloxolone as a treatment for FRDA in those over
+16 years of age. In December 2023, the European Medicines
+agency recommended omaveloxolone for use in FRDA, and this was
+approved by the European Commission (EC) in February 2024. This
+is the first approved treatment for FRDA in the USA and Europe.
+Clinical trials for other treatments, such as nomolabofusp, are at an
+early stage, and will hopefully be assessed in future updates.
+
+Cochrane Database of Systematic Reviews
+
+• There have been changes to the authorship team working on this
+update.
+• We have changed parts of the Background text.
+• As the Cochrane Neuromuscular Specialised Register is no
+longer maintained, we did not search this resource for the 2026
+update.
+• In line with current Cochrane methodology, we updated the
+review outcomes. As recommended, we now have three critical
+outcomes and four other outcomes (see Outcome measures).
+◦ Critical outcomes: ataxia rating scale (ARS) and
+interventricular septal thickness in diastole remain as in the
+previous update. Activities of daily living (ADL), a validated
+scale for FRDA, replaces the quality of life score.
+◦ Other outcomes: upper limb dexterity, which is a validated
+outcome for FRDA; cardiopulmonary exercise testing (CPET)
+is an objective, quantifiable and sensitive measure of
+anaerobic capacity and overall physical function, both of
+which are significantly impaired by the disease; treatmentrelated adverse events (TRAE) is a more specific measure
+than mild side effects, which it replaced; treatment-emergent
+adverse events leading to cessation of medication or death
+during treatment replaces serious side effects and is more
+specific.
+• In line with current Cochrane standards, we used the risk of bias
+2 (RoB 2) [31] tool for this update.
+• Other methodological changes include an update to unit-ofanalysis considerations due to the inclusion of a multi-arm
+trial, and use of the random-effects model for dichotomous
+outcomes, as we considered this to be more appropriate to take
+into account the heterogeneity in the reporting of these adverse
+event outcomes.
+• We used Review Manager (RevMan) software to calculate
+standard deviations where necessary [32].
+
+Criteria for considering studies for this review
+Types of studies
+All randomised controlled trials (RCTs) and quasi-RCTs of
+pharmacological treatments for FRDA. Quasi-RCTs are studies that
+use semi-systematic methods of allocation to treatments (e.g.
+alternation, allocation by case record number or date of birth).
+
+This is the third update of a review first published in 2009 [28] and
+previously updated in 2012 [29] and 2016 [27].
+
+Types of participants
+
+OBJECTIVES
+
+Participants (of both sexes and any age) with genetically confirmed
+FRDA at any stage of their illness.
+
+To assess the effects of pharmacological treatments for people with
+Friedreich ataxia (FRDA) after 12 months of treatment.
+
+Types of interventions
+
+METHODS
+We followed the Methodological Expectations of Cochrane
+Interventions Reviews (MECIR) when conducting the review and
+PRISMA 2020 for the reporting. The protocol is publicly available
+[30].
+Several amendments have been made to this review since
+the protocol and previous update were published, which we
+have summarised briefly below. Full details are available in
+Supplementary material 9.
+
+Any pharmacological treatment compared with any other
+pharmacological treatment, placebo or no treatment.
+We planned to perform subgroup analyses of individual treatments
+if the review included sufficient trials measuring a particular
+treatment.
+
+Outcome measures
+We included trials for which the study design, participants,
+interventions and comparators fulfilled the inclusion criteria,
+irrespective of whether our prespecified outcomes of interest had
+been measured and reported.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+9
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Critical outcomes
+• Change in the score of one of the validated ataxia rating scales
+(ARS): International Co-operative Ataxia Rating Scale (ICARS)
+[33], Scale for the Assessment and Rating of Ataxia (SARA) [34]
+or the modified Friedreich Ataxia Rating Scale (mFARS) [35] after
+12 months of treatment
+• Change in interventricular septal thickness in diastole (IVSTd) by
+cardiac magnetic resonance imaging (cMRI) or echocardiogram
+after 12 months of treatment [36]
+• Change in activities of daily living (ADL) after 12 months of
+treatment, measured on a validated questionnaire [37]
+Important outcomes
+• Change in upper limb dexterity after 12 months of treatment
+• Change in cardiopulmonary exercise testing (CPET) after 12
+months of treatment
+• Treatment-related adverse events (TRAE) with medication
+continued for the study period
+• Treatment-emergent adverse events (TEAE) leading to cessation
+of medication or death during the study period
+
+Search methods for identification of studies
+Electronic searches
+For this update, searches were first carried out in November 2018 by
+the Cochrane Neuromuscular Disease Group. In February 2025, an
+information specialist at the Irish College of General Practitioners
+ran top-up searches – some of the platforms sourced in 2025 had
+to be changed from those accessed in 2018. See Supplementary
+material 9 for ‘Differences between the original search and the
+search for this review’.
+We searched the following databases.
+
+Cochrane Database of Systematic Reviews
+
+• Cochrane Central Register of Controlled Trials (CENTRAL; 2025,
+Issue 2) via the Cochrane Register of Studies (from February 2016
+to 4 February 2025)
+• MEDLINE OvidSP (February 2016 to 4 February 2025)
+• Embase OVID from 2016 to 2018, Embase Elsevier (2018 to 4
+February 2025)
+• CINAHL Plus from 2016 to 2018; CINAHL (Ultimate database via
+the EBSCOhost platform) from 2018 to 4 February 2025
+• Orphanet (February 2016 to 4 February 2025)
+• TRIP (February 2016 to 11 March 2025)
+• ClinicalTrials.gov. (February 2016 to 4 February 2025)
+• International Clinical Trials Registry Platform (ICTRP) from
+(February 2016 to 4 February 2025)
+We did not use any language restrictions. The Cochrane
+Neuromuscular Specialised Register is now closed and has not been
+searched since 2018.
+Searching other resources
+We searched the reference list of all included studies and
+any systematic reviews that we identified for additional
+studies. We searched the abstracts from the 2023 International
+Ataxia Research Congress. We reviewed the American patient
+organisation's website, Friedreich Ataxia Research Alliance (https://
+www.curefa.org/) research pipeline, to identify any other eligible
+studies. We searched PubMed and Retraction Watch (https://
+retractionwatch.com/) for errata, corrigenda and retractions
+relating to included studies on 28 January 2026.
+
+Data collection and analysis
+We conducted data collection and analysis in accordance with the
+Cochrane Handbook for Systematic Reviews of Interventions [38].
+Figure 1 shows the flow of information through the different phases
+of the systematic review.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. Flow diagram illustrating the study selection process
+
+2 studies included
+in previous version
+of review, and 2
+studies that were
+awaiting
+classification are
+now included
+
+1682 records
+through database
+searching
+
+18 record
+identified from
+other source
+
+1458 records after
+duplicates removed
+
+1458 records
+screened
+
+25 full-text articles
+assessed for
+eligibility
+
+1433 records
+excluded
+
+7 excluded studies
+(9 records)
+1 study awaiting
+classification
+1 ongoing study
+
+4 new studies (14
+records) included
+
+8 studies included
+in narrative
+synthesis
+
+7 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Selection of studies
+After the Information Specialist performed the database searches
+and eliminated duplicate records, two review authors (SL, PJ)
+independently screened titles and abstracts using Covidence
+systematic review management software [39]. We classified each
+study as ‘yes’ (relevant), ‘maybe’ (possibly relevant) or ‘no’ (not
+relevant).
+After retrieving full-text copies of all relevant or potentially relevant
+studies, two review authors (SL, PJ) independently determined
+whether the reported studies met inclusion criteria for this review.
+In the event of a disagreement regarding study eligibility, a third
+author (MK) reviewed the potential articles and resolved any
+conflicts by discussion. None of these authors were involved in the
+included studies.
+Data extraction and management
+Four review authors (MK, SL, MF and MP) independently extracted
+data using the data extraction form developed by the Cochrane
+Neuromuscular group. We extracted the following information.
+
+Cochrane Database of Systematic Reviews
+
+Interventions [31]. This tool consists of an overall risk of bias and
+five bias domains: the randomisation process, deviations from the
+intended interventions, missing outcome data, measurement of
+the outcome and the selection of the results reported, for the seven
+outcomes specified in Summary of findings 1. We were interested
+in the effect of treatment versus placebo, with a focus on the
+effect of assignment to intervention rather than adherence to the
+intervention. We judged each domain as 'low risk of bias', ‘some
+concerns’, or 'high risk of bias' and presented an overall risk of bias
+judgement that we obtained by following the algorithms in the RoB
+2 tool.
+When adequate information was not available from the included
+trials, we attempted to contact authors of the trial reports to clarify
+or expand the trial information or results. When we were unable
+to contact the trial authors, or did not receive a response within a
+reasonable time period (two weeks), we assessed the risk of bias
+based on the available information. We had planned that if two
+authors were unable to reach a consensus, a third review author,
+who was not the author of the study in question, would resolve any
+disagreements.
+
+• Publication details (country, authors and affiliation)
+• Methods (study design, single or multi-centre, allocation
+method, blinding, post-randomisation exclusions, study start
+and finish date)
+• Participants (country in which participants were enroled,
+number randomised, age, sex, race, inclusion and exclusion
+criteria)
+• Intervention (drug and dose, delivery method, placebo, timing
+of the medication and duration of the intervention)
+• Outcomes following therapy:
+◦ Change from baseline at 12 months in the ARS (ICARS, SARA
+or mFARS)
+◦ Change from baseline at 12 months in IVSTd
+◦ Change from baseline at 12 months in ADL score
+◦ Change from baseline to 12 months in upper limb dexterity
+◦ Change from baseline to 12 months in CPET
+◦ Treatment-related adverse events (TRAE) with medication
+continued for the study period.
+◦ Treatment-emergent adverse events (TEAE) leading to
+cessation of medication or death during the study period
+• Results (number of participants assigned to each group, number
+of participants analysed and missing participants)
+• Funding sources and potential conflict of interest
+• Corresponding author’s details and contact information
+
+Measures of treatment effect
+
+We contacted the authors of the included studies for additional
+information as needed. We resolved any discrepancies in the
+extracted data by discussion or in consultation with a third review
+author. One review author (MK) exported all data into Cochrane’s
+Review Manager software (RevMan) [32], and two authors (PJ, SL)
+verified the data entry. The author (MP) who was involved in two of
+the included studies, extracted data from a different study.
+
+Reporting bias assessment
+
+Risk of bias assessment in included studies
+Two study authors (MK and SL, who were not authors of the
+included studies) independently assessed the risk of bias in
+the outcomes using the RoB 2 assessment tool outlined in
+Chapter 8 of the Cochrane Handbook for Systematic Reviews of
+
+For dichotomous data, we calculated risk ratios (RRs) with 95%
+confidence intervals (CIs). For those continuous outcomes that
+were conceptually the same (ARS upper limb dexterity and CPET)
+but measured in different ways, we calculated standardised mean
+differences (SMD). We interpreted SMD in line with Cohen's ‘d’
+interpretation of effect sizes: 0.2 represents a small effect, 0.5 a
+moderate effect and 0.8 a large effect [40]. For the continuous
+outcomes that were measured in the same way (IVSTd and ADL), we
+calculated the mean difference (MD) with a standard deviation and
+95% CI.
+Unit of analysis issues
+The unit of analysis was the participant. In trials with multiple
+intervention arms and a single placebo group, we partitioned
+the placebo group across the treatment arms to prevent unit-ofanalysis errors and to ensure the integrity of pairwise comparisons.
+Dealing with missing data
+In instances where data were missing or not reported clearly, we
+reached out to the trial investigators for clarification. When we did
+not receive a response within a two-week period, we conducted an
+available-case analysis using the data reported in the publications.
+We addressed this risk of bias due to incomplete outcome data
+through the Cochrane RoB 2 tool.
+
+We evaluated selective outcome reporting using the signalling
+questions of the RoB 2 tool [31]. The authors who performed this
+task were not involved in the included studies. Since we did not
+include 10 or more eligible trials, we did not generate funnel plots,
+which are used to detect the presence of small-study effects or
+to investigate any factors that might lead to asymmetry in the
+plots, such as publication bias, following the guidelines provided
+in Chapter 13 of the Cochrane Handbook for Systematic Reviews of
+Interventions [41].
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Synthesis methods
+We used the random-effects model when more than two trials
+had reported data for a given outcome using different scales. We
+used the fixed-effect model when trials reported the same outcome
+using the same scale. We had planned that when there was
+evidence of substantial or considerable statistical heterogeneity,
+or when the direction of treatment effect was inconsistent across
+trials, we would not combine trial results in a meta-analysis, but
+instead would present a narrative synthesis of results following the
+guidance in Chapter 12 of the Cochrane Handbook [42].
+We evaluated the clinical heterogeneity of the studies included
+in each analysis, focusing specifically on the characteristics of
+the study participants, the type of interventions and the study
+design. Prior to conducting meta-analysis of outcome data, we
+evaluated statistical heterogeneity by assessing the distribution
+of effect size estimates in the forest plots and calculating the I2
+statistics to gauge the amount of total variability that could be
+attributed to heterogeneity amongst studies. Based on Chapter 10
+of the Cochrane Handbook [43], we used the following suggested
+thresholds when interpreting the I2 values:
+•
+•
+•
+•
+
+0% to 40% may not be important;
+30% to 60% may represent moderate heterogeneity;
+50% to 90% may represent substantial heterogeneity;
+75% to 100% is considerable heterogeneity.
+
+Investigation of heterogeneity and subgroup analysis
+We examined the effects of different types of anti-oxidants,
+specifically, idebenone, high-dose coenzyme Q10 in conjunction
+with high-dose vitamin E, omaveloxolone, RT001 (a deuterated
+form of linoleic acid) and a drug that raises the frataxin level, which
+is called erythropoietin, versus placebo. We did not believe that
+subgroup analysis was indicated, in view of the small number of
+studies in this review.
+
+Cochrane Database of Systematic Reviews
+
+• TEAE leading to cessation of medication or death during the
+study period
+Four review authors (MK, SL, PJ and PP) evaluated the certainty of
+the evidence for each outcome according to the GRADE approach
+(considering risk of bias, inconsistency, imprecision, indirectness,
+and publication bias) [44]. None of these authors were involved as
+authors of an included study. For each outcome, we categorised the
+certainty of a body of evidence as ‘high’, ‘moderate’, ‘low’ or ‘very
+low’. We resolved any discrepancies by discussion or in consultation
+with the fifth review author (MF), who was not an author of the
+included studies. We reported the reasons for all decisions to
+downgrade the certainty of the evidence from high.
+
+Consumer involvement
+Consumers were not involved in this review due to limited
+resources, although the review authors did use core outcome sets
+for the review's outcomes that were developed with consumer
+involvement [45].
+
+RESULTS
+Description of studies
+Results of the search
+We performed electronic database searches in February 2025,
+which yielded 1682 records since the last update. We found 18
+other records through other searches. After removing duplicates,
+we screened 1458 titles and abstracts and retrieved 25 full-text
+reports for further review. After full-test screening, we included four
+new studies (14 records) (Lynch 2021 [7, 46, 47, 48, 49, 50, 51]; Lynch
+2022 [52]; NCT00811681; Pandolfo 2022 [53, 54, 55, 56]), giving us a
+total of eight included studies in the updated review.
+
+Equity-related assessment
+
+The previous version of this review included two studies (Cooper
+2008 [57, 58]; Mariotti 2003 [59, 60]), with two further studies
+previously listed as awaiting classification that are now included in
+this review (MICONOS 2016 [61, 62, 63, 64]; Saccà 2016 [65]).
+
+We did not carry out any equity-related assessment, as this was not
+planned in the protocol for this review.
+
+We excluded seven studies (nine records) (Excluded studies). A
+study selection flow diagram is shown in Figure 1.
+
+Sensitivity analysis
+
+Studies awaiting classification
+
+We planned to perform a sensitivity analysis of the critical
+outcomes to assess the effect of excluding studies with a high
+overall risk of bias. However, we found that our studies did not have
+a high overall risk of bias. Therefore, sensitivity analysis was not
+needed.
+
+We identified one other study that fulfilled the criteria for our
+review (NCT04577352 [66, 67, 68]). We contacted the lead study
+investigator and were advised that the results had not been
+published. We were advised that conference extracts were available
+(February 2025), which we have referenced in this review. We have
+listed this study as awaiting classification (Supplementary material
+4; Table 1).
+
+Certainty of the evidence assessment
+We prepared a summary of findings table to present key study
+information, study population, interventions and outcomes. We
+presented the following outcomes.
+•
+•
+•
+•
+•
+•
+
+Change in ataxia rating scale after 12 months
+Change in IVSTd after 12 months
+Change in ADL after 12 months
+Change in upper limb dexterity after 12 months
+Change in CPET after 12 months
+TRAE with medication continued
+
+Ongoing studies
+We have listed one study as ongoing (NCT06054893 [69]). This is a
+study to assess how omaveloxolone is processed in children (aged
+two to 15 years old) with FRDA and to learn more about its safety.
+The study started in July 2025 and is estimated to complete in 2030.
+See Supplementary material 5.
+We identified three other ongoing studies but none of them fit
+the inclusion criteria for this review, so we discarded them. These
+ongoing studies are entitled as follows: NAD+ and exercise in FA
+(ExRxin FA) [70]; a study to assess nomlabofusp in adolescents
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+and children with FRDA [71]; and gene therapy for cardiomyopathy
+associated with FRDA [72]. Although not suitable for inclusion in
+this review, these three studies are of considerable interest to the
+FRDA patient community.
+Included studies
+In total, we included eight studies in the updated review. One
+included study, NCT00811681, has not published any results, and
+we have not been able to obtain any results from the authors.
+NCT00811681 was a double-blind clinical trial of pioglitazone over
+48 months, involving 40 participants with confirmed FRDA. The
+pioglitazone dose was increased to a maximum of 45 mg/day, and
+the primary endpoint was a change in the ataxia rating scale score
+(ICARS) after 48 months. The study was completed more than 10
+years ago, in March 2013, so we are not sure if the results will
+ever be published, but we hope they will be made available to be
+incorporated in our next update.
+Seven RCTs were included in our analysis. The duration of these
+studies was 11 months in four studies (Lynch 2021; Lynch 2022;
+Pandolfo 2022; Saccà 2016), 52 weeks in two studies (Mariotti 2003;
+MICONOS 2016) and two years in one study (Cooper 2008). As the
+11-month duration is relatively close to one year, we decided to
+include the three studies measuring at this time point in the 12month results; in addition, Cooper 2008 supplied us with outcome
+data after 12 months of treatment, which we used in this review.
+The seven studies randomised a total of 574 participants. Trial size
+ranged from 29 in Mariotti 2003 to 253 in MICONOS 2016. All studies
+were multicentre except Mariotti 2003.
+Four of the included studies were pharmaceutical industrysponsored trials (Lynch 2021; Lynch 2022; MICONOS 2016; Pandolfo
+2022). Two of the studies, Cooper 2008 and Mariotti 2003
+were supported by the pharmaceutical industry in that the
+pharmaceutical company supplied the placebo and the active drug.
+Saccà 2016 received no support from the pharmaceutical industry.
+A summary of the included studies is described in Table 2 and
+shows the key characteristics and study details for the seven studies
+that contributed outcome data to the review. For more details, see
+Supplementary material 2.
+Participants
+One study, Lynch 2021, was international, with 11 clinical
+institutions in three different continents: North America, Australia
+and Europe. There were four other multicentre studies: two in
+Europe with 12 (MICONOS 2016) and five clinical institutions
+(Pandolfo 2022), respectively; one in Italy with three centres (Saccà
+2016); and one in North America, which had six centres (Lynch
+2022). There was a one-centre study in the UK (Cooper 2008) and
+another in Italy (Mariotti 2003). The study that had no published
+results was conducted in one centre in France (NCT00811681).
+All participants had genetically confirmed FRDA. All studies enroled
+both males and females, who ranged in age from eight years to 70
+years. The mean age of treated participants was 18 years in one
+study (Lynch 2022), 23 years in three studies (Cooper 2008; Lynch
+2021; Pandolfo 2022), 26 years in one study (Mariotti 2003) and 30
+years in the largest study (MICONOS 2016). Across all studies, the
+unweighted pooled mean age was 25.9 years. The proportion of
+females in different studies ranged from a low of 21% in Mariotti
+2003 to a high of 58% in Cooper 2008, with an average of 45%
+female and 55% male. Race or ethnicity was only reported in Lynch
+
+Cochrane Database of Systematic Reviews
+
+2021, Lynch 2022 and Pandolfo 2022; therefore, the exact details
+of the participants' ethnicity are not accurate, but the participants
+were likely predominantly white. Sixty-eight percent of participants
+had severe ataxia at baseline as measured by the rating scales
+ICARS, SARA and mFARS. Thirty-two percent of participants were
+ambulatory (with or without an aid) at the start of the trial and
+therefore classed as having moderate ataxia on the ICARS, SARA
+and mFARS scales.
+Interventions and comparators
+The seven studies were RCTs using a placebo and a named active
+agent. In Cooper 2008, high-dose CoQ10 and vitamin E were
+compared to very low-dose CoQ10 and vitamin E. The latter was
+effectively a placebo. Cooper 2008 gave the active agent for 24
+months, but we used the 12-month data in this review. In Lynch
+2022, the active agent was RT001 with 960 mg in each capsule.
+Nine capsules per day were given for the first month. The dose
+was reduced to six capsules per day for the remainder of the 48week trial. The placebo product in Lynch 2022 was identical in
+appearance and contained safflower oil.
+In Lynch 2021, participants received either 150 mg of
+omaveloxolone or placebo for 48 weeks. Identical packaging was
+used for the treatment and placebo medication. In Mariotti 2003,
+participants were given idebenone in a 60 mg or 150 mg capsule,
+and identical placebo capsules were given for 12 months.
+In MICONOS 2016, the largest study, the multisite European trial
+compared three different doses of idebenone and a placebo for 12
+months. Group A was 180 mg per day for those under or equal to
+45 kg, and 360 mg per day for those over 45 kg; Group B was 450
+mg per day for those under or equal to 45 kg, and 900 mg for those
+over 45 kg; and Group C was 1350 mg per day for those under or
+equal to 45 kg, and 2250 mg for those over 45 kg; Group D was
+placebo. Medication was provided in 60 mg and 150 mg tablets with
+matching placebo tablets (MICONOS 2016).
+In Pandolfo 2022, the dose of leriglitazone was 150 mg in adult
+males, 130 mg in adult females and 2.2 mk/kg in adolescents, all for
+48 weeks. Medication was delivered in the form of a suspension at
+15 mg/ml. An identical-tasting placebo medication was supplied. In
+Saccà 2016, participants were administered epoetin alpha 1200 IU/
+kg body weight every 12 weeks, and the study was 48 weeks long.
+Identical packaging and syringes were used for the placebo group's
+12-weekly subcutaneous injections.
+Outcomes
+All the studies included in our analysis had data on our first critical
+outcome: the change in ARS after 12 months. It was measured using
+three different ataxia rating scales. Mariotti 2003, Cooper 2008 and
+MICONOS 2016 used ICARS; Pandolfo 2022 and Saccà 2016 used
+SARA, while Lynch 2021 and Lynch 2022 used the mFARS scale.
+Two of the seven studies in the analysis measured the cardiac
+outcome, IVSTd, after 12 months of treatment (Cooper 2008;
+Mariotti 2003). We contacted Saccà 2016, who gave us data for
+the change in IVSTd but no standard deviation or standard error.
+MICONOS 2016 measured IVSTd but did not publish the results. We
+contacted the study authors for the information but did not receive
+any reply.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Four studies had ADL as an outcome. Two of the studies reported
+on the changes in ADL after 12 months for all participants in
+their publications (Lynch 2021; Lynch 2022). We contacted the
+corresponding author of Pandolfo 2022, and he supplied us with
+the study's results. Cooper 2008 did measure ADL and reported a
+subsection of the ADL changes. We contacted the authors of Cooper
+2008 asking for the results of ADL after 12 months of treatment but
+did not receive a reply.
+Three studies assessed upper limb dexterity and reported the data
+(Lynch 2021; Pandolfo 2022; Saccà 2016).
+Four studies assessed peak workload during CPET, but only three
+of them reported the data (Lynch 2021; Lynch 2022; Saccà 2016).
+MICONOS 2016 did publish some CPET results on Clinicaltrials.gov.
+However, on reviewing them, we found that the number of
+participants doing CPET differed from the number reported to have
+done it in the Wiedemann paper, which was an additional reference
+for this study [62]. We contacted the lead author for clarity on this
+and for further information, but we did not receive any further
+information concerning the numbers of participants who did CPET.
+Two studies gave specific details on TRAE during the study period
+(Lynch 2022; Pandolfo 2022). Six studies reported TEAE leading to
+cessation of medication or death during the study period. MICONOS
+2016 did not report on TEAE leading to cessation of treatment but
+did report that there were no deaths during the study period. We
+contacted the MICONOS 2016 authors for clarity on this but received
+no reply.
+Excluded studies
+We excluded seven studies during full-text screening for this update
+and documented the reasons for exclusion in the 'Characteristics
+of excluded studies' table (Table 3; Supplementary material 3).
+We excluded one study because it was not an RCT (AlemanyPerma 2024 [73, 74]). We excluded five studies as they were of
+insufficient duration, lasting less than 12 months (Lynch 2019
+[75]; NCT03933163 [76]; Pane 2023 [77]; Paparella 2024 [78]; Vavla
+2020 [79]). We excluded one RCT as it was withdrawn before
+any enrolment due to increased administrative and financial
+requirements (NCT03761511 [80, 81]).
+We did not think it necessary to list the excluded studies presented
+in the previous version of the review, many of which lasted only six
+months. In 2016, it was not usual to do a 12-month RCT in FRDA, but
+it has since become normative. We hope that the Cochrane review
+helped FRDA researchers realise the value of 12-month studies.
+
+Risk of bias in included studies
+We assessed the risk of bias using the Cochrane RoB 2 tool for
+all seven outcomes described in our Summary of findings 1. We
+judged the overall risk of bias as low for all the primary and
+
+Cochrane Database of Systematic Reviews
+
+important outcomes (Supplementary material 6). Detailed risk of
+bias assessments are available on reasonable request.
+Critical outcomes
+The data from all trials were at low risk of bias for all the critical
+outcomes: change in ataxia rating scale, change in interventricular
+septal thickness and change in ADL.
+For the outcome 'change in ataxia rating', we noted that there
+were missing outcome data for Lynch 2022 and Pandolfo 2022. For
+ADL, Pandolfo 2022 was missing data. However, since the missing
+data related to travel or hospital restrictions during the COVID-19
+pandemic, we did not consider that this introduced bias for either
+outcome.
+Important outcomes
+We assessed all trials that reported the outcome 'change in upper
+limb dexterity' to be at low risk of bias for all domains. For the
+outcome, CPET, we noted that the equipment used in measuring
+this outcome was not particularly detailed in Lynch 2021 or Lynch
+2022. However, we did not change our assessment of the risk of bias
+because of this omission, as we did not consider this to influence
+the measurement of the outcome. We considered the outcomes,
+TRAE and TEAE, to be at low risk of bias in all domains across all
+studies reporting these.
+We noted that Pandolfo 2022 was missing data for changes in upper
+limb dexterity, but on contacting Pandolfo 2022's lead author, this
+information was promptly supplied. We did not consider this to
+introduce any bias to this outcome.
+
+Synthesis of results
+We have summarised the absolute and relative effects of seven
+predefined outcomes in Summary of findings 1 and Supplementary
+material 7
+Critical outcomes
+Change from baseline in ataxia rating scale after 12 months of
+treatment
+Seven of the eight included studies reported changes in the ARS.
+Three of the studies used the ICARS scale (Mariotti 2003; Cooper
+2008; MICONOS 2016); two of the studies used the mFARS scale
+(Lynch 2021; Lynch 2022); and two studies used the SARA scale
+(Pandolfo 2022; Saccà 2016).
+Meta-analysis of all 12-month data indicated that pharmacological
+treatment probably makes little or no difference to the ataxia rating
+scale (SMD 0.02, 95% CI −0.23 to 0.26; I2 = 42%; 7 studies, 513
+participants; moderate-certainty evidence; Figure 2). Four studies
+showed no improvement in ARS (note MICONOS 2016 had three
+different groups representing three different doses of idebenone).
+Three studies showed treatment improved the ARS (Cooper 2008;
+Lynch 2021; Saccà 2016).
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 2. Forest plot: change in score on ataxia rating scale after 12 months of treatment
+Study or Subgroup
+Cooper 2008
+Lynch 2021
+Lynch 2022
+Mariotti 2003a
+MICONOS 2016b
+MICONOS 2016c
+MICONOS 2016d
+Pandolfo 2022
+Saccà 2016
+
+Treatment
+SD
+
+Mean
+-0.6
+-1.55
+2.18
+-0.8
+1.6
+1.7
+1.2
+1.75
+0.3
+
+Total
+
+4.6
+4.363943
+6.12
+9.2
+5.85
+6.64
+5.2
+3.622
+1.895918
+
+Mean
+22
+40
+25
+14
+55
+55
+59
+20
+28
+
+Total (Walde)
+
+0
+0.85
+-0.23
+-9
+1.1
+1.1
+1.1
+1.29
+1
+
+Placebo
+SD
+
+Total
+
+5.6
+4.147674
+5.733278
+9.3
+6.7
+6.7
+6.7
+2.554
+3.75503
+
+318
+
+Std. Mean Difference
+IV, Random, 95% CI
+
+Weight
+22
+42
+20
+14
+19
+20
+19
+12
+27
+
+10.6%
+14.4%
+10.5%
+7.3%
+12.2%
+12.5%
+12.3%
+8.2%
+12.0%
+
+-0.11 [-0.71 , 0.48]
+-0.56 [-1.00 , -0.12]
+0.40 [-0.20 , 0.99]
+0.86 [0.08 , 1.64]
+0.08 [-0.44 , 0.60]
+0.09 [-0.42 , 0.60]
+0.02 [-0.50 , 0.53]
+0.14 [-0.58 , 0.85]
+-0.23 [-0.76 , 0.30]
+
+195
+
+100.0%
+
+0.02 [-0.23 , 0.26]
+
+Test for overall effect: Z = 0.14 (P = 0.89)
+
+Std. Mean Difference
+IV, Random, 95% CI
+
+Risk of Bias
+A B C D E F
++
++
++
++
++
++
++
++
++
+
+-2
+
+-1
+Treatment
+
+0
+
+1
+Placebo
+
++
++
++
++
++
++
++
++
++
+
++
++
++
++
++
++
++
++
++
+
++
++
++
++
++
++
++
++
++
+
++
++
++
++
++
++
++
++
++
+
++
++
++
++
++
++
++
++
++
+
+2
+
+Heterogeneity: Tau² (DLf, 95% CI) = 0.06 [0.00 , 0.47]; Chi² = 13.76, df = 8 (P = 0.09); I² = 42%
+Footnotes
+a5mg/kg/day - dosage for 70kg person was 350mg/day
+bGroup A (180-360mg daily) results and 1/3 Group D - placebo group; similar dose to Mariotti RCT
+cGroup B (450-900mg daily) results and 1/3 Group D - placebo group
+dGroup B (1350-2250mg daily) results and 1/3 Group D - placebo group
+eCI calculated by Wald-type method.
+fTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Bias arising from the randomization process
+(B) Bias due to deviations from intended interventions
+(C) Bias due to missing outcome data
+(D) Bias in measurement of the outcome
+(E) Bias in selection of the reported result
+(F) Overall bias
+
+Change from baseline in interventricular septal thickness in
+diastole after 12 months of treatment
+Two of the eight included studies reported changes in the IVSTd
+(Cooper 2008; Mariotti 2003). We are very uncertain about the effect
+of pharmacological treatment on IVSTd (MD −0.51, 95% CI −1.10
+
+to 0.09; I2 = 80%; 2 studies, 72 participants; very low-certainty
+evidence; Figure 3; Analysis 1.2 in Supplementary material 7).
+While the result looked positive when inspecting the forest plot,
+given that there were only two small studies and considerable
+heterogeneity, the evidence is of very low certainty.
+
+Figure 3. Forest plot: change in interventricular septal thickness in diastole after 12 months of treatment
+Study or Subgroup
+Mariotti 2003
+Cooper 2008
+
+Treatment
+Mean [mm] SD [mm]
+-0.7
+0.3
+
+1.6
+1.4
+
+Total
+
+Total
+
+Mean [mm]
+14
+22
+36
+
+Placebo
+SD [mm]
+
+0.7
+0.3
+
+1
+1.1
+
+Weight
+
+Mean Difference
+IV, Fixed, 95% CI [mm]
+
+14
+22
+
+36.2%
+63.8%
+
+-1.40 [-2.39 , -0.41]
+0.00 [-0.74 , 0.74]
+
+36
+
+100.0%
+
+-0.51 [-1.10 , 0.09]
+
+Total
+
+Test for overall effect: Z = 1.67 (P = 0.09)
+
+Mean Difference
+IV, Fixed, 95% CI [mm]
+
+Risk of Bias
+A B C D E F
++
++
+
+-2
+
+-1
+Treatment
+
+0
+
+1
+Placebo
+
++
++
+
++
++
+
++
++
+
++
++
+
++
++
+
+2
+
+Heterogeneity: Chi² = 4.92, df = 1 (P = 0.03); I² = 80%
+Risk of bias legend
+(A) Bias arising from the randomization process
+(B) Bias due to deviations from intended interventions
+(C) Bias due to missing outcome data
+(D) Bias in measurement of the outcome
+(E) Bias in selection of the reported result
+(F) Overall bias
+
+Saccà 2016 reported no change in the IVSTd but did not publish
+the results. We contacted the lead author for further details of
+the results, and he reported that the IVSTd in the treated group
+went from 9.8 mm to 9.5 mm, and from 9.9 mm to 10.0 mm in
+the placebo group. We did not receive the standard deviation or
+standard error, so we were not able to include this result in the
+meta-analysis. Results of baseline cardiac data from MICONOS 2016
+
+were published in Weidemann [62] and included IVSTd. However,
+results of IVSTd after 12 months of treatment were not published.
+We requested details of IVSTd, but the author did not reply. We
+downgraded the certainty of evidence by three levels to very low
+due to inconsistency, imprecision and publication bias.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Change from baseline in activities of daily living after 12 months
+of treatment
+Three of the eight included studies reported on changes in ADL
+(Lynch 2021; Pandolfo 2022; Saccà 2016). The evidence is very
+uncertain about the effect of pharmacological treatment on ADL
+(MD −0.59, 95% CI −1.39 to 0.21; I2 = 24%; 3 studies, 167 participants;
+very low-certainty evidence; Figure 4). There were only three
+small studies and the confidence intervals were wide enough to
+
+include an improvement with either placebo or treatment. We also
+suspected publication bias in this outcome, as Cooper 2008, which
+measured ADL, published only a proportion of the results. Further
+details were requested, but no reply was forthcoming. We noted
+that MICONOS 2016 had no quality of life outcome in the protocol
+for this study, which would have been quite unusual for a study
+posted on Clinicialtrials.gov in 2009. We judged the certainty of
+evidence for ADL as very low due to inconsistency, imprecision and
+publication bias.
+
+Figure 4. Forest plot: change in activities of daily living after 12 months of treatment
+Study or Subgroup
+Lynch 2021a
+Pandolfo 2022a
+Saccà 2016a
+
+Mean
+
+All treatments
+SD
+Total
+
+-0.17
+0.4
+0.1
+
+2.84605
+2.36
+2.4
+
+Total
+
+Mean
+40
+20
+27
+87
+
+1.14
+0.08
+0.3
+
+Placebo
+SD
+2.721911
+2.77
+2.4
+
+Total
+
+Weight
+
+Mean Difference
+IV, Fixed, 95% CI
+
+42
+12
+26
+
+43.8%
+18.1%
+38.1%
+
+-1.31 [-2.52 , -0.10]
+0.32 [-1.56 , 2.20]
+-0.20 [-1.49 , 1.09]
+
+80
+
+100.0%
+
+-0.59 [-1.39 , 0.21]
+
+Test for overall effect: Z = 1.45 (P = 0.15)
+
+Mean Difference
+IV, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F
++
++
++
+
+-2
+
+-1
+Treatment
+
+0
+
+1
+Placebo
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
+2
+
+Heterogeneity: Chi² = 2.62, df = 2 (P = 0.27); I² = 24%
+Footnotes
+aNote scale on the graph
+Risk of bias legend
+(A) Bias arising from the randomization process
+(B) Bias due to deviations from intended interventions
+(C) Bias due to missing outcome data
+(D) Bias in measurement of the outcome
+(E) Bias in selection of the reported result
+(F) Overall bias
+
+Important outcomes
+Change from baseline in upper limb dexterity after 12 months of
+treatment
+Three of the eight included studies reported changes in upper
+limb dexterity after 12 months (Lynch 2021; Pandolfo 2022; Saccà
+2016). Lynch 2021; Saccà 2016 used a 9-hole pegboard (9-HPB);
+Pandolfo 2022 used 9-HPB and clicking, which is conceptually
+the same as 9-HPB. Treatment showed a small effect, indicating
+
+that pharmacological treatment probably improves upper limb
+dexterity (SMD −0.42, 95% CI −0.73 to −0.11; I2 = 0%; 3 studies,
+166 participants; moderate-certainty evidence; Figure 5). We
+downgraded the certainty of evidence by one level to moderate due
+to imprecision arising from the small sample size. Pandolfo 2022
+showed the greatest improvement in upper limb dexterity, which
+was unexpected given that the greatest improvement in ARS was
+in Lynch 2021. ARS and upper limb dexterity share some similar
+competencies.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 5. Forest plot: change in upper limb dexterity after 12 months of treatment
+Study or Subgroup
+
+Mean
+
+Treatment
+SD
+
+Lynch 2021
+Pandolfo 2022a
+Saccà 2016
+
+-0.0014
+-0.0079
+-9.5
+
+0.004427
+0.03893
+36.022433
+
+Total
+40
+19
+27
+
+Total (Waldb)
+
+Mean
+
+Placebo
+SD
+
+-0.0001
+0.0138
+7.7
+
+0.003888
+0.03612
+28.464325
+
+Total
+
+86
+
+Weight
+
+Std. Mean Difference
+IV, Random, 95% CI
+
+42
+12
+26
+
+50.5%
+17.6%
+31.9%
+
+-0.31 [-0.75 , 0.13]
+-0.56 [-1.30 , 0.18]
+-0.52 [-1.07 , 0.03]
+
+80
+
+100.0%
+
+-0.42 [-0.73 , -0.11]
+
+Test for overall effect: Z = 2.66 (P = 0.008)
+
+Std. Mean Difference
+IV, Random, 95% CI
+
+Risk of Bias
+A B C D E F
++
++
++
+
+-2
+-1
+Favours treatment
+
+0
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
+1
+2
+Favours placebo
+
+Heterogeneity: Tau² (DLc) = 0.00; Chi² = 0.51, df = 2 (P = 0.77); I² = 0%
+Footnotes
+aData from author, CCFS modified intention-to-treat population
+bCI calculated by Wald-type method.
+cTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Bias arising from the randomization process
+(B) Bias due to deviations from intended interventions
+(C) Bias due to missing outcome data
+(D) Bias in measurement of the outcome
+(E) Bias in selection of the reported result
+(F) Overall bias
+
+Change from baseline in cardiopulmonary exercise testing after
+12 months of treatment
+Change in CPET was an outcome in four studies (Lynch 2021;
+Lynch 2022; MICONOS 2016; Saccà 2016). Three studies published
+
+results (Lynch 2021; Lynch 2022; Saccà 2016). The evidence is very
+uncertain about the effect of pharmacological treatment on CPET
+(SMD −0.16, 95% CI −0.46 to 0.13; I2 = 0%; 3 studies, 181 participants;
+very low-certainty evidence; Figure 6 ).
+
+Figure 6. Forest plot:change in cardiopulmonary exercise testing after 12 months of treatment
+Study or Subgroup
+
+Mean
+
+Lynch 2021a
+Lynch 2022a
+Saccà 2016a
+
+0.03
+0.05
+1.9
+
+Treatment
+SD
+
+Total
+
+0.221359
+0.18
+16.627688
+
+Total
+
+Mean
+40
+25
+27
+92
+
+0.09
+0.08
+1.9
+
+Placebo
+SD
+0.213864
+0.178885
+38.451528
+
+Total
+
+Weight
+
+Std. Mean Difference
+IV, Fixed, 95% CI
+
+42
+20
+27
+
+45.2%
+24.7%
+30.1%
+
+-0.27 [-0.71 , 0.16]
+-0.16 [-0.75 , 0.42]
+0.00 [-0.53 , 0.53]
+
+89
+
+100.0%
+
+-0.16 [-0.46 , 0.13]
+
+Test for overall effect: Z = 1.10 (P = 0.27)
+
+Std. Mean Difference
+IV, Fixed, 95% CI
+
+Risk of Bias
+A B C D E F
++
++
++
+
+-4 -2
+Treatment
+
+0
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
++
++
++
+
+2 4
+Placebo
+
+Heterogeneity: Chi² = 0.61, df = 2 (P = 0.74); I² = 0%
+Footnotes
+aNote scale on the graph is 8
+Risk of bias legend
+(A) Bias arising from the randomization process
+(B) Bias due to deviations from intended interventions
+(C) Bias due to missing outcome data
+(D) Bias in measurement of the outcome
+(E) Bias in selection of the reported result
+(F) Overall bias
+
+MICONOS 2016 published results of change in CPET, but when we
+reviewed the number of participants who undertook the exercise
+test, we found it to be inconsistent with the number of participants
+according to the Weidemann paper, which was an additional
+reference for this study [62]. We contacted the lead author for
+clarity on the number of participants, but no reply was forthcoming.
+We downgraded the certainty of evidence to very low due to
+inconsistency, imprecision and publication bias.
+
+Treatment-related adverse events with medication continued for
+the study period
+All studies included in the analysis documented information on
+adverse events, but most of them were in a cumulative format. The
+process of collecting, recording, analysing and reporting adverse
+events is now generally considered to be more complex than
+evaluating the potential benefits of a drug [82]. However, only
+two studies gave specific details on TRAE (Lynch 2022; Pandolfo
+2022). We are very uncertain whether pharmacological treatment
+has any effect on TRAE (RR 0.88, 95% CI 0.63 to 1.22; I2 = 0%;
+2 studies, 104 participants; very low-certainty evidence; Figure
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+7). We downgraded the certainty of evidence to very low due
+
+to imprecision (both a small number of participants and wide
+confidence intervals) and publication bias.
+
+Figure 7. Forest plot: treatment-emergent adverse events with medication continued for the study period
+Study or Subgroup
+Lynch 2022
+Pandolfo 2022
+
+Treatment
+Events
+Total
+16
+16
+
+Placebo
+Events
+Total
+33
+26
+
+18
+9
+
+Total (Walda)
+59
+Total events:
+32
+Test for overall effect: Z = 0.79 (P = 0.43)
+
+27
+
+Weight
+
+Risk Ratio
+IV, Random, 95% CI
+
+32
+13
+
+50.8%
+49.2%
+
+0.86 [0.54 , 1.37]
+0.89 [0.55 , 1.43]
+
+45
+
+100.0%
+
+0.88 [0.63 , 1.22]
+
+Risk Ratio
+IV, Random, 95% CI
+
+Risk of Bias
+A B C D E F
++
++
+
+0.5
+
+0.7
+Treatment
+
+1
+
+1.5
+Placebo
+
++
++
+
++
++
+
++
++
+
++
++
+
++
++
+
+2
+
+Heterogeneity: Tau² (DLb) = 0.00; Chi² = 0.01, df = 1 (P = 0.93); I² = 0%
+Footnotes
+aCI calculated by Wald-type method.
+bTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Bias arising from the randomization process
+(B) Bias due to deviations from intended interventions
+(C) Bias due to missing outcome data
+(D) Bias in measurement of the outcome
+(E) Bias in selection of the reported result
+(F) Overall bias
+
+Treatment-emergent adverse events leading to cessation of
+medication or death during the study period
+Six studies reported TEAE leading to cessation of medication or
+death during the study period. This ranged from no cases in Saccà
+2016 in the treatment and placebo arms to 15% of those in the
+treatment arm of Pandolfo 2022. There may be little to no difference
+
+in the effect of pharmacological treatment and placebo on TEAE.
+This is evidenced by the large diamond in the forest plot that
+crosses the line of null effect (RR 1.24, 95% CI 0.44 to 3.48; I2
+= 0%; 6 studies, 313 participants; low-certainty evidence; Figure
+8). We downgraded the certainty of evidence by two levels due
+to publication bias and imprecision arising from wide confidence
+intervals.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 8. Forest plot: treatment-emergent adverse events (TEAE) leading to cessation of medication or death during
+the study period
+Study or Subgroup
+Cooper 2008
+Lynch 2021a
+Lynch 2022
+Mariotti 2003b
+Pandolfo 2022
+Saccà 2016a
+
+Treatment
+Events
+Total
+1
+4
+1
+0
+4
+0
+
+Placebo
+Events
+Total
+22
+40
+33
+14
+26
+28
+
+1
+2
+3
+0
+1
+0
+
+Total (Waldc)
+163
+Total events:
+10
+Test for overall effect: Z = 0.41 (P = 0.68)
+
+7
+
+Weight
+22
+42
+32
+14
+13
+27
+
+14.5%
+39.4%
+21.7%
+
+150
+
+100.0%
+
+Risk Ratio
+IV, Random, 95% CI
+
+24.4%
+
+Risk Ratio
+IV, Random, 95% CI
+
+Risk of Bias
+A B C D E F
+
+1.00 [0.07 , 15.00]
+2.10 [0.41 , 10.84]
+0.32 [0.04 , 2.95]
+Not estimable
+2.00 [0.25 , 16.13]
+Not estimable
+
++
++
++
++
++
++
+
++
++
++
++
++
++
+
++
++
++
++
++
++
+
++
++
++
++
++
++
+
++
++
++
++
++
++
+
++
++
++
++
++
++
+
+1.24 [0.44 , 3.48]
+0.2
+
+0.5
+Treatment
+
+1
+
+2
+Placebo
+
+5
+
+Heterogeneity: Tau² (DLd) = 0.00; Chi² = 2.04, df = 3 (P = 0.56); I² = 0%
+
+Footnotes
+aNo serious adverse events leading to cessation of treatment occurred
+bNo serious adverse events leading to cessation of treatment occurred. Mariotti reported one death due to diabetic ketoacidosis 5 months after enrolment in the treatment group , it was considered u
+cCI calculated by Wald-type method.
+dTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Bias arising from the randomization process
+(B) Bias due to deviations from intended interventions
+(C) Bias due to missing outcome data
+(D) Bias in measurement of the outcome
+(E) Bias in selection of the reported result
+(F) Overall bias
+
+Reporting biases
+We provide our assessment of the risk of selective outcome
+reporting for each included study in the 'Characteristics of included
+
+studies' table (Supplementary material 6 and Figure 9). We did not
+utilise funnel plots to investigate publication bias as all our analyses
+contained fewer than 10 studies.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 9. Risk of bias
+Bias arising from the randomization process
+Bias due to deviations from intended interventions: Change from baseline in ataxia rating scale after 12 months of treatment
+Bias due to deviations from intended interventions: Change in cardiopulmonary exercise testing after 12 months of treatment
+Bias due to deviations from intended interventions: Treatment-related adverse events (TRAE) with medication continued for the study period
+Bias due to deviations from intended interventions: Treatment-emergent adverse events (TEAE) leading to cessation of medication or death during the study period
+Bias due to deviations from intended interventions: Change in upper limb dexterity after 12 months of treatment
+Bias due to deviations from intended interventions: Change in interventricular septal thickness in diastole after 12 months of treatment
+Bias due to deviations from intended interventions: Change in activities of daily living after 12 months of treatment
+Bias due to missing outcome data: Change from baseline in ataxia rating scale after 12 months of treatment
+Bias due to missing outcome data: Change in cardiopulmonary exercise testing after 12 months of treatment
+Bias due to missing outcome data: Treatment-related adverse events (TRAE) with medication continued for the study period
+Bias due to missing outcome data: Treatment-emergent adverse events (TEAE) leading to cessation of medication or death during the study period
+Bias due to missing outcome data: Change in upper limb dexterity after 12 months of treatment
+Bias due to missing outcome data: Change in interventricular septal thickness in diastole after 12 months of treatment
+Bias due to missing outcome data: Change in activities of daily living after 12 months of treatment
+Bias in measurement of the outcome: Change from baseline in ataxia rating scale after 12 months of treatment
+Bias in measurement of the outcome: Change in cardiopulmonary exercise testing after 12 months of treatment
+Bias in measurement of the outcome: Treatment-related adverse events (TRAE) with medication continued for the study period
+Bias in measurement of the outcome: Treatment-emergent adverse events (TEAE) leading to cessation of medication or death during the study period
+Bias in measurement of the outcome: Change in upper limb dexterity after 12 months of treatment
+Bias in measurement of the outcome: Change in interventricular septal thickness in diastole after 12 months of treatment
+Bias in measurement of the outcome: Change in activities of daily living after 12 months of treatment
+Bias in selection of the reported result: Change from baseline in ataxia rating scale after 12 months of treatment
+Bias in selection of the reported result: Change in cardiopulmonary exercise testing after 12 months of treatment
+Bias in selection of the reported result: Treatment-related adverse events (TRAE) with medication continued for the study period
+Bias in selection of the reported result: Treatment-emergent adverse events (TEAE) leading to cessation of medication or death during the study period
+Bias in selection of the reported result: Change in upper limb dexterity after 12 months of treatment
+Bias in selection of the reported result: Change in interventricular septal thickness in diastole after 12 months of treatment
+Bias in selection of the reported result: Change in activities of daily living after 12 months of treatment
+Overall bias: Change from baseline in ataxia rating scale after 12 months of treatment
+Overall bias: Change in cardiopulmonary exercise testing after 12 months of treatment
+Overall bias: Treatment-related adverse events (TRAE) with medication continued for the study period
+Overall bias: Treatment-emergent adverse events (TEAE) leading to cessation of medication or death during the study period
+Overall bias: Change in upper limb dexterity after 12 months of treatment
+Overall bias: Change in interventricular septal thickness in diastole after 12 months of treatment
+Overall bias: Change in activities of daily living after 12 months of treatment
+0%
+Low risk of bias
+
+Some concerns
+
+DISCUSSION
+Summary of main results
+The objective of this review was to summarise the evidence from
+RCTs of at least 12 months' duration that assessed pharmacological
+treatments for FRDA, a slowly progressive disease with no
+biomarker and no easily defined clinical marker. We included a total
+of eight studies, but we only had data from seven studies to use in
+the meta-analyses we conducted, as there is no published report
+of the RCT using pioglitazone (NCT00811681). In the seven studies
+with data, there were a total of 574 participants on enrolment,
+and these studies were of good methodological quality. However,
+one RCT, MICONOS 2016, was selective in the results it reported.
+The pharmacological treatments evaluated in the studies were
+epoetin alpha, CoQ10 and vitamin E, idebenone, leriglitazone,
+omaveloxolone and RT001. One study tested pioglitazone but
+has not published any results. All studies used placebo in the
+comparator group.
+There was limited evidence for our critical outcomes. The available
+evidence from the seven RCTs showed that pharmacological
+treatment probably results in little or no change in the ataxia
+rating scale (ARS) compared with placebo (moderate-certainty
+evidence). Evidence was very uncertain about the effects of
+pharmacological treatment on changes in interventricular septal
+thickness in diastole (IVSTd) and activities of daily living (ADL). Only
+two studies with 72 participants reported IVSTd and three studies
+with 167 participants reported ADL, and we rated the evidence for
+both outcomes to be of very low certainty.
+In terms of the other important outcomes, a meta-analysis of
+three studies (with 166 participants) provided moderate-certainty
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+evidence that pharmacological treatment probably improves
+upper limb dexterity (ULD) more than placebo. However, this
+is an unexpected finding given that pharmacological treatment
+probably made little to no difference to the change in ARS score and
+yet both of these outcomes share similar competencies.
+Change in peak work during cardiopulmonary exercise testing
+(CPET) was reported by three studies with 181 participants. A
+meta-analysis of the three studies provided only very low-certainty
+evidence, indicating an uncertain effect.
+With regard to safety, meta-analysis of the only two studies (with
+104 participants) that reported treatment-related adverse events
+(TRAE) with medication continued for the study period provided
+very low-certainty evidence, so we are uncertain whether these
+differed between groups. Reported by six of the RCTs for a total of
+313 participants, treatment-emergent adverse events (TEAE) that
+led to cessation of medication or death did not appear to differ
+between pharmacological treatment and placebo groups (lowcertainty evidence).
+
+Limitations of the evidence included in the review
+We assessed all seven of the studies in the meta-analyses to have a
+low risk of bias in all domains.
+The GRADE certainty of evidence for the outcomes reported in
+this review ranged from very low to moderate. We downgraded
+all outcomes by one or two levels for imprecision, which was due
+to small numbers of studies and participants (IVSTd, ADL, ULD,
+CPET, TRAE), and wide confidence intervals that included both
+benefit and no benefit in some cases (ARS, ADL, TRAE, TEAE). We
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+made further downgrades for inconsistency (IVSTd, ADL, CPET) and
+suspected publication bias (IVSTd, ADL, CPET, TRAE, TEAE).
+The potential for publication bias remains an unsolved limitation
+in any review, and we could not investigate it using a funnel
+plot as we had fewer than 10 studies. In addition to the two
+studies included in the meta-analysis for IVSTd, two other studies
+measured this outcome but did not supply us with results sufficient
+to include them in meta-analysis (MICONOS 2016; Saccà 2016).
+One study did not supply results for CPET, while another study,
+Cooper 2008, did not publish results on ADL or supply them on
+request from us. We downgraded the certainty of the evidence for
+the outcomes of change in IVSTd, change in CPET and change in ADL
+for suspected publication bias. Since 2018, it has been expected
+that all RCTs clearly define TRAEs with respect to their frequency
+and timing so that it is possible to assess whether adverse events
+were related to the study drug. However, only two of the included
+RCTs reported TRAE. Whilst TEAEs were reported by six of the
+studies (with a total of 313 participants), MICONOS 2016, the largest
+trial with 253 participants, did not report this important outcome,
+other than to state that there were no deaths during the study
+period. Therefore, we also downgraded both safety outcomes for
+suspected publication bias.
+The studies were conducted in high-income countries. Four of the
+seven studies were pharmaceutical industry-sponsored trials and
+two were supported by the pharmaceutical industry.
+
+Cochrane Database of Systematic Reviews
+
+Limitations of the review processes
+Our information specialist performed a highly sensitive and
+extensive search to identify potentially eligible studies through
+clinical trial databases. In addition, we searched for studies in
+the recent International Ataxia Research Congress abstract book
+and reviewed the research pipeline of the patient organisation
+Friedreich's Ataxia Research Alliance. Three of the review authors
+are specialists in the ataxia area and would be aware if there were
+other relevant studies. We are confident that we have identified
+all clinically relevant trials. We used standard Cochrane review
+methodology to minimise bias and followed the Methodological
+Expectations of Cochrane Intervention Reviews (MECIR) standards.
+One of our authors (MP) had direct involvement in two of the RCTs
+(Pandolfo 2022; MICONOS 2016). However, we do not feel that it
+limited the review process as he did not make any study eligibility
+decisions, extract data, carry out the risk of bias assessment or
+perform GRADE assessments for those studies.
+There may be some potential for bias in this review process as
+there were changes to the protocol (Supplementary material 9).
+These included additions and deletions to the outcomes, as we
+have reported. None of these changes were made as a result of
+findings in the included studies but rather to improve the structure
+of the review. As the review includes data from only seven RCTs, it
+is possible that our methods have not detected all rare and serious
+adverse events leading to cessation of medication or death.
+
+FRDA progression varies substantially across age groups, age
+at onset and disease stage. In addition, responsiveness to
+treatment likely differs depending on disease stage. As a result,
+the heterogeneous age composition of patient cohorts across
+studies (some including children and adults, some only adults with
+variable age ranges) makes direct comparisons challenging and
+may also have influenced the outcomes of individual trials. This
+issue is compounded by additional differences in selection criteria
+between studies; for example, the very limited inclusion of nonambulatory patients and the exclusion of patients with severe pes
+cavus from the primary analysis in Lynch 2021. These factors limit
+the evidence included in the review.
+
+One study is awaiting classification (NCT04577352), as no relevant
+results had been published at the time this review was undertaken.
+We contacted the lead author, of NCT04577352, who replied saying
+that no formal publication was available, only abstracts. The
+abstracts do seem to suggest that this RCT, which uses vatiquinone,
+could be included in our review. However, we felt that the abstracts
+were not sufficiently detailed to formally include the study in the
+review at this time. Any future evidence for relevant outcomes
+arising from this study will be included in the next update of this
+review.
+
+Another limitation of the evidence in this review was that we
+were unable to present any evidence on the benefit of gene
+replacement therapy in FRDA as there has been no RCT in this area
+to date. Currently, there is an open-label clinical trial using gene
+replacement therapy [72] targeting the heart, and therefore holding
+great potential for addressing the leading cause of premature death
+in FRDA [83]. Gene therapy is complex in FRDA given the different
+sensitivities of the heart and the liver to overexpression of FXN and
+the fact that the minimal expression of FXN in the brain has yet to
+be determined [84].
+
+When comparing the results of this review with other published
+reviews, we were mindful that the results of Lynch 2021 showed
+the greatest improvement in ARS using the drug omaveloxolone,
+and this study was published in October 2021. Therefore, we felt we
+should compare the results of our review with studies or reviews
+that were published after October 2021. There have been no other
+studies published on omaveloxolone since Lynch 2021.
+
+A further limitation is the inability to discuss the long-term use
+of omaveloxolone in patients with FRDA that has been generated
+from real-world data. These data are not from an RCT. In view of
+the variability of progression in FRDA age groups, age of onset and
+disease stage in a small patient population, it is difficult to get
+sufficient results from the included RCT. Some people who have
+FRDA have been taking omaveloxolone for five years, with good
+effect [85]. We feel that our readers would like to know about this
+non-randomised evidence, even though it was not from a study that
+met the inclusion criteria of this review.
+
+Agreements and disagreements with other studies or
+reviews
+
+Perlman presented an overview of the current therapies available
+for Friedreich's ataxia [86]. Perlman did not outline any eligibility
+criteria for inclusion or perform any analysis.
+We identified three reviews. Gavriilaki and colleagues reviewed all
+RCTs and non-RCTs lasting two years or longer, with the objective
+of exploring the effect of the interventions on biomarkers [14].
+These biomarkers included clinical and patient-reported outcome
+measures, cardiac or biochemical biomarkers. The Gavriilaki
+review had different eligibility criteria and methods of analysis
+than our Cochrane review. It reported that any improvement in
+the published results should be interpreted with caution and
+recommended that further RCTs be of at least 24 months' duration.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+A review by Scott and colleagues stated that they were providing
+a contemporary position of drug and gene therapies in FRDA
+currently in phase 1 clinical trials and beyond [83]. Scott did not
+report any analysis.
+Neither of these reviews applied the trustworthy tools that are
+available to us in the Cochrane Collaboration.
+Wilmot and colleagues updated Chapter 2 in Clinical Management
+Guidelines for Friedreich Ataxia [2], and reported that only one
+drug, omaveloxolone 150 mg, has been approved for the treatment
+of FRDA [87]. It recommended that omaveloxolone be offered to
+individuals 16 years and older in areas where regulatory approval
+has been given. It reported that ongoing follow-up of patients on
+omaveloxolone suggested that beneficial effects were maintained
+beyond the duration of the studies. Wilmot did not give any
+opinion on the size of the beneficial effect with omaveloxolone
+treatment, the certainty of evidence or the cost-effectiveness of the
+beneficial effect. The FDA recommends monitoring liver function
+tests, lipids and B-type natriuretic peptide (BNP) prior to initiating
+and periodically during omaveloxolone treatment [87].
+A viewpoint paper by Naghipour examined the current literature
+on the efficacy and safety of omaveloxolone with a focus on
+its potential impact on cardiovascular health [88]. Naghipour
+concluded that there was a lack of information in this area.
+Compared to the above publications, our review provides a
+succinct and evidence-based summary and meta-analysis of the
+available data from randomised clinical trials of 12 months of
+pharmacological treatment for FRDA.
+Internationally published guidelines for FRDA were published
+in 2022 [2]. They have been updated with the results of the
+omaveloxolone RCT. We expect that they will also be updated with
+any new clinical trial results that become available.
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+Pharmacological treatments for Friedreich ataxia (FRDA) probably
+make little or no difference to our primary outcome, change in score
+on an ataxia rating scale. Pharmacological treatments probably
+improve upper limb dexterity. The certainty of evidence for both
+these outcomes was moderate. There was a variation in the results
+in that one treatment showed the greatest improvement in the
+ataxia rating scale, while a different treatment showed the greatest
+improvement in upper limb dexterity. This was an unexpected
+finding given that both outcomes share similar competencies.
+The balance of the benefits and harms of the pharmacological
+treatments was negligible. We were not able to include any
+information about stakeholders’ values and preferences. There
+are considerable resource implications for bringing any new rare
+disease treatment (e.g. omaveloxolone) to market, compared with
+repurposing existing treatments (e.g. leriglitazone), but we did not
+assess resource implications in this review.
+Omaveloxolone is currently the only approved treatment for those
+over 16 years of age in North America, Canada and Europe. The
+onset of FRDA is typically between 5 and 15 years of age. An
+international randomised control trial using omaveloxolone in
+
+Cochrane Database of Systematic Reviews
+
+children is ongoing, and the trialists hope to enrol 255 participants
+(NCT06054893).
+For any new drug treatment, individual patient perceptions of
+the desirable effects of treatment may vary depending on the
+individual's expectations prior to starting the treatment and the
+individual's stage in the illness (whether early or advanced) [87].
+
+Implications for research
+Randomised controlled trials conducted since the identification of
+the FRDA gene have likely failed because of insufficient preclinical
+assessment, lack of clinical evidence [89], missing data and
+incorrect sample size calculation [7].
+We downgraded the certainty of the evidence for five of the seven
+outcomes evaluated in this review due to imprecision as a result
+of small numbers of participants. The other two outcomes were
+downgraded for imprecision due to wide confidence intervals. This
+would suggest that studies with approximately 200 or more events
+are required to help capture the subtle changes that occur over
+time in this slowly progressive disease, which often presents in early
+childhood but can present in adulthood, even late in life [90].
+Future trials also need to include primary outcome measures that
+are more precise, meaningful to the patients and more sensitive to
+changes in the FRDA population [89]. The Global Friedreich Ataxia
+Registry is working to identify suitable outcome measures [91].
+As a result, it has included an “instrumented drinking cup”, an
+“instrumented spoon” and a “pendant test” [92], which may allow
+more accurate measurement of disease progression. Research has
+been undertaken on the use of wearable devices to capture disease
+progression in FRDA [93].
+Given the multifactorial nature of oxidative stress in FRDA, singleagent therapy is probably unlikely to arrest the progress of the
+disease. A combination of therapies targeting multiple pathways
+may offer greater efficacy by producing synergistic effects [94].
+Replacing or editing the mutated gene would bring the field closer
+to a 'cure'. This would hopefully stop disease symptom progression.
+Ideally, preventing onset altogether would be desirable, but for
+this to happen, FRDA would need to be included in newborn
+screening. Reversing damage that has already occurred will remain
+a challenge for the foreseeable future [86].
+
+SUPPLEMENTARY MATERIALS
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD007791.pub5.
+Supplementary material 1 Search strategies
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+Supplementary material 4 Characteristics of studies awaiting
+classification
+Supplementary material 5 Characteristics of ongoing studies
+Supplementary material 6 Risk of bias
+Supplementary material 7 Analyses
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Supplementary material 8 Data package
+Supplementary material 9 Amendments to protocol and previous
+versions of review
+
+ADDITIONAL INFORMATION
+Acknowledgements
+For the 2026 update, the review authors (Mary Kearney, Michael
+Fahey, Massimo Pandolfo, Patricia Patton, Prashant Janjal, Shane
+Lyons) would like to thank the following.
+• Cochrane Support team, Co-evidence team, GRADEpro support
+from Evidence Prime and the Cochrane Editorial service for their
+availability and guidance.
+• The Irish College of GPs for their help with the search.
+• Dr Ruth Brassington for her help and guidance in the initial stage
+of updating this review.
+• The late Dr Richard Orrell for his huge contribution to the review
+from its inception in 2008 to July 2024.
+• Dr Patrick Carolan for help and guidance on the risk of bias and
+the GRADEpro process.
+• Dr Andrea Takeda for her help and guidance in replying to our
+peer reviewers' comments.
+Editorial and peer-reviewer contributions
+The following people conducted the editorial process for this
+article.
+• Sign-off Editor (final editorial decision): Graziella Filippini,
+Fondazione IRCCS, Istituto Neurologico Carlo Besta, Milan, Italy
+• Managing Editor (selected peer reviewers, provided editorial
+guidance to authors, edited the article): Pricivel Carrera,
+Cochrane Central Editorial Service
+• Editorial Assistant (conducted editorial policy checks, selected
+peer reviewers, collated peer-reviewer comments and
+supported editorial team): Cynthia Stafford, Cochrane Central
+Editorial Service
+• Copy Editor (copy editing and production): Laura MacDonald,
+Cochrane Central Production Service
+• Peer reviewers (provided comments and recommended an
+editorial decision): Odinachi Oguh, MD, Centre for NeuroRestoration, Cleveland Clinic, USA (clinical/content review);
+Antonella Lammoglia, Cochrane Collaboration Membership
+(patient and public review); Lindsay Robertson, Cochrane
+(methods review); Jo Platt, Central Editorial Information
+Specialist (search review).
+
+Contributions of authors
+• Searching databases: Cochrane Neuromuscular group and PP
+• Screening title/abstract search results: SL and PJ
+• Full-text retrieval and screening, inclusion of studies: SL, PJ and
+MK
+• Searching reference lists: PJ and MK
+• Data extraction MK, SL, MF and MP
+• Data entry and verification MK, PJ and SL
+• Risk of bias assessment MK and SL
+
+Cochrane Database of Systematic Reviews
+
+• Interpretation of data: MK, SL, PP and PJ
+• Writing the review: MK
+• Final approval of the document to be published: MK, MF, MP, PP,
+PJ, SL
+MK: Mary Kearney; MF: Michael Fahey; MP: Massimo Pandolfo; PP;
+Patricia Patton; PJ: Prashant Janjal; SL: Shane Lyons
+
+Declarations of interest
+Shane Lyons: none known
+Mary Kearney: MK attended a Biogen Advisory Board meeting.
+Prashant Janjal: none known
+Michael Fahey: MF sees people with FRDA in a private clinic.
+Massimo Pandolfo: MP is the owner of a patent on the molecular
+diagnosis of Friedreich ataxia. He was involved in two industrycontrolled studies in this review. He was not involved in evaluating
+either of these studies in the review process.
+Patricia Patton: none known
+
+Sources of support
+Internal sources
+• No sources of support provided
+External sources
+• Irish College of GPs, Ireland
+Patricia Patton
+Salary from Irish College of GPs', 15 Hogan Place, Dublin 2,
+D02DK23
+
+Registration and protocol
+Protocol (2009) Issue 2, DOI: 10.1002/14651858.CD007791
+Original
+review
+(2009)
+10.1002/14651858.CD007791.pub2
+
+Issue
+
+4,
+
+DOI:
+
+Review update (2012) DOI: 10.1002/14651858.CD007791.pub3
+Review update (2016) DOI: 10.1002/14651858.CD007791.pub4
+
+Data, code and other materials
+As part of the published Cochrane review, the following are
+made available for download for users of the Cochrane library
+(Supplementary material 8): full search strategies for each database
+(Supplementary material 1); full citations of each unique report for
+all studies included (Supplementary material 2), excluded in the full
+text screen (Supplementary material 3) in the final review: study
+data including study information, study arms, and study results;
+consensus risk of bias assessments (Supplementary material 6);
+and analysis data including overall estimates and settings and
+individual data rows (Supplementary material 7). Appropriate
+permissions have been obtained for such use. Analysis and data
+management were conducted within Cochrane's authoring tool,
+Review Manager, using the inbuilt computation.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+What's new
+Date
+
+Event
+
+Description
+
+12 May 2026
+
+New citation required and conclusions
+have changed
+
+The current update included four new RCTs (Lynch 2021; Lynch
+2022; NCT00811681; Pandolfo 2022) and two other studies previously listed as awaiting classification in the previous update (MICONOS 2016; Saccà 2016). Up to seven studies (with 574 participants) are now included in meta-analyses.
+Activites of daily living now replaces the quality of life score
+used previously, treatment-related adverse events and treatment-emergent adverse events leading to cessation of medication or death have been used in place of mild and serious side effects, respectively, since they are more specific.
+The current review found moderate-certainty evidence that
+pharmacological treamtent probably makes little to no difference in the ataxia rating scale score, but moderate-certainty evidence of an improvement in upper limb dexterity, whereas the
+previous review concluded that low-quality evidence from two
+RCTs neither supported nor refuted an effect from antioxidants
+on the neurological status of people with Friedreich ataxia.
+
+12 May 2026
+
+New search has been performed
+
+We reran the searches on 4 February 2025. We revised the text
+throughout and added many new additional references. The author team has changed since the last update. Dr Shane Lyons,
+Mr Prashnat Janjal and Ms Patricia Patton were added. Dr Ruth
+Brassington resigned. Dr Richard Orrell is deceased.
+
+History
+Protocol first published: Issue 2, 2009
+Review first published: Issue 4, 2009
+
+Date
+
+Event
+
+Description
+
+2 September 2016
+
+Amended
+
+Correction to information about interferon gamma-1b in the
+background.
+
+11 March 2015
+
+New search has been performed
+
+The text was revised throughout and 'Summary of findings' tables included
+
+11 March 2015
+
+New citation required and conclusions
+have changed
+
+Searches updated to 29 February 2016. Three additional included studies.
+
+7 December 2011
+
+New citation required but conclusions
+have not changed
+
+New search, no new studies included
+
+4 October 2011
+
+New search has been performed
+
+We updated the searches to 11 July 2011. No new studies were
+identified for inclusion. We included more detail on ataxia rating
+scales and a PRISMA flow diagram.
+
+18 January 2010
+
+Amended
+
+Figures in Table 1 corrected. Other minor changes.
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Perlman S. Recognizing Friedreich ataxia: diagnosis and
+management. Neurology Live August 2025.
+2. Corben L, Collins V, Milneb S, Farmer J, Musheno A, Lynch D,
+et al. Clinical management guidelines for Friedreich ataxia: best
+practice in rare diseases. Orphanet Journal of Rare Diseases
+2022;17:0-25. [DOI: 10.1186/s13023-022-02568-3]
+3. Reetz K, Dogan I, Hohenfeld C, Didszun C, Guinti P, Mariotti
+C et al. Nonataxia symptoms in Friedreich: Report from the
+Registry of the European Friedreich's Ataxia Consortium for
+Transational Studies (EFACTS). Neurology 2018;91(10):917-30.
+[DOI: http://doi: 10.1212/WNL.0000000000006121]
+4. Indelicato E, Reetz K, Maier S, Nachbauer W, Amprosi M,
+Giunti P, et al. Predictors of survival in Friedreich's ataxia: a
+prospective cohort atudy. Movement Disorders 2024;3:510-8.
+[DOI: 10.1002/mds.29687]
+5. Cnop M, Igoillo-Esteve M, Rai M, Begu A, Serroukh Y,
+Depondt C, et al. Central role and mechanism of ß-cell
+dysfunction and death in Friedreich ataxia-associated
+diabetes. Annals of Neurology 2012;72(6):971-82. [DOI: 10.1002/
+ana.23698]
+6. Dürr A, Cossee M, Agid Y, Campuzano V, Mignard C,
+Penet C, et al. Clinical and genetic abnormalities in patients
+with Friedreich's ataxia. New England Journal of Medicine
+1996;335(16):1169-75. [DOI: 10.1056/NEJM199610173351601]
+7. Lynch DR, Chin MP, Delatycki MB, Subramony SH, Corti M,
+Hoyle JC, et al. Safety and efficacy of omaveloxalone
+in Friedreich ataxia (MOXIe study). Annals of Neurology
+2021;89:212-25. [DOI: 10.1002/ana/25934]
+8. Vankan P. Prevalence gradients of Friedreich's Ataxia and
+R1b haplotype in Europe co-localize, suggesting a common
+Palaeolithic origin in the Franci-Cantabrian ice age refuge.
+Journal of Neurochemistry 2013;126(1):11-20. [DOI: 10.1111/
+jnc.12215]
+9. Machado DS, Viana CF, Pedroso JL, Barsottini OG,
+Tomaselli OJ, Marques WJ, et al. Prevalence and diagnostic
+journey of Friedreich's ataxia in the state of Sāo Paulo,
+Brazil. Cerebellum 2024;23(5):1916-22. [DOI: 10.1007/
+s12311-024-01687-w]
+10. Fussiger H, Saraiva-Pereira ML, Leistner-Segal S, Jardim LB.
+Friedreich ataxia: diagnostic yield and minimal frequency in
+South Brazil. Cerebellum 2019;18(1):147-51. [DOI: 10.1007/
+s12311-018-0958-x]
+11. Campuzano V, Montermini L, Molto MD, Pianese L,
+Cossee M, Cavalcanti F, et al. Friedreich's ataxia: autosomal
+recessive disease caused by an intronic GAA triplet repeat
+expansion. Science 1996;271(5254):1423-7. [DOI: 10.1126/
+science.271.5254.1423]
+12. Galea CA, Huq A, Lockhart PJ, Tai G, Corben LA, Yiu EM et al.
+Compound heterozygous FXN mutations and clinical outcome
+in friedreich ataxia. Annals of Neurology 2016;79(3):485-95. [DOI:
+org/10.1002/ana.24595]
+
+13. Schulz JB, Dehmar T, Schols L, Mende H, Hardt C,
+Vorgerd M, et al. Oxidative stress in patients with Friedreich
+ataxia. Neurology 2000;55(11):1719-21. [DOI: 10.1212/
+wnl.55.11.1719]
+14. Gavriilaki M, Chatzikyriakou E, Moschou M, Arnaoutoglou M,
+Sakellari I, Kimiskidis V. Therapeutic biomarkers in Friedreich's
+ataxia: a systematic review and meta-analysis. Cerebellum
+2024;23:1184-203. [DOI: 10.1007/s12311-023-01621-6]
+15. Rodríguez LR, Lapeńa T, Calal-Quintana P, Moltó MD,
+Gonzalez-Cabo P, Langa JA. Antioxidant therapies and oxidative
+stress in Friedreich's ataxia: the right path or just a diversion.
+Antioxidants 2020;9(8):664. [DOI: 10.3390/antiox9080664]
+16. Yu H, Guo P, Xie X, Wang Y, Chen G. Ferroptosis, a new form
+of cell death, and its relationship with tumourous diseases.
+Journal of Cellular and Molecular Medicine 2017;21(4):648-57.
+[DOI: 10.1111/jcmn.1308]
+17. Poli S, Rodríguez-Pascau, Britti E, Ros J, GonzálezCab P, Lynch, et al. MIN102 (lerglitazone), a brain pentrant
+PPAR gamma agonist for the treatment of Friedreich's
+ataxia. Neurology 2020;94(15):1-3. [DOI: 10.1212/
+WNL.94.15_supplement.4147]
+18. NCT00811681. Effect of pioglitazone administered to
+patients with Friedreich's ataxia: proof of concept (ACTFRIE).
+https://clinicaltrials.gov/ct2/show/NCT00811681 (first received
+18 December 2008).
+19. EUCTR2008-00360-19. Study of the effects of pioglitazone
+in Friedreich ataxia: proof of concept [Etude de l'effet de la
+pioglitazone dans l'ataxia de Friedreich: etude "preuve de
+concept"]. https://www.clinicaltrialsregister.eu/ctr-search/
+trial/2008-003360-19/FR (first received 21 August 2008).
+20. Libri V, Yandim C, Athanasopaulos A, Layse N, Natisvili T,
+Pui Pik L, et al. Epigenetic and neurological effects and safety
+of high-dose nicotinamide in patients with Friedreich's ataxia:
+an exploratory, open label, dose-escalation study. Lancet
+2014;384(9942):504-13. [DOI: 10.1016/S0140-6736(14)60382-2]
+21. Zesiewicz T, Hanock J, Ghanekar SD, Kuo SH, Dohse CA,
+Vega J. Emerging therapies in Friedreich's ataxia. Expert
+Review Neurotharapies 2020;20(12):1215-28. [DOI:
+10.1080/14737175.2020.1821654.]
+22. Bolotta A, Pini A, Abruzzo PM, Ghezzo A, Modesti A,
+Gamberi T, et al. Effects of tocotrienol supplementation in
+Friedreich’s ataxia: a model of oxidative stress pathology.
+Experimental Biology and Medicine 2020;245:201-12. [DOI:
+10.1177/1535370219890873]
+23. Nachbauer W, Hering S, Seifert M, Steinkellner H, Sturm B,
+Scheiber-Mojdehkar B, et al. Effects of erythropoietin on
+frataxin levels and mitochondrial function in Friedreich ataxia
+– a dose-response trial. Cerebellum 2011;10(4):763-9. [DOI:
+10.1007/s12311-011-0287-9]
+24. Saccà F, Piro R, DeMichele G, Acquaviva F, Antenora A,
+Carlomagna G, et al. Epoetin alfa increases frataxin production
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+in Friedreich's ataxia without affecting hematocrit. Movement
+Disorder Society 2010;26(4):739-42. [DOI: 10.1002/mds.23435]
+25. Boesch S, Nachbauer W, Mariotti C, Sacca F, Filla A,
+Klockgether T, et al. Safety and tolerability of carbamylated
+erythropoietin in Friedreich's ataxia. Movement Disorders
+2014;29(7):935-9. [DOI: 10.1002/mds.25836]
+26. Clayton R, Galas T, Scherer N, Farmer J, Ruiz N, Hamdani M,
+et al. Safety pharmacokinetics, and pharmacodynamics of
+nomlabofusp (CTI-1601) in Friedreich's ataxia. Annals of Clinical
+and Translational Neurology 2023;11(3):540-53. [DOI: 10.1002/
+acn3.51971]
+27. Kearney M, Orrell RW, Fahey M, Brassington R, Pandolfo M.
+Pharmacological treatments in Friedreich ataxia [Antioxidants
+and other pharmacological treatments for Friedreich ataxia].
+Cochrane Database of Systematic Reviews 2016, Issue 8. Art. No:
+CD007791. [DOI: 10.1002/14651858.CD007791.pub4]
+28. Kearney M, Orrell RW, Fahey M, Pandolfo M. Antioxidants
+and other pharmacological treatments for Friedreich ataxia.
+Cochrane Database of Systematic Reviews 2009, Issue 4. Art. No:
+CD007791. [DOI: 10.1002/14651858.CD007791.pub2]
+29. Kearney M, Orrell RW, Fahey M, Pandolfo M. Antioxidants
+and other pharmacological treatments for Friedreich ataxia.
+Cochrane Database of Systematic Reviews 2012, Issue 4. Art. No:
+CD007791. [DOI: 10.1002/14651858.CD007791.pub3]
+30. Kearney M. Antioxidants and other pharmacological
+treatments in Friedreich ataxia. Cochrane Database of
+Systematic Reviews 2009, Issue 2. Art. No: CD007791. [DOI:
+10.1002/14651858.CD007791]
+31. Higgins JP, Savovic J, Page MJ, Elbers RG, Sterne JA,
+Thomas J, et al. Chapter 8 Assessing risk of bias in a randomized
+trial (chapter last updated October 2019). In: Higgins JP,
+Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al,
+editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5 (updated August 2019). Cochrane,
+2019. Available from https://www.cochrane.org/authors/
+handbooks-and-manuals/handbook/archive/v6.0.
+32. Review Manager (RevMan). Version 7.12.0. The Cochrane
+Collaboration, 2024. Available at https://revman.cochrane.org.
+33. Trouillas P, Takayanagi T, Haller M, Currier RD,
+Subramony SH, Wessel K, et al. International Cooperative
+Ataxia Rating Scale for pharmacological assessment of the
+cerebellar syndrome. Journal of the Neurological Sciences
+1997;145(2):205-11. [DOI: 10.1016/s0022-510x(96)00231-6]
+34. Bürk K, Mälzig U, Wolf S, Heck S, Dimitriadis K,
+Schmitz-Hübsch T, et al. Comparison of three clinical rating
+scales in Friedreich Ataxia (FRDA). Movement Disorders
+2009;24(12):1779-84. [DOI: 10.1002/mds.22660]
+35. Rummey C, Zesiewicz TA, Perez-Lloret S, Farmer JM,
+Pandolfo M, Lynch DR. Test–retest reliability of the Friedreich’s
+ataxia rating scale. Annals of Clinical and Translational
+Neurology 2020;7(9):1708-12. [DOI: 10.1002/acn3.51118]
+
+Cochrane Database of Systematic Reviews
+
+36. Legrand L, Maupain C, Monin ML, Ewenczyk C, Isnard R,
+Alkouri R, et al. Significance of NT-proBNP and high-sensitivity
+troponin in Freidreich ataxia. Journal of Clinical Medicine
+2020;9(1630):1-10. [DOI: 10.3390/jcm9061630]
+37. Lynch DR, Farmer JM, Tsou AY, Perlman S, Subranmony SH,
+Gonez CM, et al. Measuring Friedreich ataxia: complementary
+features of examination and performance measures. Neurology
+2006;66(11):1171-6. [DOI: 10.1212/01.wnl.0000218155.46739.90]
+38. Higgins JP, Green S, editor(s). Cochrane Handbook for
+Systematic Reviews of Interventions version 5.1.0 (updated
+March 2011). The Cochrane Collaboration, 2011. Available from
+https://www.cochrane.org/authors/handbooks-and-manuals/
+handbook/archive/v5.1.0.
+39. Covidence. Version accessed 9 March 2025. Melbourne,
+Australia: Veritas Health Innovation, 2025. Available at https://
+www.covidence.org.
+40. Cohen J. Statistical Power Analysis in the Behavioral
+Sciences. 2nd edition. Hillsdale (NJ): Lawrence Erlbaum
+Associates, Inc., 1988.
+41. Page MJ, Higgins JP, Sterne JA. Chapter 13: Assessing
+risk of bias due to missing evidence in a meta-analysis. In:
+Higgins JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ,
+et al, editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5 (updated August 2024). Cochrane,
+2024. Available from https://cochrane.org/handbook.
+42. McKenzie JE, Brennan SE. Chapter 12: Synthesizing
+and presenting findings using other methods (chapter last
+updated October 2019). In: Higgins JP, Thomas J, Chandler
+J, Cumpston M, Li T, Page MJ, et al, editor(s). Cochrane
+Handbook for Systematic Reviews of Interventions version
+6.5 (updated August 2019). Cochrane, 2019. Available from
+https://www.cochrane.org/authors/handbooks-and-manuals/
+handbook/archive/v6.0.
+43. Deeks JJ, Higgins JP, Altman DG, McKenzie JE, Veroniki AA.
+Chapter 10: Analysing data and undertaking meta-analysis
+(chapter last updated November 2024). In: Higgins JP, Thomas
+J, Chandler J, Cumpston M, Li T, Page MJ, et al, editor(s).
+Cochrane Handbook for Systematic Reviews of Interventions
+version 6.5 (updated August 2024). Cochrane, 2024. Available
+from https://cochrane.org/handbook.
+44. Schűnemann HJ, Higgins JP, Vist GE, Glasziou P, Akl EA,
+Skoetz N, et al. Chapter 14: Completing ‘Summary of findings’
+tables and grading the certainty of the evidence (last updated
+August 2023). In: Higgins JP, Thomas J, Chandler J, Cumpston
+M, Li T, Page MJ, editor(s). Cochrane Handbook for Systematic
+Reviews of Interventions version 6.5 (updated August 2024).
+Cochrane, 2024. Available from https://cochrane.org/handbook.
+45. Williamson PR, Altman DG, Blazeby JM, Clarke M, Gargon E.
+The COMET (Core Outcomes Measures in Effectiveness Trials)
+Initiative. Trials 2011;12:1. [DOI: 10.1186/1745-6215-12-S1-470]
+46. Lynch D, Perlman S, Schadt K. Omaveloxolone for the
+treatment of Friedreich ataxia: clinical trial results and
+practical considerations. Expert Review of Neurotherapeutics
+2024;24(3):1-14. [DOI: 10.1080/14737175.2024.2310617]
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+47. Lynch DR, Farmer J, Hauser L, Blair I, Wang QQ, Mesaros C,
+et al. Safety, pharmacodynamics, and potential benefit of
+omaveloxolone in Friedreich ataxia. Annals of Clinical and
+Translational Neurology 2019;1(1):15-26. [DOI: 10.1002/
+acn3.660]
+48. Zaoui P, Chin M, Delatychi M, Guinti P, Goldsberry A, Merer C
+et al. Kidney effects in the MOXIE trial: a study of omavoloxolone
+in patients with Friedreich's ataxia. Nephrology Dialysis
+Transplantation 2020;35(3):1. [DOI: 10.1093/ndt/gfaa142.P022]
+49. Subramony S, Lynch D, Delatycki M, Ferguson D,
+Goldsberry A, Khan S, et al. Assessment of cardiac safety
+in patients with Friedreich's ataxia in the MOXIe trial of
+omaveloxolone. In: Muscular Dystrophy Association Clinical and
+Science Conference. March 2025.
+50. Lynch D. Correction to safety and efficacy of omaveloxolone
+in Friedreich ataxia (MOXIe Study). Annals of Neurology
+2023;94(6):1190. [DOI: 10.1002/ana.26808]
+51. Naghipour S, Corben L, Hulme A, Dottori M, Delatycki M,
+Lees JG, et al. Omaveloxolone for the treatment of Friedreich
+ataxia: efficacy, safety , and future perspectives. Movement
+Disorders 2025;40:226-30. [DOI: 10.1002/mds.30070]
+52. Lynch DR, Mathews KD, Perlman S, Zesiewc T, Subramony S,
+Omidvar O, et al. Double blind trial of a deuterated form of
+linoleic acid (RT001) in Friedreich ataxia. Journal of Neurology
+2022;270(3):1615-23. [DOI: 10.1007/s00415-022-11501-4]
+53. Pandolfo M, Reetz K, Darling A, Rodriguez de Rivera FJ,
+Henry PG, Joers J, et al. Efficacy and safety of leriglitazone
+in patients with Friedreich ataxia. Neurology Genetic
+2022;8(6):1-16. [DOI: 10.1212/NXG.0000000000200034]
+54. Pandolfo M, Darling A, Reetz K, Rivera F, Henry P, Lenhlet C,
+et al. Leriglitazone reduces iron accumulation in the dentate
+nucleus and improves further relevant disease biomarkers and
+clinical parameters in a phase 2 clinical study in Friedreich's
+ataxia (FRDA). Annals of Neurology 2021;90(S27):S151. [DOI:
+10.1002/ana.26180]
+55. Minoryx Therapeutics BE SA. Clinical study protocol,
+a double-blind, placebo-controlled study on the effects
+of MIN-102 on biochemical, imaging, neurophysiological
+and clinical markers in patients with Friedreich's
+Ataxia. https://cdn-links.lww.com/permalink/nxg/a/
+nxg_2022_09_21_martinell_1_sdc1.pdf (accessed February
+2022).
+56. Reis JD, Minoryx Therapeutics. LS mean change,
+standard deviation and mean of SARA, ADL, CCF [personal
+communication]. Email to: M Kearney 8 December 2023.
+57. Cooper JM, Korlipara LV, Hart PE, Bradley JL, Schapira AH.
+Coenzyme Q10 and vitamin E deficiency in Friedreich's ataxia:
+predictor of efficacy of vitamin E and coenzyme Q10 therapy.
+European Journal of Neurology 2008;15(12):1371-9. [PMID:
+19049556]
+58. Cooper MJ. Friedreich's ataxia study Cooper 2008 [personal
+communication]. Email to: M Kearney 6 January 2014.
+
+Cochrane Database of Systematic Reviews
+
+59. Mariotti C, Solari A, Torta D, Marano L, Fiorentini C, Di
+Donato S. Idebenone treatment in Friedreich patients: oneyear-long randomized placebo-controlled trial. Neurology
+2003;60(10):1676-9. [PMID: 12771264]
+60. Mariotti C. Idebenone trial [personal communication].
+Email to: M Kearney 2 March 2009.
+61. NCT00905268. A study of efficacy, safety and tolerability
+of idebenone in the treatment of Friedreich's ataxia (FRDA)
+patients [Mitochondral Protection with Idebenone in Cardiac
+and Neurological Outcome Study (MICONOS)]. http://
+clinicaltrials.gov/study/NCT00905268 (first posted 20 May 2009).
+62. Weidemann F, Rummey C, Bijnens B, Stőrk S,
+Jasaityte R, Dhooge J, et al. The heart in Friedreich
+ataxia: definiton of cardiomyopathy, disease severity, and
+correlation with neuological symptoms. Journal of the
+American Heart Association 2012;2(29):1-17. [DOI: 10.1161/
+CIRCULATIONAHA.111.059477]
+63. EuraCT 2005-004083-22. A Phase III double blind,
+randomised, placebo-controlled study of the efficacy,
+safety and tolerability of idebenone in the treatment
+of Friedreich's Ataxia patients [MICONOS]. https://
+www.clinicaltrialsregister.eu/ctr-search/trial/2005-004083-22/
+GB (results first received 4 October 2019).
+64. Santhera Pharmaceuticals Holding AG. Santhera
+Mitochondrial Protection with Idebenne in Cardiac or
+Neurological Outcome Study (MICONOS) trial with Catena©/
+Sovtima© in Friedreich's ataxia misses primary endpoint.
+https://lacaf.org/en/santhera-trial-with-catena-in-friedreichataxia-misses-primary-endpoint/ June 2014 (accessed April
+2025).
+65. Saccà F, Puorro G, Marsili A, Antenora A, Pane C, Casali C,
+et al. Long-term effect of epoetin alpfa on clinical and
+biochemical markers in Freidreich ataxia. Movement Disorders
+2016;31(5):734-41. [DOI: 10.1002/mds.26552]
+66. Lynch D, Duquette A, Franca M Jr, Perlman S, Durr A,
+Bertine E, et al. Improvement in upright stability subscale of
+mFARS with vatiquinone treatment in MOVE-FA: a phase 3,
+double-blind placebo-controlled trial. Movement Disorders
+2024;39(Suppl 1):638.
+67. NCT04577352. A study to assess the efficacy and safety of
+vatiquinone for the treatemnt of participants with Friedreich
+ataxia (MOVE-FA). https://clinicaltrials.gov/study/NCT04577352
+(first received 30 September 2020).
+68. Ciccone 2024. Vatiquinone treatment shows benefit across
+end points for Friedreich ataxia in phase 3 MOVE-FA trial.
+In: Muscular Dystrophy Association Clinical and Scientific
+Conference. 2024.
+69. NCT06054893. A study to find out how BIIB141
+(omaveloxolone) is processed in the body and to learn more
+about its safety in participants with Friedreich's ataxia aged 2 to
+15 years old. https://clinicaltrials.gov/study/NCT06054893 (first
+received 13 September 2023).
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+70. NCT04192136. NAD+ and exercise in FA. https://
+Clinicaltrials.gov/study/NCT04192136 (first received 10
+December 2019).
+71. NCT06681766. A study to assess nomlabofusp in
+adolescents and children with Friedreich's ataxia. https://
+clinicaltrials.gov/study/NCT06681766 (first received 8 November
+2024).
+72. NCT05445323. Gene therapy for cardiomyopathy associated
+with Friedreich's ataxia. https://clinicaltrials.gov/study/
+NCT05445323 (first received 6 July 2022).
+
+Cochrane Database of Systematic Reviews
+
+Cochrane Database of Systematic Reviews 2018, Issue 1. Art. No:
+MR000039. [DOI: 10.1002/14651858.MR000039.pub2]
+83. Scott V, Delatycki M, Tai G, Corben L. New and emerging
+drug gene therapies for Friedreich ataxia. CNS Drugs
+2024;38:791-805. [DOI: 10.1007/s40263-024-01113-z]
+84. Payne M. Gene therapy for Friedreich ataxia: too much,
+too little, or just right? Molecular Therapy: Methods & Clinicial
+Development 2022;25:1-2. [DOI: 10.1016/j.omtm.2022.02.008]
+
+73. Alemany-Perma B, Tamarit J, Cabiscol E, Delaspre F,
+Miguela A, Huertas-Pons J, et al. Calcitriol treatment is safe and
+increases frataxin levels in Friedreich ataxia patients. Movement
+Disorders 2024;39(7):1099-1107. [DOI: 10.1002/mds.29808]
+
+85. Nachbauer W, Lynch DR, Delatycki MB, Hoyle C, Boesch S,
+Guinti P, et al. 234PLong-term use of omaveloxolone in
+patients with Friedreich ataxia: up to 5 years of natural
+history propensity score matching from the MOXIe OLE.
+Neuromuscular Disorders 2025;53(Suppl):106043. [DOI: 10.1016/
+j.nmd.2025.106043]
+
+74. McCormack SE, Weber DR, Lynch DR. Calcitriol in Friedreich
+ataxia. Movement Disorders 2024;39(9):1653-4. [DOI: 10.1002/
+mds.29970]
+
+86. Perlman S. Emerging therapies in Friedreich's ataxia: a
+review. touchREVIEWS in Neurology 2022;18(1):32-7. [DOI:
+10.17925/USN.2022.18.1.32]
+
+75. Lynch DR, Hauser L, McCormick A, Wells M, Dong Y,
+McCormack S, et al. Randomized, double-blind, placebocontrolled study of interferon-c 1b in Friedreich Ataxia. Annals
+of Clinical and Translational Neurology 2019;6(3):546-53. [DOI:
+10.1002/acn3.731]
+
+87. Wilmot G, Mariotti C, Lynch D, Tai G, Pandolfo M. Chapter
+2 Potential disease modifying therapies for Friedreich ataxia
+in Clinical Management Guidelines for Friedreich Ataxia;
+November 2024. Available at https://frdaguidelines.org/wpcontent/uploads/2024/12/2.-Overview-disease-modifyingtherapies_Update_November-2024.pdf 2024.
+
+76. NCT03933163. Micronised resveratrol as a treatment for
+Friedreich ataxia. https://clinicaltrials.gov/study/NCT03933163
+(first received 1 May 2019).
+77. Pane C, Marra AM, Aliberti L, Campanile M, Coscetta F,
+Crisci G, et al. Rationale and protocol of a double-blind,
+randomized, placebo-controlled trail to test the efficacy, safety
+and tolerability of dimethyl fumarate in Friedreich Ataxia (DMFFA-201). Frontiers in Neuroscience 2023;17:0-10. [DOI: 10.3389/
+fnins.2023.1260977]
+78. Paparella G, Stragá C, Pesenti N, Dal Molin V, Martorel G,
+Merotto V, et al. A pilot phase 3 randomized trial to evaluate
+the safety and potential efficacy of etravirine in Friedreich
+ataxia patients. Children 2024;11(8):958. [DOI: 10.3390/
+children11080958]
+79. Vavla M, D'Angelo MG. Safety and Efficacy of Interferon γ
+in Friedreich's Ataxia. International Parkinson and Movement
+Disorder Society 2020. [DOI: 10.1002/mds.27979]
+80. NCT03761511. Study of the efficacy and safety of
+nicotamide in patients with Friedreich ataxia (NICOFA). https://
+clinicaltrials.gov/study/NCT03761511 (first received 3 December
+2018).
+81. Reetz K, Hilgers R, Isfort S, Dohmen M, Didszun C,
+Fedosov K, et al. Protocol of a randomized, double-blind,
+placebo-controlled, parallel-group, multicentre study of
+the efficacy and safety of nicotinamide in patients with
+Friedreich ataxia (NICOFA). Neurological Research and Practice
+2019;1(33):1-9. [DOI: 10.1186/s42466-019-0038-9]
+82. Allen EN, Chandler CI, Mandimika N, Leisegang C, Barnes K.
+Eliciting adverse effects data from participants in clinical trials.
+
+88. Naghipour S, Corben LA, Hulme AJ, Dottori M, Delatycki MB,
+Lees JG, et al. Omaveloxolone for the treatment of Friedreich
+ataxia: efficacy, safety, and future perspectives. Movement
+Disorders 2024;40(2):226-31. [DOI: 10.1002/mds.30070]
+89. Boesch S, Indelicato E. Experimental drugs for Friedrich's
+ataxia: progress and setbacks in clinical trials. Expert
+Opinion on Investigational Drugs 2023;32(10):967-9. [DOI:
+10.1080/13543784.2023.2276758]
+90. Schünemann HJ, Vist GE, Higgins JP, Santesso N, Deeks JJ,
+Glasziou P, et al. Chapter 15: Interpreting results and drawing
+conclusions (chapter last updated August 2023). In: Higgins
+JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et
+al, editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5. Cochrane, 2024. Available from
+https://cochrane.org/handbook.
+91. NCT06016946. Friedreich Ataxia Global Clinical Consortium
+unified natural history study (UNIFAI). https://clinicaltrials.gov/
+study/NCT06016946 (first received 30 August 2023).
+92. Krishna R, Pathirana PN, Horne MK, Szmulewicz DJ,
+Corben LA. Objective assessment of progression and disease
+characterization of Friedreich ataxia via an instrumented
+drinking cup: preliminary results. Institute of Electrical and
+Electronic Engineers, Transactions on Neural Systems and
+Rehabilitation Engineering 2021;29:2365-77. [DOI: 10.1109/
+TNSRE.2021.3214869]
+93. Fichera M, Nanetti L, Monelli A, Castaldo A, Marchini G,
+Neri M, et al. Accelerometer-based measures in Friedreich
+ataxia: a longitudinal study on real-life activity. Frontiers in
+Pharmacology 2024;15:1-10. [DOI: 10.3389/fphar2024.1342965]
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+94. Dong Y, Chandran V, Soragni E, Lynch DR. Editorial:
+the mechanistic investigation and emerging therapies for
+
+Cochrane Database of Systematic Reviews
+
+Friedreich's ataxia. Frontiers in Pharmacology 2025;16:1-3. [DOI:
+10.3389/fphar.2025.1560808]
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Methods
+
+Participants
+
+Interventions
+
+Duration of
+Study
+
+Outcomes
+
+Starting date
+
+Contact information
+
+NCT04577352
+
+RCT
+
+Genetically confirmed Friedreich
+ataxia
+
+Vatiquinone
+
+72 years
+
+Ataxia rating scale,
+
+December
+2020
+
+PTC Therapeutics
+
+Activities of daily living,
+
+Number of falls over a 72-week period
+RCT - randomised controlled trial, no published report as of June 2025
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+1-minute walk test,
+
+Cochrane
+
+Study ID
+
+Library
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ADDITIONAL TABLES
+Table 1. Characteristics of studies awaiting classification
+
+Cochrane Database of Systematic Reviews
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 2. Overview of synthesis and included studies
+Study name/ID
+Study design
+Country of conduct
+
+Population
+(sample size intervention/control)
+
+Intervention details
+
+Outcome domains
+
+Specific outcome measure
+
+with available
+data
+
+% females
+
+RCT
+London, England
+- 1 centre
+
+Genetically confirmed
+Friedreich ataxia
+(n = 26/24)
+58% females
+
+High dose
+CoQ10 (600
+mg) & Vit E
+(2011 IU) versus
+
+Method of
+synthesis
+
+time
+points
+
+Number of centres
+Cooper 2016
+
+Outcome
+measurement
+
+Neurological,
+
+ICARS,
+
+cardiac,
+
+IVSTd,
+
+adverse events
+
+TEAE
+
+Neurological,
+
+mFARS,
+
+Quality of life,
+Upper limb dexterity,
+
+ADL,
+
+0, 26, 52,
+78, 104
+weeks
+
+MA
+
+0, 24, 48
+weeks
+
+MA
+
+0, 24, 48
+weeks
+
+MA
+
+0, 26, 52
+weeks
+
+MA
+
+0, 26, 52
+weeks
+
+MA
+
+very low
+dose CoQ10
+(30 mg) & Vit
+E (24 IU)
+Lynch 2021
+NCT02255435
+RCT
+International - 11
+centres
+
+Genetically confirmed
+Friedreich ataxia
+(n = 52/52)
+
+Omaveloxolone versus
+placebo
+
+47% females
+
+Exercise test,
+Adverse events
+
+Lynch 2022
+NCT04102501
+RCT
+North America 6 centres
+Mariotti 2003
+RCT
+Italy - 1 centre
+
+Genetically confirmed
+Friedreich ataxia
+(n = 33/32)
+51% female
+
+Genetically confirmed
+Friedreich ataxia
+(n = 14/15)
+
+upper limb dexterity
+CPET,
+TEAE
+
+RT001, a
+deuterated form of
+linoleic acid
+versus placebo
+
+Neurological,
+
+mFARS,
+
+Exercise test,
+
+CPET,
+
+Adverse events
+
+TEAE,
+
+Idebenone
+versus placebo
+
+Neurological,
+
+ICARS,
+
+Cardiac,
+
+IVSTd,
+
+Adverse events
+
+TEAE
+
+Neurological
+
+ICARS, FARS,
+
+TRAE
+
+21% female
+MICONOS 2016
+NCT00905268
+RCT
+Europe - 12 centres
+NCT00811681
+RCT
+
+Genetically confirmed
+Friedreich ataxia
+(n = 173/59)
+
+Idebenone
+versus placebo
+
+Left ventricular
+mass, peak systolic longitudinal strain,
+
+46% females
+
+CPET
+Genetically confirmed
+Friedreich ataxia
+40 participants
+
+Pioglitazone
+versus placebo
+
+No data available
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ICARS, FARA,
+Gait record,
+SF-36,
+
+No information
+published
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 2. Overview of synthesis and included studies (Continued)
+Paris, France - 1
+centre
+
+% female not supplied
+
+Pandolfo 2022
+
+Genetically confirmed
+Friedreich ataxia
+
+NCT03917225
+RCT
+Europe - 5 centres
+
+(n = 26/13)
+
+ECHO results
+were not specified.
+Leriglitazone
+versus placebo
+
+43% female
+
+Neurological,
+
+SARA,
+
+Quality of life,
+
+ADL,
+
+Upper limb dexterity,
+
+Upper limb
+dexterity,
+
+Adverse events
+
+QoL,
+
+0, 24, 48
+weeks
+
+MA
+
+0, 24, 48
+weeks
+
+MA
+
+TRAE,
+TEAE
+Sacca 2016
+NCT01493973
+RCT
+Italy - 3 centres
+
+Genetically confirmed
+Friedreich ataxia
+(n = 28/28)
+
+Erthyropoeitin
+versus placebo
+
+48% female
+
+Neurological,
+
+SARA,
+
+Quality of life,
+
+IVSTd,
+
+Upper limb dexterity,
+
+ADL,
+
+Exercise test,
+
+Upper limb
+dexterity,
+
+Adverse events
+
+CPET,
+TEAE
+
+ARS - Ataxia Rating Scale; ADL – activities of daily living; CPET – cardio-pulmonary exercise testing (CPET); ECHO - echocardiogram; FARS
+– Friedreich Ataxia Rating Scale; ICARS – International Classification Ataxia Rating Scale; IU: international units; IVSTd – interventricular
+septal thickness in diastole; MA – meta-analysis; mFARS – modified Friedreich's Ataxia Rating Scale; QoL – quality of life; SARA – Scale
+for the Assessment and Rating of Ataxia; TRAE – treatment-related adverse events; TEAE – treatment-emergent adverse events leading to
+cessation of medication or death; vit E – vitamin E
+
+Table 3. Characteristics of excluded studies
+Study ID
+
+Methods
+
+Participants
+
+Alemany-Perma 2024
+
+'Open trial
+with no placebo'
+
+Genetically confirmed
+
+Lynch 2010
+
+RCT
+
+Genetically confirmed
+
+Interventions
+
+Duration of
+study
+
+Reason for
+
+Calcitriol
+
+12 months
+
+Not RCT
+
+Interferon γ
+
+6 months
+
+Insufficient duration
+
+Nicotamide
+
+6 months
+
+Insufficient duration
+
+Resveratrol
+
+6 months
+
+Insufficient duration
+
+Dimethyl Fumarate
+
+3 months
+
+Insufficient duration
+
+Friedreich ataxia
+
+Friedreich ataxia
+NCT03761511
+
+RCT
+
+Genetically confirmed
+Friedreich ataxia
+
+NCT03933163
+
+RCT
+
+Genetically confirmed
+Friedreich ataxia
+
+Pane 2023
+
+RCT
+
+exclusion
+
+Genetically confirmed
+Friedreich ataxia
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 3. Characteristics of excluded studies (Continued)
+Paparella
+2024
+
+RCT
+
+Vavla 2020
+
+RCT
+
+Genetically confirmed
+
+Etravirine
+
+6 months
+
+Insufficient duration
+
+Interferon γ
+
+6 months
+
+Insufficient duration
+
+Friedreich ataxia
+Genetically confirmed
+Friedreich ataxia
+
+RCT - randomised controlled trial
+
+Pharmacological treatments for Friedreich ataxia (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+

@@ -1,0 +1,1698 @@
+                Cochrane
+                Library
+                 Cochrane Database of Systematic Reviews
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy
+for locally advanced cervical cancer (Review)
+
+Athanasiou A, Bowden SJ, Ellis LB, Shearer AM, Paraskevaidis E, Shylasree TS, Park WH, Kyrgiou
+M
+
+
+
+
+Athanasiou A, Bowden SJ, Ellis LBurney, Shearer AMacdonald, Paraskevaidis E, Shylasree TS, Park WH, Kyrgiou M.
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer.
+Cochrane Database of Systematic Reviews 2026, Issue 11. Art. No.: CD014684.
+DOI: 10.1002/14651858.CD014684.pub2.
+
+
+
+
+www.cochranelibrary.com
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+              Cochrane                       Trusted evidence.
+                                             Informed decisions.
+              Library                        Better health.                                                                                                   Cochrane Database of Systematic Reviews
+
+
+                                                                                  TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................      1
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................                      2
+SUMMARY OF FINDINGS..............................................................................................................................................................................                  4
+BACKGROUND..............................................................................................................................................................................................           7
+OBJECTIVES..................................................................................................................................................................................................       7
+METHODS.....................................................................................................................................................................................................       7
+RESULTS........................................................................................................................................................................................................   10
+   Figure 1..................................................................................................................................................................................................     11
+   Figure 2..................................................................................................................................................................................................     14
+   Figure 3..................................................................................................................................................................................................     16
+DISCUSSION..................................................................................................................................................................................................      17
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................                   19
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................                      20
+DECLARATIONS AND CONTRIBUTIONS.......................................................................................................................................................                             20
+REFERENCES................................................................................................................................................................................................        21
+ADDITIONAL TABLES....................................................................................................................................................................................             23
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                                                                                        i
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                            Cochrane Database of Systematic Reviews
+
+
+[Intervention Review]
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for
+locally advanced cervical cancer
+
+Antonios Athanasiou1, Sarah J Bowden2,3, Laura Burney Ellis2,3, Amy Macdonald Shearer2,3, Evangelos Paraskevaidis4, T S Shylasree5,
+Won-Ho Park6, Maria Kyrgiou2,3a
+
+1Department of Medical Oncology, University Hospital of Ioannina, Ioannina, Greece. 2Department of Metabolism, Digestion and
+Reproduction - Surgery and Cancer, Institute of Reproductive and Developmental Biology (IRDB), London, UK. 3Department of Obstetrics
+& Gynaecology, Imperial College Healthcare NHS Trust, London, UK. 4Department of Obstetrics & Gynaecology, University Hospital of
+Ioannina, Ioannina, Greece. 5Department of Gynaecological Oncology, Tata Memorial Centre, Mumbai, India. 6Cancer Services, Imperial
+College NHS Healthcare Trust, London, UK
+
+aORCID iD: https://orcid.org/0000-0002-7165-0735
+
+
+Contact: Maria Kyrgiou, m.kyrgiou@imperial.ac.uk.
+
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New, published in Issue 11, 2026.
+
+Citation: Athanasiou A, Bowden SJ, Ellis LBurney, Shearer AMacdonald, Paraskevaidis E, Shylasree TS, Park WH, Kyrgiou M. Neoadjuvant
+chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer. Cochrane Database of Systematic Reviews
+2026, Issue 11. Art. No.: CD014684. DOI: 10.1002/14651858.CD014684.pub2.
+
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+
+
+
+                                                              ABSTRACT
+
+Rationale
+Chemoradiotherapy (CRT) is the primary treatment for locally advanced cervical cancer (LACC). However, CRT is associated with high
+toxicity, and access to radiotherapy infrastructure remains limited or unavailable in some settings globally. Neoadjuvant chemotherapy
+(NACT) followed by radical surgery has therefore been proposed as an alternative to CRT, but the evidence regarding its efficacy and toxicity
+compared to CRT remains unclear.
+
+Objectives
+To compare NACT followed by radical surgery versus CRT for LACC.
+
+Search methods
+We searched CENTRAL, MEDLINE, Embase, and ClinicalTrials.gov up to 20 May 2026, with no date or language restrictions. We also searched
+the reference lists of included studies and contacted experts in the field.
+
+Eligibility criteria
+We included randomised controlled trials (RCTs) in women with LACC (FIGO 2018 stage IB3/IIA2/IIB/IIIA-C/IVA) comparing NACT followed
+by radical surgery to CRT. We excluded non-randomised studies.
+
+Outcomes
+Our critical outcomes were overall survival, disease-free survival, and progression-free survival. Important outcomes included recurrence,
+acute and late toxicity, and quality of life.
+
+Risk of bias
+We assessed risk of bias in the included studies using Cochrane's RoB 1 tool.
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                1
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+          Cochrane           Trusted evidence.
+                             Informed decisions.
+          Library            Better health.                                                            Cochrane Database of Systematic Reviews
+
+
+Synthesis methods
+We performed a random-effects meta-analysis using the inverse-variance method. We assessed the certainty of evidence using the GRADE
+approach.
+
+Included studies
+Three RCTs (from four reports), with a total of 1326 women, reported on the outcomes of interest and were included in the meta-analysis.
+
+Synthesis of results
+NACT + radical surgery may result in little to no difference in five-year overall survival compared to CRT (hazard ratio (HR) 1.11, 95%
+confidence interval (CI) 0.90 to 1.36; I2 = 0%; 2 studies, 1259 participants; low-certainty evidence). The evidence is very uncertain for five-
+year disease-free survival (HR 1.28, 95% CI 0.97 to 1.69; 1 study, 635 participants; very low-certainty evidence) and five-year progression-
+free survival (HR 1.37, 95% CI 1.07 to 1.75; 1 study, 626 participants; very low-certainty evidence). NACT + radical surgery probably increases
+grade ≥ 3 acute toxicity (risk ratio (RR) 1.82, 95% CI 1.45 to 2.29; I2 = 0%; 2 studies, 1224 participants; moderate-certainty evidence). The
+evidence is very uncertain for grade ≥ 3 late toxicity (RR 0.71, 95% CI 0.50 to 1.01; 1 study, 591 participants; very low-certainty evidence).
+NACT + radical surgery may result in little to no difference in quality of life after 24 months compared to CRT (mean difference 0.48, 95%
+CI −4.35 to 5.31; I2 = 0%; 2 studies, 239 participants; low-certainty evidence). The certainty of evidence ranged from very low to moderate,
+downgraded primarily due to risk of bias, indirectness, and imprecision.
+
+Authors' conclusions
+The current evidence does not support NACT followed by radical surgery as an alternative to CRT for LACC. While five-year overall survival
+may be comparable between treatments, the evidence is very uncertain for disease-free and progression-free survival, while severe acute
+toxicity is probably increased. Quality of life appears similar between treatments. The evidence is very uncertain about the effect on severe
+late toxicity, given the limited evidence base, older radiotherapy techniques used, and high cross-over rates in the included studies. CRT
+remains the standard of care where high-quality radiotherapy is available; where it is not, the evidence remains insufficient to recommend
+NACT followed by radical surgery as an alternative.
+
+Funding
+No external funding was received for this review.
+
+Registration
+doi: 10.1002/14651858.CD014684
+
+PLAIN LANGUAGE SUMMARY
+
+How does chemotherapy followed by surgery compare with chemotherapy and radiation given together without surgery for the
+treatment of locally advanced cervical cancer?
+
+Key messages
+
+• After five years, there may be little to no difference in how many women were alive between the chemotherapy followed by surgery
+  group and the standard chemotherapy plus radiation (radiotherapy) group. Evidence for the chance of the disease coming back is very
+  uncertain. There may be a higher chance of the disease getting worse after treatment with chemotherapy followed by surgery, but we
+  are still very uncertain about this.
+• Women who had chemotherapy followed by surgery probably had a greater number of serious unwanted effects in the short term.
+  Evidence for serious unwanted effects in the long term is very uncertain, partly because the radiotherapy techniques used in these
+  studies are older and do not reflect current practice.
+• More high-quality studies are needed to know which treatments are best suited to which patients.
+
+What is cervical cancer, and how is it treated?
+
+Cervical cancer starts in the cervix, the lower part of the womb, and is almost always caused by infection with the human papillomavirus
+(HPV). When the cancer is large, or has spread into the tissues around the cervix but not to distant parts of the body, it is called 'locally
+advanced'. Due to the lack of organised screening and HPV vaccination programmes, locally advanced cervical cancer is a frequent cause
+of cancer death in women in low- and middle-income countries.
+
+The usual treatment for locally advanced cervical cancer is chemotherapy medicines combined with radiation (chemoradiotherapy).
+However, radiation (radiotherapy) machines are not available everywhere, and radiotherapy can cause serious unwanted effects. One
+possible alternative treatment approach is chemotherapy followed by surgical removal of the cancer.
+
+What did we want to find out?
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                  2
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                           Cochrane Database of Systematic Reviews
+
+
+We wanted to find out if chemotherapy followed by surgical removal of the cancer works as well and is as safe as chemoradiotherapy for the
+treatment of locally advanced cervical cancer. We looked at the effects of treatment on how long women live, whether the cancer comes
+back or gets worse, the rate of unwanted effects, and quality of life.
+
+What did we do?
+
+We searched for studies where women with locally advanced cervical cancer were given either chemotherapy followed by surgical removal
+of the cancer or chemoradiotherapy. We compared and summarised the results of the studies and rated our confidence in the evidence
+based on factors such as study methods and sizes.
+
+What did we find?
+
+We found three studies that included a total of 1326 women. Two studies were conducted in India, and the third study was conducted
+across 25 centres in 10 European countries.
+
+• Survival: after five years, there may be little to no difference between treatment groups in how long women lived (2 studies, 1259
+  women).
+• Cancer recurrence or progression: the evidence is very uncertain for cancer recurrence (1 study, 635 women) and cancer progression (1
+  study, 626 women). There may be a higher chance of the disease getting worse after treatment with chemotherapy followed by surgery,
+  but we are still very uncertain about this.
+• Unwanted effects: women given chemotherapy followed by surgery probably had a greater number of serious unwanted effects in the
+  short term than those given chemoradiotherapy (2 studies, 1224 women). The evidence for serious unwanted effects in the long term
+  is very uncertain (1 study, 591 women), partly because the radiotherapy techniques used in these studies are older and did not employ
+  the same techniques used in modern practice.
+• Quality of life: after two years, there may be little to no difference between treatment groups in quality of life (2 studies, 239 women).
+
+What are the limitations of the evidence?
+
+We have only moderate to very low confidence in the evidence. There were only three studies, and some findings came from just one study
+each. A large number of women who were treated with chemotherapy and surgery also went on to require treatment with radiotherapy,
+which makes it harder to know the true effect of each treatment on its own. More high-quality studies are needed to know which treatments
+are best suited to which patients.
+
+How up to date is this evidence?
+
+The evidence is current to May 2026.
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                               3
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)
+                                                                                                              SUMMARY OF FINDINGS
+
+
+                                                                                                              Summary of findings 1. Summary of findings table - Neoadjuvant chemotherapy followed by surgery compared to chemoradiotherapy for locally
+
+
+
+
+                                                                                                                                                                                                                                                                                               Library
+                                                                                                                                                                                                                                                                                                                                       Cochrane
+                                                                                                              advanced cervical cancer
+
+                                                                                                               Neoadjuvant chemotherapy followed by surgery compared to chemoradiotherapy for locally advanced cervical cancer
+
+                                                                                                               Patient or population: locally advanced cervical cancer
+                                                                                                               Setting: hospitals or oncology centres in India (Gupta 2018; Shanmugam 2019) and Europe (Kenter 2023)
+
+
+
+
+                                                                                                                                                                                                                                                                                                  Better health.
+                                                                                                                                                                                                                                                                                                  Informed decisions.
+                                                                                                                                                                                                                                                                                                  Trusted evidence.
+                                                                                                               Intervention: neoadjuvant chemotherapy followed by surgery
+                                                                                                               Comparison: chemoradiotherapy
+
+                                                                                                               Outcomes                  Anticipated absolute effects* (95%   Relative effect    № of partici-         Certainty of the   Comments
+                                                                                                                                         CI)                                  (95% CI)           pants                 evidence
+                                                                                                                                                                                                 (studies)             (GRADE)
+                                                                                                                                         Risk with         Risk with
+                                                                                                                                         chemoradio-       neoadjuvant
+                                                                                                                                         therapy           chemothera-
+                                                                                                                                                           py followed by
+                                                                                                                                                           surgery
+
+                                                                                                               Overall survival          Moderate                             HR 1.11            1259                  ⊕⊕⊝⊝               Neoadjuvant chemotherapy followed by
+                                                                                                               follow-up: 5 years                                             (0.90 to 1.36)     (2 RCTs)              Lowb,c             surgery may result in little to no difference in
+                                                                                                                                         75 per 100a       73 per 100         [death]                                                     overall survival.
+                                                                                                                                                           (68 to 77)
+
+                                                                                                               Disease-free survival     Moderate                             HR 1.28            635                   ⊕⊝⊝⊝               The evidence is very uncertain about the ef-
+                                                                                                               follow-up: 5 years                                             (0.97 to 1.69)     (1 RCT)b              Very lowb,e,f      fect of neoadjuvant chemotherapy followed by
+                                                                                                                                         72 per 100d       66 per 100         [recurrence]                                                surgery on disease-free survival.
+                                                                                                                                                           (57 to 73)
+
+                                                                                                               Progression-free sur-     Moderate                             HR 1.37            626                   ⊕⊝⊝⊝               The evidence is very uncertain about the ef-
+
+
+
+
+                                                                                                                                                                                                                                                                                             Cochrane Database of Systematic Reviews
+                                                                                                               vival                                                          (1.07 to 1.75)     (1 RCT)b              Very lowb,e,h      fect of neoadjuvant chemotherapy followed by
+                                                                                                               follow-up: 5 years        66 per 100g       57 per 100         [progression]                                               surgery on progression-free survival.
+                                                                                                                                                           (48 to 64)
+
+                                                                                                               Grade ≥ 3 acute toxici-   14 per 100        26 per 100         RR 1.82            1224                  ⊕⊕⊕⊝               Neoadjuvant chemotherapy followed by
+                                                                                                               ty                                          (21 to 32)         (1.45 to 2.29)     (2 RCTs)              Moderatei,j        surgery probably increases grade ≥ 3 acute tox-
+                                                                                                               follow-up: range 6                                                                                                         icity.
+                                                                                                               weeks to 8 weeks
+                                                            4
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)
+                                                                                                               Grade ≥ 3 late toxicity    21 per 100           15 per 100            RR 0.71             591                  ⊕⊝⊝⊝                The evidence is very uncertain about the ef-
+                                                                                                               follow-up: range 8                              (10 to 21)            (0.50 to 1.01)      (1 RCT)              Very lowb,c,k       fect of neoadjuvant chemotherapy followed by
+                                                                                                               weeks to 5 years                                                                                                                   surgery on grade ≥ 3 late toxicity.
+
+
+
+
+                                                                                                                                                                                                                                                                                                       Library
+                                                                                                                                                                                                                                                                                                                                               Cochrane
+                                                                                                               Quality of life            The mean qual-       MD 0.48 higher        -                   239                  ⊕⊕⊝⊝                Neoadjuvant chemotherapy followed by
+                                                                                                               assessed with: EORTC       ity of life ranged   (4.35 lower to                            (2 RCTs)             Lowc,m              surgery may result in little to no difference in
+                                                                                                               QLQ-C30                    from 73 to 80        5.31 higher)                                                                       quality of life.
+                                                                                                               follow-up: 24 monthsl
+
+
+
+
+                                                                                                                                                                                                                                                                                                          Better health.
+                                                                                                                                                                                                                                                                                                          Informed decisions.
+                                                                                                                                                                                                                                                                                                          Trusted evidence.
+                                                                                                               *The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+                                                                                                               its 95% CI).
+
+                                                                                                               CI: confidence interval; HR: hazard ratio; MD: mean difference; RR: risk ratio
+
+                                                                                                               GRADE Working Group grades of evidence
+                                                                                                               High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+                                                                                                               Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+                                                                                                               substantially different.
+                                                                                                               Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+                                                                                                               Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+                                                                                                               See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_460334024829472313.
+
+
+                                                                                                              a The five-year overall survival for the chemoradiotherapy group was 74.7% in Gupta 2018 and 75.5% in Kenter 2023. Therefore, we used 75% as the baseline risk for the
+                                                                                                              chemoradiotherapy group. Figures represent women alive at five years.
+                                                                                                              b Downgraded one level for risk of bias: a high proportion of women assigned to NACT + radical surgery ultimately received radiotherapy, either due to non-response to NACT
+                                                                                                              (21.5% in Gupta 2018, 12% in Kenter 2023) or because they required adjuvant radiotherapy or CRT after surgery for high-risk pathological features (e.g. positive nodes, margins, or
+                                                                                                              parametrial involvement) (32% in Gupta 2018, 48% in Kenter 2023). This high cross-over rate means the treatment as delivered differs from the treatment as assigned, potentially
+                                                                                                              biasing the ITT analysis.
+                                                                                                              c Downgraded one level for imprecision: the 95% CI includes the null value.
+                                                                                                              d We used Gupta 2018's sensitivity analysis (recurrence or death from any cause, full randomised population, N = 635) for the calculation of the baseline risk in the
+                                                                                                              chemoradiotherapy group (five-year disease-free survival 72.0%).
+
+
+
+
+                                                                                                                                                                                                                                                                                                     Cochrane Database of Systematic Reviews
+                                                                                                              e Downgraded one level for risk of bias: outcome ascertainment was not standardised. Follow-up imaging was only performed "on indication" in both trials (Kenter's protocol
+                                                                                                              explicitly, Gupta's amended to this mid-trial), and assessment timing differed by arm (first imaging at 74 days in NACT + radical surgery vs 129 days in CRT, Kenter 2023), risking
+                                                                                                              differential detection of events between arms.
+                                                                                                              f Downgraded one level for imprecision: assuming that the five-year disease-free survival is 67.6% in the intervention group and 72.0% in the control group, we calculated that
+                                                                                                              the sample size required for α = 0.05 and β = 0.20 is approximately 3406 women. This did not meet the optimal information size criterion.
+                                                                                                              g We used Kenter 2023 for the calculation of the baseline risk in the chemoradiotherapy group. Figures represent women alive and progression-free at five years.
+                                                                                                              h Downgraded one level for imprecision: assuming that the five-year progression-free survival is 57% in the intervention group and 66% in the control group, we calculated that
+                                                                                                              the sample size required for a = 0.05 and b = 0.20 is 916 women.
+                                                                                                              i Downgraded one level for risk of bias: outcome assessment was not blinded, and grading of acute toxicity involves clinician judgement. Additionally, the timing of crossover
+                                                                                                              to CRT relative to the acute toxicity assessment window was unclear in Kenter 2023 and occurred close to this time in Gupta 2018, meaning some events attributed to NACT +
+                                                                                                              radical surgery may reflect toxicity from CRT received after crossover.
+                                                            5
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)
+                                                                                                              j No downgrading for imprecision: assuming that the grade ≥ 3 acute toxicity rate is 26% in the intervention group and 14% in the control group, we calculated that the sample
+                                                                                                              size required for a = 0.05 and b = 0.20 is 349 women. This met the optimal information size (actual n = 1224). The CI excludes no difference between treatments (lower CI 1.45),
+                                                                                                              and heterogeneity between studies was low (I2 = 0%).
+
+
+
+
+                                                                                                                                                                                                                                                                                                      Library
+                                                                                                                                                                                                                                                                                                                                              Cochrane
+                                                                                                              k Downgraded one level for indirectness: the included trials used radiotherapy techniques that do not reflect current standard practice. Gupta 2018 used conventional 2D planning
+                                                                                                              with a lower external beam dose (40 Gy) than now recommended (45 to 50.4 Gy); neither trial used contemporary MRI-guided adaptive brachytherapy.
+                                                                                                              l Kenter 2023 assessed quality of life (QLQ-C30) at 6, 12, 18, and 24 months; the 24-month time point is reported here as it represents the longest follow-up and was the basis for
+                                                                                                              this pooled analysis. Sawant 2021 additionally assessed cervical cancer-specific quality of life (QLQ-CX24) at a median of 5 years (range 2 to 14 years); these findings could not
+                                                                                                              be pooled (see Description of studies and Synthesis of results)
+                                                                                                              m Downgraded one level for risk of bias: there was a high risk of performance bias because clinicians and participants were not blinded, and the outcome is a subjective
+                                                                                                              measurement.
+
+
+
+
+                                                                                                                                                                                                                                                                                                         Better health.
+                                                                                                                                                                                                                                                                                                         Informed decisions.
+                                                                                                                                                                                                                                                                                                         Trusted evidence.
+                                                                                                                                                                                                                                                                                                    Cochrane Database of Systematic Reviews
+                                                            6
+          Cochrane              Trusted evidence.
+                                Informed decisions.
+          Library               Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+BACKGROUND                                                                      compared with CRT for LACC [18, 19]. However, in 2018, Gupta
+                                                                                and colleagues published the first RCT comparing NACT followed
+Description of the condition                                                    by radical surgery with CRT and reported reduced disease-free
+                                                                                survival with NACT plus radical surgery [20]. To fully understand
+Cervical cancer is the fourth most common cancer in women
+                                                                                the comparative survival, toxicity, and quality of life outcomes of
+globally [1], largely due to the absence of sustained, organised
+                                                                                these differing treatment options, a systematic review and critical
+national screening and human papillomavirus (HPV) vaccination
+                                                                                appraisal of the evidence is needed. The aim of this review was to
+programmes in many low- and middle-income countries. In 2022,
+                                                                                compare NACT followed by radical surgery versus CRT for LACC.
+cervical cancer resulted in 350,000 deaths globally and was the
+most common cause of cancer-related death among women in                        OBJECTIVES
+37 countries, mostly in sub-Saharan Africa [1]. In the absence of
+organised screening, many women present with locally advanced                   To compare neoadjuvant chemotherapy followed by radical
+cervical cancer (LACC, [2]) at diagnosis (i.e. FIGO (International              surgery versus chemoradiotherapy for locally advanced cervical
+Federation of Gynecology and Obstetrics) 2018 stages IB3, IIA2, IIB,            cancer.
+IIIA-C, or IVA ([3]; Table 1), FIGO 2009 stage IB2, IIA2, IIB, IIIA-B, or IVA
+([4]; Table 1), or FIGO 1994 stage IB2, IIA with tumour size > 4 cm,            METHODS
+IIB, IIIA-B, or IVA ([5]; Table 1)).
+                                                                                We followed the Methodological Expectations of Cochrane
+Description of the intervention and how it might work                           Intervention Reviews (MECIR) [21] when conducting the review and
+                                                                                PRISMA 2020 [22] for reporting.
+Prior to 1999, radiotherapy was the mainstay of treatment for
+LACC. In 1999, the National Cancer Institute issued a clinical alert            Differences between protocol and review
+[6] stating that chemoradiotherapy (CRT) improved survival when
+compared to radiotherapy alone, based on the results of five                    In our protocol [23], we stated that we would use RoB 2 [24] for
+randomised controlled trials (RCTs) [7, 8, 9, 10, 11]. A systematic             the risk of bias assessment. However, we used RoB 1 instead as
+review and meta-analysis also reported that CRT improved overall                it is more readily understood by most readers and is the tool
+survival by 7.5 percentage points compared with radiotherapy                    incorporated into RevMan [25, 26]. Additionally, in our protocol
+alone for treatment of LACC [12]. Platinum-based CRT has since                  we failed to include progression-free survival as either a primary
+become the standard of care for LACC [2].                                       (critical) or secondary (important) outcome; we have now included
+                                                                                progression-free survival as a critical outcome. Finally, for the
+Despite the improved survival offered by combining radiotherapy                 critical outcomes, we planned to perform subgroup analyses
+with chemotherapy, there is substantial toxicity associated with                according to age, Eastern Cooperative Oncology Group (ECOG)
+pelvic radiotherapy, such as ovarian failure and vaginal stenosis               performance status, stage of cervical cancer, and lymph node
+[13]. Radiotherapy toxicity might be further aggravated by the                  status. However, our results were limited to one study per outcome
+addition of chemotherapy [12]. Additionally, access to radiotherapy             for the critical outcomes, meaning subgroup analyses would
+is poor in many low-income countries, where the burden of cervical              not have produced meaningful results; we have therefore not
+cancer is the highest.                                                          performed the planned subgroup analyses in this review.
+
+In many settings without access to radiotherapy, neoadjuvant                    Criteria for considering studies for this review
+chemotherapy (NACT) administration before radical surgery is
+already used as a treatment option for women with LACC. However,                Types of studies
+NACT followed by radical surgery could also be considered an                    We included RCTs in the review.
+alternative to CRT in countries with radiotherapy infrastructure, in
+an attempt to avoid radiotherapy toxicity in appropriately selected             Types of participants
+patients. The aim of NACT is to reduce tumour size, thereby
+                                                                                We included women aged 18 years or older with LACC (i.e. with
+facilitating optimal resection and reducing surgical complications,
+                                                                                stage IB3/IIA2/IIB/IIIA-C/IVA according to FIGO 2018 staging (Table
+and to control micrometastases [14]. NACT might include a
+                                                                                1)). We included studies with either all or a subset of LACC stages.
+combination of platinum and taxane [15], although the addition of
+                                                                                We used FIGO 2018 staging and converted, if needed, FIGO 1994
+taxanes may have little survival benefit over platinum alone [16].
+                                                                                or FIGO 2009 stages to FIGO 2018 stages (e.g. IB2 FIGO 2009 was
+The potential drawbacks of NACT include the possibility of non-                 converted to IB3 FIGO 2018).
+response to chemotherapy, which may be as high as 25% [17];
+                                                                                Types of interventions
+in such cases, definitive treatment is unnecessarily delayed,
+potentially compromising survival. Additionally, high-risk patients             Experimental arm: NACT followed by radical surgery (i.e. radical
+(such as those with lymphovascular space invasion) might still                  hysterectomy).
+need adjuvant radiotherapy with its related toxicity. Finally, radical
+surgery carries its own risks and potential for additional morbidity.           Standard care: concurrent CRT (i.e. chemotherapy plus external
+                                                                                beam radiotherapy and brachytherapy).
+Why it is important to do this review
+                                                                                Outcome measures
+The evidence on oncological outcomes, morbidity, and quality of
+life for NACT followed by radical surgery compared with standard-               We assessed outcomes regarding both efficacy and toxicity.
+of-care CRT is unknown. Observational data suggest non-inferiority
+or even improved survival with NACT followed by radical surgery
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                       7
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                           Cochrane Database of Systematic Reviews
+
+
+Critical outcomes                                                      Searching other resources
+• Five-year overall survival (OS): interval between randomisation      We searched ClinicalTrials.gov (www.clinicaltrials.gov/) (see
+  and death of any cause.                                              Supplementary material 1) to identify ongoing RCTs (5 September
+• Five-year disease-free survival (DFS): relapse at any site (local,   2025, and again on 20 May 2026). In order to identify RCTs that may
+  distant, or both) OR death from any cause.                           have been missed by the electronic searches, we handsearched the
+• Five-year progression-free survival (PFS): interval between the      references of included studies and contacted experts in the field.
+  date of random assignment to the first report of disease             Furthermore, we handsearched relevant conference abstracts,
+  progression or death, whichever occurred first.                      including the European Society of Gynaecological Oncology
+                                                                       (ESGO), European Society of Medical Oncology (ESMO), American
+Important outcomes                                                     Society of Clinical Oncology (ASCO), and Society of Gynaecologic
+                                                                       Oncology (SGO).
+• Recurrence: local (inside the pelvic region), regional (pelvic
+  lymph nodes), or distant (outside the pelvic region). This           We checked Retraction Watch Database on 20 May 2026 for
+  outcome reports the site-specific pattern of relapse only,           retraction notices or expressions of concern relating to each
+  excluding second primary cancers and cancer-related deaths           included study, and documented this in the 'Characteristics of
+  that also contribute to the DFS composite endpoint in Gupta          included studies' tables.
+  2018 [20, 27, 28]. Recurrence was analysed separately to
+  allow inclusion of Shanmugam 2019 [29, 30], which reported           Data collection and analysis
+  recurrence but not the critical survival outcomes.
+                                                                       Selection of studies
+• Toxicity: acute toxicity (within the first 42 days or 8 weeks
+  of treatment completion [31]) and late toxicity of any grade         Studies identified through the original electronic searches were
+  (grade 1 (mild), grade 2 (moderate), grade 3 (severe/medically       first imported into EndNote [35] where deduplication took
+  significant), grade 4 (life-threatening), or grade 5 (death)) [32]   place. The remaining studies were imported into Covidence [36],
+  occurring > 90 days or > 8 weeks after treatment completion until    where further duplicates as well as non-RCTs were automatically
+  five years. Analyses were conducted for acute and late toxicity      removed. Records from the updated searches were imported
+  and by grade (1/2 versus 3/4/5) separately.                          directly into the existing Covidence project and deduplicated
+• Quality of life (QoL) scales, such as QLQ-C30 (for any cancer) and   against previously screened records. We screened the remaining
+  QLQ-CX24 (for cervical cancer only), developed by the European       studies based on title and abstract, excluding those that clearly
+  Organisation for Research and Treatment of Cancer (EORTC)            did not fulfil the criteria for inclusion in the review. The full texts
+  [33]. We used QLQ-C30 because this scale was reported in the         of the remaining publications were retrieved and assessed for
+  included studies.                                                    eligibility, with reasons for exclusion documented. Two review
+                                                                       authors independently screened studies by title and abstract (LBE
+Search methods for identification of studies                           and AMS), and then by full text (SJB and AA). Any differences were
+                                                                       resolved through discussion and, if necessary, by involvement of a
+The literature search was designed and executed by experienced         third review author (MK).
+Cochrane Information Specialists. There were no date or language
+restrictions.                                                          Data extraction and management
+
+Electronic searches                                                    Two review authors (AA, LBE) independently extracted study
+                                                                       characteristics and outcome data from the included studies using
+We searched the following electronic databases on 20 May 2026:         a piloted data collection form. We resolved disagreements by
+                                                                       consensus or by involving a third review author (MK). One review
+• Cochrane Central Register of Controlled Trials (CENTRAL) via
+                                                                       author (AA) transferred relevant data into RevMan [25], and a
+  EBM reviews, Ovid platform (searched Issue 4, 2026);
+                                                                       second review author (LBE) double-checked the accuracy of the
+• MEDLINE, Ovid platform (searched from 1946 to 20 May 2026);          data transfer. We extracted the following data from the included
+• Embase, Ovid platform (searched from 1980 to 20 May 2026).           studies:
+
+The original searches were run on 5 September 2025. Following          •   author;
+review by an Information Specialist, the search strategies were        •   year of publication;
+subsequently run on 20 May 2026. Results from both searches were
+                                                                       •   country;
+combined and deduplicated prior to screening.
+                                                                       •   study design;
+The search strategies are presented in Supplementary material 1.       •   inclusion and exclusion criteria;
+                                                                       •   cancer stage;
+The MEDLINE search was combined with the Cochrane Highly
+Sensitive Search Strategy for identifying randomised trials            •   intervention details (scheme, duration, dose);
+described in the Cochrane Handbook for Systematic Reviews              •   follow-up duration;
+of Interventions [34]. The Embase search was combined                  •   definition of outcomes;
+with trial filters developed by the Scottish Intercollegiate           •   outcome measures; and
+Guidelines Network (SIGN) (www.sign.ac.uk/using-our-guidelines/        •   risk of bias measures.
+methodology/search-filters/).
+                                                                       If data were missing, we contacted the corresponding author for
+                                                                       further information.
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                 8
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                             Cochrane Database of Systematic Reviews
+
+
+We extracted the results as follows.                                     Reporting bias assessment
+
+• For time-to-event data (i.e. survival), we extracted the log of the    We checked the outcomes reported in each trial against those
+  hazard ratio (HR) and its standard error from trial reports.           prespecified in the trial registration (Gupta 2018: NCT00193739;
+                                                                         Kenter 2023 [38, 39, 40]: NCT00039338) and found no evidence of
+• For dichotomous outcomes (i.e. adverse events), we extracted
+                                                                         selective non-reporting.
+  the number of participants in each treatment arm who
+  experienced the outcome of interest and the number of                  Synthesis methods
+  participants assessed at endpoint, in order to estimate the risk
+  ratio (RR).                                                            We performed a random-effects meta-analysis using the inverse-
+• For continuous outcomes (i.e. QoL measures), we extracted              variance method to account for heterogeneity among studies
+  the mean value and standard deviation (SD) of the outcome              (e.g. surgeon's experience, chemotherapy regimen or radiotherapy
+  of interest as well as the number of participants, in order to         technique, equipment, and treatment protocol might vary across
+  estimate the mean difference (MD) between treatment arms and           different centres). We performed meta-analysis only where
+  its standard error.                                                    appropriate, that is if clinical and morphological criteria were
+                                                                         sufficiently similar. We calculated the between-study variance
+All data extracted were those relevant to an intention-to-treat (ITT)    (Tau2) with the restricted maximum likelihood (REML) method.
+analysis, in which participants were analysed in the groups to which     Because each analysis included two or fewer studies, we used the
+they had been assigned. We also noted the time points at which           Wald-type method to calculate the 95% confidence intervals (CIs).
+outcomes were collected and reported.                                    Different outcome types were not pooled together. DFS (Gupta
+                                                                         2018) and PFS (Kenter 2023) were analysed as separate critical
+Risk of bias assessment in included studies                              outcomes, rather than combined into a single synthesis, because
+We assessed risk of bias using Cochrane's RoB 1 tool for RCTs [26].      the two trials used different event definitions for these outcomes
+We assessed the following domains: random sequence generation            (see Outcome measures).
+(selection bias), allocation concealment (selection bias), blinding
+                                                                         We assessed heterogeneity using Chi2 (Cochran's Q) test and the I2
+of participants and personnel (performance bias), blinding of
+                                                                         statistic [37]. We considered heterogeneity to be important if I2 = 0%
+outcome assessment (detection bias), incomplete outcome data
+                                                                         to 40%, moderate if I2 = 40% to 60%, substantial if I2 = 60% to 90%,
+(attrition data), and selective reporting (reporting bias). Two review
+                                                                         and considerable if I2 = 90% to 100% [37]. We also visually inspected
+authors (AMS, AA) independently assessed risk of bias in the
+                                                                         forest plots to assess heterogeneity.
+included studies. Any differences were resolved through discussion
+and, if necessary, by involvement of a third review author (MK).         Investigation of heterogeneity and subgroup analysis
+Measures of treatment effect                                             See Differences between protocol and review.
+We reported HR for OS, DFS, and PFS; MD for QoL; and RR for all          Sensitivity analysis
+other outcomes.
+                                                                         Because of the small number of studies included in each meta-
+Unit of analysis issues                                                  analysis (two or less), we did not perform any sensitivity analyses.
+If we identified cluster-randomised trials not adjusting for             Certainty of the evidence assessment
+clustering, we planned to perform the adjustment by multiplying
+the standard error of the study by the square root of the                We presented the overall certainty of the evidence for all critical
+design effect, or by dividing number of events and sample size           outcomes (five-year OS, DFS, and PFS) as well as for recurrence
+by the design effect, as described in the Cochrane Handbook              (any, locoregional, and distal), grade ≥ 3 acute toxicity, grade ≥ 3
+for Systematic Reviews of Interventions [37]. If the intracluster        late toxicity, and long-term QoL (follow-up at two years). We used
+correlation coefficient (ICC) was not reported, and thus the design      the GRADE approach, which takes into account issues not only
+effect could not be calculated, we planned to use ICC from an            related to internal validity (risk of bias, inconsistency, imprecision,
+external source (e.g. similar trial) and to perform a sensitivity        publication bias) but also to external validity, such as directness
+analysis excluding cluster-randomised trials for which ICC from an       of results [41]. We created a summary of findings table using
+external source was used. We excluded cluster-randomised trials          the methods described in the Cochrane Handbook for Systematic
+not adjusting for clustering and not reporting ICC for which no          Reviews of Interventions [37], employing GRADEpro GDT software
+suitable external source could be identified.                            [41, 42]. We used the GRADE checklist and GRADE Working Group
+                                                                         certainty of evidence definitions [43]. We downgraded the certainty
+Dealing with missing data                                                of the evidence from high by one level for serious concerns or by
+                                                                         two levels for very serious concerns for each limitation, as follows.
+If data could be assumed to be missing at random, we only
+analysed the available data. However, if there was a valid reason to     • High certainty: we are very confident that the true effect lies
+suspect that data were not missing at random, we planned to use            close to that of the estimate of the effect.
+replacement values through an appropriate imputation method
+                                                                         • Moderate certainty: we are moderately confident in the effect
+according to trial setting and expert opinion (e.g. assuming all
+                                                                           estimate: the true effect is likely to be close to the estimate of the
+women lost to follow-up had a poor outcome, or assuming that
+                                                                           effect, but there is a possibility that it is substantially different.
+the last value being observed before dropping out would also be
+observed if any women had not dropped out (last observation              • Low certainty: our confidence in the effect estimate is limited:
+carried forward)). If imputation was used, we planned to conduct a         the true effect may be substantially different from the estimate
+sensitivity analysis excluding trials with imputed data.                   of the effect.
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                    9
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                           Cochrane Database of Systematic Reviews
+
+
+• Very low certainty: we have very little confidence in the effect     RESULTS
+  estimate: the true effect is likely to be substantially different
+  from the estimate of effect.                                         Description of studies
+
+Equity considerations                                                  Results of the search
+
+We considered equity in this review by noting the settings in          The original literature search conducted on 5 September 2025
+which the included studies were conducted, to examine whether          retrieved 13,996 records (CENTRAL: 2396; MEDLINE: 1767; Embase:
+both low- and high-resource settings were represented. Access          9833), while handsearching retrieved one additional study (Figure
+to radiotherapy varies substantially between settings and is a         1). Following review by the Information Specialist, updated
+key driver of interest in NACT + radical surgery as an alternative     searches were run on 20 May 2026, which retrieved a further 6070
+treatment strategy. The implications of this for practice and future   records (CENTRAL: 2063; MEDLINE: 1374; Embase: 2633). Records
+research are discussed in the Authors' conclusions.                    from both searches were combined and deduplicated. In total, 6209
+                                                                       duplicates were removed (2667 by EndNote, 3537 by Covidence,
+Consumer involvement                                                   and 5 manually), and 6648 non-RCTs were removed by Covidence.
+                                                                       We screened 7210 records for eligibility based on title and abstract,
+Consumers were not involved in this review due to limited              deeming 7180 to be irrelevant. We assessed the full texts of the
+resources, although the review authors did use established patient-    remaining 20 studies for eligibility. Three RCTs, reported across
+reported outcome measures for the review's outcomes, which were        four publications, met the eligibility criteria and were included
+developed with consumer involvement.                                   in the review (Gupta 2018 (with Sawant 2021 as a secondary
+                                                                       publication reporting QoL outcomes from the same trial); Kenter
+                                                                       2023; Shanmugam 2019).
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                              10
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                               Cochrane Database of Systematic Reviews
+
+
+Figure 1. Study flow diagram.
+
+
+
+                          13,996 records                                        6070 records
+                          identified through                                    identified through
+                          database                                              database
+                          searching                  1 record identified        searching
+                          (CENTRAL: 2396;            through                    (CENTRAL: 2063;
+                          MEDLINE: 1767;             handsearching              MEDLINE: 1374;
+                          Embase: 9833)                                         Embase: 2633)
+                          Original search on                                    Updated search on
+                          5 September 2025                                      20 May 2026
+
+
+
+
+                                                     Duplicates
+                                                     removed: 3542 (5
+                                                     manually + 3537
+                                                     by Covidence) plus
+                                                     2667 duplicates
+                                                     identified by
+                                                     EndNote from
+                                                     original search =
+                                                     6209 total
+                                                     Non-RCTs removed
+                                                     by Covidence: 6648
+
+
+
+
+                                                     7210 records                 7180 records
+                                                     screened                     excluded
+
+
+
+
+                                                                                  9 full-text articles
+                                                                                  excluded:
+                                                                                    • Wrong intervention
+                                                                                    (n = 4)
+                                                     20 full-text articles
+                                                                                    • No comparator (n =
+                                                     assessed for
+                                                                                    2)
+                                                     eligibility
+                                                                                    • Wrong study design
+                                                                                    (n = 2)
+                                                                                    • Commentary (n = 1)
+                                                                                  7 ongoing studies
+
+
+
+
+                                                     3 studies (4
+                                                     reports) included
+                                                     in qualitative
+                                                     synthesis
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                  11
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                             Cochrane Database of Systematic Reviews
+
+                                                      3 studies (4
+Figure 1. (Continued)                                 reports) included
+                                                      in qualitative
+                                                      synthesis
+
+
+
+
+                                                      3 studies (4
+                                                      reports) studies
+                                                      included in
+                                                      quantitative
+                                                      synthesis
+                                                      (meta-analysis)
+
+
+
+
+Included studies                                                          by 21 Gy of brachytherapy in three fractions, completed within
+                                                                          eight weeks. Although Kenter 2023 collected radiotherapy quality
+Study design
+                                                                          assurance data, these were not reported. Further protocol details
+We included three RCTs from four publications in the review. Gupta        are provided in Supplementary material 2. None of the included
+2018 (with its secondary publication Sawant 2021) was a single-           trials reported the use of magnetic resonance imaging (MRI)-guided
+centre, phase III RCT conducted in India, and Sawant 2021 was             adaptive brachytherapy or volumetric planning techniques.
+a prospective cross-sectional analysis of QoL outcomes from the
+same patient cohort recruited by Gupta 2018. Kenter 2023 was              NACT regimens differed between trials. Gupta 2018 used
+a multicentre, phase III RCT conducted across 25 centres in 10            combination NACT (carboplatin plus paclitaxel) with a three-week
+European countries. Shanmugam 2019 was a single-centre RCT                cycle length in all women. Kenter 2023 used either single-agent
+conducted in India, for which only interim results, with a median         or combination platinum-based NACT, with cycle length varying
+follow-up of 28 months, were available; survival outcomes were not        from weekly to over 10 days. The cisplatin equivalent dose received
+reported. Full characteristics of the included studies are presented      every three weeks was comparable between the two studies (~80
+in Supplementary material 2.                                              mg/m2 in Gupta 2018 and ≥ 75 mg/m2 in Kenter 2023), as was the
+                                                                          cumulative cisplatin equivalent dose (~240 mg/m2 in Gupta 2018
+Population                                                                and ≥ 225 mg/m2 in Kenter 2023).
+All three trials enrolled women with LACC. Gupta 2018 included
+                                                                          In Gupta 2018, women in the NACT group were assessed for
+women with stage IB3, IIA1-2, IIB, or IIIC (converted from FIGO
+                                                                          response after the second and third cycle, and non-responders
+1994 to FIGO 2018); Kenter 2023 included women with stage IB3,
+                                                                          were crossed over to definitive CRT. In Kenter 2023, the time points
+IIA2, IIB, IIIC (converted from FIGO 2009 to FIGO 2018). Gupta 2018
+                                                                          at which women were assessed for response to NACT and non-
+included only women with squamous cell carcinoma and ECOG
+                                                                          responders were crossed over to CRT were unclear. In Gupta 2018,
+performance status ≤ 1. Kenter 2023 included women with either
+                                                                          hysterectomy was abandoned in favour of definitive CRT for women
+(adeno)squamous cell carcinoma or adenocarcinoma and ECOG
+                                                                          with unresectable tumours or positive lymph nodes during surgery,
+performance status ≤ 2.
+                                                                          while in Kenter 2023, the criteria for abandoning surgery in favour
+Intervention and comparison                                               of CRT were unclear.
+
+All three trials compared NACT followed by radical surgery versus         A substantial proportion of women assigned to NACT + radical
+the standard of care, concurrent platinum-based CRT, consisting           surgery had insufficient response to NACT or required multiple
+of concurrent platinum-based chemotherapy with external beam              treatments. In Gupta 2018, of the women assigned to NACT + radical
+radiotherapy and brachytherapy. Doses and techniques varied               surgery, 21.5% (68/316) crossed over to definitive CRT before or
+between studies and are described in detail in Supplementary              during surgery, due to, for example, non-response to NACT, disease
+material 2.                                                               progression, or unresectable disease found intraoperatively. In
+                                                                          Kenter 2023, 9.6% (30/314) who started NACT + radical surgery
+Radiotherapy protocols varied across trials. External beam                did not complete it because of non-response to NACT or disease
+radiotherapy doses ranged from 40 to 50 Gy, followed by                   progression and were crossed over to CRT.
+intracavitary brachytherapy, although fractionation schedules and
+target doses differed between studies. Gupta 2018 used 40 Gy in           Of women who completed surgery, 32.2% in Gupta 2018 (73/227)
+20 fractions, with a midline shield introduced after the first 20         and 48% in Kenter 2023 (107/223) received adjuvant radiotherapy
+Gy, followed by brachytherapy. Kenter 2023 delivered 45 to 50 Gy          or CRT for positive lymph nodes, positive surgical margins,
+of external beam radiotherapy followed by brachytherapy, to a             or positive parametrial involvement identified in the surgical
+total dose of 75 Gy equivalent dose in 2 Gy fractions (EQD2) to           specimen. In Gupta 2018, adjuvant radiotherapy was also given
+point A or 80 Gy EQD2 to the high-risk planning target volume.            to women with any two of the following intermediate-risk factors:
+Shanmugam 2019 administered 50 Gy in 25 fractions followed                deep cervical stromal invasion, lymphovascular space invasion, or
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                12
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                            Cochrane Database of Systematic Reviews
+
+
+tumour > 4 cm. As a result, a considerable proportion of women in        with radical surgery or radiotherapy instead of CRT), studies with
+the NACT + radical surgery arm ultimately received radiotherapy,         a wrong intervention group (e.g. NACT followed by CRT instead
+either as salvage or adjuvant treatment.                                 of radical surgery), non-randomised studies, and a commentary
+                                                                         (Figure 1). A further five records were identified as additional
+Neither trial reported the dose, field (whole pelvis versus vaginal      references of included or ongoing studies (three trial registrations,
+vault), or technique used for this adjuvant treatment. It is therefore   one conference abstract, and one secondary publication), and
+unclear whether it was comparable to the primary CRT regimen.            one record was an ongoing study with no published data. For
+This limits our ability to determine the extent to which surgery         more information, see Supplementary material 3. Characteristics of
+allowed a genuine reduction in radiotherapy exposure for these           ongoing trials are presented in Supplementary material 4.
+women.
+                                                                         Risk of bias in included studies
+Outcomes
+                                                                         Due to the nature of the intervention (surgery), blinding
+Five-year OS was reported by both Gupta 2018 and Kenter 2023.            of participants and personnel was not possible. Therefore,
+Five-year DFS was reported by Gupta 2018 only, and five-year PFS         performance bias was high across all three included studies.
+by Kenter 2023 only. DFS in Gupta 2018 counted cancer-related            For subjective outcomes (QoL), the lack of blinding is likely to
+death, whereas PFS in Kenter 2023 counted death from any cause.          have influenced patient responses, increasing the risk of bias
+Gupta 2018 additionally reported a sensitivity analysis of the full      compared with objective outcomes. In Gupta 2018, Shanmugam
+randomised population, in which DFS was defined as recurrence            2019, and Kenter 2023, OS, DFS, PFS, and recurrence were objective
+or death from any cause. We used this analysis, as it aligned            outcomes; therefore, detection bias was likely low for these
+with our prespecified DFS definition. Ascertainment of events            outcomes despite the lack of blinding. Grading of adverse events,
+varied: Gupta 2018 originally scheduled computed tomography              while based on standardised criteria, involves clinician judgement,
+(CT) imaging at fixed six-monthly intervals, but a 2014 protocol         and detection bias could not be ruled out for toxicity outcomes
+amendment restricted this to imaging on clinical indication only,        given the absence of blinding. For the QoL outcome reported in the
+meaning women recruited before and after this point were followed        secondary publication of Gupta 2018 (Sawant 2021), detection bias
+up differently. Kenter 2023 restricted follow-up imaging to clinical     was high due to the subjective nature of the outcome and inability
+indication throughout. In Kenter 2023, the timing of the first post-     to blind participants to treatment allocation.
+treatment scan differed by arm (74 versus 129 days). Given these
+differences, detection of DFS and PFS events may have varied             In Gupta 2018, random assignment was performed by the Clinical
+across arms and trials, therefore DFS and PFS were treated as            Trials Unit of the participating hospital. As it is unclear whether
+distinct outcomes throughout this review. Toxicity was reported by       the allocation sequence was concealed from the person enrolling
+Gupta 2018 and Kenter 2023. QoL was assessed using the QLQ-C30           patients, allocation concealment was unclear. In Kenter 2023,
+questionnaire in both studies [33]. In Sawant 2021 (cross-sectional      the random assignment was performed centrally, and allocation
+analysis of the Gupta 2018 cohort), QoL was assessed at a median         concealment bias was low. We assessed attrition bias separately
+of 5 years from treatment (range 2 to 14 years) using both the QLQ-      for objective and subjective outcomes. In Gupta 2018, for objective
+C30 and the cervical cancer-specific QLQ-CX24 [33]. In Kenter 2023,      outcomes (OS, DFS, toxicity), attrition bias was low, with only 4%
+QoL was assessed prospectively at 6, 12, 18, and 24 months using         to 5% lost to follow-up. For subjective outcomes (QoL, Sawant
+the QLQ-C30 only [33]. Only QLQ-C30 data could be pooled across          2021), attrition bias was high, as only a minority of the original
+studies, as QLQ-CX24 was not reported by Kenter 2023. We have            trial cohort completed questionnaires in the cross-sectional follow-
+reported the QLQ-CX24 findings from Sawant 2021 narratively in the       up analysis. A high proportion of participants assigned to NACT
+Synthesis of results. We contacted the authors of Sawant 2021 to         followed by radical surgery ultimately received radiotherapy due
+request the raw QoL data (means and SDs) underlying the reported         to non-response to NACT or requirement for adjuvant radiotherapy
+QLQ-CX24 mean rank scores, to allow these data to be pooled in the       or CRT after surgery. This high cross-over rate was considered a
+meta-analysis; however, no response was received. Shanmugam              source of risk of bias for OS, DFS, PFS, recurrence, and late toxicity
+2019 reported only interim results at 28 months, so OS, PFS, and         outcomes. In Kenter 2023, attrition bias was low for objective
+DFS were not reported per protocol. Recurrence data contributed          outcomes (OS, PFS, toxicity). For the subjective QoL outcome,
+to Analysis 4.1. Toxicity was reported for individual adverse events     attrition bias was high, with questionnaire completion at 69% at
+rather than as an aggregate grade ≥ 3 total, and QoL as mean ranks       baseline, decreasing to 27% at the 24-month time point used in
+without SDs; therefore, neither could be pooled. For full outcome        our pooled analysis. We assessed all other risk of bias domains for
+details, see Table 2 and Supplementary material 2.                       Gupta 2018 and Kenter 2023 as low risk. Due to limited information,
+                                                                         risk of bias could not be assessed for most domains in Shanmugam
+Excluded studies                                                         2019. See Figure 2 and Figure 3 for the risk of bias summary and
+We excluded nine studies with no comparator group or with a              graph. For more information, see Supplementary material 2.
+wrong comparator group (e.g. comparing NACT + radical surgery
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                 13
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                         Cochrane Database of Systematic Reviews
+
+
+Figure 2. Review authors' judgements about each risk of bias domain for each included study. Performance bias
+and detection bias were assessed separately for objective and subjective (quality of life) outcomes. Incomplete
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                            14
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+                                                                                                                                                                                                                                                                                                                                                                     Library
+                                                                                                                                                                                                                                                                                                                                                                                                             Cochrane
+                                                                                                                                                                                                                                                                                                                                                                        Better health.
+                                                                                                                                                                                                                                                                                                                                                                        Trusted evidence.
+                                                                                                                                                                                                                                                                                                                                                                        Informed decisions.
+
+
+
+
+                                                                                                              Shanmugam 2019
+                                                                                                                               Kenter 2023
+                                                                                                                                             Gupta 2018
+
+
+                                                                                                              ?
+                                                                                                                               +
+                                                                                                                                             +
+                                                                                                                                                          Random sequence generation (selection bias)
+
+
+
+
+                                                                                                              ?
+                                                                                                                                             ?
+                                                                                                                               +
+                                                                                                                                                          Allocation concealment (selection bias)
+
+
+
+
+                                                                                                              ?
+                                                                                                                               −
+                                                                                                                                             −
+                                                                                                                                                          Blinding of participants and personnel (performance bias): Objective outcomes
+
+
+
+
+                                                                                                              −
+                                                                                                                               −
+                                                                                                                                             −
+                                                                                                                                                          Blinding of participants and personnel (performance bias): Subjective outcomes (QoL)
+
+
+
+
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+                                                                                                              ?
+                                                                                                                               +
+                                                                                                                                             +
+                                                                                                                                                          Blinding of outcome assessment (detection bias): Objective outcomes
+                                                                                                                                                                                                                                                 publication (Sawant 2021). + = low risk; − = high risk; ? = unclear risk.
+
+
+
+
+                                                                                                              −
+                                                                                                                               −
+                                                                                                                                             −
+                                                                                                                                                          Blinding of outcome assessment (detection bias): Subjective outcomes (QoL)
+
+
+
+
+                                                                                                              ?
+                                                                                                                               +
+                                                                                                                                             −
+                                                                                                                                                          Incomplete outcome data (attrition bias): All outcomes
+
+
+
+
+                                                                                                                                             +
+                                                                                                                                                          Incomplete outcome data (attrition bias): Objective outcomes
+
+
+
+
+                                                                                                                                             −
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)
+                                                                                                                                                          Incomplete outcome data (attrition bias): Subjective outcomes (QoL)
+
+
+
+
+                                                                                                              ?
+                                                                                                                               +
+                                                                                                                                             +
+                                                                                                                                                          Selective reporting (reporting bias)
+
+
+
+
+                                                                                                              +
+                                                                                                                               +
+                                                                                                                                             +
+                                                                                                                                                          Other bias
+                                                                                                                                                                                                                                                 outcome data was assessed separately for Gupta 2018, reflecting high attrition in the quality of life secondary
+
+
+
+
+                                                            15
+                                                                                                                                                                                                                                                                                                                                                                   Cochrane Database of Systematic Reviews
+           Cochrane            Trusted evidence.
+                               Informed decisions.
+           Library             Better health.                                                                     Cochrane Database of Systematic Reviews
+
+
+
+
+Figure 3. Review authors' judgements about each risk of bias domain presented as percentages across all included
+studies.
+
+                                                           Random sequence generation (selection bias)
+                                                                Allocation concealment (selection bias)
+                        Blinding of participants and personnel (performance bias): Objective outcomes
+                 Blinding of participants and personnel (performance bias): Subjective outcomes (QoL)
+                                  Blinding of outcome assessment (detection bias): Objective outcomes
+                          Blinding of outcome assessment (detection bias): Subjective outcomes (QoL)
+                                                 Incomplete outcome data (attrition bias): All outcomes
+                                           Incomplete outcome data (attrition bias): Objective outcomes
+                                   Incomplete outcome data (attrition bias): Subjective outcomes (QoL)
+                                                                     Selective reporting (reporting bias)
+                                                                                              Other bias
+
+                                                                                                            0%     25%           50%   75%    100%
+
+           Low risk of bias                                 Unclear risk of bias                             High risk of bias
+
+
+
+Synthesis of results                                                               found lower rates of late toxicity of any grade with NACT + radical
+                                                                                   surgery compared to CRT (Gupta 2018: > 90 days after treatment
+Results for all critical and important outcomes, along with certainty              completion, up to five years; Kenter 2023: > 8 weeks after treatment
+of evidence ratings, are summarised in Summary of findings 1.                      completion, up to five years, RR 0.90, 95% CI 0.82 to 0.98; I2 = 0%;
+                                                                                   2 studies, 1224 participants; Analysis 5.3). For Kenter 2023, toxicity
+Survival and recurrence
+                                                                                   outcomes were analysed in the 300 and 291 women per arm who
+We found that NACT + radical surgery may result in little to no                    started their assigned treatment, rather than the full randomised
+difference in five-year OS compared to CRT (HR 1.11, 95% CI 0.90 to                population of 314 and 312, reflecting exclusions due to ineligibility
+1.36; I2 = 0%; 2 studies, 1259 participants; low-certainty evidence;               or failure to start the allocated treatment. When analysing only
+Analysis 1.1). The evidence is very uncertain for five-year DFS (HR                severe adverse events (i.e. grade 3 or worse), we found that NACT +
+1.28, 95% CI 0.97 to 1.69; 1 study, 635 participants; very low-                    radical surgery probably increases grade ≥ 3 acute toxicity (follow-
+certainty evidence; Analysis 2.1). We extracted this analysis, which               up range six to eight weeks after treatment completion; RR 1.82,
+used a broader event definition (relapse or death from any cause)                  95% CI 1.45 to 2.29; I2 = 0%; 2 studies, 1224 participants; moderate-
+in the full randomised population, in preference to Gupta 2018's                   certainty evidence; Analysis 5.2). The evidence is very uncertain
+own primary outcome, which was a modified ITT analysis (that                       for grade ≥ 3 late toxicity, with follow-up from eight weeks after
+additionally required death to be cancer-related, and excluded two                 treatment to five years (RR 0.71, 95% CI 0.50 to 1.01; 1 study,
+women with post-randomisation eligibility violations; HR 1.38, 95%                 591 participants; very low-certainty evidence; Analysis 5.4) (Kenter
+CI 1.02 to 1.87; 633 participants), as it aligns with our protocol's               2023). Toxicity data from Shanmugam 2019 could not be pooled, as
+DFS definition. NACT followed by radical surgery may reduce five-                  this trial reported individual adverse events rather than a combined
+year PFS (HR 1.37, 95% CI 1.07 to 1.75; 1 study, 626 participants;                 grade ≥ 3 total. Rates were broadly similar between arms, with no
+very low-certainty evidence; Analysis 3.1), although the evidence                  difference reported for any toxicity category.
+is very uncertain. We also examined recurrence rates. We found
+that NACT + radical surgery may increase the risk of any recurrence                Quality of life
+compared with CRT, though the evidence is uncertain (RR 1.21, 95%                  Two studies reported QoL (QLQ-C30 scale) after two years. NACT +
+CI 0.93 to 1.57; I2 = 0%; 2 studies, 700 participants; low-certainty               radical surgery may result in little to no difference in long-term QoL
+evidence; Analysis 4.1). We then considered recurrence by site. The                compared to CRT (MD 0.48, 95% CI −4.35 to 5.31; I2 = 0%; 2 studies,
+evidence is very uncertain for the risk of locoregional recurrence                 239 participants; low-certainty evidence; Analysis 6.4) [33]. Kenter
+(RR 2.06, 95% CI 1.22 to 3.48; 1 study, 633 participants; very low-                2023 also reported QoL at earlier time points (6, 12, and 18 months),
+certainty evidence; Analysis 4.2). In contrast, NACT + radical surgery             with similar results between treatment groups (Analysis 6.1;
+may reduce the risk of distal recurrence compared with CRT (RR                     Analysis 6.2; Analysis 6.3). While pooled QLQ-C30 data suggest little
+0.68, 95% CI 0.44 to 1.04; 1 study, 633 participants; low-certainty                to no difference in general QoL, this instrument does not capture
+evidence; Analysis 4.3). Recurrence outcomes are presented in the                  cervical cancer-specific domains. Sawant 2021 also reported
+summary of findings table – additional outcomes (Supplementary                     cervical cancer-specific QoL using the QLQ-CX24 questionnaire at
+material 6).                                                                       a median of five years from treatment [33]. No differences were
+                                                                                   observed between treatment groups in most domains, including
+Toxicity
+                                                                                   lymphoedema, peripheral neuropathy, menopausal symptoms,
+For overall toxicity of any grade, Gupta 2018 found lower rates of                 body image, and sexual/vaginal functioning. In the as-treated
+acute toxicity with NACT + radical surgery compared to CRT (follow-                population comparison, sexual activity scores were higher in the
+up within six weeks of treatment completion; RR 0.87, 95% CI 0.80                  CRT arm than in the NACT + radical surgery arm (mean scores 45
+to 0.95; 1 study, 633 participants; Analysis 5.1), and two studies                 versus 19), although this difference was not replicated in the ITT
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                           16
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                           Cochrane Database of Systematic Reviews
+
+
+comparison (45 versus 25) and should be interpreted with caution       eligibility violations. Under this narrower definition, the estimate
+given the small subgroup size. Shanmugam 2019 also assessed            was directionally stronger. Gupta 2018 additionally reported a
+QoL (QLQ-C30 and QLQ-CX24), but reported mean ranks without            sensitivity analysis using the full randomised population and
+SDs, precluding pooling. Physical functioning was higher with NACT     counting deaths from any cause, which we used for our critical
++ radical surgery than with CRT, and no other domains differed         outcome DFS, since it avoids post-randomisation exclusions and
+between treatment groups. These findings were reported as mean         aligns more closely with the any-cause PFS definition used in
+ranks, and no further results were received upon contacting the        Kenter 2023. Both analyses pointed in the same direction, but the CI
+authors. We were therefore unable to perform meta-analysis.            for the broader, any-cause-death analysis was compatible with no
+                                                                       difference between groups. This inconsistency between definitions
+We were unable to conduct planned subgroup analyses, as there          is reflected in the very low-certainty rating for this outcome, and the
+were too few studies (one study per outcome) for results to be         finding should be interpreted with caution.
+meaningful.
+                                                                       The evidence for the effect of NACT + radical surgery versus CRT
+All conducted analyses are available in Supplementary material 5       on locoregional recurrence is very uncertain, though the point
+and Supplementary material 7.                                          estimate favoured CRT, while NACT + radical surgery may reduce the
+                                                                       risk of distal recurrence compared to CRT. One possible explanation
+Equity assessment
+                                                                       for this pattern is that radiotherapy in the CRT arm treats the whole
+Two studies were conducted at single specialist oncology centres       pelvis, potentially addressing microscopic disease not covered
+in India (Gupta 2018; Shanmugam 2019); while radiotherapy access       by surgical resection, while the NACT given before surgery may
+nationally is often limited, these trial sites were well-resourced     provide greater control of micrometastatic disease than the lower,
+tertiary centres. Kenter 2023 was conducted across 25 centres          radiosensitising chemotherapy doses used concurrently with CRT.
+in 10 European countries, with recruitment concentrated in Italy
+and the Netherlands, and only one country (Poland) in Central/         In our additional analyses of toxicity, NACT followed by radical
+Eastern Europe, where radiotherapy infrastructure has been shown       surgery probably increases the risk of severe acute toxicity, while
+to lag behind Northern/Western Europe [44]. The included studies       the evidence for severe (grade ≥ 3) late toxicity was very uncertain.
+may therefore not fully capture the range of radiotherapy access       Interpretation of these findings is complicated by treatment
+nationally in India or the heterogeneity of radiotherapy access in     crossover. In both Gupta 2018 and Kenter 2023, some women
+Europe.                                                                allocated to NACT subsequently received CRT before or during
+                                                                       the six- to eight-week acute toxicity assessment period, meaning
+DISCUSSION                                                             that toxicities attributed to NACT followed by radical surgery may,
+                                                                       in part, reflect subsequent CRT. Furthermore, the evidence for
+Summary of main results                                                late toxicity was derived from a single study (Kenter 2023), in
+                                                                       which follow-up extended from eight weeks after treatment to
+This is the first Cochrane review and meta-analysis comparing NACT     five years and included women who had crossed over to CRT. In
+followed by radical surgery with the current standard of care, CRT,    addition, the radiotherapy techniques and dose schedules used in
+for women with LACC. Key findings are summarised in Summary            the included trials predate current standards of care and may limit
+of findings 1. We found that NACT followed by radical surgery may      the applicability of these findings to contemporary practice.
+result in little to no difference in five-year OS compared with CRT.
+The evidence is very uncertain for its effects on DFS, while it may    The evidence suggests little to no difference in general QoL between
+worsen PFS.                                                            treatment groups, based on pooled QLQ-C30 data. We were
+                                                                       unable to pool cervical cancer-specific QoL outcomes (QLQ-CX24)
+The poorer PFS observed with NACT followed by radical surgery          because of heterogeneous reporting. Individual studies reported
+may partly reflect treatment crossover. Up to 21.5% of women in        largely similar outcomes across treatment groups, although one
+the included studies did not respond to NACT and subsequently          as-treated analysis found higher sexual activity scores with CRT.
+received definitive CRT, delaying the initiation of radiotherapy. In   These findings should be interpreted cautiously because they
+Gupta 2018, women who crossed over to definitive CRT, and those        were derived from single studies and could not be quantitatively
+who required adjuvant CRT after surgery, had worse DFS than those      synthesised.
+who did not require further treatment. This may reflect a genuine
+effect of delayed radiotherapy, or confounding by indication,          We did not undertake planned subgroup analyses because too
+since non-response to NACT and high-risk histological features         few studies contributed data for individual outcomes to enable
+are themselves markers of more aggressive disease, which are           meaningful comparisons.
+independent of treatment timing. Patients undergoing surgery are
+also more likely to be upstaged than those treated with CRT alone,     Limitations of the evidence included in the review
+as surgical pathology can reveal nodal, parametrial, or margin
+                                                                       One limitation of the included studies was the use of older
+involvement that preoperative clinical and radiological staging
+                                                                       FIGO staging systems. Two studies used FIGO 2009 (Kenter
+cannot reliably detect. The higher cross-over rate to adjuvant
+                                                                       2023; Shanmugam 2019), while Gupta 2018 used FIGO 1994. For
+radiotherapy in the surgical arm may partly reflect better disease
+                                                                       consistency, we mapped these to FIGO 2018 where possible;
+detection by the surgical strategy rather than inferior treatment.
+                                                                       however, this conversion is incomplete as under FIGO 2018,
+The evidence for the effect of NACT + radical surgery versus CRT       patients with positive lymph nodes are classified as stage IIIC,
+on DFS is very uncertain. Gupta 2018's own primary outcome             whereas nodal status did not alter stage in earlier FIGO systems.
+was modified ITT, counting only cancer-related recurrence or           Consequently, some women classified as stage I or II in the original
+death as events and excluding women with post-randomisation            studies would be classified as stage III using current staging. In
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                17
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                             Cochrane Database of Systematic Reviews
+
+
+addition, FIGO 1994 did not distinguish between stage IIA1 (< 4 cm)        Finally, a substantial proportion of women allocated to NACT
+and IIA2 (≥ 4 cm). As Gupta 2018 included all women with stage IIA         followed by radical surgery subsequently received radiotherapy
+without reporting tumour size, a small proportion of participants          because of poor response to chemotherapy or the need for
+may have had stage IIA1 disease, which is not considered LACC.             adjuvant treatment. As analyses were performed according to
+                                                                           the ITT principle, outcomes attributed to the NACT plus surgery
+The surgical nature of the intervention also introduces inherent           arm included women who ultimately received trimodality therapy,
+limitations. Blinding was not feasible, and outcomes may have              potentially masking the true effects of NACT followed by radical
+been influenced by variation in surgeon experience and operative           surgery alone. A smaller proportion of Kenter 2023's CRT arm
+technique, particularly across multiple centres.                           (8%) also underwent additional surgery for residual disease; Gupta
+                                                                           2018's CRT arm had no formal salvage-surgery pathway, and
+Baseline and interim disease assessment also differed between
+                                                                           treatment crossover there (0.6%) was reported as a protocol
+trials. Gupta 2018 used ultrasound or CT for baseline staging,
+                                                                           deviation. Kenter 2023 reported a per-protocol analysis for OS and
+without MRI, and did not clearly report whether imaging was
+                                                                           PFS, describing results as similar to the ITT findings, though specific
+repeated between NACT and surgery to confirm response or
+                                                                           figures were not available in the published manuscript; Gupta 2018
+resectability. Kenter 2023's protocol specified CT and/or MRI at
+                                                                           did not report an equivalent per-protocol comparison.
+baseline and a further scan before surgery, with MRI strongly
+recommended. Neither trial reported whether these assessments              Limitations of the review processes
+specifically evaluated residual parametrial or nodal disease.
+Neither trial reported whether lymphovascular space invasion               A limitation of this review was the small number of studies
+status was assessed on pretreatment biopsy or used in patient              contributing to each meta-analysis. The analysis of five-year
+selection; in Gupta 2018, it is clearly reported only as a post-surgical   OS included only two studies, while analyses for five-year DFS,
+finding. These inconsistencies in baseline and interim disease             PFS, and grade ≥ 3 late toxicity each included a single study.
+assessment limit comparability between treatment arms and may              Consequently, subgroup and sensitivity analyses could not be
+introduce selection bias not captured by the randomisation process         performed; publication bias could not be formally assessed; and
+itself.                                                                    for outcomes informed by a single study, heterogeneity and
+                                                                           inconsistency could not be evaluated, reducing confidence in these
+Radiotherapy protocols also limit the applicability of these findings      findings.
+to contemporary practice. None of the included trials reported the
+use of MRI-guided adaptive brachytherapy or volumetric planning            We downgraded the certainty of the evidence from high for several
+techniques, and radiotherapy quality assurance was incompletely            reasons. Risk of bias, primarily due to the high rate of treatment
+described. Gupta 2018 used a total external beam dose of 40 Gy             crossover, contributed to downgrading evidence certainty for OS,
+in 20 fractions, lower than the 45 to 46 Gy typically recommended          DFS, PFS, all recurrence outcomes (overall, locoregional, and
+in current practice [2]. The use of a midline shield in Gupta 2018         distant), and grade ≥ 3 late toxicity, because the treatment received
+indicates a parallel-opposed-field technique rather than intensity-        frequently differed from the allocated treatment. DFS and PFS
+modulated radiotherapy (IMRT), an older form of radiotherapy               were further downgraded for risk of bias due to non-standardised
+delivery associated with higher toxicity rates [45]. Kenter 2023           outcome ascertainment. Kenter 2023 restricted follow-up imaging
+mandated a minimum combined external beam radiotherapy and                 to cases with a clinical indication rather than a fixed schedule, and
+brachytherapy dose of 75 Gy equivalent dose in 2 Gy fractions              the timing of the first post-treatment differed by treatment arm,
+to point A (or 80 Gy to the high-risk planning target volume),             risking differential detection of events between arms. Additionally,
+which was more in keeping with current standards. Quality                  Gupta 2018 revised their protocol during the trial to restrict
+assurance data were collected via questionnaire, but the results           follow-up imaging to indication only, rather than to six-monthly
+were not reported. Neither study provided sufficient detail on target      CT. Grade ≥ 3 acute toxicity was also downgraded for risk of
+volume delineation, treatment verification, or protocol adherence.         bias because outcome assessors were not blinded, and toxicity
+Consequently, late toxicity rates may not reflect those achieved           grading involves clinical judgement. Imprecision contributed to
+with modern radiotherapy techniques, and differences in outcomes           downgrading OS, DFS, PFS, all recurrence outcomes, grade ≥ 3
+cannot be attributed solely to treatment strategy.                         late toxicity, and QoL. Indirectness, reflecting the use of outdated
+                                                                           radiotherapy techniques, contributed to the downgrading of
+Differences in toxicity assessment further limited comparability.          locoregional recurrence and grade ≥ 3 late toxicity. QoL was
+Both studies used the National Cancer Institute Common Toxicity            additionally downgraded for risk of bias because of the subjective
+Criteria version 2.0 (NCI CTC v2.0) to assess acute toxicity, but          nature of the outcome and the high risk of performance bias.
+late toxicity was assessed using different instruments: Kenter 2023
+used the Chassagne scoring system, whereas Gupta 2018 continued            The review was also limited in its ability to detect uncommon or
+using NCI CTC v2.0.                                                        rare adverse events. Toxicity reporting differed across the included
+                                                                           studies: Gupta 2018 used NCI CTC version 2.0 throughout; Kenter
+QoL findings should also be interpreted cautiously. Although all           2023 used NCI CTC version 2.0 for acute toxicity and the Chassagne
+three studies assessed general quality of life using the QLQ-              scoring system for late toxicity; and Shanmugam 2019 used NCI CTC
+C30, assessment time points differed, and cervical cancer-specific         version 3.0 and reported toxicities by organ system rather than as
+outcomes (QLQ-CX24) could not be pooled due to heterogeneous               overall event totals. In addition, neither Gupta 2018 nor Kenter 2023
+reporting [33]. Furthermore, the QLQ-C30 is a generic cancer               was powered to detect rare adverse events, and events below each
+questionnaire and may not adequately capture treatment-specific            trial's reporting threshold would not have been captured in this
+sequelae, including pelvic morbidity and sexual dysfunction [33].          review. Finally, three potentially eligible studies remain incomplete
+                                                                           despite attempts to contact trial teams (CSEM006 [46]; Reis Filho
+                                                                           2018 [47, 48]; TGOCphaseIII [49]).
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                    18
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                             Cochrane Database of Systematic Reviews
+
+
+Agreements and disagreements with other studies or                       included trials predate modern approaches associated with lower
+reviews                                                                  toxicity. There may be little to no difference in general quality of life
+                                                                         between treatments.
+Previous observational studies have reported non-inferior or
+improved survival following NACT plus radical surgery compared           CRT remains the standard of care where high-quality radiotherapy
+with CRT for LACC [18, 19] Similarly, a recent systematic review         is available. Where access to optimal radiotherapy is limited,
+and meta-analysis of non-randomised studies reported improved            the current evidence remains insufficient to recommend NACT
+OS (HR 0.58, 95% CI 0.42 to 0.81; 8 studies) and a trend towards         followed by radical surgery as an alternative: the evidence
+improved DFS (HR 0.62, 95% CI 0.31 to 1.25; 5 studies), although         base comprises only three studies; non-inferiority has not been
+the CI for DFS was compatible with no difference [50]. These             demonstrated; and disease control may be inferior. Any decision
+findings may reflect selection bias. Many observational studies          to offer NACT followed by radical surgery in this context should
+excluded patients allocated to NACT plus radical surgery who             be individualised, with counselling that a substantial proportion of
+failed to respond to chemotherapy and therefore did not undergo          patients ultimately require radiotherapy because of poor response
+surgery. For example, one study excluded 16% of patients in the          to NACT or high-risk features identified at surgery (e.g. positive
+NACT plus radical surgery group because they were ineligible for         lymph nodes, parametrial involvement, or positive margins)
+surgery following NACT [19]. Excluding these patients is likely to       requiring adjuvant treatment. Consequently, many patients receive
+overestimate the effectiveness of NACT followed by radical surgery.      trimodality therapy, increasing treatment burden, prolonging
+                                                                         overall treatment duration, and potentially increasing long-term
+Our estimate for OS (HR 1.11, 95% CI 0.90 to 1.36) was similar           morbidity; delayed initiation of definitive radiotherapy in patients
+to that reported in the previous systematic review of RCTs (HR           who do not respond to NACT may also adversely affect prognosis.
+1.15, 95% CI 0.91 to 1.45; 2 studies) [50]. In contrast, our estimate    Given that limited radiotherapy access itself is what drives interest
+for DFS (HR 1.28, 95% CI 0.97 to 1.70; 1 study) points in the            in this approach, closing that access gap, rather than substituting
+opposite direction to the RCT subgroup DFS estimate reported by          NACT followed by radical surgery for it, may be a better solution.
+the previous systematic review (HR 0.84, 95% CI 0.65 to 1.28; 1
+study) [50], which is derived from the same trial (Gupta 2018). This     Equity-related implications for practice
+discrepancy could not be reconciled with the original trial report
+                                                                         Access to radiotherapy varies substantially by setting. In low-
+and may reflect differences in data extraction or the direction of
+                                                                         resource settings where radiotherapy is not available, NACT
+comparison used, rather than a genuine difference in treatment
+                                                                         followed by radical surgery may already be used out of necessity
+effect.
+                                                                         rather than as a preferred alternative to CRT. However, the
+The most appropriate comparator for future trials is also                current evidence is insufficient to recommend NACT followed by
+evolving. The INTERLACE trial (2024) demonstrated that induction         radical surgery in these settings. The evidence base is limited to
+chemotherapy followed by concurrent CRT improved both PFS                three studies; disease control may be inferior; and a substantial
+and OS compared with CRT alone in women with LACC [51].                  proportion of patients will still ultimately require radiotherapy
+Consequently, CRT alone may no longer represent the most                 because of poor response to NACT or adverse pathological features
+clinically relevant comparator for evaluating new treatment              requiring adjuvant treatment. Any decision to offer NACT followed
+strategies.                                                              by radical surgery where radiotherapy is unavailable should be
+                                                                         made on an individual basis, with women counselled about the
+Although not eligible for inclusion in this review, the prospective      likelihood of requiring subsequent radiotherapy, as well as the
+EMBRACE and EMBRACE II studies provide important context for the         limitations and uncertainty of the current evidence.
+findings of this review. These studies demonstrated substantially
+lower rates of severe late toxicity with modern MRI-guided adaptive      Implications for research
+brachytherapy than those reported in the CRT arms of the included        Observational studies comparing NACT followed by radical surgery
+trials [52, 53]. Consequently, the toxicity profile of CRT observed in   with CRT are likely to be affected by substantial selection bias,
+this review likely does not reflect contemporary practice, and any       and randomised evidence remains limited. Our meta-analysis of
+apparent advantage of NACT followed by radical surgery for late          OS included only two studies, while analyses for DFS and PFS
+toxicity should be interpreted cautiously.                               each included a single study. Future randomised controlled trials
+                                                                         should use the FIGO 2018 staging system to improve comparability
+AUTHORS' CONCLUSIONS
+                                                                         and ensure that surgery is performed by experienced surgeons
+Implications for practice                                                with robust quality assurance. Additionally, they should explore
+                                                                         whether selected patient subgroups, such as women younger than
+The current evidence does not support neoadjuvant chemotherapy           50 years or those with stage IIB or lower disease, may benefit
+(NACT) followed by radical surgery as a non-inferior alternative         from NACT + radical surgery in terms of reduced late toxicity while
+to chemoradiotherapy (CRT) for locally advanced cervical cancer          maintaining DFS and OS.
+(LACC). While five-year overall survival (OS) may be similar between
+treatments, the evidence is very uncertain for disease-free survival     Equity-related implications for research
+(DFS); progression-free survival (PFS) may be worse, though this         As most cervical cancers occur in low- and middle-income
+finding is also very uncertain; and severe acute toxicity is probably    countries, where access to radiotherapy is often limited, future
+increased. The effect on severe late toxicity remains very uncertain;    studies should ensure adequate representation of these settings.
+any apparent reduction with NACT followed by radical surgery             Additionally, they should clearly report radiotherapy resources and
+should be interpreted with caution, as many women crossed over to        infrastructure to improve the external validity and equity of the
+receive radiotherapy, and the radiotherapy techniques used in the        evidence.
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                    19
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+          Cochrane           Trusted evidence.
+                             Informed decisions.
+          Library            Better health.                                                         Cochrane Database of Systematic Reviews
+
+
+SUPPLEMENTARY MATERIALS                                               Risk of bias was assessed by AMS and AA. Statistical analyses were
+                                                                      performed by AA. The manuscript was drafted by AA, SJB, and MK,
+Supplementary materials are available with the online version of      and was revised by all authors (AA, SJB, LBE, AMS, EP, TSS, WHP,
+this article: 10.1002/14651858.CD014684.pub2.                         MK).
+
+Supplementary material 1 Search strategies                            Declarations of interest
+Supplementary material 2 Characteristics of included studies          AA: declares no conflict of interest.
+
+Supplementary material 3 Characteristics of excluded studies          SJB: declares no conflict of interest.
+
+Supplementary material 4 Characteristics of ongoing studies           LBE: declares no conflict of interest.
+
+Supplementary material 5 Analyses                                     AMS: declares no conflict of interest.
+
+Supplementary material 6 Summary of findings                          EP: declares no conflict of interest.
+
+Supplementary material 7 Data package                                 TSS: was a co-author on Gupta 2018 (and secondary publication
+                                                                      Sawant 2021). TSS did not make eligibility decisions about, extract
+DECLARATIONS AND CONTRIBUTIONS                                        data from, or perform risk of bias or GRADE assessments for this
+                                                                      study.
+Acknowledgements
+                                                                      WHP: declares no conflict of interest.
+Editorial and peer-reviewer contributions
+Cochrane Gynaecology and Fertility supported the authors in the       MK: declares no conflict of interest.
+development of this review.
+                                                                      Sources of support
+The following people conducted the editorial process for this         Internal sources
+article:
+                                                                      • Imperial College London, UK
+• Sign-off Editor (final editorial decision): Jo Morrison, Cochrane
+  Sexual and Reproductive Health Group (Cochrane Senior Sign-            Home institution
+  off Editor);
+                                                                      External sources
+• Managing Editor (selected peer reviewers, provided editorial
+  guidance to authors, edited the article): Gail Quinn, Cochrane      • National Institute for Health Research (NIHR), UK
+  Central Editorial Service;
+• Editorial Assistant (conducted editorial policy checks, collated    Registration and protocol
+  peer-reviewer comments, and supported the editorial team):          A Cochrane protocol had previously been published [23].
+  Lisa Wydrzynski, Cochrane Central Editorial Service;
+• Copy Editor (copy editing and production): Lisa Winer, Cochrane     Data, code and other materials
+  Central Production Service;
+                                                                      As part of the published Cochrane review, the following are
+• Peer reviewers (provided comments and recommended an                made available for download for users of the Cochrane Library:
+  editorial decision): Junzo Chino, MD, Duke Cancer Institute         full search strategies for each database (Supplementary material
+  (clinical/content review), Dr Susan Lalondrelle, Royal Marsden      1); characteristics of included, excluded, and ongoing studies
+  Hospital NHS Foundation Trust, Institute of Cancer Research,        (Supplementary materials 2 to 4); analysis data, including overall
+  London, UK (clinical/content review), Dr Hoda Al-Booz,              and subgroup estimates (Supplementary material 5); and the
+  Consultant in Gynae Clinical Oncology, MB Bch, MmedSci, MD,         full data package, including extracted study data (Supplementary
+  FFRRCSI, FRCR, University Hospital of Bristol and Weston-UK         material 6). Analyses and data management were conducted within
+  (clinical/content review); Katharina da Silva Lopes, Cochrane       Cochrane's authoring tool, RevMan, using the inbuilt computation
+  Evidence Production and Methods Directorate (methods                methods.
+  review), Anne Cleves, Velindre University NHS Trust Library,
+  Cardiff University, Velindre Cancer Centre, Cardiff (search         Disclosure of artificial intelligence use
+  review).
+                                                                      No artificial intelligence tools were used in the preparation of this
+Contributions of authors                                              review.
+
+The study was conceived by MK and EP. Studies were screened
+by LBE, AMS, SJB, and AA. Data were extracted by AA and LBE.
+History
+Protocol first published: Issue 7, 2021
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                             20
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane            Trusted evidence.
+                             Informed decisions.
+         Library             Better health.                                                         Cochrane Database of Systematic Reviews
+
+
+                                                               REFERENCES
+
+  1. Bray F, Laversanne M, Sung H, Ferlay J, Siegel RL,                  systematic review and meta-analysis. Gynecologic Oncology
+  Soerjomataram I, et al. Global cancer statistics 2022: GLOBOCAN        2017;145(2):374-85.
+  estimates of incidence and mortality worldwide for 36
+  cancers in 185 countries. CA: a Cancer Journal for Clinicians          13. Viswanathan AN, Lee LJ, Eswara JR, Horowitz NS,
+  2024;74(3):229-63. [DOI: 10.3322/caac.21834]                           Konstantinopoulos PA, Mirabeau-Beale KL, et al. Complications
+                                                                         of pelvic radiation in patients treated for gynecologic
+  2. Cibula D, Raspollini MR, Planchamp F, Centeno C, Chargari C,        malignancies. Cancer 2014;120(24):3870-83.
+  Felix A, et al. ESGO/ESTRO/ESP Guidelines for the management
+  of patients with cervical cancer - Update 2023. International          14. Lapresa M, Parma G, Portuesi R, Colombo N. Neoadjuvant
+  Journal of Gynecological Cancer 2023;33(5):649-66.                     chemotherapy in cervical cancer: an update. Expert Review of
+                                                                         Anticancer Therapy 2015;15(10):1171-81.
+  3. Bhatla N, Berek JS, Cuello Fredes M, Denny LA, Grenman S,
+  Karunaratne K, et al. Revised FIGO staging for carcinoma of the        15. Schwab CL, English DP, Roque DM, Santin AD. Taxanes:
+  cervix uteri. International Journal of Gynaecology and Obstetrics      their impact on gynecologic malignancy. Anti-cancer Drugs
+  2019;145(1):129-35.                                                    2014;25(5):522-35.
+
+  4. Pecorelli S. Revised FIGO staging for carcinoma of the vulva,       16. Veerasarn V, Lorvidhaya V, Kamnerdsupaphon P,
+  cervix, and endometrium. International Journal of Gynaecology          Suntornpong N, Sangruchi S, Lertsanguansinchai P, et al. A
+  and Obstetrics 2009;105(2):103-4.                                      randomized phase III trial of concurrent chemoradiotherapy
+                                                                         in locally advanced cervical cancer: preliminary results.
+  5. Pecorelli S, Benedet JL, Creasman WT, Shepherd JH. FIGO             Gynecologic Oncology 2007;104(1):15-23.
+  staging of gynecologic cancer. 1994-1997 FIGO committee on
+  gynecologic oncology. International Federation of Gynecology           17. Minig L, Colombo N, Zanagnolo V, Landoni F, Bocciolone L,
+  and Obstetrics. International Journal of Gynaecology and               Cárdenas-Rebollo JM, et al. Platinum-based neoadjuvant
+  Obstetrics 1999;64(1):5-10.                                            chemotherapy followed by radical surgery for cervical
+                                                                         carcinoma International Federation of Gynecology and
+  6. Josefson D. Adding chemotherapy improves survival in                Obstetrics stage IB2-IIB. International Journal of Gynecological
+  cervical cancer. BMJ 1999;318(7184):623.                               Cancer 2013;23(9):1647-54.
+
+  7. Keys HM, Bundy BN, Stehman FB, Muderspach LI, Chafe WE,             18. Yin M, Zhao F, Lou G, Zhang H, Sun M, Li C, et al. The long-
+  Suggs CL, et al. Cisplatin, radiation, and adjuvant hysterectomy       term efficacy of neoadjuvant chemotherapy followed by
+  compared with radiation and adjuvant hysterectomy for bulky            radical hysterectomy compared with radical surgery alone
+  stage IB cervical carcinoma. New England Journal of Medicine           or concurrent chemoradiotherapy on locally advanced-stage
+  1999;340(15):1154-61.                                                  cervical cancer. International Journal of Gynecological Cancer
+                                                                         2011;21(1):92-9.
+  8. Morris M, Eifel PJ, Lu J, Grigsby PW, Levenback C, Stevens RE,
+  et al. Pelvic radiation with concurrent chemotherapy compared          19. Yang S, Gao Y, Sun J, Xia B, Liu T, Zhang H, et al.
+  with pelvic and para-aortic radiation for high-risk cervical           Neoadjuvant chemotherapy followed by radical surgery as an
+  cancer. New England Journal of Medicine 1999;340(15):1137-43.          alternative treatment to concurrent chemoradiotherapy for
+                                                                         young premenopausal patients with FIGO stage IIB squamous
+  9. Peters WA, Liu PY, Barrett RJ, Stock RJ, Monk BJ, Berek JS,         cervical carcinoma. Tumour Biology 2015;36(6):4349-56.
+  et al. Concurrent chemotherapy and pelvic radiation therapy
+  compared with pelvic radiation therapy alone as adjuvant               20. Gupta S, Maheshwari A, Parab P, Mahantshetty U,
+  therapy after radical surgery in high-risk early-stage cancer of       Hawaldar R, Sastri Chopra S, et al. Neoadjuvant chemotherapy
+  the cervix. Journal of Clinical Oncology 2000;18(8):1606-13.           followed by radical surgery versus concomitant chemotherapy
+                                                                         and radiotherapy in patients with stage IB2, IIA, or IIB squamous
+  10. Rose PG, Bundy BN, Watkins EB, Thigpen JT, Deppe G,                cervical cancer: a randomized controlled trial. Journal of Clinical
+  Maiman MA, et al. Concurrent cisplatin-based radiotherapy              Oncology 2018;36(16):1548-55. [DOI: 10.1200/JCO.2017.75.9985]
+  and chemotherapy for locally advanced cervical cancer. New
+  England Journal of Medicine 1999;340(15):1144-53.                      21. Higgins JPT, Lasserson T, Thomas J, Flemyng E, Churchill R.
+                                                                         Methodological Expectations of Cochrane Intervention Reviews.
+  11. Whitney CW, Sause W, Bundy BN, Malfetano JH,                       Cochrane: London, Version August 2023.
+  Hannigan EV, Fowler WC, et al. Randomized comparison of
+  fluorouracil plus cisplatin versus hydroxyurea as an adjunct to        22. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+  radiation therapy in stage IIB-IVA carcinoma of the cervix with        Mulrow CD, et al. The PRISMA 2020 statement: an updated
+  negative para-aortic lymph nodes: a Gynecologic Oncology               guideline for reporting systematic reviews. BMJ 2021;372:n71.
+  Group and Southwest Oncology Group study. Journal of Clinical          [DOI: 10.1136/bmj.n71]
+  Oncology 1999;17(5):1339-48.
+                                                                         23. Athanasiou A, Bowden SJ, Paraskevaidis E, Shylasree TS,
+  12. Datta NR, Stutz E, Liu M, Rogers S, Klingbiel D,                   Lathouras K, Kyrgiou M. Neoadjuvant chemotherapy and
+  Siebenhüner A, et al. Concurrent chemoradiotherapy vs.                 surgery versus chemoradiotherapy for locally advanced cervical
+  radiotherapy alone in locally advanced cervix cancer: a
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                 21
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane             Trusted evidence.
+                              Informed decisions.
+         Library              Better health.                                                          Cochrane Database of Systematic Reviews
+
+
+  cancer. Cochrane Database of Systematic Reviews 2021, Issue 7.          35. EndNote. The EndNote Team, Version 20.6. Philadelphia,
+  Art. No: CD014684. [DOI: 10.1002/14651858.CD014684]                     PA: Clarivate, 2013.
+
+  24. Sterne JA, Savović J, Page MJ, Elbers RG, Blencowe NS,              36. Covidence. Version accessed 20 May 2026. Melbourne,
+  Boutron I, et al. RoB 2: a revised tool for assessing risk of bias in   Australia: Veritas Health Innovation, 2026. Available at https://
+  randomised trials. BMJ 2019;366:l4898.                                  www.covidence.org.
+
+  25. Review Manager (RevMan). Version 9.17.0. The Cochrane               37. Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T,
+  Collaboration, 2025. Available at https://revman.cochrane.org.          Page MJ, et al (editors). Cochrane Handbook for Systematic
+                                                                          Reviews of Interventions version 6.5 (updated August 2024).
+  26. Higgins JPT, Altman DG, Sterne JAC (editors). Chapter               Cochrane, 2024. Available from https://www.cochrane.org/
+  8: Assessing risk of bias in included studies. In: Higgins JPT,         handbook.
+  Churchill R, Chandler J, Cumpston MS (editors). Cochrane
+  Handbook for Systematic Reviews of Interventions version                38. Kenter GG, Greggi S, Vergote I, Katsaros D, Kobierski J,
+  5.2.0 (updated June 2017). Cochrane, 2017. Available from               van Doorn H, et al. Randomized phase III study comparing
+  https://www.cochrane.org/authors/handbooks-and-manuals/                 neoadjuvant chemotherapy followed by surgery versus
+  handbook/archive/v5.2.0.                                                chemoradiation in stage IB2-IIB cervical cancer: EORTC-55994.
+                                                                          Journal of Clinical Oncology 2023;41(32):5035-43. [DOI: 10.1200/
+  27. Sawant P, Engineer R, Chopra S, Gulia S, Ghosh J,                   JCO.22.02852]
+  Maheshwari A, et al. Cross-sectional analysis of quality of
+  life in long-term survivors of carcinoma cervix treated with            39. NCT00039338. Chemotherapy followed by surgery vs
+  chemoradiation/neo-adjuvant chemotherapy followed by                    radiotherapy plus chemotherapy in patients with stage IB or II
+  surgery. Indian Journal of Gynecologic Oncology 2021;19:90.             cervical cancer. https://clinicaltrials.gov/show/NCT00039338.
+  [DOI: 10.1007/s40944-021-00585-x]
+                                                                          40. 2008-003396-52. Randomized phase III study of
+  28. NCT00193739. Neoadjuvant chemotherapy followed by                   neoadjuvant chemotherapy followed by surgery vs.
+  surgery versus concurrent chemoradiation in carcinoma of the            concomitant radiotherapy and chemotherapy in FIGO Ib2, IIa >
+  cervix. https://clinicaltrials.gov/show/NCT00193739.                    4 cm or IIb cervical cancer. https://www.clinicaltrialsregister.eu/
+                                                                          ctr-search/search?query=2008-003396-52.
+  29. Shanmugam S, Govindasamy G, Hussain SA, Mani JG.
+  Comparison of neoadjuvant chemotherapy followed by radical              41. Schünemann H, Brożek J, Guyatt G, Oxman A, editor(s).
+  hysterectomy and neoadjuvant chemoradiation followed by                 Handbook for grading the quality of evidence and the strength of
+  radical hysterectomy with concurrent chemoradiation in locally          recommendations using the GRADE approach (updated October
+  advanced carcinoma cervix (FIGO Stages IB2, IIA2, IIB): interim         2013). GRADE Working Group, 2013. Available from https://
+  results of a randomized control study. Journal of South Asian           gdt.guidelinedevelopment.org/app/handbook/handbook.html.
+  Federation of Obstetrics and Gynaecology 2019;11(1):35-43.
+                                                                          42. GRADEpro GDT. Version accessed 1 September 2026.
+  30. Shanmugham S, Gopu G, Hussain SA. A prospective                     Hamilton (ON): McMaster University (developed by Evidence
+  randomised comparison (RCT) of neoadjuvant chemotherapy                 Prime), 2026. Available at https://www.gradepro.org.
+  followed by radical hysterectomy and neoadjuvant chemo
+  radiation followed by radical hysterectomy with concurrent              43. Meader N, King K, Llewellyn A, Norman G, Brown J,
+  chemo radiation in locally advanced carcinoma cervix (FIGO              Rodgers M, et al. A checklist designed to aid consistency and
+  stage IB2, IIA2, IIB): interim analysis of a single institution         reproducibility of GRADE assessments: development and pilot
+  experience. Indian Journal of Surgical Oncology 2019;10(Suppl           validation. Systematic Reviews 2014;3:82.
+  2):S140-1. [DOI: 10.1007/s13193-019-00983-w]
+                                                                          44. Grau C, Defourny N, Malicki J, Dunscombe P, Borras JM,
+  31. Kirwan JM, Symonds P, Green JA, Tierney J, Collingwood M,           Coffey M, et al. Radiotherapy equipment and departments in
+  Williams CJ. A systematic review of acute and late toxicity of          the European countries: final results from the ESTRO-HERO
+  concomitant chemoradiation for cervical cancer. Radiotherapy            survey. Radiotherapy and Oncology 2014;112(2):155-64. [DOI:
+  and Oncology 2003;68(3):217-26.                                         10.1016/j.radonc.2014.08.029]
+
+  32. National Cancer Institute. Common Terminology Criteria              45. Gandhi AK, Sharma DN, Rath GK, Julka PK, Subramani V,
+  for Adverse Events (CTCAE) Version 5.0. https://ctep.cancer.gov/        Sharma S, et al. Early clinical outcomes and toxicity of intensity
+  protocolDevelopment/electronic_ applications/ctc.htm.                   modulated versus conventional pelvic radiation therapy for
+                                                                          locally advanced cervix carcinoma: a prospective randomized
+  33. EORTC. Quality of life. https://qol.eortc.org.                      study. International Journal of Radiation Oncology * Biology *
+                                                                          Physics 2013;87(3):542-8. [DOI: 10.1016/j.ijrobp.2013.06.2059]
+  34. Lefebvre C, Glanville J, Briscoe S, Featherstone R,
+  Littlewood A, Metzendorf M-I, et al. Chapter 4: Searching for           46. Tu H, Huang H, Ouyang Y, Liu Q, Xian B, Song K, et al.
+  and selecting studies (last updated March 2025). In: Higgins            Neoadjuvant chemotherapy followed by radical surgery versus
+  JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch             concurrent chemoradiotherapy in patients with FIGO stage
+  VA (editors). Cochrane Handbook for Systematic Reviews of               IIB cervical cancer: the CSEM 006 study. International Journal
+  Interventions version 6.5.1. Cochrane, 2025. Available from             of Gynecological Cancer 2021;31(1):129-33. [DOI: 10.1136/
+  https://www.cochrane.org/handbook.                                      ijgc-2020-001357]
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                   22
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+            Cochrane            Trusted evidence.
+                                Informed decisions.
+            Library             Better health.                                                           Cochrane Database of Systematic Reviews
+
+
+     47. Reis Filho PT, Andrade JM, Batista MP, Sousa CB, Oliveira           51. McCormack M, Eminowicz G, Gallardo D, Diez P, Farrelly L,
+     Thgf, Arruda GV, et al. Neoadjuvant chemotherapy and radical            Kent C, et al. Induction chemotherapy followed by standard
+     surgery versus chemorradiation for stage IB2, IIA2 e IIB cervical       chemoradiotherapy versus standard chemoradiotherapy
+     cancer: a randomized controlled trial. In: Annals of Oncology.          alone in patients with locally advanced cervical cancer (GCIG
+     Vol. 29. 2018:VIII357-8. [DOI: 10.1093/annonc/mdy285.210]               INTERLACE): an international, multicentre, randomised
+                                                                             phase 3 trial. Lancet 2024;404(10462):1525-35. [DOI: 10.1016/
+     48. Reis Filho PT, Batista MP, Sousa CB, Oliviera T, Arruda GV,         s0140-6736(24)01438-7]
+     Andrade JM, et al. Neoadjuvant chemotherapy followed by
+     radical surgery versus chemoradiation for stage IB2, IIA2 and IIB       52. Pötter R, Tanderup K, Kirisits C, de Leeuw A, Kirchheiner K,
+     cervical cancer: an open-label, phase III, randomized controlled        Nout R, et al. The EMBRACE II study: the outcome and
+     trial. In: International Journal of Gynecological Cancer. Vol. 29.      prospect of two decades of evolution within the GEC-ESTRO
+     2019:A74. [DOI: 10.1136/ijgc-2019-IGCS.162]                             GYN working group and the EMBRACE studies. Clinical and
+                                                                             Translational Radiation Oncology 2018;9:48-60. [DOI: 10.1016/
+     49. Thai Gynecologic Oncology Collaborative Group.                      j.ctro.2018.01.001]
+     Comparing study between concurrent chemoradiation and
+     new combination treatment in cervical cancer patients                   53. Pötter R, Tanderup K, Schmid MP, Jürgenliemk-Schulz I,
+     (tgocphaseiii). https://clinicaltrials.gov/study/NCT01000415.           Haie-Meder C, Fokdal LU, et al. MRI-guided adaptive
+                                                                             brachytherapy in locally advanced cervical cancer (EMBRACE-
+     50. Gao Y, Wang H, Jiang M. Comparative effectiveness of                I): a multicentre prospective cohort study. Lancet Oncology
+     neoadjuvant chemotherapy plus surgery versus concurrent                 2021;22(4):538-47. [DOI: 10.1016/s1470-2045(20)30753-1]
+     chemoradiotherapy in stages IB2 to IIB of cervical cancer: a
+     meta-analysis. Frontiers in Oncology 2024;14:1426002.
+
+ADDITIONAL TABLES
+
+Table 1. FIGO staging for cervical cancer
+ Stage                      FIGO 1994                            FIGO 2009                            FIGO 2018
+
+ I                          confined to uterus (cervix +/-       confined to uterus (cervix +/-       confined to uterus (cervix +/- corpus)
+                            corpus)                              corpus)
+
+ IA                         diagnosed only by microscopy;        diagnosed only by microscopy;        diagnosed only by microscopy; stro-
+                            stromal invasion ≤ 5 mm and          stromal invasion ≤ 5 mm and          mal invasion < 5 mm
+                            largest dimension ≤ 7 mm             largest dimension ≤ 7 mm
+
+ IA1                        stromal invasion ≤ 3 mm              stromal invasion ≤ 3 mm              stromal invasion < 3 mm
+
+ IA2                        stromal invasion > 3 mm but ≤ 5      stromal invasion > 3 mm but ≤ 5      stromal invasion ≥ 3 mm but < 5 mm
+                            mm                                   mm
+
+ IB                         clinically visible tumour con-       clinically visible tumour con-       confined to uterus; stromal invasion ≥
+                            fined to uterus, or microscopic      fined to uterus, or microscopic      5 mm
+                            dimensions larger than stage IA      dimensions larger than stage IA
+
+ IB1                        greatest dimension ≤ 4 cm            greatest dimension ≤ 4 cm            greatest dimension < 2 cm
+
+ IB2                        greatest dimension > 4 cm            greatest dimension > 4 cm            greatest dimension ≥ 2 cm but < 4 cm
+
+ IB3                        -                                    -                                    greatest dimension ≥ 4 cm
+
+ II                         invasion beyond uterus, but not      invasion beyond uterus, but not      invasion beyond uterus, but not to
+                            to lower third of vagina or pelvic   to lower third of vagina or pelvic   lower third of vagina or pelvic wall
+                            wall                                 wall
+
+ IIA                        no parametrial invasion              no parametrial invasion              no parametrial invasion
+
+ IIA1                       -                                    greatest dimension ≤ 4 cm            greatest dimension < 4 cm
+
+ IIA2                       -                                    greatest dimension > 4 cm            greatest dimension ≥ 4 cm
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                                    23
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+         Cochrane           Trusted evidence.
+                            Informed decisions.
+         Library            Better health.                                                         Cochrane Database of Systematic Reviews
+
+
+Table 1. FIGO staging for cervical cancer (Continued)
+ IIB                    parametrial invasion                parametrial invasion                parametrial invasion
+
+ III                    extension to lower third of vagi-   extension to lower third of vagi-   extension to lower third of vagina or
+                        na or pelvic wall, or tumour        na or pelvic wall, or tumour        pelvic wall, or tumour causing hy-
+                        causing hydronephrosis or non-      causing hydronephrosis or non-      dronephrosis or non-functioning kid-
+                        functioning kidney                  functioning kidney                  ney, or involvement of pelvic and/or
+                                                                                                para-aortic lymph nodes
+
+ IIIA                   extension to lower third of vagi-   extension to lower third of vagi-   extension to lower third of vagina
+                        na                                  na
+
+ IIIB                   extension to pelvic wall, or tu-    extension to pelvic wall, or tu-    extension to pelvic wall, or tumour
+                        mour causing hydronephrosis         mour causing hydronephrosis         causing hydronephrosis or non-func-
+                        or non-functioning kidney           or non-functioning kidney           tioning kidney
+
+ IIIC                   -                                   -                                   involvement of pelvic and/or para-aor-
+                                                                                                tic lymph nodes
+
+ IIIC1                  -                                   -                                   involvement of pelvic lymph nodes on-
+                                                                                                ly
+
+ IIIC2                  -                                   -                                   involvement of para-aortic lymph
+                                                                                                nodes
+
+ IV                     extension beyond the true           extension beyond the true           extension beyond the true pelvic or in-
+                        pelvic or involvement of the        pelvic or involvement of the        volvement of the mucosa of bladder or
+                        mucosa of bladder or rectum         mucosa of bladder or rectum         rectum
+
+ IVA                    spread to adjacent organs           spread to adjacent organs           spread to adjacent organs
+
+ IVB                    spread to distant organs            spread to distant organs            spread to distant organs
+
+
+
+
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)                             24
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)
+                                                                                                              Table 2. Overview of Synthesis and Included Studies (OSIS) table illustrating key study characteristics
+                                                                                                               Study (coun-     Study design      Age ( years)     FIGO stage (orig-        Interven-      Compara-        Follow-up du-     Outcomesb
+                                                                                                               try)                                                inal; converted          tion (N ran-   tor (N ran-     ration
+
+
+
+
+                                                                                                                                                                                                                                                                                                    Library
+                                                                                                                                                                                                                                                                                                                                            Cochrane
+                                                                                                                                                                   to FIGO 2018)a           domised)       domised)
+
+                                                                                                               Gupta 2018       Single-centre     Median 50        IB2, IIA, IIB (FI-       NACT + rad-    CRT (318)       Median: 58.5      5-year OS; 5-year DFS; overall recurrence; lo-
+                                                                                                               (India)c         RCT               (range 27 to     GO 1994); IB3,           ical surgery                   months (IQR       cal/regional recurrence; distal recurrence;
+                                                                                                                                                  65)              IIA1-2, IIB, IIIC (FI-   (317)                          39.3 to 79.7)     acute toxicity* of any grade; acute toxicity* of
+                                                                                                                                                                   GO 2018)a                                                                 grade 3 to 5; late toxicity* of any grade
+
+
+
+
+                                                                                                                                                                                                                                                                                                       Better health.
+                                                                                                                                                                                                                                                                                                       Informed decisions.
+                                                                                                                                                                                                                                                                                                       Trusted evidence.
+                                                                                                                                                                                                                                             *acute toxicity was defined as adverse events
+                                                                                                                                                                                                                                             occurring during or within 42 days of treat-
+                                                                                                                                                                                                                                             ment completion; late toxicity was defined
+                                                                                                                                                                                                                                             as adverse events occurring > 90 days after
+                                                                                                                                                                                                                                             treatment completion
+
+                                                                                                               Shanmugam        Single-centre     Mean 48          IB2, IIA2, IIB (FIGO     NACT + rad-    CRT (33)        Median: 28        Overall recurrence
+                                                                                                               2019 (India)d    RCT                                2009); IB3, IIA2,        ical surgery                   months
+                                                                                                                                                                   IIB (FIGO 2018)          (34)
+
+                                                                                                               Sawant 2021      Prospective       Median 50        IB2, IIA, IIB (FI-       NACT + rad-    CRT (317)       Mean: 5 years     QoL (QLC-C30 questionnaire) at ≥ 24 months
+                                                                                                               (India)e         cross-section-    (range 27 to     GO 1994); IB3,           ical surgery                   (range 2 to 14)
+                                                                                                                                al analysis of    65)              IIA1-2, IIB, IIIC (FI-   (316)
+                                                                                                                                Gupta 2018                         GO 2018)a
+
+                                                                                                               Kenter 2023      Multicentre       Median 46        IB2, IIA2, IIB (FIGO     NACT + rad-    CRT (312)       Median: 8.7       5-year OS; 5-year PFS; overall toxicity of
+                                                                                                               (Europe)         RCT               (range 23 to     2009); IB3, IIA2,        ical surgery                   years (95% CI     any grade; overall toxicity of grade 3 to 5;
+                                                                                                                                                  75)              IIB (FIGO 2018)f         (314)                          7.8 to 8.6)       acute toxicity* of grade 3 to 5; late toxicity* of
+                                                                                                                                                                                                                                             any grade; late toxicity* of grade 3 to 5; QoL
+                                                                                                                                                                                                                                             (QLC-C30 questionnaire) at 6, 12, 18, and 24
+                                                                                                                                                                                                                                             months
+
+                                                                                                                                                                                                                                             *acute toxicity was defined as adverse events
+                                                                                                                                                                                                                                             occurring during or within 8 weeks of treat-
+
+
+
+
+                                                                                                                                                                                                                                                                                                  Cochrane Database of Systematic Reviews
+                                                                                                                                                                                                                                             ment completion; late toxicity was defined as
+                                                                                                                                                                                                                                             adverse events occurring 8 weeks after com-
+                                                                                                                                                                                                                                             pletion of treatment
+
+
+                                                                                                              CI: confidence interval; CRT: chemoradiotherapy; DFS: disease-free survival; FIGO: International Federation of Gynecology and Obstetrics; IQR: interquartile range; NACT:
+                                                                                                              neoadjuvant chemotherapy; OS: overall survival; PFS: progression-free survival; QoL: quality of life; RCT: randomised controlled trial
+                                                                                                              aFIGO 1994 IIA includes both IIA1 (< 4 cm) and IIA2 (≥ 4 cm) without distinction. Women with positive lymph nodes would be reclassified as IIIC under FIGO 2018.
+                                                                                                              bCritical outcomes are five-year OS, five-year DFS, and five-year PFS; all other outcomes listed are important outcomes (recurrence, toxicity, QoL).
+                                                                                                              cTwo women (one adenocarcinoma, one stage IIIB) were excluded after randomisation for eligibility violations; the analysed population for outcomes other than DFS were 316/317
+                                                                                                              (633 total). The five-year DFS outcome used in this review is drawn from Gupta 2018's sensitivity analysis of the full randomised population (317/318, 635 total).
+                                                            25
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+Neoadjuvant chemotherapy and surgery versus chemoradiotherapy for locally advanced cervical cancer (Review)
+                                                                                                              dShanmugam 2019 also collected toxicity and QoL data, which could not be pooled with other studies. Only the NACT + surgery and CRT arms of this three-arm trial were extracted.
+                                                                                                              eSawant 2021 is a secondary publication of Gupta 2018 reporting quality of life outcomes from the same patient cohort. Participant characteristics are identical to Gupta 2018.
+                                                                                                              fSmall numbers of stage III (n = 3) and stage IV (n = 1) were also included.
+
+
+
+
+                                                                                                                                                                                                                                                                                                   Library
+                                                                                                                                                                                                                                                                                                                                           Cochrane
+                                                                                                                                                                                                                                                                                                      Better health.
+                                                                                                                                                                                                                                                                                                      Informed decisions.
+                                                                                                                                                                                                                                                                                                      Trusted evidence.
+                                                                                                                                                                                                                                                                                                 Cochrane Database of Systematic Reviews
+                                                            26
+

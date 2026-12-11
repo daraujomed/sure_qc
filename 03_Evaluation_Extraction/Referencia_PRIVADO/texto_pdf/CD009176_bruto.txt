@@ -1,0 +1,5099 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Daily sedation interruption versus no daily sedation interruption
+for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Rose L, Williamson DR, McCullagh IJ, Skidmore B, Fergusson DA, Perreault MM, Burry LD
+
+Rose L, Williamson DR, McCullagh IJ, Skidmore B, Fergusson DA, Perreault MM, Burry LD.
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive
+mechanical ventilation.
+Cochrane Database of Systematic Reviews 2026, Issue 10. Art. No.: CD009176.
+DOI: 10.1002/14651858.CD009176.pub3.
+
+www.cochranelibrary.com
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring
+invasive mechanical ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+Figure 4..................................................................................................................................................................................................
+Figure 5..................................................................................................................................................................................................
+Figure 6..................................................................................................................................................................................................
+Figure 7..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+ADDITIONAL INFORMATION.........................................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+7
+7
+8
+11
+12
+14
+15
+17
+18
+19
+21
+22
+22
+23
+23
+26
+30
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Daily sedation interruption versus no daily sedation interruption
+for critically ill adults and children requiring invasive mechanical
+ventilation
+Louise Rose1a, David R Williamson2, Iain J McCullagh3, Becky Skidmore4, Dean A Fergusson5, Marc M Perreault6, Lisa D Burry7
+1Faculty of Nursing, Midwifery & Palliative Care, King's College London, London, UK. 2Faculty of Pharmacy / Department of Pharmacy,
+
+Université de Montréal / Höpital du Sacré-Coeur de Montréal, Montreal, Canada. 3Department of Perioperative and Critical Care
+Medicine, Freeman Hospital, Newcastle Hospitals NHS Foundation Trust and University of Newcastle, Newcastle upon Tyne, UK.
+4Independent Information Specialist, Ottawa, Canada. 5Methodological and Implementation Research Program, Ottawa Hospital
+Research Institute, Ottawa, Canada. 6Faculty of Pharmacy, Université de Montréal, Montreal, Canada. 7Niagara Health Knowledge
+Institute, Niagara Health, Ontario, Canada
+aORCID iD: https://orcid.org/0000-0003-1700-3972
+
+Contact: Louise Rose, louise.rose@kcl.ac.uk.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New search for studies and content updated (conclusions changed), published in Issue 10, 2026.
+Citation: Rose L, Williamson DR, McCullagh IJ, Skidmore B, Fergusson DA, Perreault MM, Burry LD. Daily sedation interruption versus
+no daily sedation interruption for critically ill adults and children requiring invasive mechanical ventilation. Cochrane Database of
+Systematic Reviews 2026, Issue 10. Art. No.: CD009176. DOI: 10.1002/14651858.CD009176.pub3.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Daily sedation interruption (DSI) aims to limit drug accumulation and promote a more awake state, thereby reducing the duration of
+mechanical ventilation and its associated complications. This is an update of a Cochrane review first published in 2014.
+Objectives
+To assess the effects of DSI versus sedation management without DSI on the duration of invasive mechanical ventilation, mortality,
+intensive care unit (ICU) length of stay, adverse events related to under- or oversedation (including accidental removal of endotracheal
+tube and tracheostomy), total doses of sedative and analgesic drug administered, and health-related quality of life, for critically ill people
+requiring intravenous sedation.
+Search methods
+We used CENTRAL, MEDLINE All, Embase Classic+Embase, Cumulative Index to Nursing and Allied Health Literature (CINAHL), Web of
+Science Core Collection, and two trial registers, together with reference checking, citation searching, and contact with study authors to
+identify the studies included in the review. The latest search date was 8 October 2025.
+Eligibility criteria
+We included randomised controlled trials (RCTs) comparing DSI with sedation strategies that did not include DSI (protocolised sedation,
+non-protocolised usual care (clinician discretion), or analgesia first/no sedation) in mechanically ventilated, critically ill people (adults and
+infants or children under 18 years of age).
+Outcomes
+Our critical outcomes were duration of mechanical ventilation (from randomisation to successful extubation or death), mortality, and ICU
+length of stay (LOS).
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Our important outcomes included hospital LOS, adverse events related to under- or oversedation (e.g. accidental removal of endotracheal
+tube or other lines or catheters, tracheostomy, new onset of delirium occurrence, use of physical restraint, and cardiac events), total drug
+doses, and health-related quality of life (HRQoL).
+Risk of bias
+We used the original Cochrane tool, RoB 1, to assess bias in the RCTs.
+Synthesis methods
+We synthesised results for each outcome using meta-analysis (random-effects modelling). We conducted subgroup and sensitivity analyses
+according to pre-defined criteria. We used GRADE to assess the certainty of evidence.
+Included studies
+This update included 23 trials (one cluster-randomised trial; 18 RCTs in adults, five in children) with 5987 (4910 adjusted) participants (3238
+adults, 2750 (1673 adjusted) children). Nine trials used a sedation protocol comparator, nine used ‘usual sedation practices’ with sedative
+and analgesic drugs at the clinical team’s discretion, and five used analgesia-first or no-sedation comparators.
+Synthesis of results
+Daily sedation interruption may reduce the duration of mechanical ventilation compared with sedation strategies that do not include DSI
+(mean difference (MD) −0.15 log days, 95% confidence interval (CI) −0.29 to −0.01; I2 = 88%; 18 studies, 3815 participants; low-certainty
+evidence). These data translate to a relative reduction of 14% (95% CI 1% to 25%).
+Daily sedation interruption probably reduces mortality compared with sedation strategies that do not include DSI (relative risk (RR) 0.88,
+95% CI 0.77 to 0.99; I2 = 0%; 18 studies, 4057 participants; 725 events; moderate-certainty evidence).
+Daily sedation interruption probably reduces ICU LOS (MD −0.12 log days, 95% CI −0.22 to −0.02; I2 = 72%; 18 studies, 4477 participants;
+moderate-certainty evidence). These data translate to a relative reduction of 11% (95% CI 2% to 20%).
+Daily sedation interruption probably reduces hospital LOS (MD −0.12 log days, 95% CI −0.22 to −0.02; I2 = 39%; 13 studies, 3589 participants;
+moderate-certainty evidence). These data translate to a relative reduction of 11% (95% CI 2% to 20%).
+For adverse events related to under- or oversedation, DSI may result in little to no difference in the rate of self/accidental removal of the
+endotracheal tube (RR 0.88, 95% CI 0.66 to 1.19; P = 0.41, I2 = 0%; 16 studies, 4342 participants; 171 events; low-certainty evidence) or
+self/accidental removal of lines or catheters (RR 1.44, 95% CI 0.80 to 2.57; P = 0.22, I2 = 0%; 7 studies, 1536 participants; 42 events; lowcertainty evidence).
+DSI probably reduces rates of tracheostomy (RR 0.68, 95% CI 0.55 to 0.85; P < 0.001, I2 = 0%; 8 studies, 2503 participants; 263 events;
+moderate-certainty evidence). It may result in little to no difference in the rate of delirium occurrence, but the evidence is very uncertain
+(RR 0.92, 95% CI 0.74 to 1.15; P = 0.48, I2 = 59%; 4 studies, 1009 participants; 520 events; very low-certainty evidence).
+Compared with sedation management without DSI, DSI may result in little to no difference in the total dose of benzodiazepines, fentanyl, or
+propofol administered over the ICU admission. However, the evidence is very uncertain. Daily sedation interruption probably increases the
+total dose of morphine administered over the ICU admission (MD 0.07 log mg, 95% CI 0 to 0.13; P = 0.05, I2 = 0%; 4 studies, 404 participants;
+moderate-certainty evidence). These data translate to a relative increase of 7% (95% CI 0% to 14%).
+DSI may result in little to no difference in HRQoL compared with sedation management without DSI, with evidence in the mental health
+domain being very uncertain.
+Evidence certainty is limited by inconsistency (statistical heterogeneity) and imprecision due to wide CIs, including CIs that encompass
+both benefit and harm for some outcomes.
+Authors' conclusions
+Based on low- and moderate-certainty evidence from 23 trials including nearly 6000 critically ill people, we found that DSI may reduce the
+duration of mechanical ventilation and probably reduces mortality, intensive care LOS, and hospital LOS compared with other sedation
+methods. Daily sedation interruption may have little to no effect on the adverse outcomes of accidental removal of the endotracheal tube
+or other lines or catheters, but probably reduces the need for tracheostomy. The evidence on sedation dosing is very uncertain; however,
+DSI probably increases opioid dosing. Given the evidence on the effect on sedation dosing is very uncertain, future trials should include
+data on total sedative and analgesic doses as well as delirium and health-related quality of life, as these remain under-evaluated.
+Funding
+This review received no funding.
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Registration
+Registration (CD009176) and previous version of the review: Cochrane Database of Systematic Reviews via DOI:
+10.1002/14651858.CD009176.pub2.
+Protocol available via DOI 10.1002/14651858.CD009176.pub1.
+
+PLAIN LANGUAGE SUMMARY
+Does daily stopping of sedation reduce the time people spend on ventilators (breathing machines) in intensive care?
+Key messages
+• Stopping sedation each day may reduce the time people spend on a ventilator, probably reduces the number who die, and probably
+reduces the time people spend in intensive care and hospital, compared to sedation methods that do not include daily stopping.
+• Stopping sedation each day may make little or no difference to the risk of the breathing tube or other tubes being accidentally pulled
+out, and probably reduces the need for a breathing tube (tracheostomy) inserted in the neck. It may have little to no effect on the amount
+of sedative medication, but probably increases the amount of pain medication (morphine) people receive while in intensive care.
+• We need more studies in children. Future studies should measure the total amount of sedation and pain medications given and people's
+quality of life.
+What is daily sedation interruption?
+Critically ill infants, children, and adults in intensive care may need a machine for breathing (mechanical ventilation), which requires a tube
+to be inserted into their windpipe (intubation). People receiving ventilation may also require sedative medication to help them tolerate
+the breathing tube and make them more comfortable. Sedatives are usually given as a drip into a vein.
+Because people's bodies may respond differently to medicine when they are critically ill, medications for sedation and pain can build up in
+the body. This can make it difficult to wake people when they are getting better and might extend the time they are on a ventilator. Stopping
+the sedative medication each day is done to see if a person wakes up and no longer needs sedation. People who are uncomfortable and
+still need sedation have medication restarted at a lower dose. If they are comfortable when awake and able to breathe safely without the
+ventilator, the healthcare team can assess whether the breathing tube can be removed.
+What did we want to find out?
+We wanted to know if stopping sedation each day was better than other sedation strategies for reducing:
+the length of time people require ventilation;
+death;
+the length of intensive care and hospital stays;
+sedation-related unwanted events, including: the breathing tube (or other lines or tubes) being accidentally pulled out; being unable
+to come off the ventilator and needing a breathing tube (tracheostomy) inserted in the neck; or developing delirium (a sudden change
+in how a person thinks, understands things, and pays attention);
+• the amount of sedation and pain medication given.
+•
+•
+•
+•
+
+We also wanted to know which was better at improving people's quality of life.
+What did we do?
+We looked for studies in adults and children that compared daily stopping of sedation with other sedation management methods that did
+not include daily stopping. We compared and summarised their results and rated our confidence in the evidence based on factors such as
+study methods and number of people included.
+What did we find?
+We found 23 studies involving 5987 people (3238 adults; 2750 children). Seven studies were conducted in North America; six in Europe;
+three in China; two in Egypt; and one each in Australia, Brazil, India, Indonesia, and Japan.
+Daily stopping of sedation was compared to:
+• step-by-step guidelines on sedation management;
+• usual management, where healthcare teams decide how to manage sedation; or
+• a strategy that prioritises pain management and only uses sedation if someone is very uncomfortable and a risk to themselves.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Main results
+Compared with other sedation management methods, daily stopping of sedation:
+• may reduce the time on the ventilator by around 14%, or 1 day in adults and 0.4 days in children (18 studies, 3815 participants);
+• probably reduces the number of people who die by around 3.5% (18 studies, 4057 participants);
+• probably reduces intensive care length of stay by around 11%, or 1.1 days in adults and 0.5 days in children (18 studies, 4477
+participants);
+• may make little or no difference to the number of times someone's breathing tube (16 studies, 4342 participants) or other tubes or lines
+(7 studies, 1536 participants) are accidentally pulled out;
+• probably reduces the need for tracheostomy (8 studies, 2503 participants).
+The evidence is very uncertain about the effect of daily sedation interruption on the amount of sedation medication people are given
+while in intensive care. It probably slightly increases the amount of pain medication (morphine) given. There may be little to no difference
+between sedation management strategies in terms of improving people's quality of life.
+What are the limitations of the evidence?
+We are moderately confident in the evidence about death and length of stay in intensive care and hospital, but have low confidence in the
+evidence about the length of time people required ventilation, occurrence of some unwanted events, and medication amounts given. Our
+confidence was reduced mainly because:
+• the results sometimes varied between studies;
+• they compared different ways of managing sedation;
+• some outcomes were reported by too few studies to be certain about the size of the effect.
+How up to date is this evidence?
+This review updates our previous review. The evidence is current to 8 October 2025.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Daily sedation interruption (DSI) versus sedation management without DSI for critically ill adults and children
+
+Outcomes
+
+Anticipated absolute effects*
+Risk with sedation strategies
+without DSI
+
+Risk with daily sedation interruption
+
+Duration of mechanical ventilation (days from
+randomisation to
+successful extubation or death,
+as defined by
+study authors)
+
+Adults: mean 7
+daysa
+
+Adults: mean 6.0
+(95% CI 5.25 to 6.93)
+days
+
+Mortality
+
+245 deaths per
+1000 adultse
+
+Children: mean
+2.8 daysb
+
+54 deaths per
+1000 childrene
+
+Adults: mean 10
+daysa
+Children: mean 5
+daysb
+
+№ participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Comments
+
+GMR 0.86 (95%
+CI 0.75 to 0.99)
+
+3815
+(18 studies)
+
+⊕⊕⊝⊝
+Lowc,d
+
+Compared to sedation strategies without DSI,
+DSI may reduce the duration of mechanical
+ventilation by 14% (95% CI 1% to 25%), equivalent to 1 day in adults and 0.4 days in children
+(mean difference −0.15 log days, 95% CI −0.29
+to −0.01). This could be considered a moderate
+yet clinically important reduction in adults and
+a small but still clinically important reduction
+in children.
+
+RR 0.88
+(0.77 to 0.99)
+
+4057
+(18 studies)
+
+⊕⊕⊕⊝
+Moderated
+
+DSI probably reduces mortality compared to
+sedation strategies without DSI.
+
+GMR 0.89 (95%
+CI 0.80 to 0.98)
+
+4477
+(18 studies)
+
+⊕⊕⊕⊝
+Moderatec
+
+Compared to sedation strategies without DSI,
+DSI probably reduces the ICU length of stay by
+11% (95% CI 2% to 20%), equivalent to 1.1 days
+in adults and 0.5 days in children (mean difference −0.12 log days, 95% CI −0.22 to −0.02). This
+could be considered a moderate and clinically
+important reduction in adults and a small but
+still clinically important reduction in children.
+
+Children: mean 2.4
+(95% CI 2.1 to 2.8
+days
+
+216 deaths per 1000
+adults (95% CI 189 to
+243)
+48 deaths per 1000
+children (95% CI 42
+to 53)
+Adults: mean 8.9
+(95% CIs 8 to 9.8)
+days
+Children: 4.5 (95%
+CIs 4 to 4.9) days
+
+5
+
+Cochrane Database of Systematic Reviews
+
+ICU length of
+stay (days from
+admission to discharge)
+
+Relative effect
+(95% CI)
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Population: critically ill adults and children requiring invasive mechanical ventilation
+Setting: intensive care unit
+Intervention: daily sedation interruption (DSI)
+Comparison: sedation strategies without daily sedation interruption
+
+Cochrane
+
+Summary of findings 1. Daily sedation interruption (DSI) versus sedation management without DSI for critically ill adults and children
+
+Library
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+RR 0.88
+(0.66 to 1.19)
+
+4342
+(16 studies)
+
+⊕⊕⊝⊝
+Lowf
+
+DSI may have no effect on accidental removal
+of an endotracheal tube.
+
+85 tracheostomies
+per 1000 participantse
+
+58 per 1000 participants (95% CI 47 to
+72)
+
+RR 0.68 (0.55 to
+0.85)
+
+2503
+(8 studies)
+
+⊕⊕⊕ ⊝
+Moderated
+
+DSI probably reduces the need for tracheostomy.
+
+*The basis for the assumed risk (e.g. the mean control group risk) is provided in footnotes. The corresponding risk is based on the assumed risk in the comparison group
+and the relative effect of the intervention.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Tracheostomy
+(tracheostomy
+insertion during
+ICU admission)
+
+33 per 1000 participants (95% CI 24 to
+44)
+
+Cochrane
+
+(during the ICU
+admission)
+
+37 endotracheal
+tube removals
+per 1000 participantse
+
+Library
+
+CI: confidence interval; DSI: daily sedation interruption; GMR: geometric mean ratio; ICU: intensive care unit; RR: risk ratio
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+Moderate certainty: we are moderately confident in the effect estimate; the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited; the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate; the true effect is likely to be substantially different from the estimate of effect.
+aThe assumed risk for adults is derived from a large, real-world, international epidemiological cohort study of mechanical ventilation and weaning practices (WEANSAFE) [1]. We
+
+used the reported medians as an approximation of the means for all continuous variables.
+bThe assumed risk for children is derived from a randomised controlled stepped-wedge cluster trial of protocolised sedation and weaning, conducted in 18 UK paediatric ICUs,
+with 10,495 participants [2]. Given the stepped-wedge and cluster design, outcomes are likely more representative of real-world practice. We used the reported medians as an
+approximation of the means for all continuous variables.
+cDowngraded one level for inconsistency (statistical heterogeneity).
+dDowngraded one level for imprecision (wide 95% CIs).
+eThe pooled control group event proportion is derived from the forest plot, converted to a risk per 1000.
+fDowngraded two levels for imprecision (the 95% CIs are wide and include both important benefit and harm, as well as the line of no effect).
+
+6
+
+Cochrane Database of Systematic Reviews
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Accidental removal of endotracheal tube
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Critically ill patients who require life-supporting technologies,
+such as invasive mechanical ventilation, experience discomfort,
+sleep deprivation, and anxiety related to their acute illness and
+the intensive care environment. Intravenous administration of
+sedative and analgesic drugs is a common practice in intensive
+care units (ICUs) to promote patient comfort and safety. Current
+guidelines recommend propofol or dexmedetomidine as opposed
+to benzodiazepines in adults [3] and children [4]. A 2021
+international audit of sedation and analgesia weaning practices in
+more than 2400 patients in 229 ICUs across 11 countries found that
+63% of patients received intravenous sedation while mechanically
+ventilated [5]. Over the last 10 years, numerous studies have
+confirmed the link between oversedation and adverse patient
+consequences, including prolonged mechanical ventilation and
+ICU stay, delirium, delayed rehabilitation, including mobilisation,
+long-term psychological morbidity, and cognitive impairment [6].
+Achieving optimal sedation for critically ill patients is challenging
+because of factors such as fluctuating acuity of illness, diseaseassociated encephalopathy, pre-morbid psychiatric disorders,
+drug or alcohol misuse, and unpredictable pharmacokinetics
+associated with organ dysfunction (for example, renal or hepatic
+dysfunction, hypoalbuminaemia) [7]. Characteristics of the ideal
+drug for critically ill patients include minimal bioaccumulation,
+ease of dose adjustment, tolerable adverse effects, few drug
+interactions, and low cost. Yet none of the currently available
+intravenous sedative agents satisfy all of these criteria.
+Sedation administration strategies that address the limitations of
+available drug therapies include the use of agents with ultra-short
+therapeutic half-lives, sedation minimisation with intermittent
+bolus dosing rather than continuous infusions, sedation protocols,
+and daily sedation interruption (DSI). The primary goal of these
+strategies is to reduce drug bioaccumulation and, therefore, limit
+the potential for oversedation and associated consequences.
+
+Description of the intervention and how it might work
+Daily sedation interruption (DSI) is defined as a short-term
+suspension, hold, discontinuation, cessation, or interruption
+of intravenous sedatives (continuous infusions or fixed bolus
+doses) [8]. Interruptions may also include intravenous analgesics.
+Sedation is typically interrupted in the morning, but timing may
+be based on practicalities such as ward rounds, workload, and
+other required procedures. The intervention involves suspending
+sedative drug therapy and observing the patient for signs of
+awakening. 'Awake' is typically defined as being able to obey
+simple commands, such as opening the eyes, visually tracking the
+care provider, sticking out the tongue, or squeezing a hand. The
+patient is observed until awake, or until they become agitated or
+show signs of discomfort, as assessed using a sedation assessment
+scale or physiologic signs such as tachypnoea or tachycardia. If
+the patient is awake and comfortable, sedation infusions can be
+discontinued. If ongoing sedation is required, the drug is typically
+restarted at 50% of the previous dose, with subsequent titration
+using a sedation assessment scale.
+The goal of DSI is to limit drug bioaccumulation, promote a
+more awake state, and enable assessment of neurological status,
+
+Cochrane Database of Systematic Reviews
+
+tolerance of sedative discontinuation, and readiness for liberation
+from mechanical ventilation [3]. Continuous drug infusions provide
+more consistent plasma drug concentrations than intermittent
+dosing, thereby optimising patient comfort. However, continuous
+drug infusions may result in drug bioaccumulation and associated
+oversedation, particularly with medications that have active
+metabolites or long therapeutic half-lives. DSI decreases the
+potential for bioaccumulation and provides an opportunity to
+evaluate ongoing drug requirements, as well as ventilator weaning
+and extubation readiness.
+
+Why it is important to do this review
+This is an update of a Cochrane review first published in 2014
+[9]. In that review, we identified nine trials with 1282 participants,
+and found moderate-certainty evidence that DSI probably reduces
+the duration of ventilation, ICU and hospital stay, and need for
+tracheostomy, but probably has no effect on mortality, accidental
+removal of an endotracheal tube or other lines and catheters, or
+delirium.
+Light sedation has benefits, including enabling patients to interact
+with the clinical team and promoting earlier rehabilitation.
+Oversedation risks harm, including delirium occurrence and
+prolonged mechanical ventilation and intensive care stay. Given
+these potential benefits and harms, some recent professional
+society guidelines and care bundles for adults admitted to intensive
+care have suggested DSI as a strategy to achieve and maintain
+light sedation [10]. These include the 2018 Society of Critical
+Care Medicine's Pain, Agitation, Delirium, Immobility, and Sleep
+Disruption (PADIS) guidelines [3], published after our previous
+review [10]. However, this is an ungraded statement in the PADIS
+guidelines, reflecting the certainty of the evidence at that time.
+Conversely, the 2022 Society of Critical Care Medicine's Pain,
+Agitation, Neuromuscular blockade, Delirium, Environment, and
+Mobility (PANDEM) guidelines conditionally recommend against
+adding DSI to protocolised sedation, because this combination
+has not been shown to improve outcomes [11]. Thus, despite
+continued interest in DSI as a strategy for managing sedation,
+recommendations regarding its use remain uncertain.
+Although 15 recommendations related to using DSI have been
+published in 11 practice guidelines for adults [10], studies
+published after our previous review indicate that adoption of DSI
+into adult intensive care clinical practice remains inconsistent
+[12]. Reasons for this inconsistent adoption include barriers to
+performing DSI, such as nursing workload, with additional time
+and nurses considered necessary to perform DSI safely; lack
+of consistent buy-in from both doctors and nurses; and the
+absence of formal multi-professional rounds during which sedation
+management plans are discussed [13]. An update of the evidence is
+therefore needed to inform practice recommendations and clinical
+decision-making, and to help resolve uncertainty about the role of
+DSI in contemporary intensive care practice.
+
+OBJECTIVES
+To assess the effects of DSI versus sedation management without
+DSI on the duration of invasive mechanical ventilation, mortality,
+intensive care unit (ICU) length of stay, adverse events related
+to under- or oversedation (including accidental removal of
+endotracheal tube and tracheostomy), total doses of sedative and
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+7
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+analgesic drug administered, and health-related quality of life, for
+critically ill people requiring intravenous sedation.
+
+Cochrane Database of Systematic Reviews
+
+Types of interventions
+
+METHODS
+
+We included sedation strategies that incorporated either daily
+total interruption of intravenous sedatives or a daily reduction or
+lightening of intravenous sedatives to achieve a set sedation target.
+
+We followed guidance in the Methodological Expectations
+of Cochrane Intervention Reviews (MECIR) Standards when
+conducting the review [14], and PRISMA 2020 for the reporting [15].
+
+In terms of comparators, we included studies that compared DSI
+with:
+
+Differences between protocol and review
+We have amended this review since the publication of the
+original protocol and the 2014 version. In the original protocol
+[16], we planned to calculate the pooled estimates of the
+difference in means using either a fixed-effect or random-effects
+model, depending on the degree of heterogeneity. To be more
+conservative, we used the random-effects model for all analyses.
+In the 2014 review version [9], we expanded the list of adverse
+events to include tracheostomy rates and delirium occurrence.
+In this update, we have added the use of physical restraints. We
+removed the outcome 'time to first extubation'. Time to successful
+extubation (i.e. the ability to breathe without assistance), as
+incorporated in our first critical outcome, is a more meaningful
+clinical outcome.
+In this update, we included studies recruiting infants and children.
+We added a subgroup analysis of studies enrolling adults versus
+children (< 18 years).
+We removed the subgroup analysis of exposure to DSI
+(compliance), defined as the number of DSIs per day of ventilation,
+as there were insufficient data to perform this analysis in our
+previous review or with the additional studies identified in this
+review. We also excluded the previous subgroup analysis of trials
+using only sedative drugs with low bioaccumulation (such as
+propofol, remifentanil, and dexmedetomidine) versus those using
+benzodiazepines, as nearly all trials used benzodiazepines.
+
+Criteria for considering studies for this review
+Types of studies
+We included randomised controlled trials (RCTs) (individual or
+cluster allocation) that compared DSI (or daily sedation lightening)
+with sedation strategies that did not use DSI, such as standard
+or usual care (as described by the authors), protocolised sedation
+(as described by the authors), or a no-sedation or analgesia-first
+strategy. We excluded cross-over trials as participants would have
+exposure to both arms, meaning we would not be able to determine
+the effect on our chosen outcomes. We excluded quasi-randomised
+trials given the risk of bias.
+Types of participants
+We included infants (at least 37 weeks' post-conceptual age),
+children, and adults receiving invasive mechanical ventilation and
+intravenous sedation in an intensive care setting. We excluded
+neonates born before 37 weeks' gestation. We included adults and
+children as the same tenets of sedation apply to both groups [17].
+We defined paediatric studies as those recruiting people aged over
+two weeks to under 18 years, and adult studies as those recruiting
+people aged 18 years and over.
+
+• usual care without a sedation protocol;
+• a sedation protocol;
+• a no-sedation or analgesia-first strategy.
+
+Outcome measures
+Critical outcomes
+• Duration of invasive mechanical ventilation, measured in days
+from intubation or study randomisation (as defined by the
+study authors) to successful extubation or death. We defined
+successful extubation as no requirement for reintubation
+or, in participants with a tracheostomy, no requirement to
+recommence invasive mechanical ventilation within 48 hours.
+Contemporaneous trials of interventions designed to reduce the
+duration of mechanical ventilation in both children and adults
+have considered a one-day reduction as a minimal clinically
+important difference [2, 18].
+• Mortality (ICU mortality; 28/30-day, 60-day, or 90-day mortality;
+or hospital mortality, as defined by study authors). For metaanalyses, we used the mortality outcome measured closest to
+ICU admission, given DSI is an intervention administered in the
+ICU.
+• ICU length of stay, measured in days from admission to
+discharge.
+Important outcomes
+• Hospital length of stay
+• Number of adverse events related to under- or oversedation,
+including accidental removal of the endotracheal tube or other
+lines and catheters, tracheostomy, delirium occurrence, use of
+physical restraint, and cardiac events (ST-elevation myocardial
+infarction (STEMI) or non-STEMI)
+• Total intravenous sedative and analgesic doses
+• Health-related quality of life at time points defined by the study
+authors
+
+Search methods for identification of studies
+Electronic searches
+Before running the 2025 search update, we reviewed and adjusted
+the search terms with an experienced information specialist. A
+second senior information specialist peer-reviewed the MEDLINE
+strategy prior to execution using the PRESS checklist [19]. We
+incorporated any suggested changes as needed.
+Using the multi-file option and deduplication tool in Ovid, we
+searched:
+• Cochrane Central Register of Controlled Trials (CENTRAL; 2025,
+Issue 9) in the Cochrane Library;
+• MEDLINE ALL (Ovid; 1946 to 8 October 2025);
+• Embase Classic+Embase (Ovid; 1947 to 8 October 2025);
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+8
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+• CINAHL Plus with Full Text (Cumulative Index to Nursing and
+Allied Health Literature; EBSCO; 1937 to 8 October 2025);
+• Web of Science (WOS) Core Collection:
+◦ WOS.SCI: 1900 to 2025;
+◦ WOS.AHCI: 1975 to 2025;
+◦ WOS.BHCI: 2005 to 2025;
+◦ WOS.BSCI: 2005 to 2025;
+◦ WOS.ESCI: 2005 to 2025;
+◦ WOS.ISTP: 1990 to 2025;
+◦ WOS.SSCI: 1900 to 2025;
+◦ WOS.ISSHP: 1990 to 2025.
+The searches contained a combination of controlled vocabulary
+(e.g. "Critical Care", "Conscious Sedation", “Time Factors”) and
+keywords (e.g. "ICU", "dexmedetomidine, "sedation interruption").
+We adjusted vocabulary and syntax as necessary across the
+databases. We applied no research design filters to any of
+the searches, although CENTRAL is pre-filtered to include only
+randomised or controlled clinical trials. We did this as we were
+interested in seeing all that might be written on this topic while
+screening. We imposed no language or date restrictions, but, where
+possible, we removed animal-only records. We downloaded and
+deduplicated the records using EndNote version 9.3.3 (Clarivate
+Analytics) and uploaded them to Covidence (Veritas Health
+Innovation) [20].
+Supplementary material 1 provides specific details of all searches.
+Searching other resources
+We searched for unpublished studies and ongoing trials using
+ClinicalTrials.gov and the World Health Organisation (WHO)
+International Clinical Trials Registry Platform (ICTRP) search portal.
+We searched for prospectively registered systematic reviews using
+PROSPERO.
+We handsearched the reference lists of all included studies
+and relevant reviews, and contacted content experts to identify
+additional potentially relevant studies.
+We searched for post-publication amendments or retractions using
+PubMed for all included or eligible studies.
+In the original 2014 review [9], we searched the congress
+proceedings of the European Society of Intensive Care Medicine,
+the Society of Critical Care Medicine, American Association of
+Critical Care Nurses, Australian New Zealand Intensive Care Society,
+and the American Thoracic Society (from 2005 to 2013). Given
+that abstracts are now identified within the Web of Science Core
+Collection, we did not handsearch congress proceedings in this
+update.
+
+Data collection and analysis
+Selection of studies
+We performed study screening using Covidence. Given we had
+adjusted our search terms, we screened all records produced by our
+search that dated back to the inception of the individual databases.
+Two authors (LR, MP) independently examined each title and
+abstract retrieved from the electronic and manual searches,
+eliminating those that were clearly irrelevant. We retrieved the
+
+Cochrane Database of Systematic Reviews
+
+full-text articles of potentially eligible records selected by either
+author, and examined these independently to determine eligibility.
+We resolved disagreements by discussion without the need to
+refer to our independent arbiter (DW). Had we been unable to
+confirm eligibility through this process, we would have contacted
+the corresponding author of the study.
+Data extraction and management
+For the 2014 review, we (LB, LR) developed a data extraction form
+and one author (LB) evaluated it on five studies to ensure all
+required data were collected (Supplementary material 7). Two of
+five review authors (LR, MP, IM, LB, DW) independently extracted
+data using the standardised data extraction form.
+Data extracted included:
+study design and setting;
+study inclusion and exclusion criteria;
+participant demographic characteristics;
+detailed description of the sedation methods used in the
+intervention and control arms;
+• study outcomes;
+• information for our risk of bias assessment (Risk of bias in
+included studies).
+•
+•
+•
+•
+
+No review authors extracted data from studies in which they were
+involved. We contacted corresponding authors to seek clarification
+on issues of reporting or to obtain further study details. Data
+extractors were not blinded to the study authors.
+Risk of bias assessment in included studies
+Two of the five review authors (LR, MP, IM, LB, DW) independently
+assessed the risk of bias for each included study using the domainbased Cochrane risk of bias (RoB) 1 tool [21], which covers the
+following domains:
+•
+•
+•
+•
+•
+•
+•
+
+random sequence generation (selection bias);
+allocation concealment (selection bias);
+blinding of participants and personnel (performance bias);
+blinding of outcomes assessment (detection bias);
+incomplete outcome data (attrition bias);
+selective reporting (selective reporting);
+other bias.
+
+For each domain, we judged the study as being at low, high, or
+unclear risk of bias [21]. If insufficient detail was reported to assess
+the risk of bias, we attempted to contact the corresponding author
+for clarification. Once the risk of bias assessment for each domain
+was agreed, we assigned an overall risk of bias judgment for each
+study according to the following categories:
+• low risk of bias: all domains are scored as low risk of bias;
+• high risk of bias: two or more domains scored as high risk of bias;
+• unclear risk of bias: one or more domains scored as unclear.
+We constructed a risk of bias table in Review Manager (RevMan)
+to present the results [22]. We used our risk of bias assessment to
+perform sensitivity analyses based on methodological quality.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+9
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Measures of treatment effect
+
+Synthesis methods
+
+For continuous outcomes, we calculated mean differences (MD)
+with their 95% confidence intervals (CI) and standard deviations.
+For dichotomous data, we described the treatment effects using
+risk ratios (RR) and 95% CIs. We pooled data using a random-effects
+model as we anticipated between-trial heterogeneity. This model
+makes adjustments for the heterogeneity and produces a more
+conservative estimate of treatment effect [23].
+
+Two authors (LR, DF) organised the data, conducted analyses, and
+reported summary statistics when data were available, similar, and
+of good quality. We identified sufficient studies to perform metaanalyses using RevMan [22].
+
+Unit of analysis issues
+Individual participants in each trial arm comprised the unit of
+analysis.
+Multi-armed trials
+For outcomes reported in multi-arm trials, we combined all relevant
+control groups into one control group. For dichotomous outcomes,
+we combined the sample sizes and numbers of participants
+experiencing events across the relevant groups. For continuous
+outcomes, we combined means and standard deviations (SDs),
+following the methods recommended in the Cochrane Handbook
+for Systematic Reviews of Interventions (hereafter referred to as the
+Cochrane Handbook) [24].
+Cluster-randomised trials
+For eligible cluster-randomised trials, we adjusted the sample
+size using the methods outlined in the Cochrane Handbook [24].
+We used an estimate of the intra-cluster correlation coefficient
+(ICC) derived from the trial. If an ICC from another trial had
+been required, we would have acknowledged this and conducted
+sensitivity analyses to assess the effect of variation in ICC. However,
+this was unnecessary.
+We combined the results of individually randomised and
+cluster-randomised trials because there was little evidence of
+heterogeneity between the study designs, and we considered an
+interaction between the intervention effect and the randomisation
+unit to be unlikely.
+We performed a sensitivity analysis to investigate the effect of the
+unit of randomisation on the results.
+Dealing with missing data
+For missing data, we sent a maximum of three e-mails to the
+corresponding authors of included studies to request missing
+information. We did not impute data.
+Reporting bias assessment
+Reporting bias occurs because trials with significant results are
+more likely to be published than those with non-significant
+findings. We constructed a funnel plot of the treatment effect
+for the critical outcome of duration of invasive mechanical
+ventilation against trial precision (standard error), using the
+methods described in the Cochrane Handbook [25]. We visually
+inspected the funnel plot for asymmetry. We identified sufficient
+studies (≥ 10) to formally test for asymmetry using linear regression
+of the intervention effect estimate against its standard error,
+weighted by the inverse of the variance of the intervention effect
+estimate [26].
+
+We used a random-effects model, which incorporates variation
+both within and between studies. However, for relatively rare
+events, such as accidental removal of the endotracheal tube or
+other lines and catheters, we used the Mantel-Haenszel fixed-effect
+model. This approach avoids the potential bias associated with the
+use of a DerSimonian-Laird random-effects model for sparse data,
+which incorporates inverse-variance weighting.
+Data for our continuous outcomes were skewed; we resolved this
+through log transformation. Where possible, we obtained raw
+data from the corresponding authors of included studies and log
+transformed these data. When raw data were unavailable, we log
+transformed the mean and SD using the method described in the
+Cochrane Handbook [27]. If means and SDs were unavailable, we
+used the median and interquartile range (IQR) of the unlogged data
+to approximate the mean and SD, using the formula provided by
+Wan and colleagues [28]. We performed sensitivity analyses for our
+critical continuous outcomes, calculating the standardised mean
+differences (SMDs) with unlogged data.
+We determined the exponential of the MD of each continuous
+outcome on the log scale between the intervention and the control
+groups to obtain the ratio of geometric means on the unlogged
+scale. For ease of interpretation, we expressed this ratio as the
+percentage change in the geometric mean for the intervention
+group compared to the control group, with corresponding 95% CIs
+[29].
+We evaluated clinical heterogeneity by qualitatively assessing
+study characteristics, including the country in which studies
+were conducted, types of participants, sedation strategies in the
+control arm, and use of protocolised ventilator-weaning methods,
+including daily spontaneous breathing trials. We evaluated
+statistical heterogeneity informally by inspecting the forest plots
+of the study estimates, and formally, using the Chi2 test (P < 0.05,
+significant heterogeneity) and I2 statistic (I2 > 50%, moderate to
+substantial heterogeneity) [21].
+Investigation of heterogeneity and subgroup analysis
+We conducted the following subgroup analyses in this update to
+assess their impact on our critical outcomes:
+• infants and children (< 18 years) versus adults;
+• sedation strategy used in the comparator arm;
+• use of a ventilator-weaning co-intervention, such as a weaning
+protocol or daily spontaneous breathing trials, given that these
+co-interventions likely influence the duration of ventilation.
+Sensitivity analysis
+We performed a sensitivity analysis of our critical continuous
+outcomes by calculating SMDs using unlogged data. Because,
+where necessary, we had approximated means and SDs from
+unlogged data, this analysis assessed whether the direction and
+magnitude of the intervention effects were consistent with those
+obtained using log-transformed data. For a second sensitivity
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+analysis, we excluded the one included cluster-randomised trial
+to assess the influence of the unit of randomisation on the
+results. We had planned a sensitivity analysis excluding trials
+considered to be at high risk of bias to assess their influence on the
+outcome 'duration of mechanical ventilation'; however, this was
+not required.
+
+Consumer involvement
+
+Certainty of the evidence assessment
+
+RESULTS
+
+Two review authors (LR, DW) independently assessed the certainty
+of the evidence for all outcomes using the GRADE approach, which
+considers study risk of bias (methodological quality), directness of
+evidence, data heterogeneity, precision of effect estimates, and risk
+of publication bias [30].
+
+Description of studies
+
+We present our findings for the following outcomes in a summary
+of findings table, constructed in RevMan [22]:
+•
+•
+•
+•
+•
+
+duration of mechanical ventilation;
+mortality;
+ICU length of stay;
+accidental endotracheal tube removal, given the risk to patients;
+need for tracheostomy, given it is generally an indication of
+anticipated prolonged ventilation duration.
+
+Equity considerations
+We conducted no equity assessment because the interventions
+evaluated in this review are life-sustaining treatments delivered in
+the ICU.
+
+As this was a review update, we did not involve consumers in the
+design of the review. However, we included outcomes from the
+CoVent core outcome set [31], which was developed with consumer
+involvement.
+
+We identified eligible RCTs with an intervention arm using DSI as
+part of the sedation management strategy. Sedation management
+for control arms included usual care (that is, usual methods of
+sedation management directed by the clinical team at the study
+sites), sedation titration protocols that did not include DSI, and
+analgesia-first strategies that prioritise minimal to no sedation.
+Results of the search
+Our search of electronic databases retrieved 3966 citations. After
+deduplication, 3929 records remained. We excluded 3850 and
+retrieved 79 potentially relevant records for further review.
+Of these 79 records, we excluded 23 records (19 studies) that
+did not meet our inclusion criteria (Supplementary material
+3). We included 56 eligible records from our 2025 search.
+We identified four records of ongoing studies (Supplementary
+material 4), and 23 completed studies eligible for inclusion in the
+review (Supplementary material 2). Of these, 21 studies reported
+outcomes that contributed data to our quantitative analyses.
+We present a study flow diagram in Figure 1.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. Study flow diagram
+
+3966 records
+identified through
+database searching
+
+0 additional
+records identified
+through other
+sources
+
+3929 records after
+duplicates removed
+
+3929 records
+screened
+
+3850 records
+excluded
+
+19 studies (23 records)
+excluded:
+
+79 records
+obtained for
+further review
+
+• 10: ineligible
+intervention
+• 7: ineligible
+comparator
+• 2: ineligible study
+design
+4 ongoing studies (4
+records)
+
+23 studies (52
+records) included
+in qualitative
+synthesis (total
+includes 9 studies
+included in
+previous review)
+
+21 studies included
+in quantitative
+synthesis
+(meta-analysis),
+including 9 studies
+included in
+previous review
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Figure 1. (Continued)
+
+Trusted evidence.
+Informed decisions. 21 studies included
+Better health.
+
+in quantitative
+synthesis
+(meta-analysis),
+including 9 studies
+included in
+previous review
+
+Included studies
+An overview of the included studies and synthesis is available: see
+Table 1 for studies in adults and Table 2 for studies in children.
+Our 2014 review included nine studies [9]. This update includes an
+additional 14 completed studies, for a total of 23 studies, including
+one cluster-randomised trial (Curley 2015 [32, 33, 34]). The 23
+studies included a total of 5987 participants (4910 participants after
+adjusting the sample size for the cluster-RCT). There were 18 studies
+in adults (n = 3238, 54%) (Alkarn 2019 [35]; Anifantaki 2009 [36, 37,
+38]; Bassuoni 2012 [39]; Binnekade 2009 [40, 41, 42]; De Wit 2008
+[43, 44, 45]; Girard 2008 [46, 47, 48]; Guo 2012 [49]; Huang 2017 [50];
+Kress 2000 [8, 51, 52]; Mehta 2008 [53, 54]; Mehta 2012 [55, 56, 57,
+58, 59, 60, 61, 62]; Nassar 2014 [63]; Olsen 2020 [64, 65, 66]; Oto 2011
+[67]; Tanios 2019 [68, 69, 70]; Weisbrodt 2011 [71, 72]; Xu 2016 [73];
+Yilmaz 2010 [74]), and five paediatric studies (n = 2750, 46%) (Azis
+2016 [75]; Curley 2015; Gupta 2012 [76]; Verlaat 2014 [77, 78]; Vet
+2016 [79, 80, 81, 82]) (see Supplementary material 2). Sample sizes
+of individual studies ranged from 11 to 2449 (1372 adjusted sample
+size) participants.
+The 23 studies represented multiple countries, with seven
+conducted in North America: five in the USA (Curley 2015; De Wit
+2008; Girard 2008; Kress 2000; Tanios 2019), and two in Canada
+(Mehta 2008; Mehta 2012); and six in Europe (Anifantaki 2009;
+Binnekade 2009; Olsen 2020; Verlaat 2014; Vet 2016; Yilmaz 2010).
+Other locations were Australia (Weisbrodt 2011), Brazil (Nassar
+2014), China (Guo 2012; Huang 2017; Xu 2016), Egypt (Alkarn 2019;
+Bassuoni 2012), India (Gupta 2012), Indonesia (Azis 2016), and
+Japan (Oto 2011). Eight studies were multicentre (Binnekade 2009;
+Curley 2015; Girard 2008; Mehta 2008; Mehta 2012; Olsen 2020; Vet
+2016; Weisbrodt 2011); the remainder were conducted in a single
+ICU. Four studies enroled only medical patients (n = 369, 6.2%)
+(Alkarn 2019; De Wit 2008; Huang 2017; Kress 2000), one study
+enroled only surgical patients (n = 191, 3.2%) (Bassuoni 2012),
+the remainder enroled mixed ICU populations including medical,
+surgical, and trauma patients (n = 5428 (n = 4351 adjusted), 90.7%)
+(Anifantaki 2009; Azis 2016; Binnekade 2009; Curley 2015' Girard
+2008; Guo 2012; Gupta 2012; Mehta 2008; Mehta 2012; Nassar
+2014; Olsen 2020; Oto 2011; Tanios 2019; Verlaat 2014; Vet 2016;
+Weisbrodt 2011; Xu 2016; Yilmaz 2010).
+In all studies, the DSI intervention involved interruption of
+continuous intravenous sedative infusions to achieve a patient who
+was awake and able to follow simple commands (for example,
+open eyes). One study applied a maximum sedative infusion
+interruption of six hours (Weisbrodt 2011); in all other studies,
+the duration of sedative interruption was not directed by the
+study protocol but rather individualised for each patient. All
+studies interrupted continuous sedative infusions; nine studies
+also interrupted continuous opioid infusions (Curley 2015; De
+Wit 2008; Huang 2017; Kress 2000; Mehta 2008; Mehta 2012;
+
+Cochrane Database of Systematic Reviews
+
+Nassar 2014; Tanios 2019; Weisbrodt 2011). One study reduced
+the opioid infusion dose but did not interrupt it (Anifantaki 2009),
+and four studies maintained opioid bolus doses during sedation
+interruption (Bassuoni 2012; Girard 2008; Olsen 2020; Xu 2016). The
+remaining studies did not describe opioid management.
+In most studies, if the patient exhibited signs of discomfort,
+intravenous sedative infusions were restarted at 50% of the
+previous dose and re-titrated according to a sedation score target.
+One study in adults restarted sedative infusions at 9 pm to maintain
+a Ramsay sedation score of 4 to 5 [83], then discontinued them
+again at 9 am the following morning (Oto 2011). One paediatric
+study, Verlaat 2014, recommenced sedatives at the same infusion
+rate in children whose COMFORT-Behaviour score was 17 or higher
+[84]. All studies used a sedation assessment scale to guide sedation
+titration in both the intervention and control arms.
+Nine studies (n = 1058, 17.7%) used a sedation protocol comparator
+(Azis 2016; De Wit 2008; Guo 2012; Gupta 2012; Mehta 2008; Mehta
+2012; Tanios 2019; Vet 2016; Yilmaz 2010). Nine studies (n = 3812
+(n = 2735 adjusted), 63.7%) used ‘usual sedation practices’ as a
+comparator arm, with sedative and analgesic drugs managed at the
+clinical team’s discretion (Anifantaki 2009; Binnekade 2009; Girard
+2008; Kress 2000; Oto 2011; Verlaat 2014; Weisbrodt 2011; Xu 2016).
+Five studies (n = 1118, 18.7%) had a comparator arm of analgesia
+first and no sedation (Alkarn 2019; Bassuoni 2012; Huang 2017;
+Nassar 2014; Olsen 2020).
+Of the 23 studies, 20 used a single control arm, while three had
+two control arms (Binnekade 2009; Guo 2012; Tanios 2019). These
+additional arms comprised bispectral index (BIS)-guided sedation
+(Binnekade 2009), bolus-only sedation (Guo 2012), and analgesiafirst sedation (Tanios 2019).
+Eighteen studies reported on the critical outcome of duration
+of mechanical ventilation (Anifantaki 2009; Azis 2016; Binnekade
+2009; Curley 2015; De Wit 2008; Girard 2008; Guo 2012; Gupta 2012;
+Huang 2017; Kress 2000; Mehta 2008; Mehta 2012; Nassar 2014;
+Verlaat 2014; Vet 2016; Weisbrodt 2011; Xu 2016; Yilmaz 2010) 18
+on mortality (Anifantaki 2009; Bassuoni 2012; Curley 2015; De Wit
+2008; Girard 2008; Guo 2012; Gupta 2012; Huang 2017; Kress 2000;
+Mehta 2008; Mehta 2012; Nassar 2014; Olsen 2020; Tanios 2019;
+Verlaat 2014; Vet 2016; Weisbrodt 2011; Yilmaz 2010), and 18 on ICU
+length of stay (Anifantaki 2009; Binnekade 2009; Curley 2015; De
+Wit 2008; Girard 2008; Guo 2012; Gupta 2012; Huang 2017; Kress
+2000; Mehta 2008; Mehta 2012; Nassar 2014; Olsen 2020; Tanios
+2019; Verlaat 2014; Vet 2016; Weisbrodt 2011; Yilmaz 2010). Twelve
+studies reported on the important outcomes of hospital length of
+stay (Anifantaki 2009; Curley 2015; De Wit 2008; Girard 2008; Huang
+2017; Kress 2000; Mehta 2008; Mehta 2012; Olsen 2020; Tanios 2019;
+Vet 2016; Weisbrodt 2011); 15 on self or accidental removal of the
+endotracheal tube (Azis 2016; Binnekade 2009; Curley 2015; Girard
+2008; Guo 2012; Gupta 2012; Huang 2017; Kress 2000; Mehta 2008;
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Mehta 2012; Nassar 2014; Olsen 2020; Verlaat 2014; Vet 2016; Xu
+2016), seven on self or accidental removal of other lines or catheters
+(Azis 2016; Kress 2000; Mehta 2008; Mehta 2012; Nassar 2014; Olsen
+2020; Verlaat 2014), eight on tracheostomy (Curley 2015; Girard
+2008; Huang 2017; Kress 2000; Mehta 2008; Mehta 2012; Nassar
+2014; Weisbrodt 2011), four on delirium (Bassuoni 2012; Girard
+2008; Mehta 2012; Nassar 2014), 10 on total benzodiazepine dose
+(Anifantaki 2009; De Wit 2008; Girard 2008; Huang 2017; Kress 2000;
+Mehta 2008; Mehta 2012; Nassar 2014; Weisbrodt 2011; Xu 2016),
+eight on total opioid dose (Anifantaki 2009; Bassuoni 2012; De Wit
+2008; Girard 2008; Mehta 2008; Mehta 2012; Nassar 2014; Weisbrodt
+2011), six on total propofol dose (Anifantaki 2009; De Wit 2008;
+Girard 2008; Kress 2000; Nassar 2014; Weisbrodt 2011), three on
+health-related quality of life (Girard 2008; Kress 2000; Mehta 2012),
+two on cardiac outcomes (Azis 2016; Mehta 2008), and two on
+physical restraint use (Tanios 2019; Vet 2016).
+Contact with study authors
+For this update, we contacted 14 study authors for additional
+information about outcomes, risk of bias, or study completion. We
+received responses from three authors clarifying our questions,
+while 11 authors did not respond.
+
+Excluded studies
+We excluded 19 studies (23 records) for the following reasons:
+10 studies' intervention did not include DSI (Brook 1999 [85];
+Chanques 2017 [86]; De Jonghe 2018 [87]; Munde 2025 [88];
+Nielson 2023 [89]; Olasveengen 2025 [90]; Shehabi 2017 [91]; Sich
+2017 [92]; Tiacharoen 2020 [93]; Treggiari 2009 [94, 95]); seven
+studies had an ineligible comparator (DSI was included in both the
+intervention and control arms) (Caroleo 2011 [96]; Carson 2006 [97,
+98]; Gelvez 2012 [99, 100]; Kaila 2015 [101]; Ruokonen 2009 [102,
+103]; Shehabi 2016 [104]; Strom 2010 [105]); and two studies had
+an ineligible design (Luna Torres 2021 [106]; Padilla 2008 [107]). See
+Supplementary material 3 for details.
+
+Risk of bias in included studies
+The risk of bias tables present details of the performance of each
+included study for each domain assessed (see Supplementary
+material 2). Additionally, Figure 2 and Figure 3 summarise our
+judgements about each methodological quality item for the
+included studies. We rated only one study as having a high overall
+risk of bias (Bassuoni 2012).
+
+Figure 2. Risk of bias graph: review authors' judgements about each risk of bias item presented as percentages
+across all included studies.
+Random sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding of participants and personnel (performance bias): All outcomes
+Blinding of outcome assessment (detection bias): All outcomes
+Incomplete outcome data (attrition bias): All outcomes
+Selective reporting (reporting bias)
+Other bias
+0%
+Low risk of bias
+
+Unclear risk of bias
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding of participants and personnel (performance bias): All outcomes
+
+Blinding of outcome assessment (detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 3. Risk of bias summary: review authors' judgements about each risk of bias item for each included study.
+
+Alkarn 2019
+
+?
+
+?
+
+−
+
++
+
++
+
++
+
++
+
+Anifantaki 2009
+
++
+
+?
+
+−
+
++
+
++
+
++
+
++
+
+Azis 2016
+
+?
+
+?
+
+−
+
++
+
++
+
++
+
++
+
+Bassuoni 2012
+
+?
+
++
+
+−
+
++
+
+−
+
++
+
++
+
+Binnekade 2009
+
++
+
++
+
+−
+
++
+
+?
+
++
+
++
+
+Curley 2015
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+De Wit 2008
+
++
+
++
+
+−
+
++
+
++
+
++
+
+?
+
+Girard 2008
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Guo 2012
+
+?
+
++
+
+−
+
++
+
+?
+
++
+
++
+
+Gupta 2012
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Huang 2017
+
++
+
+?
+
+−
+
++
+
++
+
++
+
++
+
+Kress 2000
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Mehta 2008
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Mehta 2012
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Nassar 2014
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Olsen 2020
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Oto 2011
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 3. (Continued)
+Oto 2011
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Tanios 2019
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Verlaat 2014
+
+?
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Vet 2016
+
++
+
++
+
+?
+
++
+
++
+
++
+
++
+
+Weisbrodt 2011
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+Xu 2016
+
+?
+
+?
+
+−
+
++
+
++
+
++
+
++
+
+Yilmaz 2010
+
+?
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Random sequence generation
+We judged the risk of bias due to random sequence generation to
+be low in 16 studies and unclear in seven (Alkarn 2019; Azis 2016;
+Bassuoni 2012; Guo 2012; Verlaat 2014; Xu 2016; Yilmaz 2010). Of the
+16 studies at low risk of bias, all but two used a computer-generated
+randomisation schedule: one used shuffled envelopes containing
+the allocation (Oto 2011); the other used a random number table
+method (Huang 2017). We rated the remaining seven studies as
+unclear because there was insufficient information to assess the
+adequacy of sequence generation, and further detail could not be
+obtained.
+Allocation concealment
+We assessed the risk of bias due to allocation concealment methods
+as low for 18 studies. We judged five studies as unclear (Alkarn 2019;
+Anifantaki 2009; Azis 2016; Huang 2017; Xu 2016), as they did not
+describe allocation concealment, and no further information could
+be obtained from the corresponding author.
+Blinding of participants and personnel
+Due to the nature of the intervention, blinding of clinicians
+involved in sedation management is challenging and generally
+considered not feasible. We therefore rated 21 studies as at high
+risk of performance bias. There is the potential that awareness
+of study allocation may have influenced the performance of
+clinicians managing sedation. Additionally, awareness of study
+allocation potentially could influence the decision to extubate,
+thus influencing the duration of ventilation. Two studies used a
+blinded study drug infusion bag (placebo or sedation) during the
+DSI (Vet 2016; Weisbrodt 2011). However, in Vet 2016, if a participant
+became distressed, the blinding was removed; therefore, we rated
+it as at unclear risk. The study by Weisbrodt 2011 maintained
+blinding but limited the duration of the DSI to six hours. We rated
+this study as at low risk of performance bias.
+
+2012 excluded an outlier in the DSI group from analysis and also
+excluded 10 participants recruited to a fourth study arm (which
+was discontinued due to a high rate of adverse events) from
+analyses. We rated Bassuoni 2012 as at high risk of bias due to postrandomisation exclusions of 16.5% of those randomised to the DSI
+and 17.4% to the control arm.
+Selective reporting
+In the 2014 review, given study registration and publication of
+protocols were not routinely mandated, we considered studies to
+be at low risk of reporting bias when the reporting of primary and
+secondary outcomes was consistent with the methods described
+in the published reports. For this update, we revised our criteria
+for assessing reporting bias to reflect the availability and increasing
+use of prospective trial registration. We considered studies to be
+at low risk of reporting bias only when they had been registered
+before participant recruitment and the reported outcomes were
+consistent with those prespecified in the registration. All 23 studies
+included in this update met these criteria and were therefore
+considered to be at low risk of reporting bias.
+Other bias
+We rated 22 studies as low risk in terms of other sources of bias.
+We judged the remaining study, De Wit 2008, to have an unclear
+risk because it was stopped early by the Data Safety Monitoring
+Board due to a signal of harm to the DSI group in terms of
+mortality and duration of mechanical ventilation. There is potential
+for misleading estimates of treatment effects, although the study
+had clearly stated methods for handling termination and interim
+analysis.
+
+Synthesis of results
+All but two studies presented data suitable for inclusion in the
+meta-analysis (Alkarn 2019; Oto 2011) (Supplementary material 5;
+Supplementary material 6).
+
+Blinding of outcome assessment
+Given that the outcomes of interest for this review are objective and
+not subject to interpretation by outcome assessors, we considered
+the risk of detection bias as low for all 23 studies.
+Incomplete outcome data
+We judged 20 studies to be at low risk of attrition bias as they
+accounted for all participants in the study flow diagram and
+analyses. We rated two studies as having an unclear risk: results
+for Binnekade 2009 were available in abstract form only; and Guo
+
+We present the findings for continuous outcomes (duration of
+ventilation, ICU length of stay, hospital length of stay, and total
+sedative drug doses) using log-transformed data due to the skewed
+distribution of these outcomes. As noted in Synthesis methods,
+for most studies, we calculated log-transformed means and SDs
+from unlogged data using the method described in the Cochrane
+Handbook [27]. For the remaining five studies (Azis 2016; Binnekade
+2009; Curley 2015; Verlaat 2014; Vet 2016), we approximated
+the log-transformed means and SDs by first log-transforming the
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+DSI (MD −0.15 log days, 95% CI −0.29 to −0.01; I2 = 88%, P = 0.03;
+18 studies, 3815 participants; low-certainty evidence; Analysis 1.1;
+Figure 4). These data translate to a geometric mean ratio of 0.86
+(95% CI 0.75 to 0.99) and a relative reduction of 14% (95% CI 1% to
+25%).
+
+medians and IQRs and then applying the formulas proposed by Wan
+and colleagues [28].
+We present results for the main comparison in Summary of findings
+1.
+Critical outcomes
+Duration of mechanical ventilation
+Daily sedation interruption (DSI) may reduce mechanical
+ventilation duration compared to sedation management without
+
+Figure 4. Forest plot of the main comparison for the outcome of duration of mechanical ventilation (log days)
+Study or Subgroup
+Anifantaki 2009
+Azis 2016
+Binnekade 2009
+Curley 2015
+De Wit 2008
+Girard 2008
+Guo 2012
+Gupta 2012
+Huang 2017
+Kress 2000
+Mehta 2008
+Mehta 2012
+Nassar 2014
+Verlaat 2014
+Vet 2016
+Weisbrodt 2011
+Xu 2016
+Yilmaz 2010
+
+Mean [log days]
+
+DSI
+SD [log days]
+
+2.13
+0.72
+1.71
+1.9
+1.26
+1.62
+1.03
+1.77
+1.96
+1.58
+2.14
+2.25
+1.19
+1.52
+1.64
+2.11
+1.56
+1.67
+
+0.81
+0.92
+2.38
+0.75
+0.91
+0.82
+0.27
+0.61
+0.69
+0.72
+0.68
+0.8
+0.71
+0.8
+0.52
+0.72
+0.15
+0.69
+
+Total (Walda)
+
+Total
+
+Mean [log days]
+
+49
+22
+205
+686
+36
+167
+29
+46
+35
+68
+32
+214
+30
+15
+66
+26
+42
+25
+
+No DSI
+SD [log days]
+
+1.97
+0.95
+1.1
+1.89
+1.02
+1.92
+1.04
+2.08
+2.78
+2.07
+1.97
+2.38
+0.9
+2.26
+1.71
+2.1
+2
+2.08
+
+Total
+
+0.9
+1.19
+3.44
+0.88
+0.54
+0.78
+0.24
+0.71
+0.47
+0.67
+1.11
+0.83
+0.76
+0.57
+0.7
+0.91
+0.19
+0.58
+
+1793
+
+Test for overall effect: Z = 2.13 (P = 0.03)
+
+Weight
+
+Mean Difference
+IV, Random, 95% CI [log days]
+
+48
+18
+412
+686
+38
+168
+60
+56
+35
+60
+33
+209
+30
+15
+63
+24
+42
+25
+
+5.2%
+2.8%
+4.1%
+7.4%
+5.2%
+6.8%
+7.2%
+6.0%
+5.8%
+6.2%
+4.3%
+6.9%
+4.9%
+3.9%
+6.4%
+4.2%
+7.4%
+5.1%
+
+0.16 [-0.18 , 0.50]
+-0.23 [-0.90 , 0.44]
+0.61 [0.14 , 1.08]
+0.01 [-0.08 , 0.10]
+0.24 [-0.10 , 0.58]
+-0.30 [-0.47 , -0.13]
+-0.01 [-0.13 , 0.11]
+-0.31 [-0.57 , -0.05]
+-0.82 [-1.10 , -0.54]
+-0.49 [-0.73 , -0.25]
+0.17 [-0.28 , 0.62]
+-0.13 [-0.29 , 0.03]
+0.29 [-0.08 , 0.66]
+-0.74 [-1.24 , -0.24]
+-0.07 [-0.28 , 0.14]
+0.01 [-0.45 , 0.47]
+-0.44 [-0.51 , -0.37]
+-0.41 [-0.76 , -0.06]
+
+2022
+
+100.0%
+
+-0.15 [-0.29 , -0.01]
+
+Mean Difference
+IV, Random, 95% CI [log days]
+
+Risk of Bias
+A B C D E F G
++
+?
++
++
++
++
+?
++
++
++
++
++
++
+?
++
++
+?
+?
+
+-2
+-1
+Favours DSI
+
+0
+
+?
+?
++
++
++
++
++
++
+?
++
++
++
++
++
++
++
+?
++
+
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+?
++
+−
+−
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+
++
++
+?
++
++
++
+?
++
++
++
++
++
++
++
++
++
++
++
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+
++
++
++
++
+?
++
++
++
++
++
++
++
++
++
++
++
++
++
+
+1
+2
+Favours no DSI
+
+Heterogeneity: Tau² (DLb) = 0.07; Chi² = 141.62, df = 17 (P < 0.00001); I² = 88%
+Footnotes
+aCI calculated by Wald-type method.
+bTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Mortality
+Of the 18 studies reporting this outcome, 13 reported ICU mortality,
+one reported hospital mortality, and four reported 28- or 30-day
+
+mortality. DSI probably reduces mortality compared to sedation
+methods without DSI (RR 0.88, 95% CI 0.77 to 0.99; P = 0.04, I2 =
+0%; 18 studies, 4057 participants; 725 events; moderate-certainty
+evidence; Analysis 1.2; Figure 5).
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 5. Forest plot of the main comparison for the outcome of mortality
+Study or Subgroup
+
+DSI
+Events
+Total
+
+No DSI
+Events
+Total
+
+Weight
+
+Risk Ratio
+IV, Random, 95% CI
+
+1.2.1 ICU mortality
+Anifantaki 2009
+16
+49
+18
+48
+5.3%
+Bassuoni 2012
+7
+115
+4
+115
+1.1%
+De Wit 2008
+8
+36
+5
+34
+1.5%
+Guo 2012
+0
+30
+0
+30
+Gupta 2012
+12
+46
+15
+56
+3.7%
+Huang 2017
+7
+35
+9
+35
+2.1%
+Mehta 2008
+13
+32
+13
+33
+4.4%
+Mehta 2012
+50
+214
+52
+209
+13.6%
+Nassar 2014
+12
+30
+7
+30
+2.5%
+Tanios 2019
+3
+31
+12
+55
+1.1%
+Verlaat 2014
+0
+15
+0
+15
+Weisbrodt 2011
+5
+26
+8
+24
+1.7%
+Yilmaz 2010
+5
+25
+8
+25
+1.7%
+Subtotal (Walda)
+684
+709
+38.7%
+Total events:
+138
+151
+Test for overall effect: Z = 0.52 (P = 0.60)
+Heterogeneity: Tau² (DLb) = 0.00; Chi² = 7.68, df = 10 (P = 0.66); I² = 0%
+
+Risk Ratio
+IV, Random, 95% CI
+
+Risk of Bias
+A B C D E F G
+
+0.87 [0.51 , 1.50]
+1.75 [0.53 , 5.82]
+1.51 [0.55 , 4.17]
+Not estimable
+0.97 [0.51 , 1.87]
+0.78 [0.33 , 1.86]
+1.03 [0.57 , 1.87]
+0.94 [0.67 , 1.32]
+1.71 [0.78 , 3.75]
+0.44 [0.14 , 1.45]
+Not estimable
+0.58 [0.22 , 1.52]
+0.63 [0.24 , 1.65]
+0.95 [0.78 , 1.16]
+
++
+?
++
+?
++
++
++
++
++
++
+?
++
+?
+
+?
++
++
++
++
+?
++
++
++
++
++
++
++
+
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
++
+−
+
++
++
++
++
++
++
++
++
++
++
++
++
++
+
++
+−
++
+?
++
++
++
++
++
++
++
++
++
+
++
++
++
++
++
++
++
++
++
++
++
++
++
+
++
++
+?
++
++
++
++
++
++
++
++
++
++
+
+0.74 [0.45 , 1.22]
+0.82 [0.59 , 1.12]
+0.87 [0.70 , 1.09]
+12.42 [0.71 , 215.96]
+0.84 [0.68 , 1.05]
+
++
++
++
++
+
++
++
++
++
+
+−
+−
+−
+?
+
++
++
++
++
+
++
++
++
++
+
++
++
++
++
+
++
++
++
++
+
+8.8%
+8.8%
+
+0.76 [0.50 , 1.15]
+0.76 [0.50 , 1.15]
+
++
+
++
+
+−
+
++
+
++
+
++
+
++
+
+Total (Walda)
+2022
+2035 100.0%
+Total events:
+340
+385
+Test for overall effect: Z = 2.08 (P = 0.04)
+Test for subgroup differences: Chi² = 1.18, df = 2 (P = 0.56), I² = 0%
+Heterogeneity: Tau² (DLb) = 0.00; Chi² = 12.68, df = 15 (P = 0.63); I² = 0%
+
+0.88 [0.77 , 0.99]
+
+1.2.2 28/30-Day mortality
+Curley 2015
+26
+686
+35
+686
+6.3%
+Girard 2008
+47
+167
+58
+168
+15.3%
+Olsen 2020
+99
+351
+113
+349
+30.7%
+Vet 2016
+6
+66
+0
+63
+0.2%
+Subtotal (Walda)
+1270
+1266
+52.5%
+Total events:
+178
+206
+Test for overall effect: Z = 1.54 (P = 0.12)
+Heterogeneity: Tau² (DLb) = 0.01; Chi² = 3.78, df = 3 (P = 0.29); I² = 21%
+1.2.3 Hospital mortality
+Kress 2000
+24
+68
+Subtotal
+68
+Total events:
+24
+Test for overall effect: Z = 1.30 (P = 0.19)
+Heterogeneity: Not applicable
+
+28
+
+60
+60
+
+28
+
+0.01
+
+0.1
+Favours DSI
+
+1
+
+10
+100
+Favours non DSI
+
+Footnotes
+aCI calculated by Wald-type method.
+bTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Length of ICU stay
+DSI probably reduces ICU length of stay compared to sedation
+methods without DSI (MD −0.12 log days, 95% CI −0.22 to −0.02;
+
+P = 0.02, I2 = 72%; 18 studies, 4477 participants; moderatecertainty evidence; Analysis 1.3; Figure 6). These data translate to
+a geometric mean ratio of 0.89 (95% CI 0.80 to 0.98) and a relative
+reduction of 11% (95% CI 2% to 20%).
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+Figure 6. Forest plot of the main comparison for the outcome of ICU length of stay
+Study or Subgroup
+
+Mean [log days]
+
+Anifantaki 2009
+Binnekade 2009
+Curley 2015
+De Wit 2008
+Girard 2008
+Guo 2012
+Gupta 2012
+Huang 2017
+Kress 2000
+Mehta 2008
+Mehta 2012
+Nassar 2014
+Olsen 2020
+Tanios 2019
+Verlaat 2014
+Vet 2016
+Weisbrodt 2011
+Yilmaz 2010
+
+DSI
+SD [log days]
+
+2.61
+2.41
+2.28
+2.42
+2.05
+2.18
+2.23
+1.96
+1.91
+2.49
+2.6
+2.23
+1.9
+1.96
+1.79
+1.99
+2.3
+2.24
+
+0.72
+0.94
+0.68
+0.79
+0.85
+0.22
+0.53
+0.69
+0.71
+0.62
+0.75
+0.67
+2.33
+1.25
+0.66
+0.57
+0.67
+0.59
+
+Total (Walda)
+
+Total
+
+Mean [log days]
+
+49
+205
+686
+36
+167
+29
+46
+35
+68
+32
+214
+30
+349
+31
+15
+66
+26
+25
+
+No DSI
+SD [log days]
+
+2.6
+2.49
+2.27
+2.01
+2.27
+2.21
+2.45
+2.78
+2.29
+2.37
+2.68
+2.38
+1.92
+1.96
+2.32
+2.07
+2.34
+2.36
+
+Total
+
+0.68
+0.96
+0.79
+0.44
+0.83
+0.41
+0.63
+0.47
+0.61
+1.02
+0.95
+0.67
+2.33
+1.08
+0.62
+0.67
+0.77
+0.53
+
+2109
+
+Weight
+
+Mean Difference
+IV, Random, 95% CI [log days]
+
+48
+412
+686
+38
+168
+60
+56
+35
+60
+33
+209
+30
+351
+55
+15
+63
+24
+25
+
+5.3%
+7.5%
+8.7%
+5.1%
+7.1%
+8.0%
+6.3%
+5.4%
+6.2%
+3.6%
+7.4%
+4.4%
+4.4%
+2.6%
+3.1%
+6.4%
+3.7%
+4.8%
+
+0.01 [-0.27 , 0.29]
+-0.08 [-0.24 , 0.08]
+0.01 [-0.07 , 0.09]
+0.41 [0.12 , 0.70]
+-0.22 [-0.40 , -0.04]
+-0.03 [-0.16 , 0.10]
+-0.22 [-0.45 , 0.01]
+-0.82 [-1.10 , -0.54]
+-0.38 [-0.61 , -0.15]
+0.12 [-0.29 , 0.53]
+-0.08 [-0.24 , 0.08]
+-0.15 [-0.49 , 0.19]
+-0.02 [-0.37 , 0.33]
+0.00 [-0.52 , 0.52]
+-0.53 [-0.99 , -0.07]
+-0.08 [-0.30 , 0.14]
+-0.04 [-0.44 , 0.36]
+-0.12 [-0.43 , 0.19]
+
+2368
+
+100.0%
+
+-0.12 [-0.22 , -0.02]
+
+Test for overall effect: Z = 2.39 (P = 0.02)
+
+Mean Difference
+IV, Random, 95% CI [log days]
+
+Risk of Bias
+A B C D E F G
++
++
++
++
++
+?
++
++
++
++
++
++
++
++
+?
++
++
+?
+
+-4
+-2
+Favours DSI
+
+0
+
+?
++
++
++
++
++
++
+?
++
++
++
++
++
++
++
++
++
++
+
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+−
+?
++
+−
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+
++
+?
++
++
++
+?
++
++
++
++
++
++
++
++
++
++
++
++
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+
++
++
++
+?
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+
+2
+4
+Favours non DSI
+
+Heterogeneity: Tau² (DLb) = 0.03; Chi² = 59.78, df = 17 (P < 0.00001); I² = 72%
+Footnotes
+aCI calculated by Wald-type method.
+bTau² calculated by DerSimonian and Laird method.
+Risk of bias legend
+(A) Random sequence generation (selection bias)
+(B) Allocation concealment (selection bias)
+(C) Blinding of participants and personnel (performance bias)
+(D) Blinding of outcome assessment (detection bias)
+(E) Incomplete outcome data (attrition bias)
+(F) Selective reporting (reporting bias)
+(G) Other bias
+
+Important outcomes
+Length of hospital stay
+DSI probably reduces hospital length of stay compared to sedation
+management without DSI (MD −0.12 log days, 95% CI −0.22 to −0.02;
+P = 0.02, I2 = 39%; 13 studies, 3589 participants; moderate-certainty
+evidence; Analysis 1.4). We downgraded for the inconsistency
+indicated by the statistical heterogeneity. These data translate to
+a geometric mean ratio of 0.89 (95% CI 0.80 to 0.98) and a relative
+reduction of 11% (95% CI 2% to 20%).
+Adverse events
+This outcome includes self or accidental removal of the
+endotracheal tube, self or accidental removal of other invasive
+lines and catheters, tracheostomy, and delirium occurrence. It also
+includes new cardiac events and the use of physical restraints.
+However, we did not meta-analyse these latter outcomes because
+only two studies, conducted in different populations, assessed
+them. For cardiac events, the study by Azis 2016, conducted
+in infants and children, reported that two children (9%) in the
+intervention arm and two (11%) in the control arm experienced
+a cardiac event. In the study by Mehta 2008, conducted in adults,
+one adult (3%) in the intervention arm and none in the control arm
+experienced a cardiac event. For physical restraints, the study by
+Vet 2016, conducted in infants and children, reported that one child
+(1.5%) in the intervention arm and none in the control arm was
+restrained. The study by Tanios 2019, conducted in adults, reported
+that 30 adults (97%) in the intervention arm and 50 (91%) in the
+control arm were physically restrained.
+For the other adverse events, compared to sedation methods
+without DSI, daily sedation interruption:
+
+• may result in little to no difference in the rate of self or accidental
+removal of the endotracheal tube (RR 0.88, 95% CI 0.66 to 1.19;
+P = 0.41, I2 = 0%; 16 studies, 4342 participants; 171 events; lowcertainty evidence; Analysis 1.5);
+• may result in little to no difference in the rate of self or accidental
+removal of other lines and catheters (RR 1.44, 95% CI 0.80 to 2.57;
+P = 0.22, I2 = 0%; 7 studies, 1536 participants; 42 events; lowcertainty evidence, downgraded by two levels for imprecision;
+Analysis 1.6);
+• probably reduces rates of tracheostomy (RR 0.68, 95% CI 0.55 to
+0.85; P < 0.001, I2 = 0%; 8 studies, 2503 participants; 263 events;
+moderate-certainty evidence; Analysis 1.7);
+• may result in little to no difference in the rate of delirium
+occurrence, but the evidence is very uncertain (RR 0.92, 95%
+CI 0.74 to 1.15; P = 0.48, I2 = 59%; 4 studies, 1009 participants;
+520 events; very low-certainty evidence, downgraded for
+inconsistency and imprecision; Analysis 1.8).
+Total sedation doses
+DSI may result in little to no difference in the total dose of
+benzodiazepines administered during ICU admission compared
+to sedation methods without DSI. However, the evidence is very
+uncertain (MD −0.20 log mg, 95% CI −0.71 to 0.31; P = 0.45, I2 =
+95%; 10 studies, 1307 participants; very low-certainty evidence,
+downgraded for inconsistency and imprecision; Analysis 1.9). These
+data translate to a geometric mean ratio of 0.82 (95% CI 0.49 to
+1.36) and a relative reduction of 18% (95% CI 51% reduction to 36%
+increase).
+DSI probably slightly increases the total dose of morphine
+administered during ICU admission (MD 0.07 log mg, 95% CI 0
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+to 0.13; P = 0.05, I2 = 0%; 4 studies, 404 participants; moderatecertainty evidence, downgraded for imprecision; Analysis 1.10).
+These data translate to a geometric mean ratio of 1.07 (95% CI 1.00
+to 1.14) and a relative increase of 7% (95% CI 0% to 14%).
+DSI may result in little to no difference in the total dose of
+fentanyl administered during ICU admission compared to sedation
+management without DSI. However, the evidence is very uncertain
+(MD −0.15 log mg, 95% CI −0.69 to 0.39; P = 0.59, I2 = 86%; 6 studies,
+995 participants; very low-certainty evidence, downgraded for
+inconsistency and imprecision; Analysis 1.11). These data translate
+to a geometric mean ratio of 0.86 (95% CI 0.50 to 1.48) and a relative
+reduction of 14% (95% CI 50% reduction to 48% increase).
+DSI may result in little to no difference in the total dose of propofol
+administered during ICU admission compared to sedation methods
+without DSI. However, the evidence is very uncertain (MD 0.29
+log mg, 95% CI −0.21 to 0.80; P = 0.26, I2 = 80%; 6 studies,
+634 participants; very low-certainty evidence, downgraded for
+inconsistency and imprecision; Analysis 1.12). These data translate
+to a geometric mean ratio of 1.34 (95% CI 0.81 to 2.23) and a relative
+increase of 34% (95% CI 19% reduction to 123% increase).
+Health-related quality of life
+DSI may result in little to no difference in health-related quality
+of life compared to sedation methods without DSI, with evidence
+in the mental health domain being very uncertain. Physical health
+domain result: MD −0.92, 95% CI −2.16 to 0.33; P = 0.15, I2 = 0%; 3
+studies, 275 participants; low-certainty evidence, downgraded by
+two levels for imprecision; Analysis 1.13). Mental health domain
+result: MD 1.08, 95% CI −2.55 to 4.71; P = 0.56, I2 = 56%; 3
+studies, 275 participants; very low-certainty evidence, downgraded
+for inconsistency and imprecision; Analysis 1.14).
+Subgroup analyses
+According to study population (adults versus infants and
+children)
+Duration of mechanical ventilation
+
+We performed a subgroup analysis to test whether the study
+population type modified the effect of DSI compared to sedation
+methods without DSI on the duration of mechanical ventilation.
+There was no evidence of a difference in treatment effect between
+population subgroups (test for subgroup differences: Chi2 = 0.23,
+degrees of freedom (df) = 1 (P = 0.63), I2 = 0%; Analysis 1.15).
+However, the unequal distribution of studies and participants
+between the subgroups limited the usefulness of this analysis.
+Mortality
+
+We performed a subgroup analysis to test whether the study
+population type modified the effect of DSI compared with sedation
+methods without DSI on mortality. There was no evidence of a
+difference in treatment effect between population subgroups (test
+for subgroup differences: Chi2 = 0.07, df = 1 (P = 0.79), I2 = 0%;
+Analysis 1.16). However, the unequal distribution of studies and
+participants between the subgroups limited the usefulness of this
+analysis.
+Intensive care unit length of stay
+
+We performed a subgroup analysis to test whether the study
+population type modified the effect of DSI compared to sedation
+
+Cochrane Database of Systematic Reviews
+
+management without DSI on ICU length of stay. There was no
+evidence of a difference in treatment effect between population
+subgroups (test for subgroup differences: Chi2 = 0.02, df = 1 (P =
+0.89), I2 = 0%; Analysis 1.17). However, the unequal distribution
+of studies and participants between the subgroups limited the
+usefulness of this analysis.
+According to comparator group
+Duration of mechanical ventilation
+
+We performed a subgroup analysis to test whether the type of
+comparator group (i.e. use of a sedation protocol, usual care, or
+an analgesia-first/no-sedation strategy) modified the effect of DSI
+compared to sedation methods without DSI on the duration of
+mechanical ventilation. There was no evidence of a difference
+in treatment effect between comparator group types (test for
+subgroup differences: Chi2 = 0.43, df = 2 (P = 0.81), I2 = 0%; Analysis
+1.18). However, the unequal distribution of studies and participants
+between the subgroups limited the usefulness of this analysis.
+Mortality
+
+We performed a subgroup analysis to test whether the type
+of comparator group modified the effect of DSI compared with
+sedation methods without DSI on mortality. There was no evidence
+of a difference in treatment effect between comparator group types
+(test for subgroup differences: Chi2 = 2.11, df = 2 (P = 0.35), I2 =
+5.3%; Analysis 1.19). However, the unequal distribution of studies
+and participants between the subgroups limited the usefulness of
+this analysis.
+Intensive care unit length of stay
+
+We performed a subgroup analysis to test whether the type
+of comparator group modified the effect of DSI compared with
+sedation management without DSI on ICU length of stay. There was
+no evidence of a difference in treatment effect between comparator
+group types (test for subgroup differences: Chi2 = 2.58, df = 2 (P =
+0.27), I2 = 22.6%; Analysis 1.20) However, the unequal distribution
+of studies and participants between the subgroups limited the
+usefulness of this analysis.
+According to use of a ventilator-weaning co-intervention
+Duration of mechanical ventilation
+
+We performed a subgroup analysis to test whether the use of
+a ventilator-weaning co-intervention modified the effect of DSI
+compared to sedation methods without DSI on the duration of
+mechanical ventilation. There was no evidence of a difference in
+treatment effect between subgroups (test for subgroup differences:
+Chi2 = 0.99, df = 1 (P = 0.32), I2 = 0%; Analysis 1.21). However,
+the unequal distribution of studies and participants between the
+subgroups limited the usefulness of this analysis.
+Mortality
+
+We performed a subgroup analysis to test whether the use of
+a ventilator-weaning co-intervention modified the effect of DSI
+compared to sedation methods without DSI on mortality. There was
+no evidence of a difference in treatment effect between subgroups
+(test for subgroup differences: Chi2 = 0.18, df = 1 (P = 0.67), I2 =
+0%; Analysis 1.22). However, the unequal distribution of studies and
+participants between the subgroups limited the usefulness of this
+analysis.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Intensive care unit length of stay
+
+Excluding cluster-randomised controlled trials
+
+We performed a subgroup analysis to test whether the use of
+a ventilator-weaning co-intervention modified the effect of DSI
+compared to sedation management without DSI on ICU length of
+stay. There was no evidence of a difference in treatment effect
+between subgroups (test for subgroup differences: Chi2 = 3.58, df
+= 1 (P = 0.06), I2 = 72.1%; Analysis 1.23). However, the unequal
+distribution of studies and participants between the subgroups
+limited the usefulness of this analysis.
+
+We conducted a sensitivity analysis to explore the effects of
+DSI, excluding the lone cluster-randomised controlled trial (Curley
+2015). These results confirm that DSI may reduce mechanical
+ventilation duration compared to sedation methods without DSI
+(MD −0.16 log days, 95% CI −0.31 to −0.02; I2 = 86%, P = 0.03; 17
+studies, 2443 participants; low-certainty evidence; Analysis 3.1).
+These data translate to a geometric mean ratio of 0.86 (95% CI 0.75
+to 0.99) and a relative reduction of 15% (95% CI 2% to 27%).
+
+Sensitivity analyses
+
+Excluding studies with high overall risk of bias
+
+Using unlogged data
+
+We planned to conduct a sensitivity analysis to explore how studies
+with a high overall risk of bias influenced the effect estimate for
+the duration of mechanical ventilation. One study met this criterion
+(Bassuoni 2012), but did not report on the outcome of duration of
+mechanical ventilation. Therefore, we did not conduct this analysis.
+
+We conducted a sensitivity analysis to explore the effects of DSI
+prior to log-transforming data for our critical continuous outcomes.
+The results confirmed that DSI, compared to sedation methods
+without DSI, may reduce the duration of mechanical ventilation
+(SMD −1.69 days, 95% CI −2.78 to −0.58; P = 0.003, I2 = 8%; 17
+studies, 2443 participants; low-certainty evidence; Analysis 2.1),
+and probably reduces ICU length of stay (SMD −1.78 days, 95% CI
+−3.04 to −0.53; P = 0.005, I2 = 59%; 17 studies, 3105 participants;
+moderate-certainty evidence; Analysis 2.2).
+
+Equity assessment
+Given the nature of the intervention – i.e. a life-sustaining treatment
+delivered in an ICU – we did not perform an equity assessment.
+Reporting biases
+A funnel plot of the primary outcome provided little indication of
+asymmetry suggestive of publication bias (Figure 7).
+
+Figure 7. Funnel plot of the main comparison for the outcome of duration of mechanical ventilation
+
+0
+
+SE(MD [log days])
+
+0.1
+
+0.2
+
+0.3
+
+0.4
+
+0.5
+
+MD [log days]
+-2
+
+-1
+
+0
+
+1
+
+2
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+DISCUSSION
+
+Limitations of the review processes
+
+Summary of main results
+
+To minimise the potential for bias in the review process, we strictly
+adhered to procedures outlined by Cochrane, including having two
+review authors independently carry out study eligibility screening,
+data extraction, and assessment of risk of bias [21, 108].
+
+This review is a substantive update of the previous version
+published in 2014 [9]. We included 23 studies with 5987
+participants; after adjusting for the cluster design of one trial, the
+effective sample size was 4910 participants.
+Regarding our critical outcomes, a meta-analysis including 18
+studies indicated that daily sedation interruption (DSI) may reduce
+the duration of mechanical ventilation compared to sedation
+strategies without DSI. This finding was replicated in our sensitivity
+analyses using unlogged data. DSI probably reduces mortality and
+intensive care unit (ICU) length of stay (Summary of findings 1).
+Regarding our important outcomes, DSI probably reduces hospital
+length of stay. In terms of adverse events, DSI may have little to
+no effect on self-removal or accidental removal of the endotracheal
+tube or other invasive lines or catheters, but probably reduces the
+need for tracheostomy. The evidence is very uncertain about the
+effect of DSI on delirium occurrence.
+In terms of total drug doses, the evidence is very uncertain about
+the effect of DSI on total benzodiazepine, fentanyl, and propofol
+doses administered during the ICU admission. DSI probably slightly
+increases the total dose of morphine administered during the ICU
+admission.
+DSI may have little to no effect on health-related quality of life, but
+the evidence is uncertain for the physical health domain and very
+uncertain for the mental health domain.
+
+Limitations of the evidence included in the review
+We judged most studies to be at low risk of bias across all domains
+except performance bias. As outlined in Risk of bias in included
+studies, the nature of sedation management interventions means
+blinding of clinicians is challenging. The outcomes we selected
+for this review were mostly objective in nature and routinely
+documented in medical records by members of the clinical team.
+Therefore, it is unclear how much clinician awareness of the study
+arm may have influenced the effect on these outcomes.
+We used the GRADE approach to judge the evidence certainty. We
+downgraded the evidence certainty for our continuous outcomes
+by one level for statistical heterogeneity amongst studies. For the
+duration of mechanical ventilation, we downgraded by one level for
+imprecision due to wide 95% CIs. For our dichotomous outcomes,
+we downgraded the evidence for mortality and tracheostomy by
+one level for imprecision due to wide 95% CIs. We downgraded the
+evidence for self or accidental removal of the endotracheal tube,
+self or accidental removal of other lines and catheters, and delirium
+by two levels for imprecision: the 95% CIs are wide and include both
+important benefit and harm, as well as the line of no effect.
+Of the 23 studies, only five were conducted in children, with the four
+parallel-group randomised trials recruiting relatively small sample
+sizes. Few studies reported on patient-centred outcomes such as
+delirium occurrence or health-related quality of life. Sixteen studies
+were published in 2016 or earlier, and the findings of these older
+RCTs may not reflect contemporary sedation and other clinical
+practices.
+
+We judged all studies to be at low risk of detection bias, given
+the objective nature of the study outcomes. However, the high
+risk of performance bias and an inability to blind clinicians to
+study allocation could influence clinical decision-making, resulting
+in a decision to extubate earlier than normal, thus shortening
+the critical outcome of duration of ventilation. Conversely, being
+aware of study allocation might also influence a decision to delay
+extubation, thus prolonging ventilation duration.
+We believe we identified all relevant studies through our
+comprehensive search strategy, which was updated and rerun across all databases from inception, in consultation with a
+senior information specialist. We also searched trial databases,
+conference abstracts, reference lists of relevant studies, and
+contacted experts. We attempted to contact several corresponding
+authors to obtain clarification on trial methods.
+
+Agreements and disagreements with other studies or
+reviews
+The most recent systematic review and meta-analysis of DSI in
+adults we identified was published in 2016 [109]. This review
+included only seven studies recruiting 892 participants and found
+no difference in ventilation duration, mortality, or length of
+stay when comparing DSI to sedation practice using a protocol.
+The previous version of our review also found no difference in
+ventilation duration, mortality, length of stay, and the adverse
+events of endotracheal tube or other catheter or line removal [9].
+With the inclusion of more studies on this topic, our review suggests
+there is now low- to moderate-certainty evidence that DSI may
+confer some benefit.
+A 2023 review and critical appraisal of 11 clinical guidelines and care
+bundles identified 15 recommendations in relation to DSI in adults,
+concluding that DSI is a recommended practice, albeit based on
+low-quality evidence [10].
+We identified one 2024 systematic review and meta-analysis of
+DSI in children by Shu Wen Toh and colleagues [110]. This review
+identified six RCTs to 31 October 2023, including 2810 paediatric
+patients. During our record screening, we assessed one study
+included in this review as having compared intermittent versus
+continuous sedation as opposed to a DSI strategy; we therefore
+did not include this study [111]. The Shu Wen Toh review found a
+reduction in the length of ICU stay with DSI but no difference in
+the duration of mechanical ventilation, mortality, adverse events,
+or drug doses, which differs from this review.
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+Compared with other sedation methods, daily sedation
+interruption (DSI) may reduce the duration of mechanical
+ventilation by a clinically important difference of one day in adults.
+We detected a smaller yet still clinically important difference in
+children when we stratified the results by adults and children.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+These findings have implications for intensive care unit (ICU) nurse
+staffing for both adults and children, given that ventilated patients
+require a higher staffing ratio than non-ventilated patients [112].
+DSI probably reduces mortality, although the absolute effect is
+likely to be small. Compared to other sedation methods, DSI
+probably results in a clinically important reduction in length of
+stay of one day for adults in both the ICU and the hospital. Again,
+we detected a smaller yet still potentially clinically important
+difference in both ICU and hospital length of stay for children.
+Any shortening of time spent in intensive care or hospital has
+important implications in terms of reducing the burden on and
+anxiety of parents. Daily sedation interruption may have little to
+no effect on the adverse outcomes of accidental removal of the
+endotracheal tube or other lines or catheters, which are concerns
+for clinicians managing sedation. DSI probably reduces the need for
+tracheostomy. The evidence on the effect of sedation dosing is very
+uncertain. However, DSI probably increases opioid dosing, which
+might either reflect an analgesia-first approach, or alternatively, the
+use of opioids for their sedative effect.
+
+Implications for research
+Further rigorously conducted and adequately powered randomised
+controlled trials are needed to better establish the effects of DSI
+across patient populations and sedation strategies. Future research
+should:
+• clearly define and justify the comparator group to facilitate
+interpretation and comparison of findings across studies;
+• evaluate DSI in children and use multicentre designs with
+adequate sample sizes, as few trials evaluated children and most
+trials were single-centre with relatively small sample sizes;
+• measure delirium and sedative and analgesic drug doses, given
+the potential influence of delirium and medication exposure on
+clinical outcomes;
+• assess outcomes, such as health-related quality of life and total
+drug doses, with a view to informing a comparative analysis of
+the cost of DSI compared with other sedation strategies.
+
+SUPPLEMENTARY MATERIALS
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD009176.pub3.
+Supplementary material 1 Search strategies
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+Supplementary material 4 Characteristics of ongoing studies
+Supplementary material 5 Analyses
+
+Cochrane Database of Systematic Reviews
+
+ADDITIONAL INFORMATION
+Acknowledgements
+Cochrane Emergency and Critical Care Group supported the
+authors in the development of this review update. The following
+people conducted the editorial process for this article:
+• Sign-off Editor (final editorial decision): Prof. Harald Herkner,
+Medical University Vienna, Austria; Emergency and Critical Care
+Review Group;
+• Managing Editor (edited the article, collated peer-reviewer
+comments, and provided editorial guidance to authors):
+Marwah Anas El-Wegoud, Cochrane Central Editorial Service;
+• Editorial Assistant (conducted editorial policy checks, selected
+peer reviewers, and supported the editorial team): Lisa
+Wydrzynski, Cochrane Central Editorial Service;
+• Copy Editor (copy editing and production): Faith Armitage,
+Cochrane Central Production Service;
+• Peer-reviewers (provided comments and recommended an
+editorial decision): Ahmed Fathy Mady, MD Chest Diseases
+Department, Faculty of Medicine, Minia University, Minia, Egypt
+(clinical/content review); Francisca Verdugo-Paiva, Center for
+Integrative Global Oral Health, School of Dental Medicine,
+University of Pennsylvania, Philadelphia, PA (clinical/content
+review); Luis Rafael Moscote-Salazar, AV Healthcare Innovators,
+LLC, Madison, WI (patient and public review); Katharina da Silva
+Lopes, Cochrane Evidence Production and Methods Directorate
+(methods review); Jo Platt, Central Editorial Information
+Specialist (search review).
+We would also like to thank Jane Cracknell (Managing Editor,
+Cochrane Anaesthesia Review Group (CARG)); Nicola Petrucci
+(Content Editor, CARG); Nathan Pace (Statistical Editor); Bronagh
+Blackwood, John P Kress, and Marjolein de Wit (peer reviewers);
+Janet Wale (CARG Consumer Editor); and Elizabeth Uleryk
+(Information Specialist) for their help and editorial advice during
+the preparation of the protocol and the previous version of this
+systematic review.
+We thank Kaitryn Campbell, MSc, MLIS (Campbell Information
+Consulting, ON) for peer review of the MEDLINE search strategy.
+
+Contributions of authors
+Conceiving the review: Lisa Burry (LB), Louise Rose (LR)
+Designing the review: LR, LB
+Co-ordinating the review: LR
+Undertaking manual searches: LR
+
+Supplementary material 6 Data package
+
+Screening search results: LR, Marc Perreault (MP), Becky Skidmore
+(BS)
+
+Supplementary material 7 Data extraction form
+
+Organising retrieval of papers: LR
+Screening retrieved papers against inclusion criteria: LR, MP
+Appraising quality of papers: LR, MP, David Williamson (DW), Iain
+McCullagh (IM), LB
+Abstracting data from papers: LR, DW, IM, MP, LB
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Writing to authors of papers for additional information: LR
+
+Cochrane Database of Systematic Reviews
+
+none
+
+Providing additional data about papers: LR
+
+External sources
+
+Obtaining and screening data on unpublished studies: LR
+
+• none, Other
+
+Data management for the review: LB
+
+None
+
+Entering data into Review Manager: LR
+
+Registration and protocol
+
+RevMan statistical data: LR, Dean Ferguson (DF)
+
+The original review was registered with the Cochrane Database of
+Systematic Reviews, registration number CD009176.
+
+Other statistical analysis not using RevMan: DF, LR
+Entry of data: LR
+Interpretation of data: all
+Statistical inferences: DF, LR
+Writing the review: LR
+
+The original protocol, published in 2011, is available at DOI:
+10.1002/14651858.CD009176.pub1
+The previous (2014) version of the review is available at DOI:
+10.1002/14651858.CD009176.pub2
+
+Data, code and other materials
+
+Declarations of interest
+
+As part of the published Cochrane review, the following is made
+available for download for users of the Cochrane Library (see
+Supplementary material 6): full search strategies for each database;
+full citations of each unique report for all studies included, ongoing,
+or waiting classification, or excluded at the full-text screen, in the
+final review; study data (including the data extraction template),
+including study information, study arms, and study results or
+test data; consensus risk of bias assessments; and analysis data,
+including overall estimates and settings, subgroup estimates,
+and individual data rows. Appropriate permissions have been
+obtained for such use. Analyses and data management were
+conducted within Cochrane’s authoring tool, RevMan, using the
+inbuilt computation methods.
+
+Louise Rose has declared she has no conflict of interest.
+
+Disclosure of artificial intelligence use
+
+David Williamson has declared he has no conflict of interest.
+
+Artificial intelligence was not used in this review update.
+
+Iain J McCullagh has declared he has no conflict of interest.
+
+Notes
+
+Becky Skidmore has declared she has no conflict of interest.
+
+5 December 2014; review amended
+
+Providing guidance on the review: all
+Securing funding for the review: not applicable
+Performing previous work that was the foundation of the present
+study: N/A
+Guarantor for the review: LR
+Author responsible for reading and checking review before
+submission: LR
+
+Marc Perreault has declared he has no conflict of interest.
+Dean Fergusson was a statistician on a multicentre RCT included in
+this review (Mehta 2012). He did not contribute to study selection,
+data extraction, risk of bias assessment, or GRADE assessment for
+this study.
+Lisa Burry is a co-investigator of a multicentre RCT and a pilot trial
+included in this review (Mehta 2012; Mehta 2008). For both studies,
+she did not contribute to study selection, data extraction, risk of
+bias assessment, or GRADE assessment.
+
+Sources of support
+Internal sources
+
+The previously unpublished included study (Nassar 2012) has now
+been published (Nassar 2014). However, all data had been obtained
+from the author at the time of this review's original publication in
+July 2014 [9], and so the results of this amended review remain
+unchanged.
+The following changes have been made to the published review:
+Selective reporting (reporting bias) and other potential sources
+of bias
+Previously, we considered Nassar 2012 to be at unclear risk for both
+types of biases because the study was not yet published, and we
+obtained study details via personal communication with the study's
+author. Nassar 2014 is now published and judged to be at low risk
+for both types of biases.
+
+• none, Other
+
+What's new
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Date
+
+Event
+
+Description
+
+7 October 2026
+
+New citation required and conclusions
+have changed
+
+With an updated search strategy, we added 14 eligible and completed trials to the previous update, including 5 studies conducted in children, bringing the total to 23 trials. Inclusion of data
+from these trials in our meta-analyses has updated our findings.
+Specifically, the evidence indicates DSI may reduce the duration of mechanical ventilation and probably intensive care unit
+length of stay and mortality. It may make little to no difference
+on adverse events related to under-sedation (i.e. accidental removal of the endotracheal tube or other lines or catheters), but
+probably does reduce adverse events related to over-sedation
+(i.e. the need for a tracheostomy).
+DSI probably slightly increases the amount of intravenous morphine administered during an ICU admission, but may make little
+to no difference on intravenous sedatives, although the evidence
+is very uncertain.
+Considering data from 23 completed studies, all critical outcomes were graded as moderate-certainty evidence. Compared
+to the 2014 review, DSI probably results in benefit, including reduced duration of ventilation and ICU stay but probably has little
+to no effect on mortality.
+
+7 October 2026
+
+New search has been performed
+
+New search conducted
+
+History
+Protocol first published: Issue 6, 2011
+Review first published: Issue 7, 2014
+
+Date
+
+Event
+
+Description
+
+17 December 2018
+
+Amended
+
+Editorial team changed to Cochrane Emergency and Critical Care
+
+5 December 2014
+
+Amended
+
+The previously unpublished included study Nassar 2012 has now
+been published. The citation has been updated to reflect this
+change (Nassar 2014), however, all data had been obtained from
+the author at the time of this review's original publication, and
+so the results remain unchanged.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Pham T, Heunks L, Bellani G, Madotto F, Aragao I,
+Beduneau G, et al. Weaning from mechanical ventilation
+in intensive care units across 50 countries (WEAN SAFE): a
+multicentre, prospective, observational cohort study. Lancet
+Respiratory Medicine 2023;11:465-76. [PMID: 36693401]
+2. Blackwood B, Tume LN, Morris KP, Clarke M, McDowell C,
+Hemming K, et al. Effect of a sedation and ventilator liberation
+protocol vs usual care on duration of invasive mechanical
+ventilation in pediatric intensive care units: a randomized
+clinical trial. JAMA 2021;326:401-10. [PMID: 34342620]
+3. Devlin JW, Skrobik Y, Gélinas C, Needham DM, Slooter AJ,
+Pandharipande PP, et al. Clinical practice guidelines for the
+prevention and management of pain, agitation/sedation,
+delirium, immobility, and sleep disruption in adult patients
+in the ICU. Critical Care Medicine 2018;46:e825-e873. [PMID:
+30113379]
+4. Amigoni A, Conti G, Conio A, Corno M, Fazio PC, Ferrero F, et
+al. Recommendations for analgesia and sedation in critically ill
+children admitted to intensive care unit. Journal of Anesthesia,
+Analgesia and Critical Care 2022;2:9. [PMID: 37386540]
+5. Bolesta S, Burry L, Perreault MM, Gélinas C, Smith KE,
+Eadie R, et al; AduLt iatrogEnic withdRawal sTudy in the ICU
+(ALERT-ICU) Study Investigators. International analgesia and
+sedation weaning and withdrawal practices in critically ill
+adults: the Adult Iatrogenic Withdrawal Study in the ICU. Critical
+Care Medicine 2023;51:1502-14. [PMID: 37283558]
+6. Boncyk C, Rolfsen ML, Richards D, Stollings JL, Mart MF,
+Hughes CG, et al. Management of pain and sedation in the
+intensive care unit. BMJ 2024;387:e079789. [PMID: 39653416]
+7. Morales Castro D, Dresser L, Granton J, Fan E.
+Pharmacokinetic alterations associated with critical illness.
+Clinical Pharmacokinetics 2023;62:209-20.
+8. Kress JP, Pohlman AS, O'Connor MF, Hall JB. Daily
+interruption of sedative infusions in critically ill patients
+undergoing mechanical ventilation. New England Journal of
+Medicine 2000;342:1471-7. [PMID: 10816184]
+9. Burry L, Rose L, McCullagh IJ, Fergusson DA, Ferguson ND,
+Mehta S. Daily sedation interruption versus no daily
+sedation interruption for critically ill adult patients requiring
+invasive mechanical ventilation. Cochrane Database of
+Systematic Reviews 2014, Issue 7. Art. No: CD009176. [DOI:
+10.1002/14651858.CD009176.pub2]
+10. Graham ND, Graham ID, Vanderspank-Wright B, Varin MD,
+Nadalin Penno L, Fergusson DA, et al. A systematic review and
+critical appraisal of guidelines and their recommendations
+for sedation interruptions in adult mechanically ventilated
+patients. Australian Critical Care 2023;36:889-901. [PMID:
+36522246]
+11. Smith HA, Besunder JB, Betters KA, Johnson PN,
+Srinivasan V, Stormorken A, et al. 2022 Society of Critical
+Care Medicine clinical practice guidelines on prevention and
+management of pain, agitation, neuromuscular blockade, and
+
+delirium in critically ill pediatric patients with consideration of
+the ICU environment and early mobility. Pediatric Critical Care
+Medicine 2022;23:e74-e110. [PMID: 35119438]
+12. Sneyers B, Henrard S, Laterre PF, Perreault MM, Beguin C,
+Wouters D, et al. Predictors of clinicians' underuse of daily
+sedation interruption and sedation scales. Journal of Critical
+Care 2017;38:182-9. [PMID: 27930995]
+13. Graham ND, Graham ID, Vanderspank-Wright B, Nadalin
+Penno L, Fergusson DA, Squires JE. Factors influencing nurses'
+use of sedation interruptions in a critical care unit: a descriptive
+qualitative study. Joanna Briggs Institute (JBI) Evidence
+Implementation 2024;22:316-29. [PMID: 38533695]
+14. Higgins J, Lasserson T, Chandler J, Tovey D, Thomas J,
+Flemyng E, et al. Methodological Expectations of Cochrane
+Intervention Reviews (MECIR) Standards. Cochrane:
+London, Version August 2023. Available from https://
+community.cochrane.org/mecir-manual.
+15. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. BMJ 2021;372:n71.
+[PMID: 33782057]]
+16. Burry L, Rose L, McCullagh I, Ferguson ND, Ferguson D,
+Mehta S. Daily sedation interruption versus no daily
+sedation interruption for critically ill adult patients requiring
+invasive mechanical ventilation. Cochrane Database of
+Systematic Reviews 2011, Issue 6. Art. No: CD009176. [DOI:
+10.1002/14651858.CD009176]
+17. Playfor S, Bunni L. Sedation in critically ill children. Journal
+of Clinical Medicine 2025;14:6273. [PMID: 40944032]
+18. Bosma KJ, Burns KE, Martin CM, Skrobik Y, Mancebo
+Cortés J, Mulligan S, et al. Proportional-Assist Ventilation
+for minimizing the duration of mechanical ventilation. New
+England Journal of Medicine 2025;393:1088-103. [PMID:
+40513024]
+19. McGowan J, Sampson M, Salzwedel DM, Cogo E, Foerster V,
+Lefebvre C. PRESS peer review of electronic search strategies:
+2015 guideline statement. Journal of Clinical Epidemiology
+2015;75:40-6. [PMID: 27005575]
+20. Covidence. Version accessed prior to September 2026.
+Melbourne, Australia: Veritas Health Innovation, 2025. Available
+at https://www.covidence.org.
+21. Higgins JP, Green S (editors). Cochrane Handbook for
+Systematic Reviews of Interventions Version 5.1.0 [updated
+March 2011]. The Cochrane Collaboration, 2011. Available from
+https://www.cochrane.org/authors/handbooks-and-manuals/
+handbook/archive/v5.1.0.
+22. Review Manager (RevMan). Version 7.2.0. The Cochrane
+Collaboration, 2024. Available at https://revman.cochrane.org.
+23. DeMets DL. Methods for combining randomized clinical
+trials. Statistics in Medicine 1987;6(3):341-50.
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+24. Higgins JP, Eldridge S, Li T (editors). Chapter 23: Including
+variants on randomized trials. In: Higgins JP, Thomas J,
+Chandler J, Cumpston M, Li T, Page MJ, et al (editors). Cochrane
+Handbook for Systematic Reviews of Interventions version 6.3
+(updated February 2022). Cochrane, 2022. Available from
+https://www.cochrane.org/authors/handbooks-and-manuals/
+handbook/archive/v6.3.
+25. Page MJ, Higgins JP, Sterne JA. Chapter 13: Assessing risk
+of bias due to missing results in a synthesis. In: Higgins JP,
+Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al (editors).
+Cochrane Handbook for Systematic Reviews of Interventions
+version 6.3 (updated February 2022). Cochrane, 2022. Available
+from https://www.cochrane.org/authors/handbooks-andmanuals/handbook/archive/v6.3.
+26. Egger M, Davey Smith G, Schneider M, Minder C. Bias
+in meta-analysis detected by a simple, graphical test. BMJ
+1997;315(7109):629-34. [MEDLINE: 9310563]
+27. Deeks JJ, Higgins JP, Altman DG (editors). Chapter 10:
+Analysing data and undertaking meta-analyses. In: Higgins JP,
+Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al (editors).
+Cochrane Handbook for Systematic Reviews of Interventions
+version 6.3 (updated February 2022). Cochrane, 2022. Available
+from https://www.cochrane.org/authors/handbooks-andmanuals/handbook/archive/v6.3.
+28. Wan X, Wang W, Liu J, Tong T. Estimating the sample mean
+and standard deviation from the sample size, median, range
+and/or interquartile range. BMC Medical Research Methodologies
+2014;14:135. [PMID: 25524443]
+29. Bland JM, Altman DG. The use of transformation when
+comparing two means. BMJ 1996;312:1153. [PMID: 8620137]
+30. Guyatt GH, Oxman AD, Kunz R, Vist GE, Falck-Ytter Y,
+Schünemann HJ, et al. What is “quality of evidence” and why is
+it important to clinicians? BMJ 2008;336:995–8.
+31. Blackwood B, Ringrow S, Clarke M, Marshall JC, Connolly B,
+Rose L, et al. A core outcome set for critical care ventilation
+trials. Critical Care Medicine 2019;47:1324-31. [PMID: 31356474]
+32. Curley MA, Wypij D, Watson RS, Grant MJ, Asaro LA,
+Cheifetz IM, et al. Protocolized sedation vs usual care in
+pediatric patients mechanically ventilated for acute respiratory
+failure: a randomized clinical trial. JAMA 2015;313:379-89. [DOI:
+10.1001/jama.2014.18399] [PMID: 25602358]
+33. Curley MA, Gedeit RG, Dodson BL, Amling JK, Soetenga DJ,
+Corriveau CO, et al. Methods in the design and implementation
+of the Randomized Evaluation of Sedation Titration for
+Respiratory Failure (RESTORE) clinical trial. Trials 2018;19:687.
+[PMID: 30558653]
+34. NCT00814099. Sedation management in pediatric
+patients with acute respiratory failure (The RESTORE
+Study). https://clinicaltrials.gov/study/NCT00814099?
+term=NCT00814099&rank=1 (first posted 19 December 2008).
+35. Alkarn AF, Abdelghany MF, Khalafa MG, Kamelb EZ,
+Gadallaa WA. Effects of sedation on clinical, gasometric,
+and respiratory muscle parameters in critically ill chronic
+
+Cochrane Database of Systematic Reviews
+
+obstructive pulmonary disease patients. Egyptian Journal of
+Bronchology 2019;13:328-34. [DOI: 10.4103/ejb.ejb_79_18]
+36. Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S,
+Symianakis A, et al. Daily interruption of sedative infusions
+in an adult medical-surgical intensive care unit: randomized
+controlled trial. Journal of Advanced Nursing 2009;65:1054-60.
+[PMID: 19399980]
+37. ISRCTN69413086. Randomised trial of daily interruption of
+sedative infusions in adult medical-surgical intensive care unit.
+https://trialsearch.who.int/Trial2.aspx?TrialID=ISRCTN69413086
+(first posted 20 March 2006).
+38. Anifantaki S, Prinianakis G, Vitsakssaki E, Katsouli V, Mari S,
+Symianakis A, et al. Daily interruption of sedative infusions
+in an adult medical-surgical intensive care unit: randomized
+controlled trial. In: 103rd Annual Conference of the American
+Thoracic Society, 2007 May 18-23, San Francisco, California.
+2007.
+39. Bassuoni AS, Elgebaly AS, Eldabaa AA, Elhafz AA. Patientventilator asynchrony during daily interruption of sedation
+versus no sedation protocol. Anesthesia: Essays and Researches
+2012;6:151-6. [PMID: 25885608]
+40. Binnekade J, Wilde R, Slooter AJ, Sluijs J, Beenen O,
+Schultz MJ, et al. Multicenter randomized trial of sedation
+using daily wake-up calls, bispectral index or clinical sedation
+scores in a mixed medical-surgical ICU population. Critical Care
+(London, England) 2009;13:P396. [DOI: 10.1186/cc7560]
+41. NL-OMON21083. Costs and effects of strategies to
+prevent oversedation in Intensive Care patients. https://
+onderzoekmetmensen.nl/en/trial/21083 2005.
+42. ISRCTN43010133. Costs and effects of strategies to
+prevent oversedation in Intensive Care patients. https://
+www.isrctn.com/ISRCTN43010133 (first posted 20 December
+2005).
+43. De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized
+trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in medical intensive care unit
+patients. Critical Care (London, England) 2008;12:R70. [PMID:
+18492267]
+44. De Wit M, Gennings C, Jenvey WI, Epstein SK. Randomized
+trial comparing daily interruption of sedation and nursingimplemented sedation algorithm in medical intensive care unit
+patients. In: 102nd Annual Conference of the American Thoracic
+Society, 2006 May 19-24, San Diego, California. 2006:215.
+45. NCT00205517. Sedation and psychopharmacology in
+critical care. https://clinicaltrials.gov/study/NCT00205517 (first
+posted 20 Sept 2006).
+46. Girard TD, Kress JP, Fuchs BD, Thomason JW,
+Schweickert WD, Pun BT, et al. Efficacy and safety of a paired
+sedation and ventilator weaning protocol for mechanically
+ventilated patients in intensive care (Awakening and Breathing
+Controlled trials): a randomised controlled trial. Lancet
+2008;371:126-34. [PMID: 18191684]
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+47. NCT00097630. ABC trial: Awakening and Breathing
+Controlled. https://clinicaltrials.gov/study/NCT00097630 (first
+posted 25 November 2004).
+48. Jackson JC, Girard TD, Gordon SM, Thompson JL,
+Shintani AK, Thomason JW, et al. Long-term cognitive and
+psychological outcomes in the Awakening and Breathing
+Controlled trial. American Journal of Respiratory and Critical
+Care Medicine 2010;182:183-91. [PMID: 20299535]
+49. Guo JY, Deng Q, Guo XS, Liu SQ, Zhang YH, He ZJ, et al.
+Sedation with simulative circadian rhythm in mechanically
+ventilation patients in intensive care unit. Chinese Critical Care
+Medicine 2012;24:402-6. [PMID: 22748455]
+50. Huang JB, Lan CQ, Li HY, Chen L, Pan JG, Chen LL, et al.
+Clinical application and evaluation of an early non-sedation
+protocol for critically ill respiratory patients. Zhonghua Jie He
+He Hu Xi za Zhi (Chinese Journal of Tuberculosis and Respiratory
+Diseases) 2017;40:188-92. [PMID: 28297813]
+51. Kress J, Pohlman A, O'Connor M, Hall J. The impact of daily
+discontinuation of continuous sedative infusions on duration
+of mechanical ventilation and ICU length of stay in critically
+ill patients. American Journal of Respiratory and Critical Care
+Medicine 2000;161:A506.
+52. Kress JP, Gehlbach B, Lacy M, Pliskin N, Pohlman AS,
+et al. The long-term psychological effects of daily sedative
+interruption on critically ill patients. American Journal of
+Respiratory and Critical Care Medicine 2003;168:1457-61. [PMID:
+14525802]
+53. Mehta S, Burry L, Martinez-Motta C, Stewart T, Hallett D,
+McDonald E, et al. A randomized trial of daily awakening in
+critically ill patients managed with a sedation protocol: a pilot
+trial. Critical Care Medicine 2008;36:2092-9. [PMID: 18552687]
+54. Ethier C, Burry L, Martinez-Motta C, Tirgari S, Jiang D,
+McDonald E, et al. Recall of intensive care unit stay in patients
+managed with a sedation protocol or a sedation protocol with
+daily sedative interruption: a pilot study. Journal of Critical Care
+2011;26:127-32. [PMID: 20889289]
+55. Mehta S, Burry L, Cook D, Fergusson D, Steinberg M,
+Granton J, et al. Daily sedation interruption in mechanically
+ventilated critically ill patients cared for with a sedation
+protocol: a randomized controlled trial. Journal of the American
+Medical Association 2012;308:1985-92. [PMID: 23180503]
+56. Mehta S, Burry L, Cook DJ, Steinberg M, Fergusson D,
+Hebert P, et al. SLEAP: a multicenter randomized trial of daily
+awakening in critically ill patients being managed with a
+sedation protocol. American Journal of Respiratory and Critical
+Care Medicine 2012;185:Meeting Abstracts.
+57. Mehta S, Devlin J, Skrobik Y, Meade M, Cook D, Fergusson D,
+et al. Delirium, sub-syndromal delirium, antipsychotic use,
+and associated clinical outcomes in critically ill mechanically
+ventilated patients enrolled in the SLEAP multicenter
+randomized trial. Intensive Care Medicine 2012;38:S128-S129.
+58. NCT00675363. Daily sedative interruption in critically ill
+patients being managed with a sedation protocol (SLEAP).
+
+Cochrane Database of Systematic Reviews
+
+https://clinicaltrials.gov/study/NCT00675363 (first posted 9 May
+2008).
+59. Rose L, Fitzgerald E, Cook D, Kim S, Steinberg M, Devlin JW,
+et al. Clinician perspectives on protocols designed to minimize
+sedation. Journal of Critical Care 2015;30:348-52. [PMID:
+25466317]
+60. Burry L, Cook D, Herridge M, Devlin JW, Fergusson D,
+Meade M, et al. Recall of ICU stay in patients managed with a
+sedation protocol or a sedation protocol with daily interruption.
+Critical Care Medicine 2015;43:2180-90. [PMID: 26181221]
+61. Mehta S, Meade M, Burry L, Mallick R, Katsios C,
+Fergusson D, et al. Variation in diurnal sedation in mechanically
+ventilated patients who are managed with a sedation protocol
+alone or a sedation protocol and daily interruption. Critical Care
+(London, England) 2016;20:233. [PMID: 27480314]
+62. Mehta S, Cook D, Meade M, Mallick R, Fergusson D,
+Herridge M, et al. Recall of ICU stay in mechanically ventilated
+patients managed with a sedation protocol or a sedation
+protocol with daily interruption: results of the SLEAP
+multicenter randomized trial. Intensive Care Medicine
+2013;39:S468-S469.
+63. Nassar AP Jr, Park M. Daily sedative interruption versus
+intermittent sedation in mechanically ventilated critically ill
+patients: a randomized trial. Annals of Intensive Care 2014;4:14.
+[PMID: 24900938]
+64. Olsen HT, Nedergaard HK, Strøm T, Oxlund J, Wian KA,
+Ytrebø LM, et al. Nonsedation or light sedation in critically
+ill, mechanically ventilated patients. New England Journal of
+Medicine 2020;382:1103-11. [PMID: 32068366]
+65. Toft P, Olsen HT, Jørgensen HK, Strøm T, Nibro HL, Oxlund J,
+et al. Non-sedation versus sedation with a daily wake-up trial in
+critically ill patients receiving mechanical ventilation (NONSEDA
+Trial): study protocol for a randomised controlled trial. Trials
+2014;15:499. [PMID: 25528350]
+66. Nedergaard HK, Jensen HI, Lauridsen JT, Sjøgaard G, Toft P.
+Non-sedation versus sedation with a daily wake-up trial in
+critically ill patients receiving mechanical ventilation--effects on
+physical function: study protocol for a randomized controlled
+trial: a substudy of the NONSEDA trial. Trials 2015;16:310. [PMID:
+26201718]
+67. Oto J, Yamamoto K, Koike S, Imanaka H, Nishimura M.
+Effect of daily sedative interruption on sleep stages of
+mechanically ventilated patients receiving midazolam by
+infusion. Anaesthesia and Intensive Care 2011;39:392-400.
+[PMID: 21675058]
+68. Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK,
+Youssef F, et al. Analgesia-first sedation in critically ill adults: a
+U.S. pilot, randomized controlled trial. Journal of Critical Care
+2019;53:107-13. [PMID: 31228760]
+69. Tanios M, Nguyen HM, Park H, Mehta S, Epstein SK,
+Youssef F, et al. Analgesia-first sedation, protocol-directed
+sedation (PS), or PS with daily sedative interruption in
+mechanically ventilated adults: a 3-arm pilot RCT. In: Annual
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Conference of the American Thoracic Society, 2018 May 18-23,
+San Diego, California. 2018:A197.
+70. NCT02219659. Pilot study on pairing sedation strategies
+and weaning. https://clinicaltrials.gov/expert-search?
+term=NCT02219659 (first posted 19 August 2014).
+71. Weisbrodt L, McKinley S, Marshall A, Cole L, Seppelt I,
+Delaney A. Daily interruption of sedation in patients receiving
+mechanical ventilation. American Journal of Critical Care
+2011;20:e90-8. [PMID: 21724628]
+72. ACTRN12605000043639. A randomised, placebo controlled,
+trial evaluating the impact of a routine daily interruption,
+versus adhoc interruption, to continuous infusion of sedatives
+in mechanically ventilated patients on length of mechanical
+ventilation and 6 month psychological outcome. https://
+preprod.anzctr.org.au/Trial/Registration/TrialReview.aspx?id=7
+(first posted 26 July 2005).
+73. Xu J, Zhang X, Haian TC. Influence of daily wake-up
+intervention model on clinical effect and adverse events in
+patients with mechanical ventilation and sedation therapy.
+Chinese Nursing Research 2016;23:2842-5. [DOI: 10.3969/
+j.issn.1009-6493.2016.23.009 ]
+74. Yilmaz C, Kelebek Girgin N, Ozdemir N, Kutlay O. The
+effect of nursing-implemented sedation on the duration of
+mechanical ventilation in the ICU [Yogun bakim unitesinde
+mekanik ventilasyon suresi uzerine hemsire kontrollu
+sedsyonun etkisi]. Turkish Journal of Trauma & Emergency
+Surgery 2010;16:521-6. [PMID: 21153945]
+75. Azis H, Triratna S, Bahar E. Continuous sedation vs. daily
+sedation interruption in mechanically-ventilated children.
+Paediatrica Indonesiana 2016;56:19-23. [DOI: 10.14238/
+pi56.1.2016.19-23]
+76. Gupta K, Gupta VK, Jayashree M, Singhi S. Randomized
+controlled trial of interrupted versus continuous sedative
+infusions in ventilated children. Pediatric Critical Care Medicine
+2012;13:131-5. [PMID: 21283046]
+77. Verlaat CW, Heesen GP, Vet NJ, De Hoog M, Van der
+Hoeven JG, Kox M, et al. Randomized controlled trial of daily
+interruption of sedatives in critically ill children. Paediatric
+Anaesthesia 2014;24:151-6. [PMID: 23980693]
+78. NCT00441506. Effects of daily interruption of sedatives
+in critically ill children. https://clinicaltrials.gov/study/
+NCT00441506 (first posted 1 March 2007).
+79. Vet NJ, De Wildt SN, Verlaat CW, Knibbe CA, Mooij MG,
+Van Woensel JB, et al. A randomized controlled trial of daily
+sedation interruption in critically ill children. Intensive Care
+Medicine 2016;42:233-44. [PMID: 26602782]
+80. Vet NJ, De Wildt SN, Verlaat CW, Knibbe CA, Mooij MG,
+Hop WC, et al. Daily interruption of sedation in critically ill
+children: study protocol for a randomized controlled trial. Trials
+2014;15:55. [PMID: 24524204]
+81. Vet NJ, De Wildt SN, Verlaat CW, Mooij MG, Tibboel D,
+De Hoog M, et al. Short-term health-related quality of life of
+
+Cochrane Database of Systematic Reviews
+
+critically ill children following daily sedation interruption.
+Pediatric Critical Care Medicine 2016;17:e513-e520. [PMID:
+27662565]
+82. NL-OMON25319. Daily interruption of sedation in critically
+ill children. https://trialsearch.who.int/Trial2.aspx?TrialID=NLOMON25319 (first posted 28 September 2009).
+83. Ramsay MA, Savege TM, Simpson BR, Goodwin R.
+Controlled sedation with alphaxalone-alphadolone. BMJ
+1974;2:656-9. [PMID: 4835444]
+84. Ista E, Van Dijk M, Tibboel D, De Hoog M. Assessment of
+sedation levels in pediatric intensive care patients can be
+improved by using the COMFORT "behavior" scale. Pediatric
+Critical Care Medicine 2005;6:58-63. [PMID: 15636661]
+85. Brook AD, Ahrens TS, Schaiff R, Prentice D, Sherman G,
+Shannon W, et al. Effect of a nursing-implemented sedation
+protocol on the duration of mechanical ventilation. Critical Care
+Medicine 1999;27:2609-15. [PMID: 10628598]
+86. Chanques G, Conseil M, Roger C, Constantin, JM, Prades A,
+et al. Immediate interruption of sedation compared with usual
+sedation care in critically ill postoperative patients (SOSVentilation): a randomised, parallel-group clinical trial. Lancet
+Respiratory Medicine 2017;5:795-805. [PMID: 28935558]
+87. de Jonghe B Aboab J, Aissaoui N, Annane D, Audoin C,
+Baudel JL et al. Impact of oversedation prevention in ventilated
+critically ill patients: a randomized trial-the AWARE study.
+Annals of Intensive Care 2018;8:93. [PMID: 30242747]
+88. Trial registration number CTRI/2025/05/087461.
+Comparison of efficacy of dexmedetomidine vs midazolam
+for sedation in children on mechanical ventilation. https://
+trialsearch.who.int/Trial2.aspx?TrialID=CTRI/2025/05/087461
+First posted: 23rd May 2025.
+89. Trial registration number NCT05564754. Sedation,
+temperature and pressure after cardiac arrest and resuscitation.
+https://clinicaltrials.gov/expert-search?term=NCT05564754 First
+posted: 3rd October 2022.
+90. Trial registration number NCT06991777. Precision sedation
+in intensive care (SENSE). https://clinicaltrials.gov/study/
+NCT06991777?term=NCT06991777&rank=1 First posted 28th
+May 2025.
+91. Shehabi Y, Forbes AB, Arabi Y, Bass F, Bellomo R, Kadiman
+S et al. The SPICE III study protocol and analysis plan: a
+randomised trial of early goaldirected sedation compared with
+standard care in mechanically ventilated patients. Critical Care
+Resuscitation 2017;19:318-26. [PMID: 29202258]
+92. Trial registration number NCT03181620. Sedation
+administration timing: intermittent dosing reduces time
+to extubation (SATIRE). https://clinicaltrials.gov/study/
+NCT03181620 First posted: 9th June 2017.
+93. Tiacharoen D, Lertbunrian R, Veawpanich J,
+Suppalarkbunlue N, Anantasit N. Protocolized sedative
+weaning vs usual care in pediatric critically ill patients: a pilot
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+randomized controlled trial. Indian Journal of Critical Care
+Medicine 2020;24:451-8. [PMID: 32863639]
+94. Treggiari MM, Romand JA, Yanez ND, Deem SA, Goldberg J,
+Hudson L, et al. Randomized trial of light versus deep sedation
+on mental health after critical illness. Critical Care Medicine
+2009;37:2527-34. [PMID: 19602975]
+95. NCT00221520. Trial on the efficacy of sedation in
+mechanically ventilated critically ill patients. https://
+clinicaltrials.gov/study/NCT00221520 First posted: 11th January
+2007.
+96. Caroleo S, Vuoto D, Bruno O, Tropea FA, Amantea B.
+Analgo-sedation (AS) versus sedo-analgesia (SA) in patient
+with subarachnoid hemorrhage (SAH): A prospective and
+randomized study. In: Intensive Care Medicine. Vol. 37.
+2011:S32. [PMID: 21905295]
+97. Carson SS, Kress JP, Rodgers JE, Vinayak A, CampbellBright S, Levitt J, et al. A randomized trial of intermittent
+lorazepam versus propofol with daily interruption in
+mechanically ventilated patients. Critical Care Medicine
+2006;34:1326-32. [PMID: 16540958]
+98. Carson SS, Kress JP, Rodgers JE, Vinayak A, CampbellBright S, Levitt J, et al. A randomized trial of intermittent
+lorazepam versus propofol with daily interruption in
+mechanically ventilated patients. In: 101st Conference of
+the American Thoracic Society, 2005 May 20 -25, San Diego,
+California. 2005:Meeting abstracts.
+99. Gelvez J, Thompson L. Feasibility of a novel sedation
+interruption protocol (cycling) in pediatric patients during
+mechanical ventilation. In: Critical Care Medicine. Vol. 40.
+2012:282.
+100. Trial registration number NCT01333059. Cycling
+of sedative infusions in critically ill pediatric patients.
+https://clinicaltrials.gov/study/NCT01333059?
+term=NCT01333059&rank=1 First posted 11th April 2011.
+101. Kaila M, Everingham K, Lapinlampi P, Peltola P,
+Sarkela MO, Uutela Kimmo et al. A randomized controlled
+proof-of-concept trial of early sedation management
+using Responsiveness Index monitoring in mechanically
+ventilated critically ill patients. Critical Care (London, England)
+2015;19:333. [PMID: 26370687]
+102. Ruokonen E, Parviainen I, Jakob S, Nunes S, Kaukonen M,
+Shepherd S, et al. Dexmedetomidine versus propofolmidazolam for long-term sedation during mechanical
+ventilation. Intensive Care Medicine 2009;35:282-90. [PMID:
+18795253]
+103. Trial registration number EUCTR2005-002541-39FI. A prospective, multi-centre, randomised, double-
+
+blind comparison of intravenous Dexmedetomidine with
+Propofol/Midazolam for continuous sedation (24 hours to
+14 days) of ventilated patients in intensive care unit. https://
+trialsearch.who.int/Trial2.aspx?TrialID=EUCTR2005-002541-39FI First posted: 21sy July 2005.
+104. Shahabi M, Yousefi H, Yazdannik AR; Alikiaii Babak.
+The effect of daily sedation interruption protocol on early
+incidence of ventilator-associated pneumonia among patients
+hospitalized in critical care units receiving mechanical
+ventilation. Iranian Journal of Nursing and Midwifery Research
+2016;21:541-6. [PMID: 27904641]
+105. Strom T, Martinussen T, Toft P. A protocol of no sedation
+for critically ill patients receiving mechanical ventilation:
+a randomised trial. Lancet 2010;375(9713):475-80. [PMID:
+20116842]
+106. Luna Torres N, Salinas Selaya J, Hernandez
+Hernandez M. Effectiveness of implementing a sedation
+and weaning protocol in the pediatric intensive care unit.
+In: Pediatric Critical Care Medicine. Vol. 22. 2021:59. [DOI:
+10.1097/01.pcc.0000738544.14478.24]
+107. Trial registration number: NCT00714194. Effect of
+daily interruption of continuous dedation on delirium, sleep
+perception in intensive care unit (ICU) patients (ICUDelirium).
+https://clinicaltrials.gov/study/NCT00714194 First posted: 16th
+June 2008.
+108. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, et al (editors). Cochrane Handbook for Systematic
+Reviews of Interventions version 6.3 (updated February 2022).
+Cochrane, 2022. Available from https://www.cochrane.org/
+authors/handbooks-and-manuals/handbook/archive/v6.3.
+109. Nassar AP, Park M. Sedation protocols versus daily
+sedation interruption: a systematic review and meta-analysis.
+Revista Brasileira de Terapia Intensiva 2016;28:444-51. [PMID:
+28099642]
+110. Shu Wen Toh T, Pravin RR, Ho KH, Sultana R, Couban R,
+Choong K, et al. Daily sedation interruption vs continuous
+sedation in pediatric patients receiving mechanical ventilation:
+a systematic review and meta-analysis. JAMA Network Open
+2024;7:e2426225.
+111. Penk JS, Lefaiver CA, Brady CM, Steffensen CM,
+Wittmayer K. Intermittent versus continuous and intermittent
+medications for pain and sedation after pediatric cardiothoracic
+surgery; a randomized controlled trial. Critical Care Medicine
+2018;46:123-9.
+112. Faculty of Intensive Care Medicine, Intensive Care Society.
+Guidelines for the provision of intensive care services. https://
+ficm.ac.uk/sites/default/ files/gpics-v2.pdf; 2019 (accessed prior
+to 15 September 2026).
+
+ADDITIONAL TABLES
+Table 1. Overview of synthesis and included studies conducted in adults
+Study; country of con-
+
+Study design
+
+Population
+
+Key intervention detail
+
+Key control detail
+
+Outcome domains with available data
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of synthesis and included studies conducted in adults (Continued)
+duct; ICU
+type
+
+(sample size:
+intervention/control
+
+Alkarn 2019;
+Egypt; respiratory ICU
+
+RCT
+
+97 adults
+(with chronic obstructive
+pulmonary
+disease): 50
+intervention/47 control
+
+Daily interruption of sedative
+infusions
+
+No-sedation protocol
+with boluses of sedation (midazolam) given only if needed. After three bolus doses,
+an IV infusion was commenced.
+
+Did not report outcome domains
+of relevance to the review.
+
+Anifantaki
+2009; Greece;
+single medical-surgical
+ICU
+
+RCT
+
+97 adults:
+49 intervention/48 control
+
+Nurse-implemented protocol of daily interruption of
+sedative infusions
+
+Usual sedation management as directed by
+the ICU team. Continuous intravenous sedation to achieve a Ramsay sedation scale score
+of 3 to 5
+
+Duration of mechanical ventilation
+Length of ICU stay
+Length of hospital stay
+Mortality
+Drug exposure
+
+Bassuoni
+2012; Egypt;
+single surgical
+ICU
+
+RCT
+
+Binnekade
+2009; the
+Netherlands:
+multi-centre
+mixed medical-surgical
+ICUs
+
+RCT
+
+230 adults:
+96 intervention/95 control
+
+Daily sedative
+interruption of
+continuous IV
+sedatives
+
+Protocolised sedation
+
+617 adults:
+201 intervention/202 control 1/210 control 2
+
+Daily sedation
+interruption
+
+Two control groups:
+control 1 – sedation
+guided by bispectral index; control 2 – usual
+care without daily interruption or use of bispectral index
+
+Mortality
+Drug doses
+Delirium
+Duration of mechanical ventilation
+ICU LOS
+Accidental removal of indwelling
+devices
+Hospital LOS
+90-day mortality
+
+De Wit 2008;
+USA; single
+medical ICU
+
+RCT
+
+74 adults:
+36 intervention/38 control
+
+Daily sedation
+interruption
+
+Usual sedation management without DSI
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+Mortality (ICU and hospital)
+
+Girard 2008;
+USA; 4 medical-surgical
+ICUs
+
+RCT
+
+336 adults:
+167 intervention/168 control
+
+Daily sedation interruption consisting of interruption of all sedatives and analgesics. Analgesics needed
+for active pain
+were continued.
+
+Usual sedation management
+
+Duration of mechanical ventilation
+ICU LOS
+Mortality (28-day and 1 year)
+Drug exposure
+Tracheostomy
+Self-extubation
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of synthesis and included studies conducted in adults (Continued)
+Delirium
+HRQoL
+Guo 2012; China; mixed ICU
+
+Huang 2017;
+China; single
+respiratory
+ICU
+
+RCT
+
+RCT
+
+90 adults:
+30 intervention/30 control 1/30 control 2
+
+70 adults:
+35 intervention/35 control
+
+Daily sedation
+interruption of
+continuous infusions
+
+Daily sedation
+interruption
+
+Two control groups:
+control 1 – sedation adjusted to different Ramsay score targets during the day and night
+to mirror circadian
+rhythm;
+
+Duration of mechanical ventilation
+
+control 2: usual care
+consisting of continuous sedative infusions
+targeting a Ramsay
+score of 3 with no DSI
+
+Mortality
+
+Routine continuous IV
+sedation for 24 hours,
+then discontinued and
+bolus sedation only
+when indicated
+
+Duration of mechanical ventilation
+
+ICU LOS
+Total sedative drug dose
+Accidental extubation
+
+ICU LOS
+Hospital LOS
+Total sedative drug dose
+ICU and hospital mortality
+Accidental extubation
+Tracheostomy
+
+Kress 2000;
+USA; single
+medical ICU
+
+RCT
+
+128 adults:
+57 intervention/61 control
+
+Daily sedation
+
+Usual sedative management
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+Mortality (hospital)
+Accidental endotracheal tube or
+catheter removal
+Tracheostomy
+Drug exposure
+HRQoL
+
+Mehta 2008;
+Canada; 3
+medical-surgical ICUs
+
+RCT
+
+65 adults:
+33 intervention/33 control
+
+Daily interruption of continuous infusions of
+sedatives and
+analgesics
+
+Protocolised sedation
+with no daily sedation
+interruption
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+ICU and hospital mortality
+Tracheostomy
+Self-extubation or catheter removal
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of synthesis and included studies conducted in adults (Continued)
+Sedative and analgesic drug exposure
+Mehta 2012;
+Canada; 16
+medical-surgical ICUs
+
+RCT
+
+423 adults:
+214 intervention/209 control
+
+Daily sedation
+interruption
+with protocolised sedation
+that prioritised
+pain assessment
+
+Protocolised sedation
+that prioritised pain assessment but without
+DSI
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+ICU and hospital mortality
+Tracheostomy
+Self-extubation or catheter removal
+Sedative and analgesic drug exposure
+
+Nassar 2014;
+Brazil, single
+medical-surgical ICU
+
+RCT
+
+60 adults:
+30 intervention/30 control
+
+Daily sedation
+interruption
+of continuous
+sedative and
+analgesia infusions
+
+Intermittent sedation
+without daily interruption
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+ICU and hospital mortality
+Self-extubation or unplanned
+withdrawal of catheters
+Delirium
+Drug exposure
+
+Olsen 2020;
+Denmark,
+Norway, and
+Sweden; 8
+mixed ICUs
+
+RCT
+
+700 adults:
+349 intervention/351 control
+
+Daily sedation
+interruption
+
+Analgesia first, with bolus analgesia and sedation used only if analgesia and non-pharmacological interventions
+were ineffective
+
+Ventilator-free days (day 28)
+ICU LOS
+Hospital LOS
+Total sedative and analgesia drug
+doses
+Mortality (28- and 90-day)
+Accidental extubation or line removal
+
+Oto 2011;
+Japan; single
+mixed ICU
+
+RCT
+
+22 adults:
+11 intervention/11 control
+
+Daily sedation
+interruption
+
+Usual care consisting of
+continuous sedative infusion
+
+Did not report outcome domains
+of relevance to the review
+
+Tanios 2019;
+USA; single
+mixed ICU
+
+RCT
+
+90 adults:
+31 intervention/18 control 1; 27/30
+control 2
+
+Daily sedation
+interruption
+with a sedation
+protocol
+
+Two control groups:
+control 1 – protocol-directed sedation without
+DSI;
+
+Ventilator-free days to day 28
+
+control 2 – analgesia-first sedation
+
+ICU LOS
+Hospital LOS
+Total sedative and analgesia drug
+doses
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of synthesis and included studies conducted in adults (Continued)
+ICU and 28-day mortality Adverse events: unplanned extubation, delirium, use of physical restraints
+Weisbrodt
+2011; Australia; 2 medical-surgical-trauma
+ICUs
+
+RCT
+
+50 adults:
+26 intervention/24 control
+
+Daily interruption of sedation
+and analgesia
+infusions for up
+to 6 hours
+
+Usual sedation management without daily
+interruption
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+ICU and 6-month mortality
+Tracheostomy
+Self-extubation
+Drug exposure
+
+Xu 2016; China; single
+mixed ICU
+
+RCT
+
+84 adults:
+42 intervention/42 control
+
+Daily sedation
+interruption
+
+Usual sedation management
+
+Duration of mechanical ventilation
+Sedation drug doses
+Accidental extubation
+
+Yilmaz 2010;
+Turkey; single
+medical-surgical ICU
+
+RCT
+
+50 adults:
+25 intervention/25 control
+
+Daily interruption of sedative
+infusions
+
+Nurse-implemented sedation protocol without
+daily interruption
+
+Duration of mechanical ventilation
+Duration of sedation
+ICU LOS
+Mortality
+Tracheostomy
+Self-extubation or catheter removal
+Cardiac events
+Drug exposure
+
+DSI: daily sedation interruption; HRQoL: health-related quality of life; ICU: intensive care unit; IV: intravenous; LOS: length of stay; RCT:
+randomised controlled trial
+
+Table 2. Overview of synthesis and included studies conducted in children
+Study; country of conduct;
+ICU type
+
+Study design
+
+Population
+(sample size:
+intervention/control)
+
+Key intervention
+detail
+
+Key control
+detail
+
+Outcome domains with available
+data
+
+Azis 2016; Indonesia; single
+mixed paediatric ICU
+
+RCT
+
+50 children: 22
+intervention/18
+control
+
+Daily sedation interruption
+
+Protocolised
+sedation without daily interruption
+
+Duration of mechanical ventilation
+Adverse events: accidental or selfextubation or removal of other medical equipment
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+34
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 2. Overview of synthesis and included studies conducted in children (Continued)
+Curley 2015;
+USA; 31 paediatric ICUs
+
+Gupta 2012;
+India; single
+mixed paediatric ICU
+
+Cluster-RCT
+
+RCT
+
+2449 children
+– adjusted size
+1372: 686 intervention/686
+control
+
+102 children: 46
+intervention/56
+control
+
+Daily sedation interruption (arousal
+assessment) in children unresponsive to stimulation;
+modified arousal
+(sedative infusions
+reduced to 50%) in
+children responsive
+to noxious stimuli
+
+Usual sedation management without
+DSI
+
+Daily sedation interruption
+
+Protocolised
+sedation without DSI
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+Hospital mortality
+Accidental extubation
+Tracheostomy
+Duration of mechanical ventilation
+ICU LOS
+Total sedative drug dose
+Accidental extubation
+Mortality
+
+Verlaat 2014;
+the Netherlands; single
+mixed paediatric ICU
+
+RCT
+
+Vet 2016; the
+Netherlands;
+3 mixed paediatric ICUs
+
+RCT
+
+30 children: 15
+intervention/15
+control
+
+Daily sedation interruption
+
+Usual care
+without DSI
+
+Duration of mechanical ventilation
+ICU LOS
+Accidental extubation or line removal
+
+129 children: 66
+intervention/63
+control
+
+Daily sedation interruption using a
+sedation protocol
+
+Protocolised
+sedation without DSI
+
+Duration of mechanical ventilation
+ICU LOS
+Hospital LOS
+30-day mortality
+Accidental extubation
+Tracheostomy
+Use of physical restraints
+Sedative drug use
+
+DSI: daily sedation interruption; ICU: intensive care unit; IV: intravenous; RCT: randomised controlled trial
+
+Daily sedation interruption versus no daily sedation interruption for critically ill adults and children requiring invasive mechanical
+ventilation (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+35
+
+

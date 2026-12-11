@@ -1,0 +1,6110 @@
+Cochrane
+Library
+Cochrane Database of Systematic Reviews
+
+Early erythropoiesis-stimulating agents in preterm or lowbirthweight infants (Review)
+Anarna K, Fiander M, Mitra S, Supported by the Cochrane Neonatal Group
+
+Anarna K, Fiander M, Mitra S, Supported by the Cochrane Neonatal Group.
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants.
+Cochrane Database of Systematic Reviews 2026, Issue 5. Art. No.: CD004863.
+DOI: 10.1002/14651858.CD004863.pub7.
+
+www.cochranelibrary.com
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+TABLE OF CONTENTS
+ABSTRACT.....................................................................................................................................................................................................
+PLAIN LANGUAGE SUMMARY.......................................................................................................................................................................
+SUMMARY OF FINDINGS..............................................................................................................................................................................
+BACKGROUND..............................................................................................................................................................................................
+OBJECTIVES..................................................................................................................................................................................................
+METHODS.....................................................................................................................................................................................................
+Figure 1..................................................................................................................................................................................................
+RESULTS........................................................................................................................................................................................................
+Figure 2..................................................................................................................................................................................................
+Figure 3..................................................................................................................................................................................................
+Figure 4..................................................................................................................................................................................................
+DISCUSSION..................................................................................................................................................................................................
+AUTHORS' CONCLUSIONS...........................................................................................................................................................................
+SUPPLEMENTARY MATERIALS.....................................................................................................................................................................
+ADDITIONAL INFORMATION.........................................................................................................................................................................
+REFERENCES................................................................................................................................................................................................
+ADDITIONAL TABLES....................................................................................................................................................................................
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+3
+5
+7
+7
+7
+10
+12
+13
+14
+17
+21
+23
+23
+23
+28
+34
+
+i
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[Intervention Review]
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight
+infants
+Kia Anarna1, Michelle Fiander2, Souvik Mitra1a, Supported by the Cochrane Neonatal Group
+1Division of Neonatology, Department of Pediatrics, University of British Columbia, Vancouver, Canada. 2Cochrane Neonatal Group,
+
+Burlington, VT, USA
+aORCID iD: https://orcid.org/0000-0002-7477-7264
+
+Contact: Souvik Mitra, souvik.mitra@cw.bc.ca.
+Editorial group: Cochrane Central Editorial Service.
+Publication status and date: New search for studies and content updated (conclusions changed), published in Issue 5, 2026.
+Citation: Anarna K, Fiander M, Mitra S, Supported by the Cochrane Neonatal Group. Early erythropoiesis-stimulating agents
+in preterm or low-birthweight infants. Cochrane Database of Systematic Reviews 2026, Issue 5. Art. No.: CD004863. DOI:
+10.1002/14651858.CD004863.pub7.
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+ABSTRACT
+Rationale
+Preterm and low-birthweight infants are at risk of anemia due to a variety of factors, including low levels of erythropoietin. They may
+therefore benefit from erythropoiesis-stimulating agents (ESAs). However, controversy remains about their effectiveness and safety, not
+only in reducing blood transfusions but also in improving clinical outcomes.
+Objectives
+To assess the benefits and harms of early administration of ESAs in preterm or low-birthweight infants.
+Search methods
+We searched CENTRAL, MEDLINE, Embase, Scopus, DOAJ, and trial registries to 31 March 2025, and checked the reference lists of studies
+and systematic reviews for potentially relevant studies.
+Eligibility criteria
+Randomized controlled trials (RCTs) comparing early (initiated before eight days of life) ESAs (erythropoietin or darbepoetin) to placebo
+or no intervention among preterm (< 37 weeks' gestation) or low-birthweight (< 2500 g) infants.
+Outcomes
+Outcomes included mortality during initial hospital stay (all-cause mortality), moderate to severe neurodevelopmental impairment (NDI)
+at 18 to 26 months' corrected age, proportion of infants exposed to one or more red blood cell (RBC) transfusions, retinopathy of
+prematurity (ROP), necrotizing enterocolitis (NEC), and severe intraventricular hemorrhage (sIVH).
+Risk of bias
+We used the Cochrane RoB 1 tool to assess risk of bias.
+Synthesis methods
+We performed data collection and analyses according to the methods of Cochrane Neonatal (fixed-effect meta-analysis using the inversevariance method). We analyzed categorical data using risk ratio (RR) and continuous data using mean difference (MD), and reported the
+95% confidence interval (CI) on all estimates. We used GRADE to assess the certainty of evidence.
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+1
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Included studies
+We included 37 studies (n = 6724), five (n = 3052) of which are new. Two studies (n = 752) investigated darbepoetin, and 35 studies (n =
+5972) investigated erythropoietin.
+Synthesis of results
+ESAs compared to placebo or no intervention
+Mortality: ESAs probably result in little to no difference in mortality during initial hospital stay (RR 0.93, 95% CI 0.80 to 1.09; I2 = 0%; 24
+studies, 5217 participants; moderate-certainty evidence). Subgroup analysis suggests that early use of erythropoietin probably results in
+little to no difference in mortality (RR 0.91, 95% CI 0.77 to 1.09; I2 = 0%; 23 studies, 4505 participants), and early use of darbepoetin probably
+results in little to no difference in mortality (RR 1.00, 95% CI 0.71 to 1.43; I2 = 0%; 2 studies, 712 participants).
+NDI: ESAs may reduce moderate to severe NDI at 18 to 26 months’ corrected age (RR 0.81, 95% CI 0.68 to 0.95; I2 = 86%; 3 studies, 1707
+participants; low-certainty evidence). Subgroup analysis suggests that early use of erythropoietin may reduce moderate to severe NDI at
+18 to 26 months’ corrected age (RR 0.79, 95% CI 0.66 to 0.95; I2 = 93%; 2 studies, 1239 participants), while early use of darbepoetin may
+result in little to no difference in moderate to severe NDI at 18 to 26 months’ corrected age (RR 0.87, 95% CI 0.59 to 1.28; I2 not applicable;
+1 study, 468 participants).
+Transfusions: ESAs may reduce the proportion of infants exposed to one or more RBC transfusions (RR 0.79, 95% CI 0.76 to 0.83; I2 = 56%; 21
+studies, 3507 participants; low-certainty evidence). Subgroup analysis suggests that erythropoietin may reduce the proportion of infants
+exposed to one or more RBC transfusions (RR 0.80, 95% CI 0.76 to 0.84; I2 = 56%; 20 studies, 2795 participants); darbepoetin may reduce
+the proportion of infants exposed to one or more RBC transfusions (RR 0.75, 95% CI 0.68 to 0.84; I2 = 0%; 2 studies, 712 participants).
+ROP (any stage): ESAs result in little to no difference in incidence of ROP (RR 0.91, 95% CI 0.83 to 1.00; I2 = 0%; 14 studies, 3844 participants;
+high-certainty evidence). Subgroup analysis suggests the use of either erythropoietin (RR 0.92, 95% CI 0.84 to 1.02; I2 = 0%; 13 studies, 3230
+participants) or darbepoetin (RR 0.83, 95% CI 0.58 to 1.17; I2 = 0%; 2 studies, 614 participants) results in little to no difference in incidence
+of ROP.
+NEC (any stage): ESAs probably reduce the incidence of NEC (RR 0.74, 95% CI 0.62 to 0.87; I2 = 0%; 20 studies, 5749 participants; moderatecertainty evidence). Subgroup analysis suggests that early use of erythropoietin probably reduces the incidence of NEC (RR 0.72, 95% CI
+0.61 to 0.85; I2 = 0%; 19 studies, 5041 participants), while early use of darbepoetin probably results in little to no difference in incidence of
+NEC (RR 1.08, 95% CI 0.54 to 2.15; I2 = 0%; 2 studies, 708 participants).
+sIVH (grade ≥ 3): ESAs probably reduce the incidence of sIVH (RR 0.70, 95% CI 0.56 to 0.89; I2 = 43%; 9 studies, 2458 participants; moderatecertainty evidence). Subgroup analysis suggests that early use of erythropoietin probably reduces the incidence of sIVH (RR 0.72, 95% CI
+0.57 to 0.91; I2 = 47%; 9 studies, 2396 participants), while early use of darbepoetin probably results in little to no difference in incidence of
+sIVH (RR 0.40, 95% CI 0.11 to 1.41; I2 not applicable; 1 study, 62 participants).
+Of note, the test for subgroup differences between erythropoietin and darbepoetin revealed no evidence of a difference for the outcomes
+of mortality, moderate to severe NDI, NEC, sIVH, ROP, and the proportion of infants exposed to RBC transfusion.
+We downgraded the certainty of evidence for inconsistency, imprecision, and high risk of bias in the included studies.
+Authors' conclusions
+Early use of ESAs probably results in little to no difference in mortality (moderate-certainty evidence); may reduce moderate to severe NDI at
+18 to 26 months’ corrected age (low-certainty evidence); has little to no effect on ROP (high-certainty evidence); may reduce the proportion
+of infants exposed to one or more RBC transfusions (low-certainty evidence); and probably reduces both NEC and sIVH (moderate-certainty
+evidence).
+Given the benefits of ESAs, future research should focus on cost-effectiveness, equity, feasibility of implementation, and acceptability to
+different stakeholders of the routine use of erythropoietin or darbepoetin among preterm or low-birthweight infants.
+Funding
+No funding was received for this review.
+Registration
+Protocol
+(and
+previous
+versions)
+10.1002/14651858.CD004863.pub3;
+10.1002/14651858.CD004863.pub6.
+
+available
+via
+10.1002/14651858.CD004863;
+10.1002/14651858.CD004863.pub4;
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10.1002/14651858.CD004863.pub2;
+10.1002/14651858.cd004863.pub5;
+
+2
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+PLAIN LANGUAGE SUMMARY
+What are the benefits and harms of medications that stimulate red blood cell production (erythropoiesis-stimulating agents) given
+to preterm or low-birthweight babies in the first week of life?
+Key messages
+• Early use of medications that stimulate red blood cell production, such as erythropoietin or darbepoetin, probably results in little to
+no difference in death; may reduce moderate to severe brain-related (neurodevelopmental) disability; has little to no effect on the
+occurrence of serious eye diseases; may reduce the need for blood transfusions; and probably reduces serious gut problems and severe
+brain bleeding.
+• Given the benefits of these medications, future research should look at how to use these medications fairly and equitably and in a
+manner that is acceptable to families and healthcare providers.
+Why is low red blood cell count a problem for preterm and low-birthweight babies?
+Red blood cells carry oxygen throughout the body and are necessary for good health. Preterm babies (those born before their due date)
+and babies with low birthweight may have too few red blood cells. As a result, they are more prone to death, serious diseases, and may
+require blood transfusions (receiving donated blood directly into a vein using a drip). However, babies receiving donated blood may be at
+risk for infections, serious gut problems, and eye diseases.
+What are erythropoiesis-stimulating agents?
+Erythropoiesis-stimulating agents (ESAs) are medications that stimulate red blood cell production. Examples of ESAs include
+erythropoietin and darbepoetin.
+What did we want to find out?
+We wanted to find out if giving ESAs to preterm babies and babies with low birthweight during the first week of life reduces:
+•
+•
+•
+•
+•
+•
+
+death;
+the occurrence of brain-related (neurodevelopmental) disability;
+the need for blood transfusions;
+the occurrence of serious eye disease (retinopathy of prematurity);
+the occurrence of serious gut problems (necrotizing enterocolitis); and
+the occurrence of severe brain bleeding (intraventricular hemorrhage).
+
+What did we do?
+We searched for studies in preterm (less than 37 weeks' gestation [the time period between conception and birth]) or low-birthweight
+(less than 2500 grams) babies who were given ESAs during the first week of life. We included studies comparing ESAs to placebo (dummy
+treatment) or no treatment. We compared and summarized the results of the studies and rated our confidence in the evidence based on
+study methods and sizes.
+What did we find?
+We found 37 studies involving a total of 6724 babies. The studies were conducted worldwide; however, most took place in Europe (15
+studies). The studies ranged in size from 1258 to 22 babies.
+Main results
+We found that compared to placebo or no treatment, ESAs:
+•
+•
+•
+•
+•
+•
+
+probably result in little to no difference in death (24 studies, 5217 babies);
+may reduce moderate to severe brain-related disability (3 studies, 1707 babies);
+may reduce the need for blood transfusions (21 studies, 3507 babies);
+have little to no effect on serious eye diseases (14 studies, 3844 babies);
+probably reduce serious gut problems (20 studies, 5749 babies); and
+probably reduce severe brain bleeding (9 studies, 2458 babies).
+
+What are the limitations of the evidence?
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+3
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+We have high to little confidence in the evidence. In cases where our confidence is limited, this was because healthcare providers may have
+known which treatment the babies were getting, and we have less information and understanding about the effects of darbepoetin (35
+studies used erythropoietin, while only two used darbepoetin). Also, the treatments varied according to age group, and it is unclear how
+some studies were conducted.
+How up-to-date is this evidence?
+The evidence is current to March 2025. This review updates our previous 2020 review.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+4
+
+Erythropoiesis-stimulating agents (ESAs) compared to placebo or no intervention for preterm or low-birthweight infants
+
+Outcomes
+
+Anticipated absolute effects* (95% CI)
+
+Relative effect
+(95% CI)
+
+№ of participants
+(studies)
+
+Certainty of the
+evidence
+(GRADE)
+
+Risk with erythropoiesis-stimulating agents
+(ESAs)
+
+Mortality during initial hospital stay (allcause mortality)
+
+105 per 1000
+
+97 per 1000
+(84 to 114)
+
+RR 0.93
+(0.80 to 1.09)
+
+5217
+(24 RCTs)
+
+⊕⊕⊕⊝
+Moderatea
+
+Moderate to severe neurodevelopmental
+impairment (NDI) at 18 to 26 months' corrected age
+
+260 per 1000
+
+210 per 1000
+(177 to 247)
+
+RR 0.81
+(0.68 to 0.95)
+
+1707
+(3 RCTs)
+
+⊕⊕⊝⊝
+Lowb,c
+
+Proportion of infants exposed to one or
+more red blood cell transfusions
+
+752 per 1000
+
+594 per 1000
+(571 to 624)
+
+RR 0.79
+(0.76 to 0.83)
+
+3507
+(21 RCTs)
+
+⊕⊕⊝⊝
+Lowd,e
+
+Retinopathy of prematurity (any stage)
+
+295 per 1000
+
+268 per 1000
+(245 to 295)
+
+RR 0.91
+(0.83 to 1.00)
+
+3844
+(14 RCTs)
+
+⊕⊕⊕⊕
+High
+
+Necrotizing enterocolitis (any stage)
+
+105 per 1000
+
+78 per 1000
+(65 to 92)
+
+RR 0.74
+(0.62 to 0.87)
+
+5749
+(20 RCTs)
+
+⊕⊕⊕⊝
+Moderatef
+
+Severe intraventricular hemorrhage
+(grade ≥ 3)
+
+124 per 1000
+
+87 per 1000
+(70 to 111)
+
+RR 0.70
+(0.56 to 0.89)
+
+2458
+(9 RCTs)
+
+⊕⊕⊕⊝
+Moderateg
+
+*The risk in the intervention group (and its 95% confidence interval) is based on the assumed risk in the comparison group and the relative effect of the intervention (and
+its 95% CI).
+CI: confidence interval; RR: risk ratio
+
+5
+
+GRADE Working Group grades of evidence
+High certainty: we are very confident that the true effect lies close to that of the estimate of the effect.
+
+Cochrane Database of Systematic Reviews
+
+Risk with placebo or no intervention
+
+Comments
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Patient or population: preterm or low-birthweight infants
+Setting: multiple countries
+Intervention: erythropoiesis-stimulating agents (ESAs)
+Comparison: placebo or no intervention
+
+Cochrane
+
+Summary of findings 1. Summary of findings table - Erythropoiesis-stimulating agents (ESAs) compared to placebo or no intervention for preterm or
+low-birthweight infants
+
+Library
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+SUMMARY OF FINDINGS
+
+Cochrane
+
+See interactive version of this table: https://gdt.gradepro.org/presentations/#/isof/isof_question_revman_web_459032087245929826.
+
+Library
+
+a Downgraded one level for risk of bias: 11/25 studies with high risk of bias in either blinding of participants and personnel, blinding of outcome assessment, or incomplete
+
+outcome data reporting.
+b Downgraded one level for risk of bias: 1 of the 3 trials with 25% weight has high risk of bias in selective reporting and blinding of participants and personnel.
+c Downgraded one level for inconsistency: I2 value of 86% suggests substantial heterogeneity in studies.
+d Downgraded one level for risk of bias: 11/23 studies with high risk of performance and detection bias.
+e Downgraded one level for inconsistency: I2 value of 65% suggests moderate heterogeneity in studies.
+f Downgraded one level for risk of bias: 9/19 studies with high risk of either performance, detection, or reporting bias.
+g Downgraded one level for inconsistency: I2 value of 43% suggests moderate heterogeneity in studies.
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Moderate certainty: we are moderately confident in the effect estimate: the true effect is likely to be close to the estimate of the effect, but there is a possibility that it is
+substantially different.
+Low certainty: our confidence in the effect estimate is limited: the true effect may be substantially different from the estimate of the effect.
+Very low certainty: we have very little confidence in the effect estimate: the true effect is likely to be substantially different from the estimate of effect.
+
+Cochrane Database of Systematic Reviews
+
+6
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+BACKGROUND
+Description of the condition
+Anemia of prematurity is a common hematologic condition
+affecting preterm infants, particularly those with very low
+birthweight. It is characterized by a progressive decline in
+hemoglobin concentration during the early postnatal period, which
+may clinically present as pallor, poor weight gain, decreased
+activity, apnea and tachycardia [1, 2]. The pathophysiology of
+anemia of prematurity is multifactorial, involving diminished
+erythropoiesis, shortened red blood cell (RBC) lifespan, rapid
+growth with expansion of blood volume, and substantial iatrogenic
+blood loss due to frequent laboratory sampling [3, 4].
+One key mechanism contributing to anemia of prematurity
+is inadequate erythropoietin production. Erythropoietin, in
+the presence of adequate iron levels, effectively stimulates
+erythropoiesis [2, 5]. In preterm infants, circulating erythropoietin
+levels are inappropriately low relative to the degree of anemia
+mainly from reduced hepatic production and renal immaturity
+[6, 7]. As a result, anemic preterm infants often require
+RBC transfusions, which in observational studies have been
+associated with increased risk of retinopathy of prematurity,
+necrotizing enterocolitis (NEC), and bronchopulmonary dysplasia
+(BDP) [8, 9, 10, 11]. These concerns prompted studies aimed at
+reducing transfusion requirements, including the use of exogenous
+erythropoietin.
+
+Description of the intervention and how it might work
+Low plasma erythropoietin levels provide a rationale for the
+use of erythropoiesis-stimulating agents (ESAs) in prevention
+or treatment of anemia of prematurity. The primary goal of
+ESA therapy is to reduce the number of transfusions. Most
+transfusions are given during the first three to four weeks
+of life. Most preterm infants who require blood transfusions
+receive their first transfusion in the first two weeks of life [12].
+Early ESA administration in adequate doses may stimulate early
+erythropoiesis and reduce the need for blood transfusion in
+preterm infants.
+In addition, ESAs may have several ancillary benefits with
+regard to patient-important outcomes. ESAs may have a
+direct neuroprotective effect through its anti-inflammatory, antiexcitotoxic, antioxidant, and anti-apoptotic effects on neurons
+and oligodendrocytes, and by promoting neurogenesis and
+angiogenesis, which are essential for injury repair and normal
+neurodevelopment [13]. Erythropoietin has been shown to have
+cytoprotective effects on neurons; has been found useful in treating
+preclinical models of neonatal brain injury [14,15, 16]; and plays
+a vital neurotrophic factor in fetal brain formation[17]. Further,
+ESAs may have a protective effect against NEC. It is known that
+human milk is protective against NEC, and the human milk factor
+erythropoietin has been shown to protect endothelial cell barriers
+[18]. In a rat NEC model, oral administration of erythropoietin
+significantly lowered the incidence of NEC from 45% to 23% [18].
+Two types of ESAs have been studied in newborns: (a)
+erythropoietin and (b) a slightly modified long-acting version of
+erythropoietin, darbepoetin alfa [19]. Studies in newborn monkeys
+and sheep have demonstrated that neonates have a larger volume
+of distribution and more rapid elimination of erythropoietin,
+
+Cochrane Database of Systematic Reviews
+
+necessitating the use of higher doses than those required for adults.
+A systematic review of erythropoietin administration in very lowbirthweight (VBLW) infants noted a wide range of doses used—
+from 90 to 1400 international units (IU)/kg/week [20]. Darbepoetin
+was created by modifying five amino acids of the original
+erythropoietin protein to generate two additional carbohydratebinding sites, thereby significantly increasing circulating half-life
+and effectiveness. Compared with erythropoietin, darbepoetin has
+an approximately three-fold longer serum half-life and greater
+in vivo potency, and can be administered less frequently to
+obtain the same biological response. A single subcutaneous dose
+of darbepoetin has been shown to accelerate erythropoiesis in
+preterm infants [21]. Side effects following erythropoietin use in
+adults include hypertension, bone pain, rash, and, rarely, seizures.
+Only transient neutropenia has been reported in neonates [6].
+
+Why it is important to do this review
+There have been conflicting studies on the neuroprotective effects
+of erythropoietin in preterm infants. Earlier versions of this
+review highlighted the importance of erythropoietin in anemia of
+prematurity, but recently published trials have emphasized nonhematopoietic effects of ESAs such as neuroprotection (Juul 2020
+[22, 23, 24, 25]; Ohls 2025 [26, 27]). Despite promising results from
+preclinical studies, recent randomized controlled trials (RCTs) show
+conflicting effects of early erythropoietin on neurodevelopmental
+impairment among preterm infants. The trial by Song 2016 [28, 29]
+showed a reduced risk of long-term neurological disability in very
+preterm infants when given early erythropoietin, while the followup study of the Swiss erythropoietin trial (Fauchère 2015 [30, 31,
+32, 33, 34, 35]) found no effect on neurodevelopmental outcomes
+after two years. The Preterm Erythropoietin Neuroprotection
+Trial (PENUT Trial) (Juul 2020), the largest study looking at the
+effects of erythropoietin on neuroprotection of preterm infants
+to date, also showed no difference in neurologic disability
+of infants at 18 to 26 months' corrected age. Moreover, the
+largest trial using darbepoetin confirmed hematopoietic benefits
+similar to erythropoietin among preterm infants, but failed
+to demonstrate neurodevelopmental benefits (Ohls 2025). This
+review aims to update the evidence on effects of ESAs like
+erythropoietin and darbepoetin on patient-important outcomes,
+including neuroprotection, in preterm infants.
+This is an update of a Cochrane review first published in 2006 [36]
+and previously updated in 2020 [37].
+
+OBJECTIVES
+To assess the benefits and harms of early administration of ESAs in
+preterm or low-birthweight infants.
+
+METHODS
+We followed methodological and reporting guidance from the
+Cochrane Handbook for Systematic Reviews of Interventions [38],
+MECIR (Methodological Expectations for Cochrane Intervention
+Reviews) [39], and PRISMA [40, 41].
+
+Differences between the 2017 review and the current
+update
+We updated the methods to align with current Cochrane standards
+and the new focused review format.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+7
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Certainty of the evidence assessment and summary of findings
+We reduced the number of summary of findings tables from four
+to one and reported on the effectiveness and safety of early
+administration of ESAs in preterm or low-birthweight infants to
+align with the objective of the review.
+Outcomes*
+We made the following changes to outcomes in order to facilitate
+clinical decision-making based on what is most relevant for the
+patient and their families.
+We recategorized two previous secondary outcomes as critical:
+• mortality during initial hospital stay (all-cause mortality);
+• moderate to severe neurodevelopmental impairment (NDI) at
+18 to 26 months' corrected age (as defined in each study, which
+could include severe cerebral palsy, severe visual and hearing
+impairment, or Bayley cognitive or motor scores two standard
+deviations (SD) below mean).
+
+Cochrane Database of Systematic Reviews
+
+• We conducted a sensitivity analysis of high-quality trials for our
+critical and important outcomes.
+• We removed the subgroup analysis of high-dose versus
+low-dose erythropoietin and high-dose versus low-dose iron
+supplementation. The definition of high- versus low-dose
+erythropoietin is arbitrary, and the addition of high- versus lowdose iron is beyond the scope of this review.
+
+Criteria for considering studies for this review
+Types of studies
+We included published and unpublished RCTs comparing early use
+of ESAs compared to placebo or no intervention among preterm or
+low-birthweight infants. Quasi-RCTs were included in the previous
+versions of the review when true random assignment was not
+feasible, but they were removed during the 2017 update.
+Types of participants
+We included preterm (< 37 weeks' gestation) or low-birthweight (<
+2500 grams) neonates at less than eight days of age.
+
+We recategorized previous “primary” outcomes as “important”:
+Types of interventions
+•
+•
+•
+•
+
+necrotizing enterocolitis (NEC);
+severe intraventricular hemorrhage (sIVH);
+retinopathy of prematurity (ROP);
+proportion of infants exposed to one or more RBC transfusions.
+
+We included studies that used any erythropoiesis-stimulating
+agent (erythropoietin or darbepoetin) compared to placebo or no
+intervention initiated early (before eight days of age) using any
+dose, route, or duration of treatment.
+
+We removed the following outcomes:
+
+Outcome measures
+
+• survivors at discharge from hospital without sIVH,
+periventricular leukomalacia (PVL), ROP;
+• time to achieve full enteral feeding;
+• hemangioma;
+• Neonatal Behavioral Neurological Assessment at 40 weeks'
+postmenstrual age (PMA);
+• infants with white and grey matter injury at term-corrected PMA;
+• infants with white matter signal abnormality at term-corrected
+PMA;
+• infants with periventricular white matter loss at term-corrected
+PMA;
+• visual and hearing impairment at 18 to 24 months;
+• survival without major neurological or neurodevelopmental
+disorders at two years of age.
+
+Critical outcomes
+
+We did not report results of developmental outcomes by scoring
+instruments (e.g. we no longer report four studies reporting Bayley
+II mental and psychomotor development index scores at 18 to 24
+months; one study reported Bayley III composite score, etc.). This
+is to account for the heterogeneity in the scoring systems such as
+Bayley, Wechsler, or Griffiths.
+*Note that Cochrane review terminology has changed: outcomes
+previously designated as 'primary' and 'secondary' are now 'critical'
+and 'important.'
+Analyses
+• We have combined the analysis for the two ESAs that have been
+studied in preterm infants and incorporated subgroup analyses
+for erythropoietin and darbepoetin.
+
+• Mortality during initial hospital stay (all-cause mortality)
+• Moderate to severe neurodevelopmental impairment (NDI) at 18
+to 26 months' corrected age (as defined in each study, which
+could include severe cerebral palsy, severe visual and hearing
+impairment, or Bayley cognitive or motor scores two SD below
+mean)
+Important outcomes
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+Proportion of infants exposed to one or more RBC transfusions
+Total volume (mL/kg) of red blood cells transfused per infant
+Number of red blood cell transfusions per infant
+Number of donors to whom the infant was exposed
+Retinopathy of prematurity (ROP) (any stage)
+Severe retinopathy of prematurity (stage ≥ 3)
+Necrotizing enterocolitis (NEC) (any stage)
+Proven sepsis (clinical symptoms, signs of sepsis, or positive
+blood culture for bacteria or fungi)
+Intraventricular hemorrhage (IVH), all grades
+Severe intraventricular hemorrhage (sIVH) (grade ≥ 3)
+Periventricular leukomalacia (PVL)
+Length of hospital stay (days)
+Bronchopulmonary dysplasia (BPD) (supplementary oxygen at
+28 days of age or at 36 weeks' PMA)
+Neutropenia
+Hypertension
+Cerebral palsy at 18 to 26 months' corrected age
+Any NDI at 18 to 26 months' corrected age
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+8
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+• Death or moderate to severe neurologic disability at 18 to 26
+months' corrected age as evaluated by validated developmental
+assessment tool (e.g. more than two SD below the mean in
+Bayley Scales of Infant Development)
+
+Search methods for identification of studies
+Electronic searches
+The search strategies were written by an Information Specialist
+(MF), and searches for trials were run from 2017 (the year of the
+search in the previous version of the review) forward. Searches
+for systematic reviews were limited to the past three years; no
+language limits were used. We last conducted searches of the
+following sources on 31 March 2025:
+• Cochrane Central Register of Controlled Trials (CENTRAL) via
+CRS Web (Issue 3, 2025);
+• Ovid MEDLINE All (1946 to Daily Update);
+• Ovid Embase (1974 to 28 March 2025);
+• Scopus (1970 to 31 March 2025);
+• DOAJ (doaj.org);
+• US National Library of Medicine ClinicalTrials.gov
+(clinicaltrials.gov);
+• World Health Organization International Clinical Trials Registry
+Platform (ICTRP) (trialsearch.who.int/Default.aspx);
+• ISRCTN registry (www.isrctn.com).
+Search strategies are shown in Supplementary material 1.
+We opted to omit CINAHL for this update because it is not a requisite
+database per the Cochrane Handbook for Systematic Reviews of
+Interventions, section 4.3.1.1 [42].
+
+Cochrane Database of Systematic Reviews
+
+• Pediatric Academic Societies (PAS) Conference (2018 to 2019;
+2021 to 2024);
+• European Academy of Paediatric Societies (EAP) (2020 to 2023).
+We searched the reference lists of included studies and systematic
+reviews on the same, or related, subject area as this review for
+studies not identified by our search, and we consulted personal
+files. We searched for retractions or errata for included studies using
+Retraction Watch (retractiondatabase.org) and PubMed.
+
+Data collection and analysis
+We used the methods described in the Cochrane Handbook for
+Systematic Reviews of Interventions [38].
+Had we identified a potentially relevant or relevant study
+involving an author of this review, that author would not
+have participated in decision-making regarding inclusion, data
+extraction, or assessment of risk of bias or certainty of the evidence.
+Selection of studies
+We conducted screening in Covidence [43]. Two review authors
+(SM and KA) independently assessed title/abstracts and fulltexts retained following title/abstract assignment. At any point
+in the screening process, disagreements were resolved through
+discussion.
+We documented studies excluded during full-text screening and
+the reasons for their exclusion in the 'Characteristics of excluded
+studies' tables (Supplementary material 3). We collated multiple
+reports of the same study under a single study ID so that each study,
+rather than each report or reference, was the unit of interest. The
+selection process is illustrated in a PRISMA flow diagram (Figure 1)
+[40, 41].
+
+Searching other resources
+We searched the following conferences:
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+9
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 1. PRISMA flow diagram.
+
+1306 records
+identified through
+searches
+
+644 duplicates
+removed
+
+662 records
+screened
+
+579 records
+excluded
+
+19 studies excluded, with
+reasons:
+
+83 full-text articles
+or trial registry
+records assessed
+for eligibility
+
+• population (2)
+• intervention (4)
+• comparator (4)
+• outcome (not
+measured) (3)
+• study design (5)
+• other reasons (1)
+3 studies awaiting
+classification
+
+37 studies (61
+references)
+included in
+qualitative
+synthesis (5 new)
+
+35 studies included
+in quantitative
+synthesis
+(meta-analysis)
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+10
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Data extraction and management
+
+Dealing with missing data
+
+Two review authors (SM and KA) independently extracted data
+using a standardized data extraction form. Extraction forms were
+piloted in the first two studies. We resolved discrepancies through
+discussion before encoding data in RevMan. We extracted the
+following data.
+
+We planned to contact the study authors for additional information
+or clarification as needed; however, this was not necessary.
+
+Title, authors, and country
+Inclusion and exclusion criteria of participants
+Relevant intervention and comparison
+Primary and secondary outcomes
+Statistical summaries (risk ratios (RRs), odds ratios (ORs), mean
+differences (MDs), 95% confidence intervals (CIs), etc.)
+• Conflicts of interest and funding information
+•
+•
+•
+•
+•
+
+Two review authors (SM and KA) entered data into RevMan software
+[44].
+Risk of bias assessment in included studies
+Two review authors (SM and KA) independently assessed the risk of
+bias in the newly included trials as low, high, or unclear. We retained
+the risk of bias judgments of the previously included trials. We used
+the Cochrane RoB 1 tool to assess risk of bias based on the following
+domains [45].
+•
+•
+•
+•
+•
+•
+•
+
+Sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding of participants and personnel (performance bias)
+Blinding of outcome assessment (detection bias)
+Incomplete outcome data (attrition bias)
+Selective reporting (reporting bias)
+Any other bias
+
+We resolved disagreements by discussion. See Supplementary
+material 7 for a more detailed description of risk of bias for each
+domain.
+Measures of treatment effect
+We performed statistical analyses using RevMan software [44]. We
+analyzed categorical data using risk ratio (RR) and continuous data
+using mean difference (MD), and reported the 95% confidence
+interval (CI) on all estimates.
+
+Reporting bias assessment
+We explored possible publication bias through visual inspection of
+funnel plots for the critical outcomes when there were 10 or more
+clinical trials for a given comparison. We examined the funnel plots
+for asymmetry or skewness, which may be indicative of publication
+bias.
+Synthesis methods
+We performed meta-analysis using RevMan [44]. For estimates
+of typical RR and RD, we used the Mantel-Haenszel method.
+For measured quantities, we used the inverse variance method.
+If the RD was statistically significant, we calculated the NNTB
+or the NNTH. We performed all meta-analyses using the fixedeffect model following the standard methodology adopted by
+the Cochrane Neonatal Group, as we expected minimal clinical
+heterogeneity with respect to the included patient population of
+preterm (gestational age < 37 weeks at birth) or low-birthweight
+infants (< 2500 g).
+We condensed the characteristics of all included studies into a
+narrative description. We also summarized their findings based on
+our prespecified outcomes using forest plots.
+Investigation of heterogeneity and subgroup analysis
+We performed heterogeneity tests, including the I2 statistic, to
+assess the appropriateness of pooling data [46]. We used the
+following criteria in describing the percentages of heterogeneity:
+•
+•
+•
+•
+
+< 25%: no heterogeneity;
+25% to 49%: low heterogeneity;
+50% to 74%: moderate heterogeneity;
+≥ 75%: high heterogeneity.
+
+For every outcome, we performed a subgroup analysis to evaluate
+individual effects of erythropoietin or darbepoetin compared to
+placebo or no intervention.
+Equity-related assessment
+We did not undertake an equity assessment for this update.
+
+Unit of analysis issues
+
+Sensitivity analysis
+
+The unit of analysis was the participating infant in individually
+randomized trials, and we conducted intention-to-treat analyses.
+We did not encounter any unit of analysis issues, as we did
+not include any cluster-randomized trials in this review, and the
+unit of analysis and randomization was always the participant.
+Had we encountered any relevant multi-arm trials, we would
+have presented the groups in separate analyses to avoid doublecounting participants, in accordance with the recommendations
+in Chapter 16 of the Cochrane Handbook for Systematic Reviews
+of Interventions [38]. Similarly, had multiple time points been
+reported, we would have reported all relevant time points as
+separate analyses.
+
+We conducted sensitivity analyses by excluding studies with high
+risk of bias in one or more domains of the Cochrane RoB 1
+tool. Any study with high risk of bias in sequence generation,
+allocation concealment, blinding, incomplete outcome data, or
+selective reporting was excluded, to permit an analysis of the
+high-quality RCTs. We performed this sensitivity analysis on our
+critical outcomes of mortality and moderate to severe NDI at 18
+to 26 months' corrected age, along with the clinically important
+outcomes of sIVH, ROP, NEC, and use of one or more RBC
+transfusions among preterm or low-birthweight infants.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+11
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Certainty of the evidence assessment
+We used the GRADE approach, as outlined in the GRADE Handbook
+[47], to assess the certainty of evidence for the following clinically
+relevant outcomes.
+•
+•
+•
+•
+•
+•
+
+Mortality during initial hospital stay (all-cause mortality)
+Moderate to severe NDI at 18 to 26 months' corrected age
+Proportion of infants exposed to one or more RBC transfusions
+ROP
+NEC
+sIVH
+
+Two review authors (SM and KA) independently assessed the
+certainty of evidence for each of the outcomes listed above. We
+resolved any disagreements by discussion. We considered evidence
+from RCTs as high certainty, downgrading by one level for serious
+(or two levels for very serious) limitations based upon the following:
+design (risk of bias), consistency across studies, directness of
+evidence, precision of estimates, and presence of publication bias.
+We used GRADEpro GDT [48] to create a summary of findings table
+to report the certainty of evidence for the following comparison.
+• ESA compared to placebo for preterm or low-birthweight infants
+(Summary of findings 1)
+The GRADE approach results in an assessment of the certainty of a
+body of evidence as one of the following four grades.
+• High certainty: we are very confident that the true effect lies
+close to that of the estimate of the effect.
+• Moderate certainty: we are moderately confident in the effect
+estimate; the true effect is likely to be close to the estimate of the
+effect, but there is a possibility that it is substantially different.
+• Low certainty: our confidence in the effect estimate is limited;
+the true effect may be substantially different from the estimate
+of the effect.
+• Very low certainty: we have very little confidence in the effect
+estimate; the true effect is likely to be substantially different
+from the estimate of effect.
+
+Consumer involvement
+We did not consult with consumers when preparing this update.
+
+RESULTS
+Description of studies
+Results of the search
+The searches identified 1306 references; after removal of 644
+duplicates, 662 were available for screening. We excluded 579
+references based on title/abstract and reviewed 83 full-text reports
+or trial registry records. We included 37 studies (61 references);
+five studies are new to this update. We excluded 19 studies,
+identified no ongoing studies, and assessed three studies as
+awaiting classification.
+One previously included study is a single report of two studies,
+and was therefore split for this review (Ohls 2001a [49, 50, 51, 52,
+53]; Ohls 2001b [54]). One of the studies awaiting classification,
+Lauterbach 1995 [55], was included narratively in the previous
+version of this review [37]. As we have been unable to obtain a
+
+Cochrane Database of Systematic Reviews
+
+translation for this study, and it wasn't included in our analyses, we
+reclassified it and hope to have a translation when we next update
+this review.
+We recategorized one previously excluded study, Bierer 2006 [51],
+as a secondary reference of Ohls 2001a.
+Details of the selection process are provided in Figure 1.
+Included studies
+For full details, see Supplementary material 2 and Table 1.
+We included 37 studies enrolling a total of 6724 infants. Five trials
+(3052 infants) are new (Demetrian 2019 [56]; Juul 2020; Ohls 2025;
+Omar 2020 [57]; Wang 2020 [58, 59]). The majority of the studies
+compared erythropoietin to placebo or no intervention, while two
+trials looked at effects of darbepoetin (Ohls 2013 [60, 61, 62,
+63, 64, 65, 66]; Ohls 2025). The individual study characteristics,
+inclusion criteria, treatment and outcome details, along with
+author information can be found in the 'Characteristics of included
+studies' tables (Supplementary material 2).
+Population
+All included studies fulfilled our inclusion criteria of gestational age
+< 37 weeks or birthweight < 2500 grams. Inclusion of infants in the
+studies was based on PMA or birthweight, or a combination of the
+two. The highest cutoff for birthweight was 1800 grams, while the
+lowest cutoff was 401 grams (Ohls 2001a). The highest cutoff for
+PMA was 35 weeks (Chang 1998 [67]), while the lowest was 24 weeks
+(Juul 2020).
+One publication [54] reported two trials, and we have provided
+information about and analyzed each study separately (Ohls 2001a;
+Ohls 2001b). Infants were enrolled into two groups based on their
+weight before being randomized to the erythropoietin or control
+groups. Each group was analyzed separately with different primary
+outcomes.
+Another publication also reported two trials, one of which met our
+inclusion criteria for early ESA administration and was included in
+this review (Kremenopoulos 1997 [68]).
+Intervention
+Erythropoietin was administered orally in two studies (El-Ganzoury
+2014 [69, 70]; Omar 2020), while the remaining studies gave
+ESAs subcutaneously (SC) or intravenously (IV). Darbepoetin was
+administered IV or SC (Ohls 2013; Ohls 2025). The erythropoietin
+dosage ranged from 30 IU/kg in Obladen 1991 [71] to 3000 IU/kg in
+Fauchère 2015 given twice or thrice per week, while darbepoetin
+was administered 10 μg/kg in Ohls 2025 once weekly. The duration
+of ESA treatment ranged from two weeks in Ohls 1995 [72] to nine
+weeks in Maier 2002 [73] or to discharge from hospital (Carnielli
+1992 [74]; Carnielli 1998 [75]; Ohls 2001a; Ohls 2001b). The majority
+of participants received iron as an adjunct to ESAs, while some
+studies did not give or did not mention iron supplementation (ElGanzoury 2014; Fauchère 2008 [76, 77]; Fauchère 2015; He 2008 [78];
+Omar 2020; Peltoniemi 2017 [79]; Song 2016; Wang 2020).
+Comparison
+Twenty studies used placebo (Carnielli 1992; Carnielli 1998; ElGanzoury 2014; Fauchère 2008; Fauchère 2015; Juul 2020; LimaRogel 1998 [80]; Maier 2002; Meyer 2003 [81]; Ohls 1995; Ohls 1997
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+12
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+[82]; Ohls 2001a; Ohls 2001b; Ohls 2013; Ohls 2025; Omar 2020;
+Peltoniemi 2017; Salvado 2000 [83]; Song 2016; Wang 2020); the
+remaining studies used no intervention.
+
+abstract with insufficient data, no full-text report, and for which no
+author contact information could be found (Fearing 2002 [115]). For
+details, see Supplementary material 3.
+
+Settings
+
+Ongoing studies
+
+Most studies (n = 15) were conducted in Europe (Carnielli 1992;
+Carnielli 1998; Demetrian 2019; Fauchère 2008; Fauchère 2015;
+Haiden 2005 [84]; Kremenopoulos 1997; Maier 1994 [85]; Maier
+2002; Meister 1997 [86]; Obladen 1991; Peltoniemi 2017; Soubasi
+1993 [87]; Soubasi 1995 [88]; Soubasi 2000 [89]). Seven studies were
+conducted in the USA (Juul 2020; Ohls 1995; Ohls 1997; Ohls 2001a;
+Ohls 2001b; Ohls 2013; Ohls 2025), seven in Asia (Chang 1998; He
+2008; Qiao 2017 [90, 91]; Song 2016; Wang 2020; Yasmeen 2012
+[92]; Yeo 2001 [93]), two in the Middle East (Arif 2005 [94]; Khatami
+2008 [95]), three in Africa (Avent 2002 [96]; El-Ganzoury 2014; Omar
+2020), one in Chile (Salvado 2000), one in Mexico (Lima-Rogel 1998),
+and one in New Zealand (Meyer 2003).
+
+We identified no ongoing studies.
+
+Excluded studies
+
+NCT02550054 [116] was registered in 2015, but we have found no
+published report. We emailed the study author but have not, as yet,
+received a reply.
+
+We excluded 19 studies for the following reasons: ineligible
+population (n = 2) (Basiri 2015 [97]; Zhu 2009 [98]); ineligible
+intervention (n = 4) (Brown 1999 [99]; Costa 2013 [100]; Maggio
+2007 [101]; Ohls 1996 [102]); ineligible comparator (n = 4) (Haiden
+2006b [103]; Maier 1998 [104]; Saeidi 2012 [105]; Vázquez López
+2011 [106]); outcomes not measured (n = 3) (Al Mofada 1994
+[107]; Klipp 2007 [108]; Krallis 1999 [109]); ineligible design (n = 5)
+(Amin 2002 [110]; Juul 2008 [111]; López-Catzín 2015 [112]; Soubasi
+2009 [113]; Turker 2005 [114]); and we excluded one conference
+
+Studies awaiting classification
+See Supplementary material 4.
+We categorized three studies as awaiting classification.
+Lauterbach 1995 was included and described narratively in the
+previous version of this review [37]. The report is written in Polish,
+and we have yet to obtain a thorough translation of it. As such, we
+decided to reclassify it and will seek translation for the next update
+of this review.
+
+We have been unable to locate a copy of the abstract for Soubasi
+2005 [117], and have not yet heard back from the author.
+
+Risk of bias in included studies
+The risk of bias graph (Figure 2) shows our evaluations of individual
+studies, which are summarized in the risk of bias summary (Figure
+3).
+
+Figure 2. Risk of bias graph: review authors' judgments about each risk of bias item presented as percentages
+across all included studies.
+Random sequence generation (selection bias)
+Allocation concealment (selection bias)
+Blinding of participants and personnel (performance bias): All outcomes
+Blinding of outcome assessment (detection bias): All outcomes
+Incomplete outcome data (attrition bias): All outcomes
+Selective reporting (reporting bias)
+Other bias
+0%
+Low risk of bias
+
+Unclear risk of bias
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25%
+
+50%
+
+75%
+
+100%
+
+High risk of bias
+
+13
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Random sequence generation (selection bias)
+
+Allocation concealment (selection bias)
+
+Blinding of participants and personnel (performance bias): All outcomes
+
+Blinding of outcome assessment (detection bias): All outcomes
+
+Incomplete outcome data (attrition bias): All outcomes
+
+Selective reporting (reporting bias)
+
+Other bias
+
+Figure 3. Risk of bias summary: review authors' judgments about each risk of bias item for each included study.
+
+Arif 2005
+
++
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Avent 2002
+
+?
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Carnielli 1992
+
+?
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Carnielli 1998
+
+?
+
+?
+
+?
+
+?
+
++
+
+?
+
++
+
+Chang 1998
+
+?
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Demetrian 2019
+
++
+
+?
+
+−
+
+−
+
+?
+
+?
+
++
+
+El-Ganzoury 2014
+
++
+
++
+
+?
+
+?
+
++
+
++
+
++
+
+Fauchère 2008
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Fauchère 2015
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+Haiden 2005
+
+?
+
++
+
+−
+
+−
+
+?
+
+?
+
++
+
+He 2008
+
+?
+
+?
+
+?
+
+?
+
+?
+
+?
+
+?
+
+Juul 2020
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+Khatami 2008
+
+?
+
++
+
+−
+
+−
+
++
+
+?
+
++
+
+Kremenopoulos 1997
+
+?
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Lima-Rogel 1998
+
+?
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Maier 1994
+
+?
+
++
+
++
+
++
+
+−
+
+?
+
++
+
+Maier 2002
+
+?
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+14
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 3. (Continued)
+Maier 2002
+
+?
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Meister 1997
+
++
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Meyer 2003
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Obladen 1991
+
+?
+
++
+
+−
+
+−
+
++
+
+?
+
++
+
+Ohls 1995
+
+?
+
+?
+
++
+
++
+
++
+
+?
+
++
+
+Ohls 1997
+
+?
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Ohls 2001a
+
+?
+
++
+
++
+
++
+
+?
+
+?
+
++
+
+Ohls 2001b
+
+?
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Ohls 2013
+
++
+
++
+
++
+
++
+
+?
+
++
+
++
+
+Ohls 2025
+
++
+
++
+
++
+
++
+
++
+
++
+
++
+
+Omar 2020
+
++
+
++
+
++
+
++
+
+−
+
++
+
++
+
+Peltoniemi 2017
+
++
+
++
+
++
+
++
+
+?
+
++
+
++
+
+Qiao 2017
+
+?
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Salvado 2000
+
+?
+
+?
+
+?
+
+?
+
++
+
+?
+
++
+
+Song 2016
+
++
+
++
+
+−
+
+?
+
+?
+
+−
+
++
+
+Soubasi 1993
+
++
+
++
+
++
+
++
+
++
+
+?
+
++
+
+Soubasi 1995
+
++
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Soubasi 2000
+
++
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Wang 2020
+
++
+
++
+
+−
+
++
+
++
+
+?
+
++
+
+Yasmeen 2012
+
+?
+
+?
+
+−
+
+−
+
+−
+
+?
+
++
+
+Yeo 2001
+
+?
+
+?
+
+−
+
+−
+
++
+
+?
+
++
+
+Of the 37 studies included in this review, 18 were assessed to
+have high risk of bias in at least one domain, such as blinding
+of participants, blinding of personnel and/or outcome assessors,
+incomplete outcome data, and selective reporting (Arif 2005; Avent
+2002; Carnielli 1992; Chang 1998; Demetrian 2019; Haiden 2005;
+Khatami 2008; Kremenopoulos 1997; Maier 1994; Meister 1997;
+Obladen 1991; Omar 2020; Song 2016; Soubasi 1995; Soubasi 2000;
+Wang 2020; Yasmeen 2012; Yeo 2001).
+Information regarding allocation concealment was often missing.
+Seventeen studies reported proper random sequence generation
+(Arif 2005; Demetrian 2019; El-Ganzoury 2014; Fauchère 2008;
+Fauchère 2015; Juul 2020; Meister 1997; Meyer 2003; Ohls 2013;
+Ohls 2025; Omar 2020; Peltoniemi 2017; Song 2016; Soubasi 1993;
+Soubasi 1995; Soubasi 2000; Wang 2020). The remaining studies did
+not report the randomization process.
+We interpreted allocation to study groups as concealed in 21 studies
+(El-Ganzoury 2014; Fauchère 2008; Fauchère 2015; Haiden 2005;
+Juul 2020; Khatami 2008; Maier 1994; Maier 2002; Meyer 2003;
+Obladen 1991; Ohls 1997; Ohls 2001a; Ohls 2001b; Ohls 2013;
+Ohls 2025; Omar 2020; Peltoniemi 2017; Qiao 2017; Song 2016;
+Soubasi 1993; Wang 2020). The remaining studies had inadequate
+information on allocation procedure.
+
+Seventeen studies blinded personnel (Fauchère 2008; Fauchère
+2015; Juul 2020; Lima-Rogel 1998; Maier 1994; Maier 2002; Meyer
+2003; Ohls 1995; Ohls 1997; Ohls 2001a; Ohls 2001b; Ohls 2013;
+Ohls 2025; Omar 2020; Peltoniemi 2017; Qiao 2017; Soubasi 1993).
+We considered blinding of outcome assessment appropriate in 18
+studies (Fauchère 2008; Fauchère 2015; Juul 2020; Lima-Rogel 1998;
+Maier 1994; Maier 2002; Meyer 2003; Ohls 1995; Ohls 1997; Ohls
+2001a; Ohls 2001b; Ohls 2013; Ohls 2025; Omar 2020; Peltoniemi
+2017; Qiao 2017; Soubasi 1993; Wang 2020). We assessed 16 studies
+as at high risk of performance bias, detection bias, or both (Arif
+2005; Avent 2002; Carnielli 1992; Chang 1998; Demetrian 2019;
+Haiden 2005; Khatami 2008; Kremenopoulos 1997; Meister 1997;
+Obladen 1991; Song 2016; Soubasi 1995; Soubasi 2000; Wang 2020;
+Yasmeen 2012; Yeo 2001).
+The risk of attrition bias was high in three studies (Maier 1994;
+Omar 2020; Yasmeen 2012). Seven studies had unclear incomplete
+outcome data reporting (Demetrian 2019; Haiden 2005; He 2008;
+Ohls 2001a; Ohls 2013; Peltoniemi 2017; Song 2016). We deemed
+the dropout rate in the remaining studies to be appropriate.
+Eight studies reported long-term (18 to 26 months' corrected age)
+outcomes (Fauchère 2008; Fauchère 2015; Juul 2020; Ohls 2001a;
+Ohls 2013; Ohls 2025; Peltoniemi 2017; Song 2016). We judged Song
+2016 to be at high risk of reporting bias.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+15
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+We were able to check for deviations from the trial registration or
+study protocol for nine studies (El-Ganzoury 2014; Fauchère 2008;
+Fauchère 2015; Juul 2020; Ohls 2013; Ohls 2025; Qiao 2017; Song
+2016; Wang 2020). Of these, we noted deviations in two studies
+(Song 2016; Wang 2020). In the trial registration for Song 2016,
+the primary outcome was Mental Development Index (MDI) < 70
+at the corrected age of 18 months, and a secondary outcome was
+incidence of ROP at the corrected age of 42 weeks. However, in the
+study report, the primary outcomes were death, disability, or death
+and disability at 18 months' corrected age, and ROP was listed as a
+neonatal complication.
+
+Cochrane Database of Systematic Reviews
+
+All studies accounted for all enrolled infants.
+We did not identify any other sources of potential bias.
+
+Synthesis of results
+Erythropoiesis-stimulating agents (ESAs) compared to placebo
+for preterm or low-birthweight infants
+See Summary of findings 1.
+Critical outcomes
+Mortality during initial hospital stay (all-cause mortality)
+
+In the study by Wang 2020, the primary outcome, incidence of NEC,
+was the same in both the trial registration and the study report, but
+the study did not report data on the secondary outcomes listed in
+the protocol (e.g. incidence of cerebral palsy, blindness, deafness,
+MDI < 70, or blood messenger ribonucleic acid [RNA] expression).
+Some of Wang's outcomes were reported by Sun [118], an analysis
+of data from Wang and one other trial [119], but it was not possible
+to identify discrete data related to the Wang study because data
+from the two trials were merged.
+We were unable to check for deviations between planned and
+reported outcomes in the remaining 28 studies.
+
+Twenty-four studies reported this outcome (Arif 2005; Avent 2002;
+Carnielli 1992; El-Ganzoury 2014; Fauchère 2008; Fauchère 2015;
+Haiden 2005; Juul 2020; Maier 1994; Maier 2002; Obladen 1991; Ohls
+1997; Ohls 2001a; Ohls 2001b; Ohls 2013; Ohls 2025; Omar 2020;
+Peltoniemi 2017; Qiao 2017; Soubasi 1993; Soubasi 1995; Wang
+2020; Yasmeen 2012; Yeo 2001). There is likely little to no difference
+in all-cause mortality between ESAs and placebo or no treatment
+(RR 0.93, 95% CI 0.80 to 1.09; I2 = 0%; 24 studies, 5217 participants;
+moderate-certainty evidence; Analysis 1.1). Visual inspection of the
+funnel plot did not indicate any obvious publication bias (Figure 4).
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+16
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Figure 4. Visual inspection of this funnel plot shows a symmetrical shape. Asymmetry or lopsidedness may suggest
+publication bias.
+
+0
+
+SE(log[RR])
+
+0.5
+
+1
+
+1.5
+
+2
+0.1
+
+RR
+0.2
+0.5
+1
+Subgroups
+Erythropoietin versus placebo or no treatment
+Darbepoetin alfa versus placebo or no treatment
+
+Subgroup analyses
+
+Subgroup analyses revealed no evidence of difference in this
+outcome for either erythropoietin (RR 0.91, 95% CI 0.77 to 1.09; I2
+= 0%; 23 studies, 4505 participants) or darbepoetin (RR 1.00, 95%
+CI 0.71 to 1.43; I2 = 0%; 2 studies, 712 participants). There was no
+evidence of a difference between the two subgroups on testing of
+subgroup differences (Chi2 = 0.21, df = 1, P = 0.64).
+Sensitivity analyses
+
+We undertook sensitivity analysis excluding trials with high risk of
+bias in at least one domain (n = 2822; 14 studies; El-Ganzoury 2014;
+Fauchère 2008; Fauchère 2015; Juul 2020; Maier 2002; Ohls 1997;
+Ohls 2001a; Ohls 2001b; Ohls 2013; Peltoniemi 2017; Qiao 2017;
+Soubasi 1993). There was no evidence of a difference in all-cause
+mortality between ESA and placebo (RR 1.03, 95% CI 0.84 to 1.26;
+I2 = 0%).
+Moderate to severe neurodevelopmental impairment (NDI) at 18 to 26
+months’ corrected age
+
+Three studies reported this outcome (Juul 2020; Ohls 2025; Song
+2016). There may be a reduction in moderate to severe NDI at 18 to
+26 months’ corrected age for infants given ESAs compared to those
+
+2
+
+5
+
+10
+
+receiving placebo or no treatment (RR 0.81, 95% CI 0.68 to 0.95; I2 =
+86%; 3 studies, 1707 participants; low-certainty evidence; Analysis
+1.2).
+Subgroup analyses
+
+Based on subgroup analysis, there was evidence of a reduction in
+moderate to severe NDI at 18 to 26 months’ for erythropoietin (RR
+0.79, 95% CI 0.66 to 0.95; I2 = 93%; 2 studies, 1239 participants).
+We found no evidence of a difference in NDI for darbepoetin (RR
+0.87, 95% CI 0.59 to 1.28; I2 not applicable; 1 study). There was no
+evidence of a difference between the two subgroups on testing of
+subgroup differences (Chi2 = 0.17, df = 1, P = 0.68).
+Sensitivity analyses
+
+We undertook sensitivity analysis excluding trials with high risk
+of bias in at least one domain (n = 1094; 2 studies; Juul 2020;
+Ohls 2025). We found no evidence of a difference in moderate to
+severe NDI at 18 to 26 months’ corrected age for infants given ESA
+compared to those receiving placebo (RR 0.96, 95% CI 0.80 to 1.14;
+I2 = 0%).
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+17
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Important outcomes
+
+Number of RBC transfusions per infant
+
+Proportion of infants exposed to one or more red blood cell (RBC)
+transfusions
+
+Eighteen studies reported this outcome (Carnielli 1992; Demetrian
+2019; Juul 2020; Kremenopoulos 1997; Maier 2002; Meyer 2003;
+Ohls 1995; Ohls 1997; Ohls 2001a; Ohls 2001b; Ohls 2013; Ohls 2025;
+Salvado 2000; Song 2016; Soubasi 1993; Soubasi 1995; Soubasi
+2000; Yeo 2001). There was evidence of a reduction in the number of
+RBC transfusions per infant when given ESAs compared to placebo
+or no intervention (MD −0.62, 95% CI −0.74 to −0.51; I2 = 81%; 18
+studies, 3443 participants; Analysis 1.5).
+
+Twenty-one studies reported this outcome (Arif 2005; Avent
+2002; Chang 1998; Demetrian 2019; Haiden 2005; Juul 2020;
+Kremenopoulos 1997; Maier 1994; Maier 2002; Meyer 2003; Obladen
+1991; Ohls 1995; Ohls 2001a; Ohls 2001b; Ohls 2013; Ohls 2025;
+Peltoniemi 2017; Salvado 2000; Soubasi 1995; Soubasi 2000; Yeo
+2001). There may be a reduction in the proportion of infants
+exposed to one or more RBC transfusions when given ESAs
+compared to those receiving placebo or no treatment (RR 0.79, 95%
+CI 0.76 to 0.83; I2 = 56%; 21 studies, 3507 participants; low-certainty
+evidence; Analysis 1.3).
+Subgroup analyses
+
+Based on subgroup analysis, both erythropoietin (RR 0.80, 95%
+CI 0.76 to 0.84; I2 = 56%; 20 studies, 2795 participants) and
+darbepoetin (RR 0.75, 95% CI 0.68 to 0.84; I2 = 0%; 2 studies,
+712 participants) demonstrated evidence of a reduction in the
+proportion of infants exposed to one or more RBC transfusions
+compared to placebo or no treatment. There was no evidence of
+a difference between the two subgroups on testing of subgroup
+differences (Chi2 = 0.03, df = 1, P = 0.86).
+Sensitivity analyses
+
+We undertook sensitivity analysis excluding trials with high risk of
+bias in at least one domain (n = 2311; 10 studies; Juul 2020; Maier
+2002; Meyer 2003; Ohls 1995; Ohls 2001a; Ohls 2001b; Ohls 2013;
+Ohls 2025; Peltoniemi 2017; Salvado 2000). There was evidence of a
+reduction in the proportion of infants exposed to one or more RBC
+transfusions when given ESA compared to those receiving placebo
+(RR 0.81, 95% CI 0.77 to 0.85; I2 = 63%; 2311 participants).
+Total volume (mL/kg) of red blood cells transfused per infant
+
+Eleven studies reported this outcome, 10 of which were included in
+the analysis (Demetrian 2019; Juul 2020; Obladen 1991; Ohls 1995;
+Ohls 1997; Ohls 2001a; Ohls 2001b; Ohls 2013; Ohls 2025; Yeo 2001).
+There was evidence of a reduction in total volume (11.91 mL/kg)
+of red blood cells transfused per infant when given ESAs compared
+to those receiving placebo or no intervention (MD −11.91, 95% CI
+−15.65 to −8.17; I2 = 77%; 10 studies, 2083 participants; Analysis 1.4).
+Subgroup analyses
+
+Based on subgroup analysis, both erythropoietin (MD −12.05, 95%
+CI −16.11 to −7.99; I2 = 82%; 9 studies, 1568 participants) and
+darbepoetin (MD −11.15, 95% CI −20.74 to −1.55; I2 = 0%; 2 studies,
+515 participants) demonstrated evidence of a reduction in the
+total volume of red blood cells transfused per infant compared to
+placebo or no treatment. There was no evidence of a difference
+between the two subgroups on testing of subgroup differences
+(Chi2 = 1.00, df = 1, P = 0.32).
+Meister 1997 gave erythropoietin 300 IU/kg SC three times a week
+for four weeks to preterm infants and found a lower median
+cumulative volume of blood transfused per kilogram per day (mL/
+kg/day) when given erythropoietin (0.86 mL, first quartile 0.5 mL to
+third quartile 1.1 mL) compared to placebo (0 mL, first quartile 0 mL
+to third quartile 0.47 mL). Given that the outcome was reported as
+mL/kg/day, inclusion of these data in meta-analysis was precluded.
+
+Subgroup analyses
+
+Based on subgroup analysis, both erythropoietin (MD −0.60, 95%
+CI −0.72 to −0.48; I2 = 82%; 17 studies, 2731 participants) and
+darbepoetin (MD −1.03, 95% CI −1.50 to −0.55; I2 = 0%; 2 studies,
+712 participants) demonstrated evidence of a reduction in the
+number of RBC transfusions per infant compared to placebo or no
+intervention. There was no evidence of a difference between the
+two subgroups on testing of subgroup differences (Chi2 = 2.95, df =
+1, P = 0.09).
+Number of donors to whom the infant was exposed
+
+Five studies reported this outcome (Juul 2020; Maier 2002; Meyer
+2003; Ohls 2013; Ohls 2025). There was evidence of a reduction in
+the number of donors to whom the infant was exposed when given
+ESA compared to placebo or no intervention (MD −0.68, 95% CI
+−0.84 to −0.51; I2 = 0%; 5 studies, 1902 participants; Analysis 1.6).
+Subgroup analyses
+
+Based on subgroup analysis, both erythropoietin (MD −0.72, 95%
+CI −0.91 to −0.52; I2 = 0%; 4 studies, 1190 participants) and
+darbepoetin (MD −0.57, 95% CI −0.88 to −0.27; I2 = 0%; 2 studies, 712
+participants) demonstrated evidence of a reduction in the number
+of donors to whom the infant was exposed compared to placebo or
+no intervention. There was no evidence of a difference between the
+two subgroups on testing of subgroup differences (Chi2 = 0.60, df =
+1, P = 0.44).
+Retinopathy of prematurity (ROP) (any stage)
+
+Fourteen studies reported this outcome (Arif 2005; Carnielli 1992;
+Demetrian 2019; Fauchère 2015; Haiden 2005; Juul 2020; Maier
+1994; Maier 2002; Ohls 2013; Ohls 2025; Peltoniemi 2017; Qiao
+2017; Song 2016; Yeo 2001). There was little to no difference in
+development of ROP between ESAs and placebo or no treatment
+(RR 0.91, 95% CI 0.83 to 1.00; I2 = 0%; 14 studies, 3844 participants;
+high-certainty evidence; Analysis 1.7).
+Subgroup analyses
+
+Based on subgroup analysis, we found no evidence of a difference
+in ROP among infants given either erythropoietin (RR 0.92, 95% CI
+0.84 to 1.02; I2 = 0%; 13 studies, 3230 participants) or darbepoetin
+(RR 0.83, 95% CI 0.58 to 1.17; I2 = 0%; 2 studies, 614 participants)
+compared to placebo or no treatment. There was no evidence of
+a difference between the two subgroups on testing of subgroup
+differences (Chi2 = 0.37, df = 1, P = 0.55).
+Sensitivity analyses
+
+We undertook sensitivity analysis excluding trials with high risk
+of bias in at least one domain (n = 2319; 8 studies; Carnielli
+1998; Fauchère 2015; Juul 2020; Maier 2002; Ohls 2013; Ohls 2025;
+Peltoniemi 2017; Qiao 2017). We found no evidence of a difference
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+18
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+in ROP between ESA and placebo (RR 0.91, 95% CI 0.82 to 1.02; I2
+= 0%).
+ROP (stage ≥ 3)
+
+Eleven studies reported this outcome (Demetrian 2019; Fauchère
+2015; Haiden 2005; Juul 2020; Maier 1994; Maier 2002; Ohls 2001a;
+Ohls 2001b; Ohls 2013; Ohls 2025; Peltoniemi 2017). There is no
+evidence of a difference in ROP (stage ≥ 3) between infants given
+ESAs compared to those receiving placebo or no treatment (RR 0.98,
+95% CI 0.77 to 1.25; I2 = 0%; 11 studies, 2942 participants; Analysis
+1.8).
+Subgroup analyses
+
+Based on subgroup analysis, we found no evidence of a difference
+in ROP (stage ≥ 3) among infants given either erythropoietin (RR
+1.14, 95% CI 0.83 to 1.56; I2 = 0%; 10 studies, 2328 participants) or
+darbepoetin (RR 0.77, 95% CI 0.52 to 1.14; I2 = 0%; 2 studies, 614
+participants) compared to placebo or no treatment. There was no
+evidence of a difference between the two subgroups on testing of
+subgroup differences (Chi2 = 2.34, df = 1, P = 0.13).
+Necrotizing enterocolitis (NEC) (any stage)
+
+Twenty studies reported this outcome (Arif 2005; Demetrian 2019;
+El-Ganzoury 2014; Fauchère 2015; Haiden 2005; Juul 2020; LimaRogel 1998; Maier 1994; Maier 2002; Obladen 1991; Ohls 2001a; Ohls
+2001b; Ohls 2013; Ohls 2025; Omar 2020; Peltoniemi 2017; Qiao
+2017; Song 2016; Wang 2020; Yeo 2001). There is likely a reduction in
+incidence of NEC in infants given ESAs (RR 0.74, 95% CI 0.62 to 0.87;
+I2 = 0%; 20 studies, 5749 participants; moderate-certainty evidence;
+Analysis 1.9) compared to those receiving placebo or no treatment.
+Subgroup analyses
+
+Based on subgroup analysis, there was evidence of a reduction in
+the incidence of NEC in infants given erythropoietin compared to
+placebo or no treatment (RR 0.72, 95% CI 0.61 to 0.85; I2 = 0%;
+19 studies, 5041 participants), while no evidence of a difference in
+NEC was noted when given darbepoetin (RR 1.08, 95% CI 0.54 to
+2.15; I2 = 0%; 2 studies, 708 participants). There was no evidence
+of a difference between the two subgroups on testing of subgroup
+differences (Chi2 = 1.27, df = 1, P = 0.26).
+Sensitivity analyses
+
+We undertook sensitivity analysis excluding trials with high risk of
+bias in at least one domain (n = 2774; 11 studies; El-Ganzoury 2014;
+Fauchère 2015; Juul 2020; Lima-Rogel 1998; Maier 2002; Ohls 2001a;
+Ohls 2001b; Ohls 2013; Ohls 2025; Peltoniemi 2017; Qiao 2017). We
+found no evidence of a difference in the incidence of NEC when
+given ESA compared to placebo (RR 0.84, 95% CI 0.64 to 1.10; I2 =
+0%).
+Proven sepsis
+
+Fourteen studies reported this outcome (Avent 2002; Carnielli 1998;
+Chang 1998; Fauchère 2015; Juul 2020; Lima-Rogel 1998; Maier
+1994; Ohls 2001a; Ohls 2001b; Ohls 2013; Ohls 2025; Salvado 2000;
+Song 2016; Yeo 2001). There was no evidence of a difference
+between infants given ESAs compared to those receiving placebo
+or no treatment in development of proven sepsis (RR 0.91, 95% CI
+0.79 to 1.05; I2 = 0%; 14 studies, 3819 participants; Analysis 1.10).
+
+Cochrane Database of Systematic Reviews
+
+Subgroup analyses
+
+Based on subgroup analysis, we found no evidence of a difference
+in proven sepsis among infants given either erythropoietin (RR
+0.87, 95% CI 0.75 to 1.01; I2 = 0%; 13 studies, 3116 participants) or
+darbepoetin (RR 1.24, 95% CI 0.79 to 1.95; I2 = 0%; 2 studies, 703
+participants) compared to placebo or no treatment. There was no
+evidence of a difference between the two subgroups on testing of
+subgroup differences (Chi2 = 2.16, df = 1, P = 0.14).
+Intraventricular hemorrhage (IVH) (all grades)
+
+Thirteen studies reported this outcome (Carnielli 1998; Chang 1998;
+Fauchère 2015; Haiden 2005; Juul 2020; Lima-Rogel 1998; Maier
+1994; Maier 2002; Obladen 1991; Ohls 2013; Ohls 2025; Peltoniemi
+2017; Salvado 2000). There was no evidence of a difference between
+infants given ESAs compared to those receiving placebo or no
+treatment in development of IVH (RR 0.96, 95% CI 0.86 to 1.08; I2 =
+0%; 13 studies, 2857 participants; Analysis 1.11).
+Subgroup analyses
+
+Based on subgroup analysis, we found no evidence of a difference
+in IVH among infants given either erythropoietin (RR 0.93, 95% CI
+0.81 to 1.07; I2 = 0%; 11 studies, 2162 participants) or darbepoetin
+(RR 1.06, 95% CI 0.85 to 1.33; I2 = 59%; 2 studies, 695 participants)
+compared to placebo or no treatment. There was no evidence of
+a difference between the two subgroups on testing of subgroup
+differences (Chi2 = 1.07, df = 1, P = 0.30).
+Severe intraventricular hemorrhage (sIVH) (grade ≥ 3)
+
+Nine studies reported this outcome (Fauchère 2008; Haiden 2005;
+Juul 2020; Maier 1994; Ohls 2001a; Ohls 2001b; Ohls 2013;
+Peltoniemi 2017; Song 2016). There is likely a reduction in incidence
+of sIVH when given ESAs compared to placebo or no treatment (RR
+0.70, 95% CI 0.56 to 0.89; I2 = 43%; 9 studies, 2458 participants;
+moderate-certainty evidence; Analysis 1.2).
+Subgroup analyses
+
+Based on subgroup analysis, there was evidence of a reduction
+in incidence of sIVH in the erythropoietin subgroup compared to
+placebo or no treatment (RR 0.72, 95% CI 0.57 to 0.91; I2 = 47%; 9
+studies, 2396 participants), while no evidence of a difference in sIVH
+was noted when given darbepoetin (RR 0.40, 95% CI 0.11 to 1.41;
+I2 not applicable; 1 study, 62 participants). There was no evidence
+of a difference between the two subgroups on testing of subgroup
+differences (Chi2 = 0.79, df = 1, P = 0.37).
+Sensitivity analyses
+
+We undertook sensitivity analysis excluding trials with high risk of
+bias in at least one domain (n = 1434; 6 studies; Fauchère 2008;
+Juul 2020; Ohls 2001a; Ohls 2001b; Ohls 2013; Peltoniemi 2017). We
+found no evidence of a difference in the incidence of severe IVH
+when given ESA compared to placebo (RR 0.89, 95% CI 0.67 to 1.18;
+I2 = 11%).
+Periventricular leukomalacia (PVL)
+
+Seven studies reported this outcome (Fauchère 2015; Haiden 2005;
+Juul 2020; Maier 2002; Ohls 2013; Peltoniemi 2017; Song 2016).
+There was evidence of a reduction in the incidence of PVL when
+given ESAs compared to placebo or no intervention (RR 0.75, 95%
+CI 0.59 to 0.97; I2 = 15%; 7 studies, 2467 participants; Analysis 1.13).
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+19
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Subgroup analyses
+
+Based on subgroup analysis, there was evidence of a reduction
+in PVL when given erythropoietin (RR 0.75, 95% CI 0.59 to 0.97; I2
+= 15%; 7 studies, 2405 participants) compared to placebo or no
+treatment, while no case of PVL was reported in the darbepoetin
+subgroup (Not estimable; 1 study, 62 participants). Testing for
+subgroup differences was not applicable.
+Length of hospital stay (days)
+
+Nine studies reported this outcome (Carnielli 1992; Carnielli 1998;
+El-Ganzoury 2014; Fauchère 2015; Khatami 2008; Ohls 2001a; Ohls
+2001b; Ohls 2013; Ohls 2025). There was evidence of a reduction in
+length of hospital stay when given ESAs compared to placebo or no
+treatment (MD −3.38, 95% CI −5.46 to −1.30; I2 = 50%; 9 studies, 1654
+participants; Analysis 1.14).
+Subgroup analyses
+
+Based on subgroup analysis, there was evidence of a reduction
+in length of hospital stay when given erythropoietin compared to
+placebo or no treatment (MD −3.20, 95% CI −5.34 to −1.06; I2 =
+58%; 8 studies, 970 participants), while no evidence of a difference
+in length of hospital stay was noted when given darbepoetin (MD
+−6.49, 95% CI −15.34 to 2.37; I2 = 0%; 2 studies, 684 participants).
+There was no evidence of a difference between the two subgroups
+on testing of subgroup differences (Chi2 = 0.50, df = 1, P = 0.48).
+Bronchopulmonary dysplasia (BPD)
+
+Sixteen studies reported this outcome (Arif 2005; Carnielli 1998;
+Demetrian 2019; Fauchère 2015; Haiden 2005; Juul 2020; LimaRogel 1998; Maier 2002; Obladen 1991; Ohls 2001a; Ohls 2001b; Ohls
+2013; Ohls 2025; Peltoniemi 2017; Song 2016; Yeo 2001). There was
+no evidence of a difference between infants given ESAs compared
+to those receiving placebo or no treatment in BPD (RR 0.93, 95% CI
+0.85 to 1.02; I2 = 0%; 16 studies, 3992 participants; Analysis 1.15).
+Subgroup analyses
+
+Based on subgroup analysis, we found no evidence of a difference
+in BPD when given erythropoietin (RR 0.98, 95% CI 0.88 to 1.09; I2
+= 0%; 15 studies, 3392 participants), but evidence of a reduction in
+BPD was noted when given darbepoetin (RR 0.79, 95% CI 0.66 to
+0.95; I2 = 59%; 2 studies, 600 participants) compared to placebo or
+no treatment. There was no evidence of a difference between the
+two subgroups on testing of subgroup differences (Chi2 = 3.60, df =
+1, P = 0.06).
+Neutropenia
+
+Eleven studies reported this outcome (Arif 2005; Carnielli 1992;
+Chang 1998; Khatami 2008; Maier 1994; Ohls 1995; Ohls 1997; Ohls
+2001a; Ohls 2013; Ohls 2025; Soubasi 1993). There was no evidence
+of a difference between infants given ESAs compared to those
+receiving placebo or no treatment in neutropenia (RR 0.79, 95% CI
+0.52 to 1.21; I2 = 0%; 11 studies, 1669 participants; Analysis 1.16).
+Subgroup analyses
+
+Based on subgroup analysis, we found no evidence of a difference
+in neutropenia among infants given either erythropoietin (RR 0.81,
+95% CI 0.53 to 1.24; I2 = 0%; 10 studies, 966 participants) or
+darbepoetin (RR 0.34, 95% CI 0.01 to 8.38; I2 not applicable; 2
+studies, 703 participants) compared to placebo or no treatment.
+
+Cochrane Database of Systematic Reviews
+
+There was no evidence of a difference between the two subgroups
+on testing of subgroup differences (Chi2 = 0.27, df = 1, P = 0.60).
+Hypertension
+
+Eight studies reported this outcome (Avent 2002; Chang 1998;
+Juul 2020; Maier 1994; Obladen 1991; Ohls 2001a; Ohls 2013; Ohls
+2025). There was no evidence of a difference between infants given
+ESAs compared to those receiving placebo or no treatment in
+hypertension (RR 0.91, 95% CI 0.44 to 1.87; I2 = 0%; 8 studies, 2345
+participants; Analysis 1.17).
+Subgroup analyses
+
+Based on subgroup analysis, we found no evidence of a difference
+in hypertension among infants given either erythropoietin (RR
+0.65, 95% CI 0.27 to 1.57; I2 = 0%; 7 studies, 1642 participants) or
+darbepoetin (RR 1.99, 95% CI 0.51 to 7.86; I2 = 0%; 2 studies, 703
+participants) compared to placebo or no treatment. There was no
+evidence of a difference between the two subgroups on testing of
+subgroup differences (Chi2 = 1.83, df = 1, P = 0.18).
+Cerebral palsy at 18 to 26 months' corrected age
+
+Eight studies reported this outcome (Fauchère 2008; Fauchère
+2015; Juul 2020; Ohls 2001a; Ohls 2013; Ohls 2025; Peltoniemi 2017;
+Song 2016). There was no evidence of a difference between infants
+given ESAs compared to those receiving placebo or no treatment
+in development of cerebral palsy at 18 to 26 months' corrected age
+(RR 0.76, 95% CI 0.58 to 1.01; I2 = 50%; 8 studies, 2342 participants;
+Analysis 1.18).
+Subgroup analyses
+
+Based on subgroup analysis, we found evidence of a reduction
+in cerebral palsy at 18 to 26 months' corrected age when given
+erythropoietin compared to placebo or no treatment (RR 0.64, 95%
+CI 0.43 to 0.94; I2 = 45%; 7 studies, 1800 participants), but no
+evidence of a difference in cerebral palsy when given darbepoetin
+(RR 0.93, 95% CI 0.63 to 1.38; I2 = 69%; 2 studies, 542 participants).
+There was no evidence of a difference between the two subgroups
+on testing of subgroup differences (Chi2 = 1.81, df = 1, P = 0.18).
+Any neurodevelopmental impairment (NDI) at 18 to 26 months'
+corrected age
+
+Seven studies reported this outcome, six of which were included in
+the analysis (Fauchère 2015; Juul 2020; Ohls 2001a; Ohls 2013; Ohls
+2025; Song 2016). There was evidence of a reduction in any NDI at 18
+to 26 months' corrected age when given ESAs compared to placebo
+or no intervention (RR 0.85, 95% CI 0.75 to 0.96; I2 = 75%; 6 studies,
+2275 participants; Analysis 1.19).
+Subgroup analyses
+
+Based on subgroup analysis, we found evidence of a reduction
+in any NDI at 18 to 26 months' corrected age when given
+erythropoietin compared to placebo or no treatment (RR 0.80, 95%
+CI 0.69 to 0.94; I2 = 78%; 5 studies, 1756 participants), but no
+evidence of a difference in any NDI when given darbepoetin (RR
+0.94, 95% CI 0.78 to 1.13; I2 = 80%; 2 studies, 519 participants). There
+was no evidence of a difference between the two subgroups on
+testing of subgroup differences (Chi2 = 1.43, df = 1, P = 0.23).
+He 2008 reported on the effect of erythropoietin on
+neurobehavioral development in preterm infants. They found that
+infants given weekly erythropoietin from postnatal day seven had a
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+20
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+better neonatal behavioral neurological assessment at 40 weeks of
+corrected age (36.20+/−0.75 score for erythropoietin versus 34.40+/
+−1.05 score for placebo or no treatment, P < 0.05). Infants given
+erythropoietin also had a higher developmental quotient of fine
+motor at six months after birth, and higher developmental quotient
+of gross motor, fine motor, and language at 12 months after birth.
+Death or moderate to severe neurologic disability at 18 to 26 months’
+corrected age
+
+Two studies reported this outcome (Juul 2020; Song 2016). There
+was evidence of a reduction in death or moderate to severe
+neurologic disability at 18 to 26 months’ corrected age when given
+ESAs compared to placebo or no treatment (RR 0.85, 95% CI 0.74 to
+0.97; I2 = 94%; 2 studies, 1408 participants; Analysis 1.20).
+Subgroup analyses
+
+Based on subgroup analysis, we found evidence of a reduction
+in death or moderate to severe neurologic disability at 18 to 26
+months’ corrected age in the erythropoietin subgroup compared to
+placebo or no treatment (RR 0.85, 95% CI 0.74 to 0.97; I2 = 94%; 2
+studies, 1408 participants). No studies reported on darbepoetin for
+this outcome. Testing for subgroup differences was not applicable.
+
+DISCUSSION
+Summary of main results
+We included 37 RCTs involving a total of 6724 infants. Five studies (n
+= 3052) are new (Demetrian 2019; Juul 2020; Ohls 2025; Omar 2020;
+Wang 2020).
+Two studies compared darbepoetin to placebo (n = 752) (Ohls 2013;
+Ohls 2025), and 35 studies compared erythropoietin to placebo or
+no intervention (n = 5972). Erythropoietin and darbepoetin were
+administered at less than eight days of age orally, intravenously, or
+subcutaneously in various dosages, and were given to infants with
+a gestational age of 24 to 35 weeks weighing 401 to 1800 grams.
+The certainty of evidence for critical and important outcomes using
+ESAs ranged from low to high.
+Early use of ESAs versus placebo or no treatment probably results
+in little to no difference in the critical outcome of mortality
+(moderate-certainty evidence), but may result in a reduction
+of moderate to severe NDI at 18 to 26 months’ corrected age
+(low-certainty evidence) and may reduce the number of RBC
+transfusions (low-certainty evidence). ESAs probably reduce NEC
+and sIVH compared to placebo or no treatment (moderate-certainty
+evidence). Moreover, ESAs result in little to no difference in the
+incidence of ROP compared to placebo or no treatment (highcertainty evidence). We downgraded the certainty of evidence for
+inconsistency, imprecision, and high risk of bias of included studies.
+Sensitivity analysis including only high-quality trials showed no
+evidence of a difference in mortality, moderate to severe NDI, sIVH,
+ROP, or NEC, but early ESA use may still result in a reduction in the
+proportion of infants exposed to one or more RBC transfusions.
+Regarding type of ESA, we found that early use of erythropoietin
+versus placebo or no intervention probably has little to no effect
+on mortality, but may reduce moderate to severe NDI at 18 to 26
+months’ corrected age. Erythropoietin may reduce the proportion
+of infants exposed to one or more RBC transfusions and probably
+reduces NEC and sIVH compared to placebo or no treatment.
+Erythropoietin results in little to no difference in ROP.
+
+Cochrane Database of Systematic Reviews
+
+Early use of darbepoetin probably has little to no effect on mortality
+and may have little to no effect on moderate to severe NDI at 18
+to 26 months’ corrected age compared to placebo or no treatment.
+Darbepoetin may result in a reduction in the proportion of infants
+exposed to one or more RBC transfusions compared to placebo or
+no treatment; results in little to no difference in ROP; and probably
+results in little to no difference in sIVH or NEC.
+Of note, the test for subgroup differences between erythropoietin
+and darbepoetin revealed no evidence of a difference in the critical
+and important outcomes of mortality, moderate to severe NDI,
+NEC, sIVH, ROP, and the proportion of infants exposed to RBC
+transfusion.
+
+Limitations of the evidence included in the review
+We assessed the certainty of evidence using GRADE for the critical
+and important outcomes as low to high. We downgraded the
+certainty of evidence for several reasons.
+Most of the included studies were at unclear or high risk of bias with
+respect to either blinding of participants and personnel or outcome
+assessors, and/or selective outcome reporting. Despite accounting
+for the risk of bias in our certainty of evidence assessment,
+we conducted sensitivity analyses for our critical and important
+outcomes, excluding studies with a high risk of bias in at least
+one of the risk of bias domains, to explore the effect of ESAs on
+patient-important outcomes based on only high-quality RCTs. The
+sensitivity analyses failed to confirm evidence of a difference with
+regard to patient-important outcomes such as moderate to severe
+NDI, sIVH, ROP, or NEC. The lack of demonstrable benefit for the
+said outcomes upon sensitivity analysis may result from a smaller
+sample size leading to inadequate power. Nevertheless, findings
+from the sensitivity analysis do emphasize the need to conduct
+future high-quality trials, and may have important implications
+for guideline developers as they formulate their strength of
+recommendations based on the existing certainty of evidence.
+There were concerns regarding moderate to considerable
+heterogeneity among the included studies. The heterogeneity
+may have stemmed from the different types and doses of
+ESAs administered, different routes of administration, different
+timing and frequency of medications, presence or absence of
+additive supplementation such as iron with varying doses, different
+transfusion protocols from multiple neonatal intensive care units,
+and diverse definitions of outcome measures. To address some of
+these inconsistencies, we conducted separate subgroup analyses
+for erythropoietin and darbepoetin. However, due to a paucity
+of data, we did not do a stratification of doses or analysis of
+gestational age or weight of included participants.
+There were issues with imprecision, as some of the studies
+involved relatively few infants. In particular, although the largest
+darbepoetin trial is included in this review (Ohls 2025), it should be
+noted that there are only two darbepoetin RCTs in the literature,
+and most of the trials included here utilized erythropoietin. The
+inclusion of fewer infants in trials using darbepoetin may have
+led to inadequate optimal size criterion and wide CIs, resulting in
+uncertainty in results. Notably, the conclusions made about ESAs
+were based on the majority of the trials involving erythropoietin,
+and therefore should be carefully considered before using either
+drug in clinical practice.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+21
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+There were a limited number of infants born at extremely
+low gestational ages enrolled in these studies, especially in
+the older RCTs. Hence, the results may not be generalizable
+to extremely preterm and extremely low-birthweight infants.
+Regarding long-term neuroprotection, we only synthesized
+evidence on neurodevelopmental follow-up until 26 months of age.
+Thus, conclusions regarding neuroprotection from this review may
+not be applicable for longer-term NDI follow-up.
+
+Limitations of the review processes
+We identified some limitations in our review process. First, there
+was no subgrouping of different doses of ESAs and no stratification
+of varied postnatal ages to whom ESAs were given. We also did not
+stratify our analysis by birthweight.
+Second, we employed a fixed-effect meta-analysis using the
+inverse-variance method. We acknowledge that since we did not
+account for between-study variance using a random-effects model,
+our results may not be generalizable to a broader population of
+studies.
+Third, we only assessed reporting bias via visual inspection of a
+funnel plot on our critical outcomes. Some important outcomes
+with 10 or more studies were not subjected to further reporting bias
+assessment.
+Fourth, we did not predefine the magnitude of effect sizes as
+small, moderate, or large for our critical and important outcomes.
+Hence, while reporting the certainty of evidence for critical and
+important outcomes with standard GRADE language, we have
+refrained from using descriptive terms such as small, moderate, or
+large to describe effect sizes.
+We are not aware of any other potential biases in our review
+process. The review authors were not involved in any of the
+included trials.
+
+Agreements and disagreements with other studies or
+reviews
+Recently published reviews report on effects of early erythropoietin
+among preterm infants specifically on the outcomes of
+neuroprotection, ROP, NEC, and BPD [120, 121, 122, 123, 124].
+To our knowledge, there are no published systematic reviews for
+darbepoetin due to a paucity of trials.
+Regarding neuroprotection, the results of our review largely align
+with an updated 2021 meta-analysis by Fischer and colleagues
+[120]. The original 2017 review by Fischer and colleagues showed
+a beneficial effect of using early erythropoietin on cognitive scores
+of preterm infants at 18 to 24 months' corrected age [125]. They
+conducted the 2021 update in order to include findings from
+the PENUT trial (n = 936) [22] to test the robustness of their
+findings. Similar to our results, Fischer found an improvement
+in neurodevelopment at 18 to 26 months' corrected age, as the
+number of preterm infants with Bayley cognitive scores < 85 or MDI
+< 70 was lower when given prophylactic erythropoietin. They also
+did a sensitivity analysis excluding studies with high risk of bias,
+and, as in this review, the Fisher review was unable to demonstrate
+a beneficial effect of erythropoietin on neuroprotection in their
+sensitivity analysis.
+
+Cochrane Database of Systematic Reviews
+
+A review by Liang 2021 [121] showed a similar trend of reduction
+in incidence of preterm infants with cognitive scores of MDI <
+70 at 18 to 24 months’ corrected age when given prophylactic
+erythropoietin. This effect was seen in the subgroup of low-dose
+erythropoietin, while no improvement in cognitive scores was
+associated with high-dose erythropoietin. In our review, we did not
+do a subgroup analysis of varied doses of different ESAs due to a
+paucity of data and substantial variability in the definitions of what
+was considered low versus high.
+For other NDI outcomes, Fischer and colleagues [120] found
+no effect of erythropoietin on cerebral palsy and the combined
+outcome of death or NDI. Liang and colleagues [121] also did
+not see any difference in reduction of cerebral palsy. In our
+review, we found evidence of a reduction in cerebral palsy,
+any NDI, and the composite of death or moderate to severe
+NDI at 18 to 16 months’ corrected age with erythropoietin.
+However, these results should be interpreted with caution, as
+the included studies had considerable heterogeneity (I2 = 45%
+to 94%) and varied definitions of neurodevelopmental outcomes.
+Further, as alluded to previously, upon exclusion of studies
+with high risk of bias, the beneficial effect of erythropoietin
+on neurodevelopmental outcomes was no longer demonstrable.
+The lack of demonstrable neurodevelopmental benefit with early
+erythropoietin upon sensitivity analysis may also be a consequence
+of a smaller sample size leading to inadequate power to detect
+a difference. Nevertheless, findings from the sensitivity analysis
+underscore the need to conduct future high-quality trials to
+establish or refute the possible neurodevelopmental benefit
+conferred by early use of erythropoietin. The findings of this review
+also affirm that erythropoietin has little effect on mortality, which is
+also consistently evident in different meta-analyses [120, 123, 124].
+Previous studies and versions of this Cochrane review [37, 126,
+127, 128] cited concerns about the increasing risk of ROP when
+given erythropoietin, but this update adds to the growing body of
+evidence that erythropoietin does not increase the risk for ROP. A
+recent 2023 meta-analysis by Fischer and colleagues [122] showed
+no effects of erythropoietin on ROP stage ≥ 3 or on any stage of ROP
+on very preterm infants, even on stratification in infants < 29 weeks
+or < 1000 g, which is consistent with our findings. The review of
+Chou and colleagues [129] also showed no effect of erythropoietin,
+whether given early or late, on risk of ROP of any stage or stage ≥ 3
+on preterm infants. This updated evidence on neurodevelopment,
+mortality, and ROP is important for guideline developers as they
+balance the potential benefits and harms with regard to critical
+patient outcomes while formulating the strength and direction of
+clinical recommendations.
+Regarding the outcome of NEC, our findings are consistent with
+the updated 2022 meta-analysis by Ananthan and colleagues [123],
+which showed that prophylactic erythropoietin decreased the
+incidence of definite NEC (≥ stage II) and any stage of NEC among
+preterm infants, as seen in their analysis of 22 RCTs. They posit that
+erythropoietin has trophic gastrointestinal effects, and their 2018
+systematic review showed benefit in using early erythropoietin in
+decreasing gut injury among preterm and low-birthweight infants
+as well. However, upon sensitivity analysis including only doubleblinded RCTs and prospectively registered trials in their current
+review, they noted that the effect of erythropoietin on NEC was no
+longer present, which is also consistent with our results.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+22
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+For the outcome of BPD, a recent 2022 systematic review by
+Land and colleagues [124] showed no effect of erythropoietin on
+incidence of BPD (defined as either need for oxygen at 36 weeks or
+at 28 days of age) among preterm or low-birthweight infants, which
+is consistent with our findings. They further conducted a subgroup
+analysis of different administration routes of erythropoietin and
+failed to demonstrate an effect. Conversely, the recently published
+darbepoetin trial, Ohls 2025, showed evidence of a reduction in
+incidence of BPD with early darbepoetin administration. This could
+be a chance finding, but may also suggest that there may be direct
+and indirect effects of ESAs in reducing lung injury in preterm
+infants. Given the high incidence of BPD in an extremely preterm
+population, this hypothesis requires further exploration.
+
+Implications for research
+
+Regarding minimizing RBC transfusion and exposure, the benefits
+of early ESA administration, both with erythropoietin and
+darbepoetin, are unequivocal. This finding is consistent with
+previous versions of this review as well as other contemporary
+reviews [128][127][130]. There are several drawbacks to RBC
+transfusions in preterm infants. These include potential association
+with adverse effects such as NEC and mortality [131][132][133]
+[134], as well as logistic challenges of providing care in a
+facility able to provide safe red cell transfusions and monitor
+for such adverse effects. Both substantially add to healthcare
+costs. As a result, in alignment with evidence from recent large
+RCTs, guideline committees have recommended lower blood
+transfusion thresholds in preterm infants [135][136][137]. Although
+the synthesis of high-quality studies in our review failed to
+demonstrate a benefit of ESAs with regard to improvement in
+mortality and neurodevelopment, early ESA administration has
+demonstrated a clear reduction in the need for transfusion in
+preterm infants. This finding on its own may be highly valued by
+parents, families, and healthcare providers in settings where red
+cell transfusions add a significant burden on healthcare delivery in
+preterm infants. The benefit of using ESAs in such circumstances
+needs to be carefully balanced against the pain and discomfort
+of subjecting infants to routine ESA injections. The availability
+of newer, longer-acting ESAs such as darbepoetin, which require
+a once-weekly dosing as compared to at least thrice weekly for
+erythropoietin, may mitigate some of the concerns associated with
+routine ESA injections in preterm infants [27][138][139]. Guideline
+committees should carefully consider the values and preferences of
+parents and families in conjunction with local institutional factors
+(such as transfusion requirements and logistics) while developing
+recommendations on the use of early ESAs in preterm infants.
+
+Apart from the outcomes examined in this review, future trials
+should specifically explore cost-effectiveness of erythropoiesisstimulating agent administration, family-important clinical
+outcomes such as pain scores during subcutaneous administration
+of medications, and receptiveness/impediments of clinicians and
+families alike in routinely implementing erythropoiesis-stimulating
+agents in clinical practice.
+
+AUTHORS' CONCLUSIONS
+Implications for practice
+Early use of erythropoiesis-stimulating agents probably has little
+to no effect on mortality (moderate-certainty evidence), but may
+result in a reduction in moderate to severe neurodevelopmental
+impairment at 18 to 26 months’ corrected age (low-certainty
+evidence). Erythropoiesis-stimulating agents also probably reduce
+severe intraventricular hemorrhage (moderate-certainty evidence)
+and necrotizing enterocolitis (moderate-certainty evidence), and
+may reduce the proportion of infants exposed to one or more
+red blood cell transfusions (low-certainty evidence). Moreover,
+early use of erythropoiesis-stimulating agents does not increase
+retinopathy of prematurity (high-certainty evidence).
+
+Given the notable difference in effect estimates with regard
+to patient-important outcomes between high- versus lowerquality studies, future research should focus on designing highquality trials with care to improve blinding of participants or
+outcome assessors, or both, to increase the certainty of evidence.
+Furthermore, given that infants born extremely preterm are at the
+highest risk of mortality, necrotizing enterocolitis, retinopathy of
+prematurity, and neurodevelopmental impairment, while the same
+group of infants end up with the highest exposure to red cell
+transfusion, future studies should exclusively focus on the effect of
+erythropoiesis-stimulating agents in the smallest infants.
+
+SUPPLEMENTARY MATERIALS
+Supplementary materials are available with the online version of
+this article: 10.1002/14651858.CD004863.pub7.
+Supplementary material 1 Search strategies
+Supplementary material 2 Characteristics of included studies
+Supplementary material 3 Characteristics of excluded studies
+Supplementary material 4 Characteristics of studies awaiting
+classification
+Supplementary material 5 Analyses
+Supplementary material 6 Data package
+Supplementary material 7 Risk of bias tool
+
+ADDITIONAL INFORMATION
+Acknowledgements
+We did not use AI systems or tools for any review processes.
+We are thankful to Dr Rolf Maier, Zentrum für Kinderund Jugendmedizin, Philipps-Universität, Marburg, Germany;
+Dr Gulcan Türker, University of Kocaeli, Kocaeli, Turkey;
+Dr Robin K Ohls, University of New Mexico, Albuquerque,
+New Mexico, USA; Dr Constantion Romagnoli, Division of
+Neonatology, Catholic University of Rome, Rome, Italy; Dr Outi
+Peltoniemi, PEDEGPO Research Unit, Medical Research Center
+Oulu, University of Oulu, Finland; Dr Jean-Claude Fauchère,
+Division of Neonatology, University Hospital Zurich, University of
+Zurich, Zurich, Switzerland; and Dr Patricia Bernice Bolado-Garcia,
+Unidad Médica de Alta Especialidad, Hospital de Especialidades
+CMN “Ignacio García Téllez,” Instituto Mexicano del Seguro
+Social, Mérida, Yucatán, México; who provided us with additional
+information regarding their studies.
+Dr Silvio Gonzalez, Departmental Fellow, Division of Neonatology,
+The Hospital for Sick Children (SickKids), Toronto, Ontario, Canada,
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+23
+
+Cochrane
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Library
+
+Cochrane Database of Systematic Reviews
+
+helped with translation of sections of two papers from Spanish to
+English. Mrs Eva Ohlsson, Toronto, Ontario, Canada, helped with
+translation of sections of one paper from Polish to English.
+
+MF works for the Cochrane Neonatal Group as a Managing Editor
+and Information Specialist but was not involved in editorial
+assessment or acceptance of this manuscript.
+
+We thank Jane Cracknell, Managing Editor, Cochrane Neonatal
+Group, for reviewing this manuscript prior to submission.
+
+SM is an Editor with the Cochrane Neonatal Group, but took no part
+in the editorial assessment or acceptance of this review.
+
+Editorial and peer-reviewer contributions
+
+Sources of support
+
+Cochrane Neonatal supported the authors in the development of
+this update.
+
+Internal sources
+
+The following people conducted the editorial process for this
+article:
+
+External sources
+
+• Sign-off Editor (final editorial decision): James I Hagadorn MD
+MSc, Connecticut Children's Medical Center, Hartford, CT, USA;
+• Managing Editor (selected peer reviewers, provided editorial
+guidance to authors, edited the article): Jenny Bellorini,
+Cochrane Central Editorial Service;
+• Editorial Assistant (conducted editorial policy checks, selected
+peer reviewers, collated peer-reviewer comments, and
+supported the editorial team): Cynthia Stafford, Cochrane
+Central Editorial Service;
+• Copy Editor (copy editing and production): Lisa Winer, Cochrane
+Central Production Service;
+• Peer reviewers (provided comments and recommended an
+editorial decision): Kendell R German, MD, Department of
+Pediatrics, University of Washington (clinical/content review);
+Brian Duncan (patient and public review); Nuala Livingstone,
+Cochrane Evidence Production and Methods Directorate
+(methods review); Nia W Roberts, Bodleian Health Care
+Libraries, University of Oxford, UK (search review).
+
+Contributions of authors
+KA and SM participated in screening of studies, data extraction,
+assessing risk of bias, grading the certainty of evidence, and writing
+of the manuscript.
+MF developed search strategies; wrote search methods; search
+results; and edited the review.
+Dr Sanjay Aher and Dr Arne Ohlsson headed the previous versions
+of this review, and some of the data in this update includes their
+work—for which we are incredibly grateful.
+
+Declarations of interest
+
+• BC Women and Children's Hospital, Canada
+
+• Vermont Oxford Network, USA
+Cochrane Neonatal Reviews are produced with support from
+Vermont Oxford Network, a worldwide collaboration of health
+professionals dedicated to providing evidence-based care of the
+highest quality for newborn infants and their families.
+
+Registration and protocol
+Protocol (2004) DOI: 10.1002/14651858.CD004863
+Original review (2006) DOI: 10.1002/14651858.CD004863.pub2
+Review updates (2012) DOI: 10.1002/14651858.CD004863.pub3;
+(2014)
+10.1002/14651858.CD004863.pub4;
+(2017)
+10.1002/14651858.CD004863.pub5;
+(2020)
+10.1002/14651858.CD004863.pub6
+
+Data, code and other materials
+The following are available for download for users of the Cochrane
+Library: full search strategies for each database; full citations of
+each unique report for all studies included, ongoing, awaiting
+classification, or excluded at the full-text screen; study data,
+including study information, study arms, and study results or
+test data; consensus risk of bias assessments; and analysis data,
+including overall estimates and settings, subgroup estimates, and
+individual data rows (Supplementary material 1; Supplementary
+material 2; Supplementary material 3; Supplementary material
+4; Supplementary material 5; Supplementary material 6;
+Supplementary material 7).
+Analyses and data management were conducted using RevMan
+[44]. Template data extraction forms from Covidence will be made
+available by the authors on reasonable request.
+
+KA has no interests to declare.
+
+What's new
+Date
+
+Event
+
+Description
+
+22 May 2026
+
+New citation required and conclusions
+have changed
+
+Based on the inclusion of five new studies (Demetrian 2019; Juul
+2020; Ohls 2025; Omar 2020; Wang 2020), early use of ESAs probably results in little to no difference in mortality (moderate-certainty evidence); has little to no effect on ROP (high-certainty evidence); may reduce moderate to severe NDI at 18 to 26 months’
+corrected age (low-certainty evidence); may reduce the proportion of infants exposed to one or more RBC transfusions (lowcertainty evidence); and probably reduces both NEC and severe
+IVH (moderate-certainty evidence). Compared to the previous re-
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+24
+
+Cochrane
+
+Library
+Date
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Event
+
+Cochrane Database of Systematic Reviews
+
+Description
+view, our conclusions are now for both erythropoietin and darbepoetin. We have also performed sensitivity analysis of high-quality trials for our critical and important outcomes.
+
+22 May 2026
+
+New search has been performed
+
+The authorship team has changed: Dr Aher was unable to participate in this update, and Dr Ohlsson passed away. Dr S Mitra, Dr K
+Anarna, and M Fiander joined the team. Searches and methodology were updated to align with current standards, including, but
+not limited to, the use of GRADE to assess the certainty of the evidence. We reduced the number of outcomes to better focus the
+review. All details are described at the beginning of our Methods
+section.
+
+History
+Protocol first published: Issue 3, 2004
+Review first published: Issue 3, 2006
+
+Date
+
+Event
+
+Description
+
+20 January 2020
+
+New citation required but conclusions
+have not changed
+
+Contact author changed, and contact details updated.
+
+20 January 2020
+
+Amended
+
+Arne Ohlsson deceased.
+
+6 December 2017
+
+Amended
+
+Amended to correct misspellings of darbepoetin.
+
+25 March 2017
+
+New citation required and conclusions
+have changed
+
+For this update, we included erythropoietin (EPO)/darepoetin
+(erythropoiesis-stimulating agents - ESAs) as possible neuro protective agents and as agents protecting against necrotising enterocolitis. We provided additional information in the Background
+section to justify these inclusions. We changed the review title to
+"Early erythropoiesis-stimulating agents in preterm or low birth
+weight infants".
+In the previous update, we included a post hoc analysis that examined results for retinopathy of prematurity (ROP) ≥ 3 for all
+available studies, regardless of the age of the infant at initiation
+of treatment with EPO. For this update, we excluded that analysis and corresponding references to studies that initiated EPO
+treatment beyond 7 days' postnatal age. We excluded post hoc
+analyses on the basis of study quality. No current evidence suggests that early EPO increases the risk of ROP.
+Promising evidence indicates that early ESAs may prevent necrotising enterocolitis (NEC), intraventricular haemorrhage (IVH),
+and periventricular leukomalacia (PVL), while improving longterm neurodevelopmental outcomes. Ongoing trials will prove
+whether this is the case.
+
+25 March 2017
+
+New search has been performed
+
+This review was updated in March 2017.
+
+19 July 2016
+
+Amended
+
+We made minor edits.
+
+9 September 2013
+
+New citation required and conclusions
+have changed
+
+We initiated this unscheduled update after receiving feedback
+from Dr. Robin Ohls. Dr. Ohls questioned our inclusion of the
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+25
+
+Cochrane
+
+Library
+Date
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Event
+
+Cochrane Database of Systematic Reviews
+
+Description
+study by Dr. Romagnoli and coworkers (Romagnoli 2000) in this
+review (early erythropoietin (EPO) review) and suggested that
+this study should be included in the late EPO review. We contacted Dr. Romagnoli, who informed us that the mean (± SD) age of
+infants at the start of EPO treatment was 10 ± 1 days. We therefore moved the study to the late EPO review. In addition, Dr. Ohls
+informed us that Bierer 2006 was a report on a subgroup of the
+Ohls 2001a study. It could not be ascertained from the published
+report that it was a duplicate publication. As Ohls 2001a reported all outcomes, we excluded Bierer 2006.
+We conducted literature searches on 1 July 2013. We identified 2
+new studies for inclusion (Yasmeen 2012; Ohls 2013), as well as 2
+new studies for exclusion (Saeidi 2012; Costa 2013).
+As expected, when we excluded 2 studies (Romagnoli 2000; Bierer 2006) and added the results of 2 new studies (Yasmeen 2012;
+Ohls 2013), almost all point estimates and confidence intervals
+changed.
+The major difference was that the outcome of retinopathy of prematurity (ROP) stage ≥ 3 was no longer statistically significantly
+increased but remained a matter of concern as the typical risk
+ratio (RR) was 1.37 (95% confidence interval (CI) 0.87 to 2.17)
+with no heterogeneity (I2 = 0%); the typical risk difference (RD)
+was 0.03 (95% CI -0.01 to 0.06) with low heterogeneity (I2 = 29%).
+Our decision to divide the EPO studies into early and late studies was based on initiation of EPO treatment at the cutoff of ≤ 7
+days of age for early and > 7 days for late treatment with EPO. Although arbitrary, we chose this cutoff on the basis of previously
+published meta-analyses [20] to allow us to compare results of
+our reviews with those of previously published reviews.
+Concerns about a possibly increased risk of ROP remain, and because of the arbitrary cutoff age for early versus late EPO, we decided post hoc to perform a secondary analysis of data from all
+studies that reported on ROP (stage ≥ 3), regardless of age at initiation of EPO treatment. We included 3 studies from the late
+EPO review: Shannon 1995; Al-Kharfy 1996; and Romagnoli 2000.
+In these studies, investigators initiated treatment with EPO at 10
+to 17 days; 10 ± 1 (SD) days; and 23 to 24 days, respectively. The
+outcome of ROP ≥ 3 was statistically significantly increased following EPO treatment initiated at any age during the neonatal
+period (typical RR 1.48, 95% CI 1.02 to 2.13, P = 0.04 with no heterogeneity (I2 = 0%); typical RD 0.03, 95% CI 0.00 to 0.06, P = 0.03
+with moderate heterogeneity (I2 = 50%); number needed to treat
+for an additional harmful outcome 33, 95% CI 17 to infinity).
+When the Romagnoli 2000 study was moved to the late EPO review, the risk for ROP stage ≥ 3 was not statistically significantly
+increased in the late EPO review, but results showed a trend in
+the direction of increased risk (RR 1.73, 95% CI 0.92 to 3.24; RD
+0.05, 95% CI -0.01 to 0.10; 3 trials enrolling 442 infants) (New Reference).
+In the latest study by the Romagnoli group (Costa 2013), trial authors compared the use of early intravenous EPO vs subcutaneous EPO and reported that the incidence of stage ≥ 3 was high
+in both groups, at 16% and 14%, respectively (overall 15%), similar to the incidence of 17% in the Romagnoli 2000 study.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+26
+
+Cochrane
+
+Library
+Date
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Event
+
+Cochrane Database of Systematic Reviews
+
+Description
+Thus our concerns about increased risk of ROP ≥ 3 following EPO
+treatment remain.
+
+1 July 2013
+
+New search has been performed
+
+We conducted literature searches on 1 July 2013.
+
+2 May 2012
+
+New citation required but conclusions
+have not changed
+
+This update identified several randomised controlled studies
+that were excluded, as they compared one EPO dosing regimen
+vs another, did not provide numbers randomised to EPO and
+placebo groups, or did not state the dose of EPO. Review authors
+identified cohort/case-control studies reporting on possibly increased risk of ROP following treatment with EPO and ROP.
+Review authors did not change the review conclusions.
+Studies using EPO for neuroprotection will be reviewed separately (Yu 2010).
+
+2 May 2012
+
+New search has been performed
+
+This updates the review "Early erythropoietin for preventing red
+blood cell transfusions in preterm and/or low birth weight infants", which was published in the Cochrane Database of Systematic Reviews, Issue 3, 2006 [140], and updated in August 2009.
+
+21 August 2009
+
+New search has been performed
+
+This updates the review "Early erythropoietin for preventing
+red blood cell transfusion in preterm and/or low birth weight infants", which was published in the Cochrane Database of Systematic Reviews, Issue 3, 2006 [140].
+We have included 4 additional studies (adding 145 additional infants) in this review update. Studies using EPO for neuroprotection are emerging.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+27
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+REFERENCES
+1. Widness JA. Pathophysiology of anemia during the
+neonatal period, including anemia of prematurity. NeoReviews
+2008;9(11):e520-e525. [DOI: 10.1542/neo.9-11-e520]
+2. Strauss RG. Anaemia of prematurity: pathophysiology and
+treatment. Blood Reviews 2010;24(6):221-5. [DOI: 10.1016/
+j.blre.2010.08.001]
+3. Puia-Dumitrescu M, Tanaka DT, Spears TG, Daniel CJ,
+Kumar KR, Athavale K, et al. Patterns of phlebotomy blood
+loss and transfusions in extremely low birth weight infants.
+Journal of Perinatology 2019;39(12):1670-5. [DOI: 10.1038/
+s41372-019-0515-6]
+4. Kuruvilla DJ, Widness JA, Nalbant D, Schmidt RL, Mock DM,
+An G, et al. Estimation of adult and neonatal RBC lifespans in
+anemic neonates using RBCs labeled at several discrete biotin
+densities. Pediatric Research 2017;81(6):905-10. [DOI: 10.1038/
+pr.2017.14]
+5. Juul S. Erythropoietin in anemia of prematurity. Journal of
+Maternal-Fetal & Neonatal Medicine 2012;25(sup5):80-4. [DOI:
+10.3109/14767058.2012.716987]
+6. Ohls RK. The use of erythropoietin in neonates.
+Clinics in Perinatology 2000;27(3):681-96. [DOI: 10.1016/
+s0095-5108(05)70045-2] [PMID: 10986635]
+7. Doyle JJ. The role of erythropoietin in the anemia of
+prematurity. Seminars in Perinatology 1997;21(1):20-7. [DOI:
+10.1016/s0146-0005(97)80016-x]
+8. Del Vecchio A, Henry E, D'Amato G, Cannuscio A, Corriero L,
+Motta M, et al. Instituting a program to reduce the erythrocyte
+transfusion rate was accompanied by reductions in the
+incidence of bronchopulmonary dysplasia, retinopathy
+of prematurity and necrotizing enterocolitis. Journal of
+Maternal-Fetal & Neonatal Medicine 2013;26(sup2):77-9. [DOI:
+10.3109/14767058.2013.830836]
+9. Song J, Dong H, Xu F, Wang Y, Li W, Jue Z, et al. The
+association of severe anemia, red blood cell transfusion
+and necrotizing enterocolitis in neonates. PLOS One
+2021;16(7):e0254810. [DOI: 10.1371/journal.pone.0254810]
+10. Patel RM, Knezevic A, Shenvi N, Hinkes M, Keene S,
+Roback JD, et al. Association of red blood cell transfusion,
+anemia, and necrotizing enterocolitis in very low-birth-weight
+infants. JAMA 2016;315(9):889. [DOI: 10.1001/jama.2016.1204]
+11. Bahr TM, Snow GL, Christensen TR, Davenport P, Henry E,
+Tweddell SM, et al. Can red blood cell and platelet transfusions
+have a pathogenic role in bronchopulmonary dysplasia?
+Journal of Pediatrics 2024;265:113836. [DOI: 10.1016/
+j.jpeds.2023.113836]
+12. Zipursky A. Erythropoietin therapy for premature infants:
+cost without benefit? Pediatric Research 2000;48(2):136. [DOI:
+10.1203/00006450-200008000-00002] [PMID: 10926284]
+13. Juul S. Neuroprotective role of erythropoietin in neonates.
+Journal of Maternal-Fetal & Neonatal Medicine 2012;25(Suppl
+
+4):105-7. [DOI: 10.3109/14767058.2012.715025] [PMID:
+22958035]
+14. Rangarajan V, Juul SE. Erythropoietin: emerging role of
+erythropoietin in neonatal neuroprotection. Pediatric Neurology
+2014;51(4):481-8. [DOI: 10.1016/j.pediatrneurol.2014.06.008]
+[PMID: 25266611]
+15. Juul S. Erythropoietin in the central nervous system,
+and its use to prevent hypoxic-ischemic brain damage. Acta
+Paediatrica Supplement 2002;91(438):36-42. [DOI: 10.1111/
+j.1651-2227.2002.tb02904.x] [PMID: 12477263]
+16. Dame C, Juul SE, Christensen RD. The biology of
+erythropoietin in the central nervous system and its
+neurotrophic and neuroprotective potential. Biology of the
+Neonate 2001;79(3-4):228-35. [DOI: 10.1159/000047097] [PMID:
+11275657]
+17. Shingo T, Sorokan S, Shimazaki T, Weiss S. Erythropoietin
+regulates the in vitro and in vivo production of neuronal
+progenitors by mammalian forebrain neural stem cells.
+Journal of Neuroscience 2001;21(24):9733-43. [DOI: 10.1523/
+JNEUROSCI.21-24-09733.2001] [PMID: 11739582]
+18. Shiou SR, Yu Y, Chen S, Ciancio MJ, Petrof EO, Sun J,
+et al. Erythropoietin protects intestinal epithelial barrier
+function and lowers the incidence of experimental neonatal
+necrotizing enterocolitis. Journal of Biological Chemistry
+2011;286(14):12123-32. [DOI: 10.1074/jbc.M110.154625] [PMID:
+21262973]
+19. Egrie JC, Browne JK. Development and characterization of
+novel erythropoiesis stimulating protein (NESP). British Journal
+of Cancer 2001;84(Suppl 1):3-10. [DOI: 10.1054/bjoc.2001.1746]
+[PMID: 11308268]
+20. Kotto-Kome AC, Garcia MG, Calhoun DA, Christensen RD.
+Effect of beginning recombinant erythropoietin treatment
+within the first week of life, among very-low-birth-weight
+neonates, on "early" and "late" erythrocyte transfusions: a
+meta-analysis. Journal of Perinatology 2004;24(1):24-9. [DOI:
+10.1038/sj.jp.7211018] [PMID: 14726934]
+21. Warwood TL, Ohls RK, Wiedmeier SE, Lambert DK, Jones C,
+Scoffield SH, et al. Single-dose darbepoetin administration
+to anemic preterm neonates. Journal of Perinatology
+2005;25(11):725-30. [DOI: 10.1038/sj.jp.7211387] [PMID:
+16151471]
+22. Juul SE, Comstock BA, Wadhawan R, Mayock DE,
+Courtney SE, Robinson T, et al; PENUT Trial Consortium.
+A randomized trial of erythropoietin for neuroprotection
+in preterm infants. New England Journal of Medicine
+2020;382(3):233-43. [DOI: 10.1056/NEJMoa1907423] [PMID:
+31940698]
+23. NCT01378273. Preterm erythropoietin neuroprotection trial
+(PENUT Trial). https://clinicaltrials.gov/study/NCT01378273
+(first posted 20 June 2011).
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+28
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+24. Preterm epo neuroprotection trial (PENUT Trial). Protocol
+V6.1 (updated 2019-10-14). https://cdn.clinicaltrials.gov/
+large-docs/73/NCT01378273/Prot_SAP_000.pdf (accessed 5
+September 2025).
+25. Condit PE, Guillet R, Kaluarachchi D, Griffin RL, Menon S,
+Askenazi DJ, et al. Association of patent ductus arteriosus
+treatment in extremely low gestational age neonates with two
+year kidney outcomes: a secondary analysis of the preterm
+erythropoietin neuroprotection trial (PENUT). BMC Nephrology
+2025;26(1):138. [DOI: 10.1186/s12882-025-04065-8] [PMID:
+40108500]
+26. Ohls RK, Das A, Tan S, Lowe JR, Schibler K, Beauman SS,
+et al; Eunice Kennedy Shriver National Institute of Child
+Health and Human Development Neonatal Research
+Network. Darbepoetin, red cell mass, and neuroprotection in
+preterm infants: a randomized clinical trial. JAMA Pediatrics
+2025;179(8):836-45. [DOI: 10.1001/jamapediatrics.2025.0807]
+[PMID: 40354084]
+27. NCT03169881. Darbepoetin trial to improve red cell mass
+and neuroprotection in preterm infants (Darbe). https://
+clinicaltrials.gov/study/NCT03169881 (first posted 24 May 2017).
+28. Song J, Sun H, Xu F, Kang W, Gao L, Guo J. Recombinant
+human erythropoietin improves neurological outcomes in very
+preterm infants. Annals of Neurology 2016;80(1):24-34. [DOI:
+10.1002/ana.24677] [PMID: 27130143]
+29. NCT02036073. Effect of erythropoietin on preterm brain
+injury (EPO). https://clinicaltrials.gov/study/NCT02036073 (first
+posted 10 December 2013).
+30. Fauchère JC, Koller BM, Tschopp A, Dame C, Ruegger C,
+Bucher HU; Swiss Erythropoietin Neuroprotection Trial Group.
+Safety of early high-dose recombinant erythropoietin for
+neuroprotection in very preterm infants. Journal of Pediatrics
+2015;167(1):52-7.e1-3. [DOI: 10.1016/j.jpeds.2015.02.052] [PMID:
+25863661]
+31. NCT00413946. Does erythropoietin improve outcome
+in very preterm infants? [Neuroprotective effect of high
+dose erythropoietin in very preterm infants]. https://
+www.clinicaltrials.gov/study/NCT00413946 (first posted 18
+December 2006).
+32. Fauchere JC, Leuchter RH, Natalucci G, Dame C, Koller BM,
+Ruegger CM, et al. Results of the Swiss EPO neuroprotection
+trial in very preterm infants. American Journal of Hematology
+2015;90(8):E161. [URL: https://www.researchgate.net/
+publication/296419111_ Results_ of_ the_ Swiss_ Epo_
+Neuroprotection_ Trial_ in_ Very_ Preterm_ Infants]
+33. Natalucci G, Latal B, Koller B, Ruegger C, Sick B, Held L,
+et al; Swiss EPO Neuroprotection Trial Group. Effect of early
+prophylactic high-dose recombinant human erythropoietin
+in very preterm infants on neurodevelopmental outcome at 2
+years: a randomized clinical trial. JAMA 2016;315(19):2079-85.
+[DOI: 10.1001/jama.2016.5504] [PMID: 27187300]
+34. Leuchter RH, Gui L, Poncet A, Hagmann C, Lodygensky GA,
+Martin E, et al. Association between early administration of
+high-dose erythropoietin in preterm infants and brain MRI
+
+Cochrane Database of Systematic Reviews
+
+abnormality at term-equivalent age. JAMA 2014;312(8):817-24.
+[DOI: 10.1001/jama.2014.9645] [PMID: 25157725]
+35. O'Gorman RL, Bucher HU, Held U, Koller BM, Hűppi PS,
+Hagmann CF, et al; Swiss EPO Neuroprotection Trial Group.
+Tract-based spatial statistics to assess the neuroprotective
+effect of early erythropoietin on white matter development in
+preterm infants. Brain: Broad Research in Artificial Intelligence
+and Neuroscience 2015;138(Pt 2):388-97. [DOI: 10.1093/brain/
+awu363] [PMID: 25534356]
+36. Aher SM, Ohlsson A. Early erythropoietin for preventing
+red blood cell transfusion in preterm and/or low birth weight
+infants. Cochrane Database of Systematic Reviews 2004, Issue 3.
+Art. No: CD004863. [DOI: 10.1002/14651858.CD004863]
+37. Ohlsson A, Aher SM. Early erythropoiesis-stimulating agents
+in preterm or low birth weight infants. Cochrane Database
+of Systematic Reviews 2020, Issue 2. Art. No: CD004863. [DOI:
+10.1002/14651858.CD004863.pub6]
+38. Higgins JP, Thomas J, Chandler J, Cumpston M, Li T,
+Page MJ, Welch VA (editors). Cochrane Handbook for Systematic
+Reviews of Interventions version 6.5 (updated August 2024).
+Cochrane, 2024. Available from https://www.cochrane.org/
+handbook.
+39. Higgins JP, Lasserson T, Thomas J, Flemyng E, Churchill R.
+Methodological Expectations of Cochrane Intervention Reviews.
+Cochrane: London, Version August 2023. Available from https://
+community.cochrane.org/mecir-manual.
+40. Page MJ, Moher D, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. PRISMA 2020 explanation and elaboration:
+updated guidance and exemplars for reporting systematic
+reviews. BMJ 2021;372:n160. [DOI: 10.1136/bmj.n160] [PMID:
+33781993]
+41. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC,
+Mulrow CD, et al. The PRISMA 2020 statement: an updated
+guideline for reporting systematic reviews. BMJ 2021;372:n71.
+[DOI: 10.1136/bmj.n71] [PMID: 33782057]
+42. Lefebvre C, Glanville J, Briscoe S, Featherstone R,
+Littlewood A, Metzendorf M-I, et al. Chapter 4: Searching for
+and selecting studies (last updated March 2025). In: Higgins
+JP, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch
+VA (editors). Cochrane Handbook for Systematic Reviews of
+Interventions version 6.5.1 Cochrane, 2025. Available from
+https://cochrane.org/handbook.
+43. Covidence. Version accessed 31 March 2025. Melbourne,
+Australia: Veritas Health Innovation, 2025. Available at https://
+www.covidence.org.
+44. Review Manager (RevMan). Version 9.10.0. The Cochrane
+Collaboration, 2025. Available at https://revman.cochrane.org.
+45. Higgins JP, Altman DG, Sterne JA, editor(s). Chapter 8:
+Assessing risk of bias in included studies. In: Higgins JP, Green
+S, editor(s). Cochrane Handbook for Systematic Reviews of
+Interventions Version 5.1.0 (updated March 2011). The Cochrane
+Collaboration, 2011. Available from https://www.cochrane.org/
+authors/handbooks-and-manuals/handbook/archive/v5.1.0.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+29
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+46. Higgins JP, Thompson SG, Deeks JJ, Altman DG. Measuring
+inconsistency in meta-analyses. BMJ 2003;327(7414):557-60.
+[DOI: 10.1136/bmj.327.7414.557] [PMID: 12958120]
+
+randomized controlled study. Arab Journal of Gastroenterology
+2020;21(1):37-42. [DOI: 10.1016/j.ajg.2020.01.001] [PMID:
+32241699]
+
+47. Schünemann H, Brożek J, Guyatt G, Oxman A, editor(s).
+Handbook for grading the quality of evidence and the strength of
+recommendations using the GRADE approach (updated October
+2013). GRADE Working Group, 2013. Available from https://
+gdt.guidelinedevelopment.org/app/handbook/handbook.html.
+
+58. Wang Y, Song J, Sun H, Xu F, Li K, Nie C, et al. Erythropoietin
+prevents necrotizing enterocolitis in very preterm infants: a
+randomized controlled trial. Journal of Translational Medicine
+2020;18(1):308. [DOI: 10.1186/s12967-020-02459-w] [PMID:
+32771013]
+
+48. GRADEpro GDT. Version accessed 6 March 2017. Hamilton
+(ON): McMaster University (developed by Evidence Prime), 2017.
+Available from https://www.gradepro.org.
+
+59. NCT03919500. Erythropoietin protects very preterm infants
+against necrotizing enterocolitis. https://clinicaltrials.gov/
+study/NCT03919500 (first posted 11 April 2019).
+
+49. Ohls RK, Ehrenkranz RA, Wright LL, Lemons JA, Korones SB,
+Stoll BJ, et al. Effects of early erythropoietin therapy on the
+transfusion requirements of preterm infants below 1250 grams
+birth weight: a multicenter, randomized, controlled trial.
+Pediatrics 2001;108(4):934-42. [DOI: 10.1542/peds.108.4.934]
+[PMID: 11581447]
+
+60. Ohls RK, Christensen RD, Kamath-Rayne BD, Rosenberg A,
+Wiedmeier SE, Roohi M, et al. A randomized, masked, placebocontrolled study of darbepoetin alfa in preterm infants.
+Pediatrics 2013;132(1):e119-27. [DOI: 10.1542/peds.2013-0143]
+[PMID: 23776118]
+
+50. Ohls RK, Ehrenkranz RA, Das A, Dusick AM, Yolton K,
+Romano E, et al. Neurodevelopmental outcome and growth at
+18 to 22 months' corrected age in extremely low birth weight
+infants treated with early erythropoietin and iron. Pediatrics
+2004;114(5):1287-91. [DOI: 10.1542/peds.2003-1129-L] [PMID:
+15520109]
+51. Bierer R, Peceney MC, Hartenberger CH, Ohls RK.
+Erythropoietin concentrations and neurodevelopmental
+outcome in preterm infants. Pediatrics 2006;118(3):e635-40.
+[DOI: 10.1542/peds.2005-3186] [PMID: 16908620]
+
+61. NCT00334737. Darbepoetin administration to preterm
+infants [A randomized, masked, placebo controlled study
+to assess the safety and efficacy of darbepoetin alfa
+administered to preterm infants]. https://clinicaltrials.gov/
+study/NCT00334737 (first posted 7 June 2006).
+62. Ohls RK, Cannon DC, Phillips J, Caprihan A, Patel S,
+Winter S, et al. Preschool assessment of preterm infants
+treated with darbepoetin and erythropoietin. Pediatrics
+2016;137(3):e20153859. [DOI: 10.1542/peds.2015-3859] [PMID:
+26908704]
+
+52. Ehrenkranz RA, Ohls RK, Das A, Vohr BR.
+Neurodevelopmental outcome and growth at 18-22 months
+in extremely low birth weight infants treated with early
+erythropoietin. Pediatric Research 2002;51:291A.
+
+63. Lowe JR, Rieger RE, Moss NC, Yeo RA, Winter S, Patel S, et
+al. Impact of erythropoiesis-stimulating agents on behavioral
+measures in children born preterm. Journal of Pediatrics
+2017;184:75-80.e1. [DOI: 10.1016/j.jpeds.2017.01.020] [PMID:
+28185625]
+
+53. Ohls RK, Ehrenkranz RA, Lemons JA, Korones SB,
+Stoll BJ, Stark AR, et al. A multicenter randomized doublemasked placebo-controlled trial of early erythropoietin and
+iron administration to preterm infants. Pediatric Research
+1999;45:216A.
+
+64. Ohls RK, McConaghy S, Kamath-Rayne BD, Christensen RD,
+Wiedmeier SE, Rosenberg A, et al. Erythropoietin
+concentrations correlate with neurocognitive outcomes
+measured at 18-22 months. In: Pediatric Academic Societies'
+Annual Meeting. 2013:2924.485.
+
+54. Ohls RK, Ehrenkranz RA, Wright LL, Lemons JA, Korones SB,
+Stoll BJ, et al. Effects of early erythropoietin therapy on the
+transfusion requirements of preterm infants below 1250 grams
+birth weight: a multicenter, randomized, controlled trial.
+Pediatrics 2001;108(4):934-42. [DOI: 10.1542/peds.108.4.934]
+[PMID: 11581447]
+
+65. Ohls RK, Kamath-Rayne BD, Christensen RD, Wiedmeier SE,
+Rosenberg A, Fuller J, et al. Cognitive outcomes of preterm
+infants randomized to darbepoetin, erythropoietin, or placebo.
+Pediatrics 2014;133(6):1023-30. [DOI: 10.1542/peds.2013-4307]
+[PMID: 24819566]
+
+55. Lauterbach R, Kachlik P, Pawlik D, Bajorek I. Evaluation
+of treatment results for anemia of prematurity treated with
+various doses of human recombinant erythropoietin. Pediatria
+Polska 1995;70(9):739-44. [PMID: 8657506]
+
+66. Ohls RK, Kamath-Rayne BD, Christensen RD, Wiedmeier SE,
+Rosenberg A, Schrader R, et al. Neurocognitive outcomes at
+18-22 months corrected age are improved in preterm infants
+administered darbepoetin or erythropoietin. In: Pediatric
+Academic Societies' Annual Meeting. 2013:1165.5.
+
+56. Demetrian M, Avramescu A, Iliescu R, Pirnuta A, Irimie AA,
+Dima V. Early administration of erythropoietin in extremely
+very low birth weight preterms. Romanian Journal of Pediatrics
+2019;68(3):182-7. [DOI: 10.37897/RJP.2019.3.6]
+
+67. Chang L, Liu W, Liao C, Zhao X. Preventive effect of different
+dosage of recombinant human erythropoietin on anemia
+of premature infants. Journal of Tongji Medical University
+1998;18(4):239-42. [DOI: 10.1007/BF02886482] [PMID: 10806855]
+
+57. Omar OM, Massoud MN, Ghazal H, Hassouna H,
+Somaa MF. Effect of enteral erythropoietin on feedingrelated complications in preterm newborns: a pilot
+
+68. Kremenopoulos G, Soubasi V, Tsantali C, Diamanti E,
+Tsakiris D. The best timing of recombinant human
+erythropoietin administration in anemia of prematurity: a
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+30
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+randomized controlled study. International Journal of Pediatric
+Hematology/Oncology 1997;4(4):373-83. [EMBASE: 1997362607]
+
+Ke za Zhi [Chinese Journal of Contemporary Pediatrics]
+2008;10(5):586-8. [PMID: 18947475]
+
+69. El-Ganzoury MM, Awad HA, El-Farrash RA, El-Gammasy TM,
+Ismail EA, Mohamed HE, et al. Enteral granulocyte-colony
+stimulating factor and erythropoietin early in life improves
+feeding tolerance in preterm infants: a randomized controlled
+trial. Journal of Pediatrics 2014;165(6):1140-5. [DOI: 10.1016/
+j.jpeds.2014.07.034] [PMID: 25155966]
+
+79. Peltoniemi OM, Anttila E, Kaukola T, Buonocore G,
+Hallman M. Randomized trial of early erythropoietin
+supplementation after preterm birth: iron metabolism and
+outcome. Early Human Development 2017;109:44-9. [DOI:
+10.1016/j.earlhumdev.2017.04.001] [PMID: 28433798]
+
+70. NCT01441427. Enteral granulocyte colony stimulating
+factor and erythropoietin early in life increases feeding
+tolerance in preterm infants: a randomized controlled trial.
+https://clinicaltrials.gov/study/NCT01441427 (first posted 18
+September 2011).
+71. Obladen M, Maier R, Segerer H, Grauel EL, Holland BM,
+Stewart G, et al. Efficacy and safety of recombinant human
+erythropoietin to prevent the anaemias of prematurity.
+European randomized multicenter trial. Contributions to
+Nephrology 1991;88:314-26. [DOI: 10.1159/000419541] [PMID:
+2040194]
+72. Ohls RK, Osborne KA, Christensen RD. Efficacy and
+cost analysis of treating very low birth weight infants with
+erythropoietin during their first two weeks of life: a randomized,
+placebo-controlled trial. Journal of Pediatrics 1995;126(3):421-6.
+[DOI: 10.1016/s0022-3476(95)70462-0] [PMID: 7869205]
+73. Maier RF, Obladen M, Muller-Hansen I, Kattner E, Merz U,
+Arlettaz R, et al; European Multicenter Erythropoietin Beta
+Study Group. Early treatment with erythropoietin beta
+ameliorates anemia and reduces transfusion requirements in
+infants with birth weights below 1000 g. Journal of Pediatrics
+2002;141(1):8-15. [DOI: 10.1067/mpd.2002.124309] [PMID:
+12091844]
+74. Carnielli V, Montini G, Da Riol R, Dall'Amico R, Cantarutti F.
+Effect of high doses of human recombinant erythropoietin
+on the need for blood transfusions in preterm infants.
+Journal of Pediatrics 1992;121(1):98-102. [DOI: 10.1016/
+s0022-3476(05)82552-1] [PMID: 1625101]
+75. Carnielli VP, Da Riol R, Montini G. Iron supplementation
+enhances response to high doses of recombinant human
+erythropoietin in preterm infants. Archives of Disease in
+Childhood. Fetal and Neonatal Edition 1998;79(1):F44-8. [DOI:
+10.1136/fn.79.1.f44] [PMID: 9797624]
+76. Fauchère JC, Dame C, Vonthein R, Koller B, Arri S, Wolf M,
+et al. An approach to using recombinant erythropoietin
+for neuroprotection in very preterm infants. Pediatrics
+2008;122(2):375-82. [DOI: 10.1542/peds.2007-2591] [PMID:
+18676556]
+77. NCT00413946. Does erythropoietin improve outcome
+in very preterm infants? [Neuroprotective effect of high
+dose erythropoietin in very preterm infants]. https://
+www.clinicaltrials.gov/study/NCT00413946 (first posted 18
+December 2006).
+78. He JS, Huang ZL, Yang H, Weng KZ, Zhu SB. Early use of
+recombinant human erythropoietin promotes neurobehavioral
+development in preterm infants. Zhongguo Dang Dai Er
+
+80. Lima-Rogel V, Torres-Montes A, Espinosa Griesse S, Villegas
+Alvarez C, Hernandez-Sierra F, Bissett Mandeville P, et al.
+Efficacy of early erythropoietin use in critically ill, very-lowbirthweight premature newborn infants: controlled clinical trial
+[Eficacia del uso precoz de eritropoyetina en recien nacidos
+pretermino de muy bajo peso, criticamente enfermos: ensayo
+clinico controlado]. Sangre 1998;43(3):191-5. [PMID: 9741224]
+81. Meyer MP, Sharma E, Carsons M. Recombinant
+erythropoietin and blood transfusion in selected infants.
+Archives of Disease in Childhood. Fetal and Neonatal Edition
+2003;88(1):F41-5. [DOI: 10.1136/fn.88.1.f41] [PMID: 12496225]
+82. Ohls RK, Harcum J, Schibler KR, Christensen RD. The
+effect of erythropoietin on the transfusion requirements of
+preterm infants weighing 750 grams or less: a randomized,
+double blind, placebo-controlled study. Journal of Pediatrics
+1997;131(5):661-5. [DOI: 10.1016/s0022-3476(97)70089-1]
+[PMID: 9403642]
+83. Salvado A, Ramolfo P, Escobar M, Nunez A, Aguayo I,
+Standen J, et al. Early erythropoietin use for the prevention of
+anemia in infant premature [Uso precoz de la eritropoyetina en
+la prevencion de la anemia del prematuro]. Revista Medica de
+Chile 2000;128(12):1313-7. [PMID: 11227239]
+84. Haiden N, Cardona F, Schwindt J, Berger A, Kuhle S,
+Homoncik M, et al. Changes in thrombopoiesis and platelet
+reactivity in extremely low birth weight infants undergoing
+erythropoietin therapy for treatment of anaemia of prematurity.
+Thrombosis and Haemostasis 2005;93(1):118-23. [DOI: 10.1160/
+TH04-02-0093] [PMID: 15630501]
+85. Maier RF, Obladen M, Scigalla P, Linderkamp O, Duc G,
+Hieronimi G, et al; European Multicentre Erythropoietin
+Study Group. The effect of epoetin beta (recombinant
+human erythropoietin) on the need for transfusion in verylow-birth-weight infants. New England Journal of Medicine
+1994;330(17):1173-8. [DOI: 10.1056/NEJM199404283301701]
+[PMID: 8139627]
+86. Meister B, Maurer H, Simma B, Kern H, Ulmer H, Hittmair A,
+et al. The effect of recombinant human erythropoietin
+on circulating hematopoietic progenitor cells in anemic
+premature infants. Stem Cells 1997;15(5):359-63. [DOI: 10.1002/
+stem.150359] [PMID: 9323798]
+87. Soubasi V, Kremenopoulos G, Diamandi E, Tsantali C,
+Tsakiris D. In which neonates does early recombinant human
+erythropoietin treatment prevent anemia of prematurity?
+Results of a randomized, controlled study. Pediatric Research
+1993;34(5):675-9. [DOI: 10.1203/00006450-199311000-00022]
+[PMID: 8284109]
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+31
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+88. Soubasi V, Kremenopoulos G, Diamanti E, Tsantali C,
+Sarafidis K, Tsakiris D. Follow-up of very low birth weight
+infants after erythropoietin treatment to prevent anemia of
+prematurity. Journal of Pediatrics 1995;127(2):291-7. [DOI:
+10.1016/s0022-3476(95)70313-6] [PMID: 7636658]
+89. Soubasi V, Kremenopoulos G, Tsantali C, Savopoulou P,
+Mussafiris C, Dimitrou M. Use of erythropoietin and its effects
+on blood lactate and 2,3-diphosphoglycerate in premature
+neonates. Biology of the Neonate 2000;78(4):281-7. [DOI:
+10.1159/000014280] [PMID: 11093007]
+90. Qiao L, Tang Q, Zhu W, Zhang H, Zhu Y, Wang H. Effects
+of early parenteral iron combined erythropoietin in preterm
+infants: a randomized controlled trial. Medicine (Madr)
+2017;96(9):e5795. [DOI: 10.1097/MD.0000000000005795] [PMID:
+28248850]
+91. NCT02060851. Effects of early short-term intravenous iron
+supplements combined EPO in preterm infants [Effects of early
+parenteral iron combined erythropoietin in preterm infants].
+https://clinicaltrials.gov/study/NCT02060851 (first posted 9
+February 2014).
+92. Yasmeen BH, Chowdhury MA, Hoque MM, Hossain MM,
+Jahan R, Aktar S. Effect of short-term recombinant human
+erythropoietin therapy in the prevention of anemia of
+prematurity in very low birth weight neonates. Bangladesh
+Medical Research Council Bulletin 2012;38(3):119-23. [DOI:
+10.3329/bmrcb.v38i3.14340] [PMID: 23540189]
+93. Yeo CL, Choo S, Ho LY. Effect of recombinant human
+erythropoietin on transfusion needs in preterm infants. Journal
+of Paediatrics and Child Health 2001;37(4):352-8. [DOI: 10.1046/
+j.1440-1754.2001.00667.x] [PMID: 11532054]
+94. Arif B, Ferhan K. Recombinant human erythropoietin
+therapy in low-birthweight preterm infants: a prospective
+controlled study. Pediatrics International 2005;47(1):67-71. [DOI:
+10.1111/j.1442-200x.2005.02007.x] [PMID: 15693870]
+95. Khatami SF, Mamouri G, Torkaman M. Effects of early
+human recombinant erythropoietin therapy on the transfusion
+in healthy preterm infants. Indian Journal of Pediatrics
+2008;75(12):1227-30. [DOI: 10.1007/s12098-008-0225-0] [PMID:
+19057854]
+96. Avent M, Cory BJ, Galpin J, Ballot DE, Cooper PA,
+Sherman G, et al. A comparison of high versus low dose
+recombinant human erythropoietin versus blood transfusion
+in the management of anaemia of prematurity in a developing
+country. Journal of Tropical Pediatrics (London, England: 1955)
+2002;48(4):227-33. [DOI: 10.1093/tropej/48.4.227] [PMID:
+12200985]
+97. Basiri B, Shokouhi M, Pezeshki N, Torabian S. Beneficial
+erythropoietic effects of recombinant human erythropoietin
+in very low-birth weight infants: a single-center randomized
+double-blinded placebo-controlled trial. Journal of Clinical
+Neonatology 2015;4(2):87-90. [EMBASE: 2015952409]
+98. Zhu C, Kang W, Xu F, Cheng X, Zhang Z, Jia L, et
+al. Erythropoietin improved neurologic outcomes in
+newborns with hypoxic-ischemic encephalopathy. Pediatrics
+
+Cochrane Database of Systematic Reviews
+
+2009;124(2):e218-26. [DOI: 10.1542/peds.2008-3553] [PMID:
+19651565]
+99. Brown MS, Keith JF 3rd. Comparison between two and
+five doses a week of recombinant erythropoietin for anemia
+of prematurity: a randomized trial. Pediatrics 1999;104(2 Pt
+1):210-5. [DOI: 10.1542/peds.104.2.210] [PMID: 10428996]
+100. Costa S, Romagnoli C, Zuppa AA, Cota F, Socorrano A,
+Gallini F, et al. How to administrate erythropoietin, intravenous
+or subcutaneous? Acta Paediatrica 2013;102(6):579-83. [DOI:
+10.1111/apa.12193] [PMID: 23414120]
+101. Maggio L, Scorrano A, Cota F, Gallini F, Romagnoli C,
+Zuppa AA. Randomized controlled trial on the effectiveness
+of early recombinant erythropoietin administered to preterm
+infants by continuous intravenous versus subcutaneous route.
+In: Pediatric Academic Societies' Annual Meeting 2007. 2007:EPAS2007:616315.9.
+102. Ohls RK, Veerman MW, Christensen RD. Pharmacokinetics
+and effectiveness of recombinant erythropoietin administered
+to preterm infants by continuous infusion in total parenteral
+nutrition solution. Journal of Pediatrics 1996;128(4):518-23.
+[DOI: 10.1016/s0022-3476(96)70363-3] [PMID: 8618186]
+103. Haiden N, Klebermass K, Cardona F, Schwindt J, Berger A,
+Kohlhauser-Vollmuth C, et al. A randomized, controlled trial of
+the effects of adding vitamin B12 and folate to erythropoietin
+for the treatment of anemia of prematurity. Pediatrics
+2006;118(1):180-8. [DOI: 10.1542/peds.2005-2475] [PMID:
+16818564]
+104. Maier RF, Obladen M, Kattner E, Natzschka J, Messer J,
+Regazzoni BM, et al. High-versus low-dose erythropoietin
+in extremely low birth weight infants. Journal of Pediatrics
+1998;132(5):866-70. [DOI: 10.1016/s0022-3476(98)70320-8]
+[PMID: 9602202]
+105. Saeidi R, Banihashem A, Hammoud M, Gholami M.
+Comparison of oral recombinant erythropoietin and
+subcutaneous recombinant erythropoietin in prevention of
+anemia of prematurity. Iranian Red Crescent Medical Journal
+2012;14(3):178-81. [PMID: 22737576]
+106. Vázquez López MÁ, Llamas MÁ, Galera R, Sanchez AR,
+Lendinez F, Gonzalez-Ripoll M, et al. Comparison between
+one and three doses a week of recombinant erythropoietin
+in very low birth weight infants. Journal of Perinatology
+2011;31(2):118-24. [DOI: 10.1038/jp.2010.80] [PMID: 20689518]
+107. Al Mofada SM. Safety and efficacy of early erythropoietin
+administration to pre-term infants: a preliminary report.
+Medical Science Research 1994;22(10):749-50. [EMBASE:
+1994345936]
+108. Klipp M, Holzwarth AU, Poeschl JM, Nelle M,
+Linderkamp O. Effects of erythropoietin on erythrocyte
+deformability in non-transfused preterm infants.
+Acta Paediatrica 2007;96(2):253-6. [DOI: 10.1111/
+j.1651-2227.2007.00101.x] [PMID: 17429915]
+109. Krallis N, Cholevas V, Mavridis A, Georgiou I, Bourantas K,
+Andronikou S. Effect of recombinant human erythropoietin
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+32
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+in preterm infants. European Journal of Haematology
+1999;63(2):71-6. [DOI: 10.1111/j.1600-0609.1999.tb01119.x]
+[PMID: 10480285]
+110. Amin AA, Alzahrani DM. Efficacy of erythropoietin in
+premature infants. Saudi Medical Journal 2002;23(3):287-90.
+[PMID: 11938417]
+111. Juul SE, McPherson RJ, Bauer LA, Ledbetter KJ,
+Gleason CA, Mayock DE. A phase I/II trial of high-dose
+erythropoietin in extremely low birth weight infants:
+pharmacokinetics and safety. Pediatrics 2008;122(2):383-91.
+[DOI: 10.1542/peds.2007-2711] [PMID: 18676557]
+112. López-Catzín JF, Bolado-García PB, Gamboa-López GJ,
+Medina-Escobedo CE, Cambranes-Catzima LR. Decreased
+transfusions in preterm infants with anemia treated with
+erythropoietin [Disminución de transfusiones en prematuros
+con anemia tratados con eritropoyetina]. Revista Medica del
+Instituto Mexicano del Seguro Social 2016;54(5):576-80. [PMID:
+27428338]
+113. Soubasi V, Petridou S, Sarafidis K, Agathi T, Griva M,
+Drossou V. High dose of erythropoietin in premature neonates:
+short-term outcomes. In: Pediatric Academic Societies' Annual
+Meeting 2009. 2009:E-PAS 2009;5506:105.
+114. Turker G, Sarper N, Gokalp S, Usluer H. The effect of early
+recombinant erythropoietin and enteral iron supplementation
+on blood transfusion in preterm infants. American Journal of
+Perinatology 2005;22(8):449-55. [DOI: 10.1055/s-2005-918888]
+[PMID: 16283605]
+115. Fearing MK, Eades B, Martinez B, Wood N, Accardo L,
+Browning CA, et al. Cost effective use of recombinant
+erythropoietin (HuEPO) in very low birth weight (VLBW)
+infants for improved clinical outcomes. Pediatric Research
+2002;51:310A.
+116. NCT02550054. Erythropoietin in premature infants to
+prevent encephalopathy [Erythropoietin in premature infants
+to prevent encephalopathy: a multi-centre randomized blinded
+controlled study of the efficacy of erythropoietin in china].
+clinicaltrials.gov/show/NCT02550054 (first posted 04 September
+2015).
+117. Soubasi V, Pouliou T, Tsantali C, Lithoxopoulou M,
+Drossou V, Kremenopoulos G. Is erythropoietin (EPO) a
+multifunctional tissue protective cytokine? Follow-up of
+rHuEPO treated prematures. In: Pediatric Academic Societies'
+Annual Meeting 2005. 2005:PAS 2005;57:164.
+118. Sun H, Song J, Kang W, Wang Y, Sun X, Zhou C, et al.
+Effect of early prophylactic low-dose recombinant human
+erythropoietin on retinopathy of prematurity in very preterm
+infants. Journal of Translational Medicine 2020;18:397. [DOI:
+10.1186/s12967-020-02562-y] [PMID: 33076939]
+
+Cochrane Database of Systematic Reviews
+
+meta-analysis update. Frontiers in Pediatrics 2021;9:657228.
+[DOI: 10.3389/fped.2021.657228] [PMID: 34095027]
+121. Liang L, Yu J, Xiao L, Wang G. Sustained low-dose
+prophylactic early erythropoietin for improvement of
+neurological outcomes in preterm infants: a systematic
+review and meta-analysis. Journal of Affective Disorders
+2021;282:1187-92. [DOI: 10.1016/j.jad.2021.01.018] [PMID:
+33601694]
+122. Fischer HS, Reibel NJ, Bührer C, Dame C. Effect of early
+erythropoietin on retinopathy of prematurity: a stratified
+meta-analysis. Neonatology 2023;120(5):566-76. [DOI:
+10.1159/000530126] [PMID: 37369177]
+123. Ananthan A, Balasubramanian H, Mohan D, Rao S,
+Patole S. Early erythropoietin for preventing necrotizing
+enterocolitis in preterm neonates—an updated meta-analysis.
+European Journal of Pediatrics 2022;181(5):1821-33. [DOI:
+10.1007/s00431-022-04394-y] [PMID: 35122138]
+124. Li J, Zhang J, Hao Q, Chen H, Cheng X. Erythropoietin for
+preventing bronchopulmonary dysplasia in preterm infants: a
+systematic review and meta-analysis. Pediatric Pulmonology
+2022;57(4):1051-63. [DOI: 10.1002/ppul.25837] [PMID: 35043596]
+125. Fischer HS, Reibel NJ, Bührer C, Dame C. Prophylactic
+early erythropoietin for neuroprotection in preterm infants: a
+meta-analysis. Pediatrics 2017;139(5):e20164317. [DOI: 10.1542/
+peds.2016-4317] [PMID: 28557760]
+126. Kandasamy Y, Kumar P, Hartley L. The effect of
+erythropoietin on the severity of retinopathy of prematurity. Eye
+(London, England) 2014;28(7):814-8. [DOI: 10.1038/eye.2014.95]
+127. Ohlsson A, Aher SM. Early erythropoietin for preventing
+red blood cell transfusion in preterm and/or low birth weight
+infants. Cochrane Database of Systematic Reviews 2014, Issue 4.
+Art. No: CD004863. [DOI: 10.1002/14651858.CD004863.pub4]
+128. Ohlsson A, Aher SM. Early erythropoiesis-stimulating
+agents in preterm or low birth weight infants. Cochrane
+Database of Systematic Reviews 2017, Issue 11. Art. No:
+CD004863. [DOI: 10.1002/14651858.CD004863.pub5]
+129. Chou HH, Chung MY, Zhou XG, Lin HC. Early erythropoietin
+administration does not increase the risk of retinopathy in
+preterm infants. Pediatrics and Neonatology 2017;58(1):48-56.
+[DOI: 10.1016/j.pedneo.2016.03.006] [PMID: 27346390]
+130. Vamvakas E, Strauss R. Meta-analysis of controlled
+clinical trials studying the efficacy of rHuEPO in reducing
+blood transfusions in the anemia of prematurity. Transfusion
+2001;41(3):406-15. [DOI: 10.1046/j.1537-2995.2001.41030406.x]
+
+119. NCT02036073. Effect of erythropoietin on preterm brain
+injury (EPO). https://clinicaltrials.gov/study/NCT02036073 (first
+posted 14 January 2014).
+
+131. Dos Santos AM, Guinsburg R, de Almeida MF, Procianoy RS,
+Leone CR, Marba ST, et al; Brazilian Network on Neonatal
+Research. Red blood cell transfusions are independently
+associated with intra-hospital mortality in very low birth weight
+preterm infants. Journal of Pediatrics 2011;159(3):371-6.e3.
+[DOI: 10.1016/j.jpeds.2011.02.040] [PMID: 21489555]
+
+120. Fischer HS, Reibel NJ, Bührer C, Dame C. Prophylactic
+erythropoietin for neuroprotection in very preterm infants: a
+
+132. Dusi E, Cortinovis I, Villa S, Fumagalli M, Agosti M, Milani S,
+et al. Effects of red blood cell transfusions on the risk of
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+33
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+developing complications or death: an observational study of
+a cohort of very low birth weight infants. American Journal of
+Perinatology 2016;34(1):88-95. [DOI: 10.1055/s-0036-1584300]
+[PMID: 27249797]
+
+2020;383(27):2639-51. [DOI: 10.1056/nejmoa2020248] [PMID:
+33382931]
+
+133. Nair J, Gugino SF, Nielsen LC, Allen C, Russell JA,
+Mathew B, et al. Packed red cell transfusions alter mesenteric
+arterial reactivity and nitric oxide pathway in preterm lambs.
+Pediatric Research 2013;74(6):652-7. [DOI: 10.1038/pr.2013.153]
+[PMID: 24002328]
+134. Blau J, Calo JM, Dozor D, Sutton M, Alpan G, La Gamma EF.
+Transfusion-related acute gut injury: necrotizing enterocolitis
+in very low birth weight neonates after packed red blood cell
+transfusion. Journal of Pediatrics 2011;158(3):403-9. [DOI:
+10.1016/j.jpeds.2010.09.015] [PMID: 21067771]
+
+137. Franz AR, Engel C, Bassler D, Rüdiger M, Thome UH,
+Maier RF, et al; ETTNO Investigators. Effects of liberal
+vs restrictive transfusion thresholds on survival and
+neurocognitive outcomes in extremely low-birth-weight infants.
+JAMA 2020;324(6):560. [DOI: 10.1001/jama.2020.10690] [PMID:
+32780138]
+138. Jordan J, Breckles J, Leung V, Hopkins M, Battistella M.
+Conversion from epoetin alfa to darbepoetin alfa: effects on
+patients’ hemoglobin and costs to Canadian dialysis centres.
+Canadian Journal of Hospital Pharmacy 2012;65(6):443-9. [DOI:
+10.4212/cjhp.v65i6.1192] [PMID: 23288954]
+
+135. Deschmann E, Dame C, Sola-Visner MC, FustoloGunnink SF, Guyatt GH, Patel RM, et al; for the Neonatal
+Transfusion Network. Clinical practice guideline for red
+blood cell transfusion thresholds in very preterm neonates.
+JAMA Network Open 2024;7(6):e2417431. [DOI: 10.1001/
+jamanetworkopen.2024.17431] [PMID: 38874929]
+
+139. Kamholz KL, Dukhovny D, Kirpalani H, Whyte RK,
+Roberts RS, Wang N, et al; Premature Infants in Need of
+Transfusion Study Group. Economic evaluation alongside the
+premature infants in need of transfusion randomised controlled
+trial. Archives of Disease in Childhood - Fetal and Neonatal
+Edition 2011;97(2):F93-8. [DOI: 10.1136/adc.2010.206102] [PMID:
+21733926]
+
+136. Kirpalani H, Bell EF, Hintz SR, Tan S, Schmidt B,
+Chaudhary AS, et al; Eunice Kennedy Shriver NICHD Neonatal
+Research Network. Higher or lower hemoglobin transfusion
+thresholds for preterm infants. New England Journal of Medicine
+
+140. Ohlsson A, Aher SM. Early erythropoietin for preventing
+red blood cell transfusion in preterm and/or low birth weight
+infants. Cochrane Database of Systematic Reviews 2006, Issue 3.
+Art. No: CD004863. [DOI: 10.1002/14651858.CD004863.pub2]
+
+ADDITIONAL TABLES
+Table 1. Overview of Synthesis of Included Studies (OSIS) table
+Study ID
+
+Country
+
+Objectives
+
+Population
+
+Intervention
+
+Control
+
+Outcomes
+
+Arif 2005
+
+Turkey
+
+To determine whether
+erythropoietin prevents
+anemia of
+prematurity
+and reduces
+the need for
+transfusion.
+
+n = 292
+
+The erythropoietin group received erythropoietin 200 IU/
+kg SC from the seventh day
+of life and continued twiceweekly for 6 weeks.
+
+Placebo was
+not given to
+the control
+group.
+
+Use of 1 or more
+RBC transfusions,
+mortality, NEC,
+ROP, BPD, neutropenia, side effects.
+
+To evaluate
+the effectiveness of early treatment
+with erythropoietin (both
+high and low
+doses) in comparison with
+conventional treatment
+with packed
+RBC transfu-
+
+n = 93
+
+Avent 2002
+
+South
+Africa
+
+Preterm infants < 33
+weeks' GA,
+birthweight
+< 1500
+grams,
+7 days
+old, with
+no previous blood
+transfusion.
+
+Preterm infants < 7
+days of age,
+on room air
+or requiring
+up to 30%
+oxygen at
+study entry,
+with birthweight between 900
+
+Both groups received iron (3
+to 5 mg/kg/d orally).
+
+1 group received erythropoietin 400 IU/kg SC three times
+a week, and a second group
+received erythropoietin 250
+IU/kg SC 3 times a week. All
+infants received a therapeutic dose of 6 mg/kg elemental iron orally every day; this
+dosage was increased to 8 to
+10 mg/kg if the hypochromic
+cells became 20% or more of
+the total cell population.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Both groups
+received iron
+(3 to 5 mg/kg/
+d orally).
+
+No control
+
+Use of 1 or more
+RBC transfusions,
+total volume of
+blood transfused
+per infant, number of blood transfusions per infant,
+mortality, sepsis, hypertension,
+length of hospital
+stay
+
+34
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+
+Carnielli
+1992
+
+Italy
+
+Carnielli
+1998
+
+Italy
+
+Chang 1998
+
+China
+
+Demetrian
+2019
+
+Romania
+
+sions for management of
+anemia of prematurity in a
+country with
+limited resources.
+
+and 1500
+grams. Infants were
+stratified
+by weight ≤
+1250 grams
+and > 1250
+grams.
+
+To determine
+whether early administration of a
+high dose of
+recombinant
+human erythropoietin
+and iron to
+premature infants is well
+tolerated
+and reduces
+the need for
+blood transfusions.
+
+n = 22
+
+To determine
+whether iron
+supplementation enhances
+erythropoiesis
+in preterm infants treated
+with erythropoietin.
+
+n = 63
+
+To assess the
+efficacy and
+optimum dose
+of erythropoietin for anemia of prematurity.
+
+n = 45
+
+To assess early erythropoietin to reduce
+the need for
+blood transfusions
+
+Preterm
+infants
+with birthweight ≤
+1750 grams
+and GA ≤
+32 weeks,
+between
+second
+day and 8
+weeks of
+life.
+
+Birthweight
+≤ 1750
+grams and
+GA ≤ 32
+weeks, between the
+second
+day and 8
+weeks of
+life
+
+Infants
+with GA ≤
+35 weeks,
+birthweight
+≤ 1800
+grams, age
+1 day, and
+no Rh or
+ABO (blood
+group) incompatibility.
+n = 109
+Preterm infants GA ≤
+30 weeks
+and birth-
+
+The erythropoietin group received erythropoietin 400 IU,
+3 times weekly IV or SC, and
+iron 20 mg/kg once a week IV
+from second day of life until
+discharge.
+
+The control
+group did not
+receive either
+erythropoietin
+or iron.
+
+Number and volume of transfusions, number of
+donor exposures,
+mortality during
+hospital stay, neutropenia, hospital
+stay in days, side effects
+
+The erythropoietin + iron
+group received 400 IU/kg erythropoietin 3 times a week
+and 20 mg/kg/week of IV
+iron. The erythropoietin + no
+iron group received erythropoietin 400 IU/kg 3 times a
+week without iron.
+
+Infants in the
+control group
+received either no treatment or placebo.
+
+Number of donor
+exposures, BPD,
+IVH, sepsis, ROP,
+days on ventilator, days of oxygen, days in hospital, days to regain
+birthweight, weight
+gain from birth to 8
+weeks.
+
+Infants in erythropoietin
+group 1 received erythropoietin 150 IU/kg 3 times a week
+for 6 weeks. Infants in erythropoietin group 2 received
+erythropoietin 250 IU/kg 3
+times a week for 6 weeks.
+
+Infants in the
+control group
+(group 3) received no erythropoietin
+treatment.
+
+Use of 1 or more
+RBC transfusions,
+hypertension, sepsis, side effects
+
+Infants in all 3 treatment
+groups received oral iron
+20 mg/day from day 7 after
+birth.
+
+Intervention group received
+Binocrit (Epoetin alfa) prefilled syringes, 1000 IU/mL;
+dosage 400 IU/kg/dose, 3
+times a week, SC. The length
+of therapy was 6 weeks;
+every infant received approx-
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Infants in all
+3 treatment
+groups received oral
+iron 20 mg/
+day from day
+7 after birth.
+No mention
+of placebo for
+control group.
+Both groups
+received iron
+supplementa-
+
+Weekly CBC and
+serum iron levels,
+blood amounts
+needed for laboratory tests, number
+of PRBC transfusions, the volume of
+35
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+
+El-Ganzoury 2014
+
+Egypt
+
+Fauchère
+2008
+
+Switzerland
+
+Fauchère
+2015
+
+Switzerland
+
+weight ≤
+1250 g
+
+imately 18 doses of erythropoietin.
+
+tion when enteral nutrition
+reached 75%.
+Dose was 6
+mg/kg/day increased up to
+10 mg/kg/day.
+
+blood transfused,
+the postnatal age
+and the target value
+of hemoglobin and
+hematocrit for the
+first transfusion,
+onset of enteral nutrition, the amount
+of proteins/calories at 14 days, clinical aspects of NEC,
+cerebral lesions like
+IVH and PVL, BPD.
+
+To evaluate
+the efficacy
+and safety
+of enteral recombinant
+granulocyte
+colony-stimulating factor
+and recombinant human
+erythropoietin
+in preventing
+feeding intolerance.
+
+n = 90
+
+Grouping of neonates: 20 received rhG-CSF, 20 received
+erythropoietin and 20 received both. 30 control.
+
+30 neonates
+received distilled water
+(placebo control).
+
+Time to achieve
+full enteral feeding,
+mortality, NEC, duration of hospital
+stay.
+
+To investigate
+whether highdose erythropoietin administered to
+very preterm
+infants shortly
+after birth and
+subsequently during the
+first 2 days is
+safe in terms
+of short-term
+outcomes
+and may reduce perinatal brain injury
+(IVH and PVL).
+
+n = 45
+
+Infants in erythropoietin
+group received 3000 IU rhEPO/kg IV 3 to 6, 12 to 18, and
+36 to 42 hours after birth.
+
+The placebo group received an
+equal volume
+of normal
+saline. Iron
+was not administered.
+
+Mortality, IVH, persistent periventricular echodensity,
+ROP, sepsis, NEC,
+BPD, side effects.
+
+To investigate
+the safety and
+short-term
+outcome of
+high-dose erythropoietin
+given shortly after birth
+and subsequently over
+the first 2 days
+for neuropro-
+
+n = 443
+
+Infants in erythropoietin
+group received 3000 IU erythropoietin/kg IV 3 to 6, 12 to
+18, and 36 to 42 hours after
+birth.
+
+The placebo group received an
+equal volume
+of normal
+saline. Iron
+was not administered.
+
+Mortality, ROP, IVH,
+sepsis, NEC, BPD.
+Survivors without any severe IVH
+and ROP, IVH, ventricular dilatation,
+cystic or non-cystic PVL, ROP, sepsis, NEC, persistent PDA, BPD, hemangioma, ROP
+grade 4, or need for
+
+Preterm infants with
+PMA ≤ 33
+weeks.
+
+Preterm infants with
+GA 24 0/7
+to 31 6/7
+weeks.
+
+Preterm infants with
+PMA of 26
+0/7 to 31
+6/7 weeks.
+
+Erythropoietin 88 IU/ kg once
+daily (diluted into 1 mL distilled water) administered
+by an orogastric tube till the
+enteral intake reached 100
+mL/kg of milk, or after a maximum of 7 days.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+36
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+tection to very
+preterm infants.
+
+Haiden
+2005
+
+Austria
+
+He 2008
+
+China
+
+Juul 2020
+
+USA
+
+laser/cryotherapy.
+Length of hospital
+stay, weight and
+head circumference
+at discharge
+
+To evaluate
+the effects of
+erythropoietin therapy
+on platelet
+reactivity
+and thrombopoiesis in
+ELBW infants.
+
+n = 40
+
+To evaluate
+the effects of
+early erythropoietin therapy on neurobehavioral
+development
+in preterm infants.
+
+n = 44
+
+To evaluate
+the efficacy
+and safety of
+early erythropoietin particularly on neuroprotection.
+
+n = 936
+
+Preterm infants with
+birthweight
+≤ 800 grams
+and GA ≤ 32
+weeks, < 8
+days old.
+
+Preterm
+infants, 7
+days old.
+
+NICU inpatients between 24
+0/7 and 27
+6/7 weeks
+of gestation
+less than
+24 hours of
+age.
+
+The erythropoietin group received 300 IU/kg/d of erythropoietin IV (as long as IV
+access was available) or 700
+IU/kg 3 times per week (2100
+IU/kg/week) and iron dextran
+1.5 mg/kg/d IV or iron polymerase complex 9 mg/kg/d
+orally.
+
+None
+
+Use of 1 or more
+RBC transfusions,
+number of donors,
+mortality, NEC, PVL,
+IVH (grade I to II),
+IVH (grade III to IV),
+hospital stay, BPD,
+ROP (stage I to II),
+ROP (stage III to IV).
+
+The erythropoietin group received 250 IU/kg/d 3 times
+weekly IV for 4 weeks (750 IU/
+kg/week). The use of iron was
+not stated.
+
+None
+
+Neonatal Behavioral Neurological
+Assessment at 40
+weeks' PMA, Gesell
+Developmental
+Schedule at 6 and
+12 months after
+birth.
+
+Initial administration of erythropoietin occurred within 24 hours after birth. Erythropoietin at a dose of 1000
+units/kg intravenously every
+48 hours for a total of 6 doses; thereafter, infants received maintenance SC injections of erythropoietin at a
+dose of 400 units/kg of body
+weight.
+
+Initial administration of
+placebo occurred within
+24 hours after
+birth. Placebo (saline) intravenously
+administered
+every 48 hours
+for a total of 6
+doses; thereafter, infants
+received sham
+injections,
+3 times per
+week through
+32 weeks 6
+days of PMA.
+
+Death, severe neurodevelopmental
+impairment at 22 to
+26 months of PMA
+(severe cerebral
+palsy or Bayley-III
+composite motor
+score or composite cognitive score
+of less than 70),
+severe BPD, PDA,
+NEC, IVH, PVL, cerebral hemorrhage,
+ROP all grades, severe ROP, 1 or more
+blood transfusions,
+transfusion numbers and volume,
+number of donor
+exposures, lowest
+daily hematocrit
+level, hypertension,
+severe AKI, polycythemia, major
+venous or arterial thrombosis, severe pulmonary hemorrhage, severe
+sepsis, non-fatal
+cardiac arrest, and
+brain injury at MRI
+36 weeks' PMA.
+
+Iron 3 to 6 mg/kg/day starting at 60 mL/kg/day of feeds.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+37
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+Khatami
+2008
+
+Iran
+
+Kremenopoulos 1997
+
+Greece
+
+Lima-Rogel
+1998
+
+Maier 1994
+
+Mexico
+
+Belgium,
+France,
+Germany,
+the Netherlands,
+Switzerland, the
+UK
+
+To evaluate
+whether erythropoietin
+therapy decreases the
+need for RBC
+transfusions
+and prevents
+anemia of prematurity.
+
+n = 40
+
+To determine
+the best timing of erythropoietin administration
+in infants with
+anemia of prematurity.
+
+n = 50
+
+To determine
+the efficacy of
+erythropoietin
+in VLBW newborns at less
+than 72 hours
+of age.
+
+n = 40
+
+To determine
+whether erythropoietin
+prevents anemia and reduces the
+need for
+transfusion in
+VLBW infants.
+
+n = 244
+
+Preterm infants with
+birthweight
+> 1000
+grams but <
+1750 grams
+and GA >
+28 weeks
+but < 34
+weeks, and
+between
+48 and 96
+hours old
+at the time
+of study entry.
+
+Neonates
+with birthweight
+≤ 1500
+grams, PMA
+≤ 31 weeks.
+Infants
+who had
+received a
+transfusion
+before enrollment
+were included.
+
+Infants with
+a birthweight between 750
+and 1500
+grams, < 72
+hours old.
+
+Infants with
+birthweight
+750 to 1499
+grams.
+
+The erythropoietin group received 500 IU/kg/d of erythropoietin SC twice weekly
+(1000 IU/kg/week) and iron
+(ferrous sulfate) 3 mg/kg/d
+enterally.
+
+None
+
+Number of RBC
+transfusions per
+participant, weight
+gain, hospital stay.
+
+The erythropoietin group received erythropoietin 3 × 250
+units/kg/week SC (750 units/
+kg/week) (n = 24). Treatment
+was given for 6 weeks.
+
+The control
+group (n = 26)
+received no
+intervention.
+
+Transfusions per infant, infants receiving transfusions.
+
+All infants received elemental
+iron 3 mg/kg/d. Treatment
+was initiated at 3 to 7 days.
+
+All infants received elemental iron
+3 mg/kg/d.
+Treatment
+was initiated
+at 3 to 7 days.
+
+Infants in the erythropoietin
+group received erythropoietin 150 IU/kg/d during the
+first 6 weeks.
+
+Infants in the
+control group
+received
+placebo.
+
+Both groups received iron 4
+mg/kg/d.
+
+Both groups
+received iron
+4 mg/kg/d.
+
+The erythropoietin group received 250 IU/kg of erythropoietin IM 3 times per week
+(750 IU/kg/week). Treatment
+continued until day 40 to 42
+for a total of 17 doses.
+
+Infants in the
+control group
+did not receive placebo, but adhesive tape
+was placed on
+both thighs
+and remained
+there until the
+next visit.
+
+Oral iron 2 mg/kg/d was
+started on day 14 for all infants.
+
+Number of transfusions per group,
+sepsis, NEC, IVH,
+BPD.
+
+Use of 1 or more
+RBC transfusions,
+number of transfusions per infant,
+mortality, ROP, sepsis, NEC, IVH all
+grades, neutropenia, hypertension,
+side effects, weight
+gain, costs.
+
+Oral iron 2
+mg/kg/d was
+started on day
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+38
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+14 for all infants.
+Maier 2002
+
+Belgium,
+France,
+Germany,
+Switzerland
+
+Meister
+1997
+
+Meyer 2003
+
+Obladen
+1991
+
+Austria
+
+New
+Zealand
+
+Germany
+(FRG),
+
+To investigate whether
+erythropoietin reduces
+the need for
+transfusion in
+ELBW infants
+and to determine the optimal time for
+treatment.
+
+n = 219
+
+To evaluate
+the effects of
+erythropoietin
+on circulating
+hematopoietic progenitor
+cells in anemic premature infants.
+
+n = 30
+
+To comprehensively identify
+preterm infants likely to
+require blood
+transfusion,
+and to investigate the effectiveness of
+erythropoietin
+in this highrisk subgroup.
+
+n = 43
+
+To investigate
+whether treat-
+
+n = 93
+
+Infants with
+a birthweight between 500
+and 999
+grams, 3 to
+5 days old.
+
+Preterm infants with
+a birthweight of
+750 to 1499
+grams, at
+the age of 5
+to 10 days.
+
+Preterm infants with
+gestation
+< 33 weeks
+and birthweight
+< 1700
+grams, at
+the age of
+48 hours.
+
+The erythropoietin group received erythropoietin 250 IU/
+kg, IV or SC, 3 times a week
+starting on day 3, for 9 weeks.
+
+The control
+group received sham
+injections.
+
+Enteral iron 3 mg/kg was given to all infants from days
+3 to 5 and was increased at
+days 12 to 14 to 6 mg/kg/d
+and to 9 mg/kg/d at days 24
+to 26 of life.
+
+Enteral iron
+3 mg/kg was
+given to all
+infants from
+days 3 to 5
+and was increased at
+days 12 to 14
+to 6 mg/kg/d
+and to 9 mg/
+kg/d at days
+24 to 26 of life.
+
+The erythropoietin group received erythropoietin 300 IU/
+kg SC 3 times a week for 4
+weeks.
+
+The control
+group did not
+receive the
+drug and did
+not receive
+placebo.
+
+Oral iron administration was
+started at a dose of 6 mg/kg/
+d and was increased after 2
+weeks to 8 mg/kg/d.
+
+Infants in the
+control group
+received sham
+treatment.
+
+Both groups received elemental iron.
+
+Those in the
+control group
+received 2
+mg/kg/d iron
+from the same
+age in a more
+dilute preparation, so that
+an equivalent
+volume was
+given.
+
+The erythropoietin group received erythropoietin 30 IU/
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Hematocrit value,
+absolute reticulocyte counts, and
+the cumulative volume of blood transfused.
+
+Oral iron administration
+was started
+with a dose
+of 6 mg/kg/
+d and was increased after
+2 weeks to 8
+mg/kg/d.
+
+Infants in the treatment
+group received erythropoietin 1200 IU/kg/week SC in 3
+divided doses until 3 weeks
+of age, then the dose was reduced to 600 IU/kg/week until 34 weeks' corrected GA, or
+for a minimum of 3 weeks.
+
+Iron at a dose of 6 mg/kg/d
+was given to the erythropoietin group once they had attained a postnatal age of 2
+weeks and were receiving at
+least 50% energy intake orally.
+
+Use of 1 or more
+RBC transfusions,
+number of donors
+the infant was exposed to, number
+of transfusions per
+infant, mortality
+during hospital
+stay, NEC, IVH, PVL,
+ROP, BPD, growth,
+days in oxygen,
+days in NICU, and
+days in hospital.
+
+Both groups
+received elemental iron.
+
+The control
+group did not
+
+Use of 1 or more
+RBC transfusions,
+number of donors
+the infant was exposed to, number
+of transfusions per
+infant.
+
+Use of 1 or more
+RBC transfusions,
+39
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+Germany
+(GDR), the
+UK
+
+Ohls 1995
+
+Ohls 1997
+
+Ohls 2001a
+
+USA
+
+USA
+
+USA
+
+ment with erythropoietin reduces anemia
+of prematurity and thus
+the need for
+transfusion
+by one-third
+in preterm infants.
+
+Preterm infants with
+GA 28 to 32
+completed weeks, 3
+days old.
+
+kg every third day from the
+fourth to 25th day of life.
+
+To determine
+whether administering
+erythropoietin
+to ill VLBW infants, beginning on the
+first or second
+day of life, reduces blood
+transfusions
+and is cost-effective.
+
+n = 20
+
+The erythropoietin group received erythropoietin 200 IU/
+kg/d IV for 14 consecutive
+days.
+
+To evaluate
+the effects of
+erythropoietin on the
+transfusion requirements
+of preterm infants weighing
+750 grams or
+less.
+
+n = 28
+
+To evaluate
+the effects of
+early erythropoietin therapy on the
+transfusion requirements
+of preterm infants weighing
+less than 1000
+grams.
+
+n = 172
+
+Infants at
+less than
+48 hours
+of age with
+birthweight
+750 and
+1500 grams
+and GA >
+27 weeks,
+requiring
+intensive
+care, with
+hematocrits 0.40
+to 0.60.
+
+Infants with
+birthweight
+750 grams
+or less at
+72 hours
+of age or
+younger.
+
+Infants with
+birthweight
+401 to 1000
+grams, GA
+< 32 weeks,
+between
+24 and 96
+hours of
+age at the
+time of
+study entry.
+
+receive study
+drug and did
+not receive
+placebo.
+Iron treatment 2 mg/
+kg orally was
+started on day
+14 if there was
+no feeding intolerance.
+
+Infants in both groups received iron 2 mg/kg/d orally when they were taking 70
+mL/kg/d enterally, which was
+increased to 6 mg/kg/d when
+infants were receiving more
+than 100 mL/kg/d of feeds.
+
+The erythropoietin group received erythropoietin 200 IU/
+kg/d IV, for 14 consecutive
+days.
+All infants received 1 mg/kg/
+d iron dextran in total parenteral nutrition solution
+during the treatment period.
+
+The erythropoietin group received 400 IU/kg erythropoietin 3 times weekly IV or SC
+when IV access was not available.
+Treatment was continued until discharge, transfer, death,
+or 35 completed weeks' corrected GA.
+Erythropoietin-treated infants received a weekly IV infusion of 5 mg/kg iron dextran until they had an enteral
+intake of 60 mL/kg/d.
+Once infants in both groups
+had an enteral intake of 60
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+total volume of
+blood transfused
+per infant, mortality, chronic lung
+disease, IVH, NEC,
+BPD, hypertension,
+renal failure, PDA.
+
+The control
+group received a similar volume of
+0.9% saline
+solution in
+similar fashion as placebo.
+
+Use of 1 or more
+RBC transfusions,
+total volume of
+blood transfused
+per infant, number
+of transfusions per
+infant, neutropenia,
+thrombocytopenia,
+neutrophilia, NEC,
+IVH, BPD, ROP.
+
+The control
+group received placebo as an
+equivalent
+volume of
+diluent in similar fashion.
+
+Total volume of
+blood transfused
+per infant, number
+of transfusions per
+infant, mortality,
+sepsis, IVH, BPD,
+ROP, neutropenia.
+
+The placebo or control group received sham
+SC injections
+when IV access was not
+available.
+
+Use of 1 or more
+RBC transfusions,
+mean number of
+erythrocyte transfusions per infant,
+number of donors
+to whom the infant
+was exposed, total volume of blood
+transfused per infant, late-onset
+sepsis, mortality,
+chronic lung disease, ROP, severe
+IVH, NEC > Bell's
+stage II, BPD, neutropenia, hypertension. Follow-up outcomes assessed at
+
+Treatment
+was continued until discharge, transfer, death, or
+35 completed weeks' corrected GA.
+
+40
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+
+Ohls 2001b
+
+Ohls 2013
+
+USA
+
+USA
+
+To evaluate
+the effects of
+early erythropoietin therapy on the
+transfusion requirements
+of preterm infants weighing
+less than 1250
+grams.
+
+To assess
+whether infants respond
+to darbepoetin by reducing
+transfusion
+needs compared with
+no treatment,
+with less frequent dosing
+than erythropoietin.
+
+n = 118
+Infants with
+a birthweight
+between
+1001 grams
+and 1250
+grams, GA
+< 32 weeks,
+between
+24 and 96
+hours of
+age at the
+time of
+study entry.
+
+n = 102
+Preterm infants with
+a birthweight of
+500 to 1250
+grams at ≤
+48 hours of
+age.
+
+mg/kg/d, they were given
+iron at a dose of 3 mg/kg/
+d. The dose was gradually
+increased to 6 mg/kg/d depending on enteral intake.
+
+Placebo or
+control infants received
+1 mg/kg iron
+dextran once
+a week, administered in
+a similar manner.
+
+18 to 22 months'
+corrected age were
+growth, psychomotor development,
+rehospitalization,
+and transfusions.
+
+The erythropoietin group received 400 IU/kg erythropoietin 3 times weekly IV, or SC
+when IV access was not available.
+
+The placebo
+control group
+received sham
+SC injections
+when IV access was not
+available.
+
+Use of 1 or more
+RBC transfusions,
+mean number of
+RBC transfusions
+per infant, number
+of donors to whom
+the infant was exposed, total volume
+of blood transfused
+per infant, late-onset sepsis, mortality, chronic lung disease, ROP, severe
+IVH, NEC > Bell's
+stage II, BPD, neutropenia, hypertension.
+
+Treatment was continued until discharge, transfer, death,
+or 35 completed weeks' corrected GA.
+Erythropoietin-treated infants received a weekly IV infusion of 5 mg/kg iron dextran until they had an enteral
+intake of 60 mL/kg/d.
+
+Treatment
+was continued until discharge, transfer, death, or
+35 completed weeks' corrected GA.
+
+Once infants in both groups
+had enteral intake of 60 mg/
+kg/d, they were given iron
+at a dose of 3 mg/kg/d. The
+dose was gradually increased
+to 6 mg/kg/d depending on
+enteral intake.
+
+Placebo control infants received 1 mg/
+kg iron dextran once a
+week, administered in a
+similar manner.
+
+The darbepoetin group received 10 µg/kg/once per
+week SC. The erythropoietin
+group received 400 units/kg 3
+times per week SC.
+
+The control
+group received sham
+dosing. Injections continued through
+35 weeks’
+PMA.
+
+All infants (regardless of
+treatment arm) received supplemental iron, folate (50 mg
+per day oral), and vitamin E
+(15 IU per day oral). Iron dextran 3 mg/kg once a week
+was added to parenteral nutrition while infants were receiving 60 mL/kg/d enteral
+feedings. Oral iron 3 mg/kg/
+d was started when feedings
+were ≥ 60 mL/kg/d and was
+increased to 6 mg/kg/d when
+feedings reached 120 mL/kg/
+day.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Use of 1 or more
+RBC transfusions,
+total volume of
+blood transfused
+per infant, number of blood transfusions per infant,
+number of donors
+the infant was exposed to, mortality during initial hospital stay, ROP all
+stages and stages
+≥ 3, late-onset sepsis, NEC stage > 2,
+IVH grade ≥ 3, PVL,
+length of hospital stay, BPD, neutropenia, hypertension, and neurodevelopmental
+outcomes (cognitive, language, social/emotional Bay41
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+ley scores, cerebral palsy, visual
+deficit).
+Ohls 2025
+
+Omar 2020
+
+Peltoniemi
+2017
+
+USA
+
+Egypt
+
+Finland
+
+To assess the
+efficacy of early darbepoetin
+on preterm infants.
+
+n = 650
+
+To assess the
+efficacy of oral
+erythropoietin
+on NEC and
+feeding intolerance.
+
+n = 120
+
+To determine
+whether administration
+of erythropoietin without
+iron supplementation decreases iron
+load and morbidity.
+
+23 0/7 to 28
+6/7 weeks'
+GA ≤ 24
+hours'
+postnatal
+age.
+
+32 weeks'
+GA who
+were admitted to
+the NICU in
+a tertiary
+hospital
+with stable
+cardiovascular condition.
+n = 39
+Preterm infants (birthweight 700
+to 1500
+grams,
+PMA ≤ 30.0
+weeks).
+
+Darbepoetin 10 µg/kg/once
+every week (IV or SC).
+
+Placebo of
+equal volume
+normal saline
+for IV administration, or
+sham dosing
+
+Bayley III composite cognitive score,
+number of transfusions per infant, total volume of transfusions per infant,
+number of donor
+exposures per infant, hematocrit,
+red cell mass, NEC,
+Bells stage ≥ 2 with
+surgery, BPD grades
+2 or 3, ROP stage ≥
+3 or treatment for
+that condition received, IVH grade I
++, length of hospital stay, death, neurodevelopmental
+impairment, any
+cerebral palsy.
+
+Single daily dose of enteral rhEPO diluted in distilled
+water to a concentration of
+100 IU/mL was prepared by
+the pharmacist and given to
+each infant at a dose of 88 IU/
+kg/day at the start of enteral feeding. The nasogastric
+tube was primed by flushing
+it with 10 mL of either solution prior to its administration.
+
+Placebo received a single
+daily dose of
+distilled water
+(the amount
+equivalent to
+the calculated
+erythropoietin
+dose).
+
+Evidence of feeding
+intolerance, time to
+establishing feeds,
+time to regain birthweight, incidence of
+NEC.
+
+Erythropoietin 250 IU/kg daily during the first 6 days of
+life.
+
+The control
+group received a similar volume of
+isotonic saline
+solution in
+similar fashion.
+
+Iron was not administered to
+either of the two groups.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+No iron mentioned.
+
+Iron was not
+administered to either
+of the two
+groups.
+
+Oxygen index, need
+for RBC transfusions, mild BPD, incidence of moderate to severe BPD,
+ROP, IVH grades III
+and IV, PVL, number of days on assisted ventilation,
+use of supplemental oxygen, use of
+postnatal corticosteroid treatment,
+length of hospital stay, nosocomial sepsis, hyperglycemia, hypotension, PDA, NEC, intestinal perforations, Griffiths De42
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+velopmental Score,
+cerebral palsy, iron
+status, postnatal
+morbidities.
+Qiao 2017
+
+Salvado
+2000
+
+Song 2016
+
+Soubasi
+1993
+
+China
+
+Chile
+
+China
+
+Greece
+
+To evaluate
+the effects
+of early parenteral iron
+supplementation combined
+with erythropoietin for the
+prevention
+of anemia in
+preterm infants.
+
+n = 96
+
+To assess the
+benefits of
+early erythropoietin administration
+to reduce the
+requirement
+for blood
+transfusion in
+VLBW infants.
+
+n = 60
+
+To evaluate
+the efficacy
+and safety of
+repeated lowdose erythropoietin for improvement of
+neurological
+outcomes in
+very preterm
+infants.
+
+n = 743
+
+To assess
+whether
+erythropoietin treatment is safe
+and reduces
+the need for
+transfusion.
+
+n = 44
+
+Preterm infants, PMA
+28 to 34
+weeks.
+
+Newborn
+infants with
+a birthweight less
+than 1500
+grams.
+
+An iron-supplemented group
+(iron sucrose) (group 2: IS,
+n = 33) and an iron-supplemented combined erythropoietin group (group 3: IS +
+erythropoietin, n = 32). The
+IS + erythropoietin group received erythropoietin 400 IU/
+kg twice a week for 2 weeks;
+total dose 800 IU/kg/week
+(1600 IU/kg in 2 weeks). The
+IS group and the IS + erythropoietin group received iron
+200 µg/kg/d with parenteral
+nutrition until 2 weeks after
+birth.
+
+A control
+group receiving standard
+parenteral nutrition (group
+1: n = 31).
+
+Mortality, NEC, ROP.
+
+The erythropoietin group received erythropoietin 200 IU/
+kg SC 3 times a week over 4
+weeks.
+
+The control
+group received a similar volume of
+isotonic saline
+solution in
+similar fashion.
+
+Number of transfusions per infant,
+sepsis, IVH, days on
+ventilator.
+
+All infants received oral iron
+at a dose of 3 mg/kg/d.
+
+Treatment
+started
+before 12
+days of age.
+
+Preterm infants with
+GA ≤ 32
+weeks, enrolled within 72 hours
+after birth.
+
+Infants
+with GA ≤
+31 weeks,
+birthweight
+≤ 1500
+grams, age
+1 to 7 days,
+no history
+of hemolyt-
+
+All infants received oral
+iron at a dose
+of 3 mg/kg/d.
+The erythropoietin group received rhEPO at 500 units/
+kg IV every other day for 2
+weeks. Cumulative dose of
+3500 units/kg. First dose
+within 72 hours after birth.
+
+Placebo group
+received an
+equivalent
+volume of
+normal saline.
+Iron not mentioned.
+
+Death or moderate to severe neurological disability assessed at 18
+months' corrected
+age (cerebral palsy,
+MDI < 70, deafness,
+or blindness), individual components
+of the composite
+outcome, IVH grade
+III to IV, PVL, ROP,
+NEC, BPD, sepsis.
+
+The erythropoietin group received 150 IU/kg/dose of erythropoietin twice a week during 4 weeks.
+
+The control
+group received no
+placebo. From
+the 15th day
+of life, iron
+was started at
+3 mg/kg/d for
+all infants.
+
+Use of 1 or more
+RBC transfusions,
+number of transfusions per infant,
+mortality, sepsis, neutropenia,
+weight gain, hospital stay, IVH, days
+on ventilator.
+
+From the 15th day of life, iron
+was started at 3 mg/kg/d for
+all infants.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+43
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+ic disease,
+who were
+clinically
+stable.
+Soubasi
+1995
+
+Soubasi
+2000
+
+Wang 2020
+
+Greece
+
+Greece
+
+China
+
+To follow up
+with VLBW infants after erythropoietin
+treatment.
+
+n = 97
+Infants
+with GA ≤
+31 weeks,
+birthweight
+≤ 1500
+grams, age
+1 to 7 days,
+no history
+of hemolytic disease,
+who were
+clinically
+stable.
+
+To investigate
+the effects of
+erythropoietin on oxygen affinity
+and adequate
+oxygen delivery to the tissues of stable
+preterm infants.
+
+n = 36
+
+To assess the
+efficacy and
+safety of early erythropoietin, particularly on NEC.
+
+n = 1258
+
+Infants
+with GA ≤
+31 weeks
+and birthweight ≤
+1300 grams
+with clinical stability
+at the time
+of entry. Although trial authors
+did not
+state age at
+entry, we
+assumed
+from a
+graph in
+the publication that
+the age was
+7 days.
+
+Preterm infants with
+gestational age ≤ 32
+weeks hospitalized
+within 72 h
+after birth.
+
+The erythropoietin 300 group
+received erythropoietin 150
+IU/kg twice-weekly, and the
+erythropoietin 750 group received erythropoietin 250 IU/
+kg 3 times a week.
+All infants received oral elemental iron 3 mg/kg/d from
+day 15 of life.
+
+The erythropoietin group received 200 IU/kg every alternate day SC.
+Infants in the erythropoietin
+group received oral iron at a
+dose of 12 mg/kg/d.
+
+The control
+group did not
+receive any
+study drug
+and did not
+receive placebo.
+All infants received oral elemental iron 3
+mg/kg/d from
+day 15 of life.
+
+The control
+group did not
+receive erythropoietin
+and did not
+receive placebo.
+
+Use of 1 or more
+RBC transfusions,
+number of blood
+transfusions per infant, mortality, follow-up to 1 year of
+age, weight gain,
+hospital stay.
+
+Use of 1 or more
+RBC transfusions,
+number of transfusions per infant.
+
+Infants in the
+control group
+received oral
+iron at a dose
+of 4 mg/kg/d.
+
+Erythropoietin (500 IU/kg dissolved in 2 mL saline, IV once
+every other day for 2 weeks
+for a cumulative dose of 3500
+IU/kg) starting within 72 h after birth.
+
+2 mL saline,
+IV once every
+other day for
+2 weeks for
+a cumulative
+dose of 3500
+IU/kg starting
+within 72 h after birth.
+Iron not mentioned.
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+Incidence of NEC
+in very preterm infants at 36 weeks'
+corrected GA, ROP,
+death, disability,
+sepsis, BPD, IVH,
+duration of mechanical ventilation, blood mRNA
+expression.
+
+44
+
+Cochrane
+
+Library
+
+Trusted evidence.
+Informed decisions.
+Better health.
+
+Cochrane Database of Systematic Reviews
+
+Table 1. Overview of Synthesis of Included Studies (OSIS) table (Continued)
+Yasmeen
+2012
+
+Yeo 2001
+
+Bangladesh
+
+Singapore
+
+To investigate
+the effects of
+short-term administration
+of erythropoietin with
+iron and folic
+acid for the
+prevention of
+anemia of prematurity and
+reduction in
+the number of
+transfusions
+in preterm
+VLBW infants.
+
+n = 60
+
+To study the
+efficacy, safety, and costeffectiveness
+of erythropoietin in reducing transfusion needs
+among VLBW
+infants.
+
+n = 100
+
+Infants
+with GA <
+35 weeks,
+birthweight
+< 1500
+grams, and
+age < 7
+days.
+
+VLBW
+(≤ 1500
+grams) infants with
+GA ≤ 33
+weeks, age
+5 days.
+
+The erythropoietin group
+received 200 IU/kg 3 times/
+week SC.
+All infants received oral iron
+at a dose of 6 mg/kg/d and
+0.5 mg of folic acid every alternate day up to 12 weeks
+of life. Administration of both
+iron and folic acid started
+from day 14 of life, or as soon
+as enteral feeding was initiated after day 14.
+
+The control
+group did not
+receive erythropoietin
+and did not
+receive placebo.
+
+Mortality, number
+of transfusions,
+age at which transfusions were required, weight gain,
+linear growth.
+
+All infants received oral
+iron at a dose
+of 6 mg/kg/
+d and 0.5 mg
+of folic acid
+every alternate day up
+to 12 weeks of
+life. Administration of both
+iron and folic
+acid started
+from day 14
+of life, or as
+soon as enteral feeding was
+initiated after
+day 14.
+
+The erythropoietin group received erythropoietin 250 IU/
+kg/dose SC 3 times a week
+from day 5 to day 40.
+
+Infants in the
+control group
+did not receive placebo.
+
+Infants in both groups received elemental iron 3 mg/
+kg/d orally from day 10, increased to 6 mg/kg/d when
+full feeds were well tolerated.
+
+Infants in both
+groups received elemental iron 3
+mg/kg/d orally from day
+10, increased
+to 6 mg/kg/
+d when full
+feeds were
+well tolerated.
+
+Exposure of a proportion of infants
+to 1 or more RBC
+transfusions, mean
+number of erythrocyte transfusions
+per infant, total volume of blood transfused per infant,
+mortality, ROP, sepsis, NEC, BPD, hypertension, costs.
+
+ABO: blood groups; AKI: acute kidney injury; BPD: bronchopulmonary dysplasia; CBC: complete blood count; GA: gestational age;
+IM: intramuscular; IV; intravenous: IVH: intraventricular hemorrhage; MDI: Mental Development Index; MRI: magnetic resonance
+imaging; mRNA: ribonucleic acid transcript levels in the blood of newborns; NDI: neurodevelopmental impairment; NEC: necrotizing
+enterocolitis; NICU: neonatal intensive care unit; PDA: patent ductus arteriosus; PMA: postmenstrual age; PRBC: packed red blood
+cells; PVL: periventricular leukomalacia; RBC: red blood cells; Rh: rhesus; rh-CSF: recombinant human colony-stimulating factors;
+rhEPO: recombinant human erythropoietin; rhG-CSF: recombinant human granulocyte colony-stimulating factor; ROP: retinopathy of
+prematurity; SC: subcutaneous/subcutaneously; IU: international unit; VLBW: very low birthweight; ELBW: extremely low birthweight
+
+Early erythropoiesis-stimulating agents in preterm or low-birthweight infants (Review)
+Copyright © 2026 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.
+
+45
+
+
