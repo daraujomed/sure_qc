@@ -679,3 +679,12 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - `CLAUDE.md`: regras do projeto para sessões futuras do assistente (mascaramento, log, transparência, sem prazo, documentos congelados e demais restrições), para que valham em qualquer sessão nova.
 - **Rotina:** commit e push depois de cada entrada do log.
 - **Limitação:** a data de um commit é gravada pela máquina que o faz. A prova formal de anterioridade continua sendo o registro no OSF, antes da extração das revisões de avaliação.
+
+### D-051 — 2026-12-11 — Envio dos PDFs pelo repositório do GitHub
+- **Status:** ✅ decisão operacional do assistente, a partir de uma pergunta do pesquisador (10:28, horário de Brasília). Comunicada conforme o D-040.
+- **Pergunta do pesquisador:** se os PDFs enviados ao repositório privado ficam acessíveis ao assistente. **Sim:** o assistente baixa o repositório para o contêiner (git pull), sem passar o conteúdo pela conversa. Isso preserva o mascaramento e não ocupa a memória de trabalho. Esta via passa a ser a **preferida** para a transferência mascarada (D-030), no lugar do .zip na conversa (D-048).
+- **Instruções:**
+  - Enviar os PDFs **soltos**, sem .zip, numa pasta `entrada_pdfs/` pela página do repositório (Add file → Upload files).
+  - O envio pelo navegador aceita até 100 arquivos por vez e até 25 MB por arquivo. Um .zip com os 80 PDFs provavelmente passaria desse limite.
+  - Depois do envio, **não clicar** nos arquivos, porque o GitHub mostra uma prévia do PDF.
+- **Processamento:** o assistente move os arquivos para `Referencia_PRIVADO/fontes_revisoes/`, como somente leitura e com hashes, e registra o recebimento.
