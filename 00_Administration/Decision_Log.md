@@ -763,3 +763,11 @@ Todos têm janela de contexto de cerca de 1,05M tokens, saída de até 128k toke
   - instantâneo do OpenAlex usado como entrada: `Selecao_PRIVADO/08b_openalex_instantaneo_2026-12-11.json`, SHA-256 `fd42dc66cfbb3d6da2f5d7a83bc00ed5a24168f0a10d4a2d7b87774430c4d848`.
   - Reexecutado, o código reproduz exatamente o registro original (SHA-256 `c4ea0b2a5103497b…`, D-036).
 - **Não muda critérios:** a v1.1 já exclui esses tipos. Mudou só a execução: a etapa 1 de futuras ampliações também usa o prefixo do DOI e os termos *overview* e *qualitative*, e cada exclusão por tipo é conferida à mão (D-042).
+
+### D-055 — 2026-12-11 — Critérios v1.2 aprovados e congelados
+- **Status:** ✅ decisão do pesquisador ("Aprovo a v1.2, pode congelar e seguir"), registrada às 13:25, horário de Brasília.
+- O rascunho aprovado é o do D-053, sem alterações. O SHA-256 `cb668ecf6d6aea3133c4086e2f84a0a3bd35908f42a964fcf8249c07d267eabf` foi conferido antes do congelamento.
+- **Congelado em** `03_Evaluation_Extraction/Criterios_Selecao_Referencia_v1.2_CONGELADO.md` (somente leitura), SHA-256 `b8688b7ecd8989cdb91b04a801bf1671baf6ce038374054a52a9005129516062`.
+  - Em relação ao rascunho, mudaram só duas linhas: o cabeçalho de versão e a linha de aprovação da seção 7.
+  - Os arquivos da v1.0, da v1.1 e o rascunho da v1.2 continuam guardados, sem alteração.
+- **Vigência:** a v1.2 substitui a v1.1 a partir de agora. Também se aplica, retroativamente, às revisões já selecionadas, antes de qualquer extração.
